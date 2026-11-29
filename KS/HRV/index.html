@@ -1,0 +1,766 @@
+<!doctype html>
+<html lang="zh-Hant-TW">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#2455c7">
+<title>手錶上的 HRV，代表壓力嗎？｜共好小學堂</title>
+<meta name="description" content="HRV 是心跳間隔的微小變化，能反映自律神經調節，卻不是壓力分數。整理指標意義、研究證據與手錶限制，附基線小工具、慢呼吸計時與小測驗。">
+<link rel="canonical" href="https://www.gungho.idv.tw/KS/HRV/">
+<meta property="og:type" content="article">
+<meta property="og:title" content="手錶上的 HRV，代表壓力嗎？｜共好小學堂">
+<meta property="og:description" content="HRV 是心跳間隔的微小變化，能反映自律神經調節，卻不是壓力分數。整理指標意義、研究證據與手錶限制，附基線小工具、慢呼吸計時與小測驗。">
+<meta property="og:url" content="https://www.gungho.idv.tw/KS/HRV/">
+<meta property="og:site_name" content="共好小學堂">
+<meta property="og:locale" content="zh_TW">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 120 130'%3E%3Cpath d='M60 30 C44 10 22 14 20 26 C34 36 50 36 60 30Z' fill='%235ad6a4' stroke='%231f2a44' stroke-width='4'/%3E%3Cpath d='M60 24 C74 4 98 8 100 20 C86 32 70 32 60 24Z' fill='%237ee3b8' stroke='%231f2a44' stroke-width='4'/%3E%3Cellipse cx='60' cy='88' rx='40' ry='38' fill='%237ee3b8' stroke='%231f2a44' stroke-width='5'/%3E%3Ccircle cx='46' cy='84' r='5' fill='%231f2a44'/%3E%3Ccircle cx='74' cy='84' r='5' fill='%231f2a44'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Huninn&family=Noto+Sans+TC:wght@400;500;700;900&display=swap" rel="stylesheet">
+<style>
+:root{--blue:#2455c7;--blue-d:#173a8f;--blue-l:#e6eeff;--sun:#ffc93c;--sun-l:#fff5d6;--coral:#ff6b6b;--coral-l:#ffe5e5;--mint:#2bb88a;--mint-l:#dcf7ec;--grape:#8a5cf6;--grape-l:#efe8ff;--sky:#38b6ff;--sky-l:#e0f4ff;--orange:#ff9f43;--orange-l:#fff0e0;--ink:#1f2a44;--ink-2:#4a5674;--line:#e3e8f3;--bg:#fffdf7}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:"Noto Sans TC",system-ui,sans-serif;font-size:17px;line-height:1.85;overflow-x:hidden}
+h1,h2,h3,.hn{font-family:"Huninn","Noto Sans TC",sans-serif;font-weight:400;line-height:1.35}
+a{color:var(--blue)}
+img,svg{max-width:100%}
+.wrap{max-width:1080px;margin:0 auto;padding:0 24px}
+.hl{background:linear-gradient(transparent 58%,var(--sun) 58%);padding:0 .1em;white-space:nowrap}
+/* top bar */
+.topbar{position:sticky;top:0;z-index:50;background:rgba(255,253,247,.95);backdrop-filter:blur(6px);border-bottom:3px solid var(--ink)}
+.topbar .wrap{display:flex;align-items:center;gap:14px;padding-top:8px;padding-bottom:8px}
+.brand{display:flex;align-items:center;gap:8px;text-decoration:none;color:var(--ink)}
+.brand svg{width:38px;height:40px}
+.brand b{font-family:Huninn,sans-serif;font-weight:400;font-size:19px;display:block;line-height:1.1}
+.brand small{font-size:10px;letter-spacing:.12em;color:var(--ink-2)}
+.navpills{margin-left:auto;display:flex;gap:6px;flex-wrap:wrap;justify-content:flex-end}
+.navpills a{font-size:14px;text-decoration:none;color:var(--ink);border:2px solid var(--ink);border-radius:99px;padding:2px 12px;background:#fff}
+.navpills a.home{background:var(--blue);color:#fff}
+/* hero */
+.hero{position:relative;overflow:hidden;padding:56px 0 90px;background:linear-gradient(180deg,var(--sky-l),var(--bg))}
+.hero .blob{position:absolute;border-radius:50%;opacity:.5}
+.hero-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:28px;align-items:center;position:relative}
+.tag{display:inline-block;font-family:Huninn,sans-serif;background:var(--sun);border:3px solid var(--ink);border-radius:99px;padding:2px 16px;box-shadow:0 3px 0 var(--ink);font-size:15px}
+.hero h1{font-size:clamp(32px,5.4vw,54px);margin:18px 0 12px}
+.hero p.lead{font-size:19px;color:var(--ink-2);margin:0 0 22px}
+.btn{display:inline-block;font-family:Huninn,sans-serif;text-decoration:none;color:var(--ink);background:#fff;border:3px solid var(--ink);border-radius:16px;padding:8px 20px;box-shadow:0 4px 0 var(--ink);margin:0 10px 10px 0;cursor:pointer;font-size:17px}
+.btn.pri{background:var(--blue);color:#fff}
+.btn:active{transform:translateY(3px);box-shadow:0 1px 0 var(--ink)}
+.wave{position:absolute;left:0;right:0;bottom:-1px;height:60px;width:100%}
+.float{animation:float 4s ease-in-out infinite}
+.float.d2{animation-delay:1.3s}.float.d3{animation-delay:2.4s}
+@keyframes float{0%,100%{transform:translateY(0)}50%{transform:translateY(-8px)}}
+@media (prefers-reduced-motion:reduce){.float{animation:none}html{scroll-behavior:auto}}
+/* sections */
+section.sec{padding:56px 0}
+section.alt{background:linear-gradient(180deg,var(--c-l,var(--blue-l)),var(--bg))}
+.sec-head{display:flex;align-items:center;gap:16px;margin-bottom:22px}
+.num{flex:none;width:58px;height:58px;display:grid;place-items:center;font-family:Huninn,sans-serif;font-size:28px;color:#fff;background:var(--c,var(--blue));border:3px solid var(--ink);border-radius:16px;transform:rotate(-6deg);box-shadow:0 4px 0 var(--ink)}
+.eyebrow{font-size:13px;letter-spacing:.16em;color:var(--c,var(--blue));font-weight:700;text-transform:uppercase}
+.sec-head h2{font-size:clamp(24px,3.6vw,34px);margin:0}
+.card{background:#fff;border:3px solid var(--ink);border-radius:22px;padding:20px 22px;box-shadow:0 4px 0 var(--ink);min-width:0}
+.card h3{margin:0 0 6px;font-size:21px}
+.grid2,.grid3{display:grid;gap:18px}
+.grid2{grid-template-columns:repeat(2,1fr)}
+.grid3{grid-template-columns:repeat(3,1fr)}
+
+.grid2>*,.grid3>*{min-width:0}
+.icon-wrap{width:110px;height:110px;margin:0 auto 8px;display:block}
+.dashed{border:0;border-top:3px dashed var(--line);margin:26px 0}
+.pt{font-weight:700;margin-top:10px}
+/* speech */
+.talk{display:flex;gap:14px;align-items:flex-start;margin:14px 0}
+.talk svg.av{flex:none;width:72px;height:76px}
+.bubble{position:relative;background:#fff;border:3px solid var(--ink);border-radius:20px;padding:12px 18px;box-shadow:4px 4px 0 var(--sun);min-width:0;flex:1}
+.bubble b.who-n{font-family:Huninn,sans-serif;font-weight:400;color:var(--blue-d)}
+.remind{background:var(--coral-l);border:3px solid var(--ink);border-radius:18px;padding:12px 18px;margin-top:14px}
+/* evidence */
+.lv{display:inline-block;font-size:13px;font-weight:700;border:2px solid var(--ink);border-radius:99px;padding:0 10px;margin-right:6px;background:var(--sun-l)}
+.lv.hi{background:var(--mint-l)}.lv.mid{background:var(--sun-l)}.lv.lo{background:var(--coral-l)}
+.bignum{font-family:Huninn,sans-serif;font-size:44px;line-height:1.1;color:var(--c,var(--blue))}
+.cansay{display:grid;grid-template-columns:1fr 1fr;gap:18px}
+.cansay .yes{background:var(--mint-l)}.cansay .no{background:var(--coral-l)}
+.cansay ul{margin:6px 0 0;padding-left:1.2em}
+.tblw{overflow-x:auto;-webkit-overflow-scrolling:touch;border:3px solid var(--ink);border-radius:18px;background:#fff}
+table.t{border-collapse:collapse;width:100%;min-width:560px;font-size:16px}
+table.t th,table.t td{border-bottom:2px solid var(--line);padding:10px 12px;text-align:left;vertical-align:top}
+table.t th{background:var(--blue);color:#fff;font-family:Huninn,sans-serif;font-weight:400}
+/* tabs */
+.tabs{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:14px}
+.tabs button{font:inherit;font-family:Huninn,sans-serif;border:3px solid var(--ink);background:#fff;border-radius:14px;padding:6px 16px;cursor:pointer;box-shadow:0 3px 0 var(--ink)}
+.tabs button[aria-selected="true"]{background:var(--c,var(--blue));color:#fff}
+.tabpanel[hidden]{display:none}
+/* checklist */
+.chk{display:grid;gap:10px}
+.chk label{display:flex;gap:12px;align-items:flex-start;background:#fff;border:3px solid var(--ink);border-radius:16px;padding:10px 14px;cursor:pointer}
+.chk input{appearance:none;-webkit-appearance:none;flex:none;width:26px;height:26px;border:3px solid var(--ink);border-radius:8px;background:#fff;margin-top:3px;cursor:pointer;display:grid;place-items:center}
+.chk input:checked{background:var(--mint)}
+.chk input:checked::after{content:"✓";color:#fff;font-weight:900;font-size:16px;line-height:1}
+.prog{height:22px;border:3px solid var(--ink);border-radius:99px;background:#fff;overflow:hidden;margin:12px 0 4px}
+.prog i{display:block;height:100%;width:0;background:repeating-linear-gradient(45deg,var(--mint),var(--mint) 10px,#5ad6a4 10px,#5ad6a4 20px);transition:width .3s}
+.note{font-size:14px;color:var(--ink-2)}
+/* quiz */
+.qz{margin-bottom:16px}
+.qz .opts{display:grid;gap:8px;margin-top:8px}
+.qz button.op{font:inherit;text-align:left;border:3px solid var(--ink);background:#fff;border-radius:14px;padding:8px 14px;cursor:pointer}
+.qz button.op.ok{background:var(--mint-l)}
+.qz button.op.bad{background:var(--coral-l)}
+.qz .exp{display:none;margin-top:8px;background:var(--sun-l);border-radius:12px;padding:8px 12px}
+.qz.done .exp{display:block}
+#qscore{font-family:Huninn,sans-serif;font-size:22px}
+/* tools */
+.out{background:var(--blue-l);border:3px solid var(--ink);border-radius:16px;padding:12px 16px;margin-top:10px}
+/* refs */
+a.src{display:inline-block;font-size:12px;line-height:1.6;text-decoration:none;background:var(--blue-l);color:var(--blue-d);border:1.5px solid var(--blue);border-radius:99px;padding:0 8px;margin:0 2px;vertical-align:2px;white-space:nowrap}
+ol.refs{padding-left:1.4em}
+ol.refs li{margin-bottom:12px;scroll-margin-top:90px}
+ol.refs li:target{background:var(--sun-l);border-radius:10px}
+ol.refs .gist{display:block;font-size:15px;color:var(--ink-2)}
+/* disclaimer */
+.warnbox{background:var(--coral);border:4px solid var(--ink);border-radius:24px;padding:10px;box-shadow:0 6px 0 var(--ink);margin:40px 0}
+.warnbox .in{border:3px dashed #fff;border-radius:18px;padding:18px 20px;color:#fff}
+.warnbox h2{margin:0 0 10px;font-size:26px}
+.warnbox .first{background:#fff;color:#d62828;font-weight:900;border-radius:12px;padding:8px 14px;margin-bottom:10px}
+.warnbox ul{margin:0;padding-left:1.2em}
+.warnbox a{color:#fff}
+.help{display:flex;flex-wrap:wrap;gap:8px;margin-top:12px}
+.help span{background:#fff;color:var(--ink);border:2px solid var(--ink);border-radius:12px;padding:2px 12px;font-weight:700}
+/* footer */
+footer{background:var(--blue-d);color:#fff;padding:40px 0 30px;text-align:center}
+footer .pals{display:flex;justify-content:center;gap:16px}
+footer .pals svg{width:78px;height:82px}
+footer .motto{font-family:Huninn,sans-serif;font-size:22px;margin:10px 0}
+footer .strip{display:inline-block;background:var(--sun);color:var(--ink);font-weight:700;border-radius:12px;padding:6px 16px;margin:8px 0}
+footer a{color:#fff}
+footer small{display:block;opacity:.85;margin-top:8px}
+#toTop{position:fixed;right:16px;bottom:16px;width:52px;height:52px;border-radius:50%;border:3px solid var(--ink);background:var(--sun);font-size:24px;box-shadow:0 4px 0 var(--ink);cursor:pointer;display:none;z-index:60}
+#toTop.show{display:block}
+@media (max-width:820px){
+  .wrap{padding:0 16px}
+  .hero{padding:32px 0 76px}
+  .hero-grid,.grid2,.grid3,.cansay{grid-template-columns:1fr}
+  .navpills a:not(.home){display:none}
+  .talk svg.av{width:56px;height:60px}
+  .bignum{font-size:36px}
+  section.sec{padding:40px 0}
+}
+
+/* HRV */
+ol.refs li{overflow-wrap:anywhere}
+section.sec{scroll-margin-top:64px}
+.hero-art{position:relative;min-width:0}
+.hero-art svg.scene{width:100%;height:auto;display:block}
+.hero-say{position:absolute;left:4%;top:0;background:#fff;border:3px solid var(--ink);border-radius:18px;padding:6px 14px;font-family:Huninn,sans-serif;font-size:17px;box-shadow:3px 3px 0 var(--sun);max-width:64%;line-height:1.5}
+.hero-say:after{content:"";position:absolute;left:28px;bottom:-12px;width:16px;height:16px;background:#fff;border-right:3px solid var(--ink);border-bottom:3px solid var(--ink);transform:rotate(45deg)}
+.tc{text-align:center}
+.hv-mech{position:relative;padding-top:28px}
+.hv-mech .badge{position:absolute;top:-14px;left:18px;background:var(--c,var(--blue));color:#fff;font-family:Huninn,sans-serif;border:3px solid var(--ink);border-radius:99px;padding:0 14px;font-size:15px}
+
+
+
+.statx{background:var(--sky-l);border:3px dashed var(--ink);border-radius:16px;padding:10px 16px;margin-top:12px}
+.ecg{background:#fff;border:3px solid var(--ink);border-radius:22px;padding:12px;box-shadow:0 4px 0 var(--ink);margin:18px 0}
+.ecg svg{width:100%;height:auto;display:block}
+.mrow{display:grid;grid-template-columns:110px 1fr;gap:6px 14px;margin:10px 0 0}
+.mrow>*{min-width:0}
+.mrow dt{font-weight:700}
+.mrow dd{margin:0}
+/* baseline tool */
+.hv-days{display:grid;grid-template-columns:repeat(8,1fr);gap:8px}
+.hv-days>*{min-width:0}
+.hv-days label{font-size:14px;font-weight:700;text-align:center}
+.hv-days input{font:inherit;width:100%;border:3px solid var(--ink);border-radius:12px;padding:6px 4px;text-align:center;background:#fff}
+.hv-days .today input{background:var(--sun-l)}
+.hv-sum{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin-top:12px}
+.hv-sum>div{background:#fff;border:3px solid var(--ink);border-radius:16px;padding:8px 12px;text-align:center;min-width:0}
+.hv-sum b{display:block;font-family:Huninn,sans-serif;font-size:28px;color:var(--blue-d);font-weight:400}
+.hv-chart{width:100%;height:auto;display:block;margin-top:12px;background:#fff;border:3px solid var(--ink);border-radius:16px}
+.demo{display:inline-block;background:var(--coral);color:#fff;font-weight:700;border:2px solid var(--ink);border-radius:99px;padding:0 10px;font-size:13px;margin-left:6px;vertical-align:3px}
+/* sort game */
+.hv-game{display:grid;grid-template-columns:repeat(2,1fr);gap:12px}
+.hv-game>*{min-width:0}
+.hv-item{background:#fff;border:3px solid var(--ink);border-radius:16px;padding:10px 14px}
+.hv-item .nm{font-family:Huninn,sans-serif;font-size:19px}
+.hv-item .ch{display:flex;flex-wrap:wrap;gap:6px;margin-top:6px}
+.hv-item .ch button{font:inherit;font-size:14px;border:2px solid var(--ink);border-radius:10px;background:#fff;padding:2px 10px;cursor:pointer}
+.hv-item .ch button.ok{background:var(--mint-l)}
+.hv-item .ch button.bad{background:var(--coral-l)}
+.hv-item .fb{display:none;font-size:15px;margin-top:6px;background:var(--sun-l);border-radius:10px;padding:6px 10px}
+.hv-item.done .fb{display:block}
+#gScore{font-family:Huninn,sans-serif;font-size:20px}
+/* breathing */
+.hv-breath{display:grid;grid-template-columns:280px 1fr;gap:22px;align-items:center}
+.hv-breath>*{min-width:0}
+.hv-ball-wrap{width:240px;height:240px;margin:0 auto;display:grid;place-items:center;position:relative}
+.hv-ring{position:absolute;inset:0;border:3px dashed var(--line);border-radius:50%}
+.hv-ball{width:110px;height:110px;border-radius:50%;background:var(--sky);border:4px solid var(--ink);display:grid;place-items:center;transform:scale(1);transition:transform 4s ease-in-out}
+.hv-ball span{font-family:Huninn,sans-serif;font-size:26px;color:#fff;text-shadow:0 2px 0 var(--ink);transform:scale(1)}
+.hv-phase{font-family:Huninn,sans-serif;font-size:26px;text-align:center;margin-top:8px}
+.hv-opts{display:flex;flex-wrap:wrap;gap:8px;margin:10px 0}
+.hv-opts button{font:inherit;font-family:Huninn,sans-serif;border:3px solid var(--ink);background:#fff;border-radius:12px;padding:2px 14px;cursor:pointer}
+.hv-opts button[aria-pressed="true"]{background:var(--sun)}
+.redflag{background:var(--coral-l);border:3px solid var(--ink);border-radius:16px;padding:10px 16px;margin-top:10px}
+@media (max-width:820px){
+  .hv-breath{grid-template-columns:1fr}
+  .hv-days{grid-template-columns:repeat(4,1fr)}
+  .hv-game{grid-template-columns:1fr}
+  .hv-sum{gap:8px}.hv-sum>div{font-size:13px;padding:6px}.hv-sum b{font-size:19px}
+  .hero-say{font-size:15px;max-width:72%}
+  .mrow{grid-template-columns:1fr}
+  .mrow dd{margin-bottom:6px}
+}
+@media (prefers-reduced-motion:reduce){.hv-ball{transition-duration:.01s!important}}
+</style>
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+<defs>
+<symbol id="sprout" viewBox="0 0 120 130">
+  <path d="M60 52 C60 38 60 30 60 22" stroke="#2bb88a" stroke-width="5" stroke-linecap="round" fill="none"/>
+  <path d="M60 30 C44 10 22 14 20 26 C34 36 50 36 60 30Z" fill="#5ad6a4" stroke="#1f2a44" stroke-width="3"/>
+  <path d="M60 24 C74 4 98 8 100 20 C86 32 70 32 60 24Z" fill="#7ee3b8" stroke="#1f2a44" stroke-width="3"/>
+  <ellipse cx="60" cy="88" rx="40" ry="38" fill="#7ee3b8" stroke="#1f2a44" stroke-width="3.5"/>
+  <circle cx="46" cy="84" r="5" fill="#1f2a44"/><circle cx="74" cy="84" r="5" fill="#1f2a44"/>
+  <circle cx="47.5" cy="82.5" r="1.6" fill="#fff"/><circle cx="75.5" cy="82.5" r="1.6" fill="#fff"/>
+  <ellipse cx="36" cy="96" rx="7" ry="4" fill="#ff9aa2" opacity=".8"/><ellipse cx="84" cy="96" rx="7" ry="4" fill="#ff9aa2" opacity=".8"/>
+  <path d="M52 98 Q60 106 68 98" stroke="#1f2a44" stroke-width="3" fill="none" stroke-linecap="round"/>
+</symbol>
+<symbol id="bird" viewBox="0 0 120 110">
+  <path d="M22 60 L6 50 L14 66Z" fill="#2455c7" stroke="#1f2a44" stroke-width="3" stroke-linejoin="round"/>
+  <ellipse cx="60" cy="60" rx="42" ry="38" fill="#38b6ff" stroke="#1f2a44" stroke-width="3.5"/>
+  <ellipse cx="64" cy="72" rx="26" ry="20" fill="#e0f4ff"/>
+  <path d="M40 58 C30 70 34 84 50 82 C52 72 50 64 40 58Z" fill="#2455c7" stroke="#1f2a44" stroke-width="3" stroke-linejoin="round"/>
+  <path d="M52 24 C50 12 62 10 64 22" fill="#2455c7" stroke="#1f2a44" stroke-width="3"/>
+  <circle cx="74" cy="50" r="5.5" fill="#1f2a44"/><circle cx="75.6" cy="48.4" r="1.8" fill="#fff"/>
+  <path d="M96 54 L112 60 L96 66Z" fill="#ffb020" stroke="#1f2a44" stroke-width="3" stroke-linejoin="round"/>
+  <ellipse cx="82" cy="64" rx="6" ry="3.5" fill="#ff9aa2" opacity=".8"/>
+  <path d="M52 98 v8 M68 98 v8" stroke="#ff9f43" stroke-width="4" stroke-linecap="round"/>
+</symbol>
+<symbol id="star" viewBox="0 0 120 120">
+  <path d="M60 8 L74 42 L110 44 L82 66 L92 102 L60 82 L28 102 L38 66 L10 44 L46 42Z" fill="#ffc93c" stroke="#1f2a44" stroke-width="3.5" stroke-linejoin="round"/>
+  <circle cx="50" cy="56" r="4.5" fill="#1f2a44"/><circle cx="70" cy="56" r="4.5" fill="#1f2a44"/>
+  <circle cx="51.2" cy="54.8" r="1.4" fill="#fff"/><circle cx="71.2" cy="54.8" r="1.4" fill="#fff"/>
+  <path d="M53 66 Q60 72 67 66" stroke="#1f2a44" stroke-width="3" fill="none" stroke-linecap="round"/>
+  <ellipse cx="42" cy="64" rx="5" ry="3" fill="#ff9aa2" opacity=".8"/><ellipse cx="78" cy="64" rx="5" ry="3" fill="#ff9aa2" opacity=".8"/>
+</symbol>
+
+<symbol id="heart" viewBox="0 0 120 120">
+  <path d="M60 104 C30 84 10 64 12 40 C14 22 30 12 44 14 C52 15 57 20 60 26 C63 20 68 15 76 14 C90 12 106 22 108 40 C110 64 90 84 60 104Z" fill="#ff6b6b" stroke="#1f2a44" stroke-width="3.5" stroke-linejoin="round"/>
+  <path d="M28 34 Q32 26 40 26" stroke="#fff" stroke-width="4" fill="none" stroke-linecap="round" opacity=".8"/>
+  <circle cx="46" cy="54" r="5" fill="#1f2a44"/><circle cx="74" cy="54" r="5" fill="#1f2a44"/>
+  <circle cx="47.5" cy="52.5" r="1.6" fill="#fff"/><circle cx="75.5" cy="52.5" r="1.6" fill="#fff"/>
+  <ellipse cx="36" cy="66" rx="6" ry="3.5" fill="#ff9aa2"/><ellipse cx="84" cy="66" rx="6" ry="3.5" fill="#ff9aa2"/>
+  <path d="M52 68 Q60 76 68 68" stroke="#1f2a44" stroke-width="3" fill="none" stroke-linecap="round"/>
+</symbol>
+<symbol id="watch" viewBox="0 0 120 120">
+  <rect x="40" y="4" width="40" height="26" rx="6" fill="#8a5cf6" stroke="#1f2a44" stroke-width="3"/>
+  <rect x="40" y="90" width="40" height="26" rx="6" fill="#8a5cf6" stroke="#1f2a44" stroke-width="3"/>
+  <rect x="22" y="24" width="76" height="72" rx="20" fill="#efe8ff" stroke="#1f2a44" stroke-width="3.5"/>
+  <rect x="32" y="34" width="56" height="52" rx="12" fill="#1f2a44"/>
+  <path d="M36 64 H48 L52 54 L58 74 L63 46 L68 64 H84" stroke="#2bb88a" stroke-width="3.5" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M98 50 h6 v14 h-6" fill="#ffc93c" stroke="#1f2a44" stroke-width="3"/>
+</symbol>
+<symbol id="lungs" viewBox="0 0 120 120">
+  <path d="M60 14 V52" stroke="#1f2a44" stroke-width="4" stroke-linecap="round"/>
+  <path d="M60 50 Q50 52 46 60 M60 50 Q70 52 74 60" stroke="#1f2a44" stroke-width="3.5" fill="none" stroke-linecap="round"/>
+  <path d="M46 34 C24 34 12 62 14 90 C15 104 30 108 44 100 C52 95 54 84 54 70 L54 46 C54 38 51 34 46 34Z" fill="#38b6ff" stroke="#1f2a44" stroke-width="3.5" stroke-linejoin="round"/>
+  <path d="M74 34 C96 34 108 62 106 90 C105 104 90 108 76 100 C68 95 66 84 66 70 L66 46 C66 38 69 34 74 34Z" fill="#38b6ff" stroke="#1f2a44" stroke-width="3.5" stroke-linejoin="round"/>
+  <circle cx="32" cy="70" r="3.5" fill="#1f2a44"/><circle cx="88" cy="70" r="3.5" fill="#1f2a44"/>
+  <path d="M28 80 Q33 85 38 80 M82 80 Q87 85 92 80" stroke="#1f2a44" stroke-width="2.6" fill="none" stroke-linecap="round"/>
+  <ellipse cx="26" cy="78" rx="4" ry="2.5" fill="#ff9aa2" opacity=".8"/><ellipse cx="94" cy="78" rx="4" ry="2.5" fill="#ff9aa2" opacity=".8"/>
+</symbol>
+<symbol id="brainy" viewBox="0 0 120 120">
+  <path d="M30 70 C14 66 12 44 26 38 C24 22 42 14 54 22 C62 12 82 14 86 28 C102 28 110 46 100 58 C108 72 96 88 82 84 C74 96 52 96 46 86 C36 90 26 82 30 70Z" fill="#ffb3c1" stroke="#1f2a44" stroke-width="3.5" stroke-linejoin="round"/>
+  <path d="M46 40 Q56 46 52 56 M74 36 Q68 46 76 54" stroke="#1f2a44" stroke-width="2.6" fill="none" stroke-linecap="round"/>
+  <circle cx="50" cy="66" r="4.5" fill="#1f2a44"/><circle cx="72" cy="66" r="4.5" fill="#1f2a44"/>
+  <circle cx="51.2" cy="64.8" r="1.4" fill="#fff"/><circle cx="73.2" cy="64.8" r="1.4" fill="#fff"/>
+  <path d="M55 76 Q61 81 67 76" stroke="#1f2a44" stroke-width="3" fill="none" stroke-linecap="round"/>
+  <path d="M60 94 V116" stroke="#2bb88a" stroke-width="5" stroke-linecap="round"/>
+</symbol>
+</defs>
+</svg>
+
+<header class="topbar">
+  <div class="wrap">
+    <a class="brand" href="../index.html"><svg aria-hidden="true"><use href="#sprout"/></svg><span><b>共好小學堂</b><small>GROW &amp; LEARN TOGETHER</small></span></a>
+    <nav class="navpills" aria-label="章節">
+      <a href="#s1">重點</a><a href="#s3">指標</a><a href="#s5">研究</a><a href="#s6">手錶</a><a href="#s7">趨勢</a><a href="#s9">呼吸</a><a href="#quiz">測驗</a><a href="#refs">參考</a>
+      <a class="home" href="../index.html">← 回小學堂</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+<section class="hero">
+  <div class="blob" style="width:340px;height:340px;background:var(--coral-l);left:-90px;top:-80px"></div>
+  <div class="blob" style="width:260px;height:260px;background:var(--grape-l);right:-60px;top:40px"></div>
+  <div class="wrap hero-grid">
+    <div>
+      <span class="tag">✦ 睡眠情緒小知識</span>
+      <h1>手錶上的 HRV，<span class="hl">代表壓力嗎？</span></h1>
+      <p class="lead">手錶早上跳出「HRV 偏低」，是不是代表壓力爆表？HRV 是心跳和心跳之間的微小變化，能看出自律神經的調節彈性，但它不是壓力分數，也不是壽命預測器。我們一起把它看懂。</p>
+      <a class="btn pri" href="#s1">開始認識</a><a class="btn" href="#s7">直接跳互動區</a>
+    </div>
+    <div class="hero-art">
+      <div class="hero-say">看自己的趨勢，別被一天的數字嚇到！</div>
+      <svg class="scene" viewBox="0 30 420 300" role="img" aria-label="小芽、藍鳥與星星站在草地上，旁邊漂浮著愛心和手錶">
+        <ellipse cx="210" cy="300" rx="190" ry="26" fill="#dcf7ec"/>
+        <g class="float d2"><use href="#heart" x="318" y="100" width="86" height="86"/></g>
+        <g class="float d3"><use href="#watch" x="10" y="190" width="72" height="72"/></g>
+        <use href="#bird" x="70" y="172" width="120" height="110"/>
+        <use href="#sprout" x="170" y="142" width="130" height="140"/>
+        <use href="#star" x="290" y="202" width="90" height="90"/>
+      </svg>
+    </div>
+  </div>
+  <svg class="wave" viewBox="0 0 1200 60" preserveAspectRatio="none" aria-hidden="true"><path d="M0 30 Q150 0 300 30 T600 30 T900 30 T1200 30 V60 H0Z" fill="var(--bg)"/></svg>
+</section>
+
+<section class="sec" id="s1" style="--c:var(--blue)">
+  <div class="wrap">
+    <div class="sec-head"><div class="num">1</div><div><div class="eyebrow">Key points</div><h2>先說重點</h2></div></div>
+    <div class="talk"><svg class="av" aria-hidden="true"><use href="#sprout"/></svg><div class="bubble"><b class="who-n">小芽：</b>健康的心臟不是節拍器。每一下心跳的間隔都會有幾十毫秒的差別，這個「差別有多大」就是心率變異度（HRV）。它主要反映自律神經，尤其是迷走神經，調節心跳的彈性。<a class="src" href="#ref1">參考 1</a><a class="src" href="#ref2">參考 2</a></div></div>
+    <div class="talk"><svg class="av" aria-hidden="true"><use href="#bird"/></svg><div class="bubble"><b class="who-n">藍鳥：</b>壓力大時 HRV 常會下降，但年齡、睡眠、喝酒、生病、運動、藥物也都會讓它變。所以一天偏低，不等於你壓力很大，更不等於生病了。<a class="src" href="#ref7">參考 7</a><a class="src" href="#ref11">參考 11</a></div></div>
+    <div class="talk"><svg class="av" aria-hidden="true"><use href="#star"/></svg><div class="bubble"><b class="who-n">星星：</b>比較聰明的看法是：固定時間、固定姿勢量，跟<b>自己過去一兩週的平均</b>比，看長期趨勢。手錶的光學感測在安靜時還算可以，動起來就不準了。<a class="src" href="#ref2">參考 2</a><a class="src" href="#ref12">參考 12</a></div></div>
+    <div class="remind"><b>要分清楚：</b>研究看到「HRV 低的人，之後心血管疾病比較多」，這是<b>相關</b>，不是「HRV 低造成生病」，也不代表把 HRV 拉高就能延壽。HRV 不是「抗老分數」或「生物年齡」，不能單靠一次測量診斷疾病。<a class="src" href="#ref8">參考 8</a><a class="src" href="#ref1">參考 1</a></div>
+  </div>
+</section>
+
+<section class="sec alt" id="s2" style="--c:var(--coral);--c-l:var(--coral-l)">
+  <div class="wrap">
+    <div class="sec-head"><div class="num">2</div><div><div class="eyebrow">What is HRV</div><h2>HRV 到底在量什麼？</h2></div></div>
+    <p>心電圖上每次心跳最高的尖峰叫「R 波」，兩個 R 波之間的時間叫「R-R 間隔」（排除異常心跳後也叫 N-N 間隔）。心跳每分鐘 60 下，不代表每一下都剛好隔 1.000 秒；實際上可能是 0.95、1.04、0.98 秒……HRV 就是用數學描述這些間隔的變化。<a class="src" href="#ref1">參考 1</a><a class="src" href="#ref2">參考 2</a></p>
+    <div class="ecg">
+      <svg viewBox="0 0 640 170" role="img" aria-label="心電圖示意：吸氣時 R-R 間隔較短，吐氣時較長">
+        <rect x="0" y="0" width="640" height="170" fill="#fff"/>
+        <path d="M0 100 H40 L50 92 L58 100 H70 L78 30 L86 124 L94 100 H160 L170 92 L178 100 H184 L192 30 L200 124 L208 100 H290 L300 92 L308 100 H318 L326 30 L334 124 L342 100 H446 L456 92 L464 100 H474 L482 30 L490 124 L498 100 H594 L604 92 L612 100 H640" stroke="#ff6b6b" stroke-width="3.5" fill="none" stroke-linejoin="round"/>
+        <g font-family="Huninn,sans-serif" font-size="17" fill="#1f2a44" text-anchor="middle">
+          <path d="M80 20 H190" stroke="#2455c7" stroke-width="3" marker-end="url(#ar)"/><text x="135" y="15">0.95 秒</text>
+          <path d="M194 20 H324" stroke="#2455c7" stroke-width="3"/><text x="259" y="15">1.03 秒</text>
+          <path d="M328 20 H480" stroke="#2455c7" stroke-width="3"/><text x="404" y="15">1.18 秒</text>
+          <text x="160" y="158" fill="#2bb88a">吸氣：心跳稍快、間隔變短</text>
+          <text x="470" y="158" fill="#8a5cf6">吐氣：心跳稍慢、間隔變長</text>
+        </g>
+      </svg>
+      <p class="note" style="margin:6px 4px 0">示意圖，數字只為說明，不是真實紀錄。</p>
+    </div>
+    <div class="grid3">
+      <div class="card hv-mech" style="--c:var(--coral)"><span class="badge">機制 1</span><p>迷走神經在心臟的節律點「竇房結」釋放<b>乙醯膽鹼</b>，一兩下心跳內就能讓心跳變慢；交感神經的作用慢得多。<a class="src" href="#ref1">參考 1</a><a class="src" href="#ref2">參考 2</a></p><p class="pt">迷走神經像一個反應很快的「煞車」。</p></div>
+      <div class="card hv-mech" style="--c:var(--orange)"><span class="badge">機制 2</span><p>吸氣時迷走神經煞車稍微放鬆、心跳變快；吐氣時煞車踩回去、心跳變慢。這叫<b>呼吸性竇性心律不齊</b>（RSA），名稱有「不齊」，其實是正常現象。<a class="src" href="#ref11">參考 11</a><a class="src" href="#ref2">參考 2</a></p><p class="pt">年輕健康的人，常能看到心跳跟著呼吸起伏。</p></div>
+      <div class="card hv-mech" style="--c:var(--grape)"><span class="badge">機制 3</span><p>迷走相關的 HRV 較高，通常代表身體調整快、放鬆後恢復好；但 HRV 也受血壓反射、體溫等影響，不是單一神經的讀數。<a class="src" href="#ref2">參考 2</a><a class="src" href="#ref3">參考 3</a></p><p class="pt">HRV 高低反映「調節彈性」，不是只看壓力。</p></div>
+    </div>
+    <div class="talk"><svg class="av" aria-hidden="true"><use href="#bird"/></svg><div class="bubble"><b class="who-n">藍鳥：</b>注意喔，有心房顫動等心律不整時，心跳本來就亂跳，算出來的 HRV 會「假性偏高」，不是身體比較放鬆。職業醫學指引建議分析 HRV 前要先排除這類心律不整。<a class="src" href="#ref11">參考 11</a></div></div>
+  </div>
+</section>
+
+<section class="sec" id="s3" style="--c:var(--orange)">
+  <div class="wrap">
+    <div class="sec-head"><div class="num">3</div><div><div class="eyebrow">Metrics decoded</div><h2>RMSSD、SDNN、LF/HF，白話對照</h2></div></div>
+    <p>1996 年歐洲心臟學會與北美節律學會的聯合工作小組（Task Force）訂出 HRV 的量測標準，同時刊在《Circulation》與《European Heart Journal》，至今仍是最常被引用的基準。<a class="src" href="#ref1">參考 1</a> 指標大致分兩類：「時域」直接算間隔的變化，「頻域」把變化拆成快慢不同的波。點點看：</p>
+    <div class="tabs" role="tablist" aria-label="HRV 指標">
+      <button role="tab" aria-selected="true" aria-controls="m-1" id="m-1-t">RMSSD</button>
+      <button role="tab" aria-selected="false" aria-controls="m-2" id="m-2-t">SDNN</button>
+      <button role="tab" aria-selected="false" aria-controls="m-3" id="m-3-t">HF 高頻</button>
+      <button role="tab" aria-selected="false" aria-controls="m-4" id="m-4-t">LF 低頻</button>
+      <button role="tab" aria-selected="false" aria-controls="m-5" id="m-5-t">LF/HF 比值</button>
+    </div>
+    <div class="tabpanel card" role="tabpanel" id="m-1" aria-labelledby="m-1-t">
+      <h3>RMSSD：相鄰心跳差多少</h3>
+      <dl class="mrow"><dt>怎麼算</dt><dd>把「相鄰兩個 R-R 間隔的差」平方、平均、再開根號（均方根），單位毫秒。</dd><dt>反映什麼</dt><dd>主要反映迷走神經（副交感）的快速調節，是時域裡最常用的迷走指標。</dd><dt>手錶常見</dt><dd>很多手錶和 App 顯示的「HRV」就是夜間或晨間的 RMSSD，但各家演算法不同。</dd></dl>
+      <div class="statx"><b>白話：</b>RMSSD 看的是「一下接一下」的小變化，比較不受緩慢的心跳趨勢影響；職業醫學指引也提到，它受呼吸快慢的影響比 HF 小。<a class="src" href="#ref2">參考 2</a><a class="src" href="#ref11">參考 11</a></div>
+    </div>
+    <div class="tabpanel card" role="tabpanel" id="m-2" aria-labelledby="m-2-t" hidden>
+      <h3>SDNN：整段時間的總變化</h3>
+      <dl class="mrow"><dt>怎麼算</dt><dd>所有正常 R-R 間隔的標準差（SD），單位毫秒。</dd><dt>反映什麼</dt><dd>整體變異，交感、副交感、晝夜節律都算在內。</dd><dt>要注意</dt><dd>錄得越久數字越大：24 小時和 5 分鐘的 SDNN 不能直接比較。研究常用 24 小時 SDNN 看心血管風險。<a class="src" href="#ref1">參考 1</a></dd></dl>
+      
+    </div>
+    <div class="tabpanel card" role="tabpanel" id="m-3" aria-labelledby="m-3-t" hidden>
+      <h3>HF：跟著呼吸的快波（0.15–0.4 Hz）</h3>
+      <dl class="mrow"><dt>頻段</dt><dd>約每 2.5–7 秒一個循環，剛好是一般呼吸的速度。</dd><dt>反映什麼</dt><dd>主要是迷走神經調節，也就是呼吸性竇性心律不齊。</dd><dt>要注意</dt><dd>呼吸變慢到每分鐘 9 次以下，呼吸的波會「跑到」LF 頻段，HF 反而變小，不代表迷走神經變弱。<a class="src" href="#ref2">參考 2</a></dd></dl>
+      
+    </div>
+    <div class="tabpanel card" role="tabpanel" id="m-4" aria-labelledby="m-4-t" hidden>
+      <h3>LF：較慢的波（0.04–0.15 Hz）</h3>
+      <dl class="mrow"><dt>頻段</dt><dd>約每 7–25 秒一個循環。</dd><dt>反映什麼</dt><dd>交感和副交感都有參與，血壓反射（壓力感受器反射）的影響很大。</dd><dt>常見誤會</dt><dd>早年常把 LF 當成「交感神經指標」，後來的研究不支持這樣簡化。</dd></dl>
+      <div class="statx"><b>白話：</b>每分鐘 6 次的慢呼吸，正好落在 LF 頻段，所以練慢呼吸時 LF 會變很大，那是呼吸造成的，不是交感神經變興奮。<a class="src" href="#ref2">參考 2</a><a class="src" href="#ref3">參考 3</a></div>
+    </div>
+    <div class="tabpanel card" role="tabpanel" id="m-5" aria-labelledby="m-5-t" hidden>
+      <h3>LF/HF：最常被誤用的「平衡」數字</h3>
+      <p>LF/HF 比值常被說成「交感／副交感平衡」，比值高＝壓力大。但生理學家 Billman 在 2013 年整理證據指出：LF 並不是純交感指標，兩種神經的作用也不是簡單的此消彼長，呼吸和血壓也會改變比值，所以<b>LF/HF 不能準確量出交感與副交感的平衡</b>。<a class="src" href="#ref3">參考 3</a></p>
+      <div class="statx"><b>白話：</b>就像用「低音音量÷高音音量」來判斷樂團誰比較用力，換一首慢歌比值就變了。看到 App 用 LF/HF 判斷壓力，當參考就好。</div>
+    </div>
+    <p class="note" style="margin-top:14px">紀錄長度也有差：Task Force 建議短時分析用約 5 分鐘、安靜固定姿勢的紀錄；24 小時紀錄的數字比較大，兩者不能互比。手錶的超短時量測，RMSSD 相對穩定，頻域指標較不可靠。<a class="src" href="#ref1">參考 1</a><a class="src" href="#ref2">參考 2</a></p>
+    <div class="talk"><svg class="av" aria-hidden="true"><use href="#star"/></svg><div class="bubble"><b class="who-n">星星：</b>HRV 沒有「人人通用的及格線」。不同年齡、性別、紀錄長度的常模差很多，回顧文章作者也提醒，常模不能互相套用。<a class="src" href="#ref2">參考 2</a></div></div>
+  </div>
+</section>
+
+<section class="sec alt" id="s4" style="--c:var(--mint);--c-l:var(--mint-l)">
+  <div class="wrap">
+    <div class="sec-head"><div class="num">4</div><div><div class="eyebrow">Brain, stress &amp; inflammation</div><h2>壓力、大腦和發炎，怎麼牽到心跳？</h2></div></div>
+    <div class="grid3">
+      <div class="card hv-mech tc" style="--c:var(--mint)"><span class="badge">大腦</span><svg class="icon-wrap" aria-hidden="true" viewBox="0 0 120 120"><circle cx="60" cy="60" r="50" fill="var(--mint-l)"/><use href="#brainy" x="15" y="12" width="90" height="90"/></svg><p style="text-align:left">Thayer 與 Lane 的「神經內臟整合模型」：前額葉皮質抑制杏仁核（警報中心），再經延腦調整迷走神經與心跳。前額葉調節得好，迷走 HRV 也較高。<a class="src" href="#ref4">參考 4</a></p><p class="pt" style="text-align:left">HRV 被看成「大腦調節情緒的一扇窗」。</p></div>
+      <div class="card hv-mech tc" style="--c:var(--coral)"><span class="badge">壓力</span><svg class="icon-wrap" aria-hidden="true" viewBox="0 0 120 120"><circle cx="60" cy="60" r="50" fill="var(--coral-l)"/><use href="#heart" x="18" y="18" width="84" height="84"/></svg><p style="text-align:left">整理 37 篇研究的回顧：多數研究在施加壓力時看到 HRV 改變，最常見是副交感活性下降、HF 變小。<a class="src" href="#ref7">參考 7</a> 職業醫學指引也把焦慮、憂鬱列為常見讓 HRV 降低的情況。<a class="src" href="#ref11">參考 11</a></p><p class="pt" style="text-align:left">壓力會壓低 HRV，但 HRV 低不一定是壓力。</p></div>
+      <div class="card hv-mech tc" style="--c:var(--grape)"><span class="badge">發炎</span><svg class="icon-wrap" aria-hidden="true" viewBox="0 0 120 120"><circle cx="60" cy="60" r="50" fill="var(--grape-l)"/><use href="#lungs" x="16" y="14" width="88" height="88"/></svg><p style="text-align:left">2002 年 Tracey 在《Nature》提出「發炎反射」：迷走神經能察覺發炎，再經由乙醯膽鹼和 α7 菸鹼型受體，抑制 TNF-α 等發炎物質。<a class="src" href="#ref5">參考 5</a> 這條「膽鹼能抗發炎路徑」的證據多來自動物實驗。<a class="src" href="#ref6">參考 6</a></p><p class="pt" style="text-align:left">不能說成「HRV 高就一定比較不發炎」。</p></div>
+    </div>
+    <div class="talk"><svg class="av" aria-hidden="true"><use href="#sprout"/></svg><div class="bubble"><b class="who-n">小芽：</b>這三條線索把大腦、心跳和免疫連在一起，很迷人。但它們多是<b>機轉研究和模型</b>：能解釋「為什麼可能有關」，不能證明「提高 HRV 就能降低發炎或減壓」。HRV 只是這個網路裡一個看得到的指標。<a class="src" href="#ref4">參考 4</a><a class="src" href="#ref6">參考 6</a></div></div>
+  </div>
+</section>
+
+<section class="sec" id="s5" style="--c:var(--sky)">
+  <div class="wrap">
+    <div class="sec-head"><div class="num">5</div><div><div class="eyebrow">What studies show</div><h2>HRV 低，跟心臟病、壽命有關嗎？</h2></div></div>
+    <div class="grid3">
+      <div class="card tc"><div class="bignum" style="--c:var(--sky)">1.35 倍</div><p>統合分析 8 個世代研究、21,988 位原本沒有心血管疾病的人：SDNN 最低組比最高組，之後發生第一次心血管事件的相對風險（RR）為 1.35（95% 信賴區間 1.10–1.67）。<a class="src" href="#ref8">參考 8</a></p></div>
+      <div class="card tc"><div class="bignum" style="--c:var(--coral)">5.3 倍</div><p>1987 年經典研究：808 位心肌梗塞存活者，24 小時 SDNN 小於 50 毫秒的人，追蹤期間死亡風險是大於 100 毫秒者的 5.3 倍。對象是心臟病人，不能套到一般人。<a class="src" href="#ref9">參考 9</a></p></div>
+      <div class="card tc"><div class="bignum" style="--c:var(--grape)">約一半</div><p>260 位 10–99 歲健康者的 24 小時紀錄：RMSSD 到 50 多歲時只剩 10 多歲時的約 47%，之後趨於平穩。年紀增加，HRV 自然下降。<a class="src" href="#ref10">參考 10</a></p></div>
+    </div>
+    <hr class="dashed">
+    <div class="tblw"><table class="t" style="min-width:780px">
+      <thead><tr><th>研究</th><th>設計</th><th>對象與人數</th><th>看到什麼</th><th>證據</th></tr></thead>
+      <tbody>
+        <tr><td>Task Force 1996<a class="src" href="#ref1">參考 1</a></td><td>專家共識標準</td><td>歐美心臟與節律學會</td><td>定義指標、頻段、紀錄長度與臨床用途</td><td><span class="lv hi">共識</span>方法學基準，非療效證據</td></tr>
+        <tr><td>Hillebrand 2013<a class="src" href="#ref8">參考 8</a></td><td>世代研究的統合分析</td><td>8 篇、21,988 人</td><td>低 HRV 與第一次心血管事件風險高約 32–45% 相關</td><td><span class="lv mid">中</span>觀察性，研究間差異大</td></tr>
+        <tr><td>Kleiger 1987<a class="src" href="#ref9">參考 9</a></td><td>前瞻性世代</td><td>808 位心肌梗塞後病人</td><td>SDNN &lt; 50 ms 死亡風險高 5.3 倍</td><td><span class="lv mid">中</span>限心臟病人</td></tr>
+        <tr><td>Umetani 1998<a class="src" href="#ref10">參考 10</a></td><td>橫斷研究</td><td>260 位健康者，10–99 歲</td><td>HRV 隨年齡下降，下降型態依指標而異</td><td><span class="lv mid">中</span>不同人比較，不是追蹤同一人</td></tr>
+        <tr><td>Kim 2018<a class="src" href="#ref7">參考 7</a></td><td>文獻回顧</td><td>37 篇壓力研究</td><td>壓力下 HF 常下降、副交感活性降低</td><td><span class="lv mid">中</span>多為實驗室短時壓力</td></tr>
+        <tr><td>Thayer &amp; Lane 2009<a class="src" href="#ref4">參考 4</a>、Tracey 2002<a class="src" href="#ref5">參考 5</a></td><td>理論模型與機轉回顧</td><td>神經解剖、動物與人體研究</td><td>大腦—迷走神經—心臟、迷走神經—免疫的連結</td><td><span class="lv lo">機轉</span>解釋可能原因，不證明療效</td></tr>
+      </tbody>
+    </table></div>
+    <hr class="dashed">
+    <div class="grid2">
+      <div>
+        <h3 class="hn">白話統計小教室</h3>
+        <div class="card">
+          <p><b>相對風險 RR 1.35：</b>HRV 最低那群人，發生心血管事件的機率是最高那群的 1.35 倍，也就是多約 35%。這是「相對」的多，不是「每 100 人有 35 人會生病」。<a class="src" href="#ref8">參考 8</a></p>
+          <p><b>信賴區間有沒有跨過 1：</b>SDNN 的區間 1.10–1.67 沒碰到 1，比較像真的有差；同一篇的 HF 是 1.32（0.96–1.81），區間跨過 1，就不能確定有差。<a class="src" href="#ref8">參考 8</a></p>
+          <p><b>劑量反應：</b>作者估計 SDNN 每高 1%，心血管風險約低 1%。這仍是觀察到的關聯，不是「把 HRV 拉高 1% 就降低 1% 風險」。<a class="src" href="#ref8">參考 8</a></p>
+        </div>
+      </div>
+      <div>
+        <h3 class="hn">為什麼「相關不是因果」？</h3>
+        <div class="card"><p><b>干擾：</b>年紀大、糖尿病、高血壓、肥胖的人，HRV 本來就較低，心血管病也較多。<a class="src" href="#ref11">參考 11</a></p><p><b>反向：</b>還沒診斷出的心臟問題，也可能先讓 HRV 下降。</p><p><b>要證明因果：</b>得靠隨機試驗讓一群人「提高 HRV」再看心臟病是否變少，目前沒有這樣的證據。</p></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="sec alt" id="s6" style="--c:var(--grape);--c-l:var(--grape-l)">
+  <div class="wrap">
+    <div class="sec-head"><div class="num">6</div><div><div class="eyebrow">Smartwatch accuracy</div><h2>手錶量的 HRV，準不準？</h2></div></div>
+    <div class="grid2">
+      <div class="card tc"><svg class="icon-wrap" aria-hidden="true" viewBox="0 0 120 120"><circle cx="60" cy="60" r="50" fill="var(--grape-l)"/><use href="#watch" x="15" y="15" width="90" height="90"/></svg><p style="text-align:left">多數手錶背面的綠光，是用<b>光體積變化描記（PPG）</b>偵測手腕血流的脈搏，算出的其實是「脈搏間隔變異」（PRV），再拿來估 HRV。脈搏從心臟傳到手腕要時間，血管彈性、姿勢、呼吸都會影響傳遞。<a class="src" href="#ref12">參考 12</a></p></div>
+      <div class="card"><h3>研究怎麼說</h3>
+        <p>回顧比對 PPG 和心電圖的研究：<b>靜止時</b>大致夠準，但短時間的變異常被高估；一<b>活動</b>或面對某些心理壓力，兩者落差就可能大到不能接受。<a class="src" href="#ref12">參考 12</a></p>
+        <p>2018 年系統性回顧納入 18 篇穿戴裝置研究，靜止時與心電圖的相關從很好到極佳，但運動強度越高，一致性越差。<a class="src" href="#ref13">參考 13</a></p>
+        <p>2026 年一項 23 位健康成人的驗證研究：某款運動手錶量心跳很準（相關 r ≥ 0.94），重複量也穩定；但個人的 RMSSD 和心電圖比，誤差可能從 −43% 到 +52%（躺著），坐著時甚至到 +118%。作者結論：適合看自己的趨勢，不能取代心電圖做個人評估。<a class="src" href="#ref14">參考 14</a></p>
+      </div>
+    </div>
+    <div class="statx"><b>讓數字比較能比的小撇步：</b>⏰ 每天同一時段量（HRV 有晝夜節律）<a class="src" href="#ref11">參考 11</a>；🧘 固定姿勢、量時別說話走動<a class="src" href="#ref14">參考 14</a>；📱 用同一支錶、同一個 App，換錶就重新建立基線（各家演算法不同）。<a class="src" href="#ref2">參考 2</a></div>
+    <div class="talk"><svg class="av" aria-hidden="true"><use href="#bird"/></svg><div class="bubble"><b class="who-n">藍鳥：</b>有研究讓醫護人員戴手錶，發現確診新冠肺炎前後幾天，SDNN 的晝夜變化型態就和沒感染時不同。這說明「跟自己平常比」有意義，但這是研究分析，不是手錶的診斷功能。<a class="src" href="#ref17">參考 17</a></div></div>
+  </div>
+</section>
+
+<section class="sec" id="s7" style="--c:var(--blue)">
+  <div class="wrap">
+    <div class="sec-head"><div class="num">7</div><div><div class="eyebrow">Trend, not a single day</div><h2>小工具：算出自己的 7 天基線<span class="demo">示範</span></h2></div></div>
+    <p>把手錶上連續 7 天、<b>同一種量法</b>的 HRV（例如晨間 RMSSD，單位毫秒）填進去，再填今天的數字。小工具會算出你的平均、平常的起伏範圍（平均 ± 1 個標準差），看看今天落在哪裡。</p>
+    <div class="card">
+      <div class="hv-days" id="hvDays"></div>
+      <div style="margin-top:12px"><button class="btn pri" id="hvCalc">計算我的基線</button><button class="btn" id="hvDemo">填入示範數字</button><button class="btn" id="hvClear">清空</button></div>
+      <div class="hv-sum">
+        <div>7 天平均<b id="hvMean">—</b></div>
+        <div>平常範圍（±1 SD）<b id="hvRange">—</b></div>
+        <div>今天和平均比<b id="hvDiff">—</b></div>
+      </div>
+      <svg class="hv-chart" id="hvChart" viewBox="0 0 640 220" role="img" aria-label="7 天與今天的 HRV 長條圖，含平常範圍色帶"></svg>
+      <div class="out" id="hvMsg" aria-live="polite">填好數字後按「計算我的基線」。</div>
+      <p class="note">這是<b>示範計算</b>，用的是最單純的平均與標準差；各家手錶的基線算法不同，也不是醫療判讀。數字只存在你自己的瀏覽器（localStorage），不會上傳。</p>
+    </div>
+    <div class="talk"><svg class="av" aria-hidden="true"><use href="#star"/></svg><div class="bubble"><b class="who-n">星星：</b>今天比平常低一截？先回想：昨晚睡得好嗎？有喝酒嗎？是不是感冒了、運動太累、還是剛好壓力大？<b>連續好幾天</b>都偏低，再調整作息；合併不舒服的症狀，就找醫師聊聊。<a class="src" href="#ref11">參考 11</a><a class="src" href="#ref15">參考 15</a></div></div>
+  </div>
+</section>
+
+<section class="sec alt" id="s8" style="--c:var(--orange);--c-l:var(--orange-l)">
+  <div class="wrap">
+    <div class="sec-head"><div class="num">8</div><div><div class="eyebrow">Sorting game</div><h2>分類遊戲：這件事會讓 HRV 怎樣？</h2></div></div>
+    <p>每一張卡選一個答案，看看你猜得對不對。重點是：HRV 會被很多事情推動，<b>數字變了，不一定是「壓力」造成的</b>。</p>
+    <div class="hv-game" id="hvGame"></div>
+    <p id="gScore" aria-live="polite">選完 10 張卡，這裡會顯示成績。</p>
+    <p class="note">分類依據為研究的大方向；個人反應不同，藥物請勿自行增減，有疑問請問醫師或藥師。</p>
+  </div>
+</section>
+
+<section class="sec" id="s9" style="--c:var(--sky)">
+  <div class="wrap">
+    <div class="sec-head"><div class="num">9</div><div><div class="eyebrow">Follow along</div><h2>跟著做：每分鐘 6 次的慢呼吸</h2></div></div>
+    <p>吸氣 4 秒、吐氣 6 秒，一次 10 秒，剛好每分鐘 6 次。這個速度接近很多人的「共振頻率」，呼吸的起伏和血壓反射同步，心跳的波動會變大。<a class="src" href="#ref20">參考 20</a><a class="src" href="#ref19">參考 19</a></p>
+    <div class="card hv-breath">
+      <div>
+        <div class="hv-ball-wrap"><div class="hv-ring"></div><div class="hv-ball" id="hvBall"><span id="hvCount">準備</span></div></div>
+        <div class="hv-phase" id="hvPhase">按開始，跟著圓圈呼吸</div>
+      </div>
+      <div>
+        <p style="margin:0"><b>練習時間：</b></p>
+        <div class="hv-opts" id="hvLen"><button aria-pressed="false" data-m="1">1 分鐘</button><button aria-pressed="true" data-m="3">3 分鐘</button><button aria-pressed="false" data-m="5">5 分鐘</button></div>
+        <button class="btn pri" id="hvGo">▶ 開始</button><button class="btn" id="hvStop">■ 停止</button>
+        <p id="hvLeft" class="note" aria-live="polite">剩餘時間 3:00</p>
+        <ul>
+          <li>用鼻子輕輕吸、嘴巴慢慢吐，肩膀放鬆，不用吸到很飽。</li>
+          <li>感到頭暈、手麻、胸悶，就停下來恢復自然呼吸。</li>
+          <li>有心臟、肺部疾病或懷孕的人，先問過醫師再練。</li>
+        </ul>
+      </div>
+    </div>
+    <div class="grid2" style="margin-top:18px">
+      <div class="card"><h3>研究看到什麼</h3><p>2022 年統合分析（223 篇研究）：慢呼吸<b>練習當下</b>與<b>練完一次後</b>，迷走相關 HRV 都上升；多次練習的研究也看到上升，但做法差異大。<a class="src" href="#ref19">參考 19</a></p><p>2020 年統合分析（58 篇隨機對照試驗）：HRV 生物回饋（用儀器練共振呼吸）對焦慮、憂鬱、憤怒有小到中等改善，適合當「輔助」。<a class="src" href="#ref20">參考 20</a></p></div>
+      <div class="card"><h3>要說清楚的地方</h3><p><b>短期上升 ≠ 長期基線改變。</b>練習時 HRV 變大，有一部分是呼吸本身造成的；練了幾週後「靜止時」的 HRV 會不會變高，各研究結果並不一致，也有隨機試驗沒有看到明顯改變。</p><p>所以慢呼吸的價值，是幫你在緊張時緩下來、感覺比較平靜；不用為了讓手錶數字變漂亮而練。<a class="src" href="#ref19">參考 19</a></p></div>
+    </div>
+    <div class="talk"><svg class="av" aria-hidden="true"><use href="#sprout"/></svg><div class="bubble"><b class="who-n">小芽：</b>真正讓長期 HRV 比較好的，是那些老生常談：規律耐力運動、睡得夠、不抽菸、少喝酒、體重適中。這些在職業醫學指引裡都整理成會影響 HRV 的生活因素。<a class="src" href="#ref11">參考 11</a></div></div>
+  </div>
+</section>
+
+<section class="sec alt" id="s10" style="--c:var(--coral);--c-l:var(--coral-l)">
+  <div class="wrap">
+    <div class="sec-head"><div class="num">10</div><div><div class="eyebrow">When to see a doctor</div><h2>這些情況，別只看 HRV，要就醫</h2></div></div>
+    <p>手錶的 HRV 不會告訴你「心臟病發作了」。有下面的症狀，不管 HRV 數字多漂亮，都要照症狀處理。</p>
+    <div class="chk" id="rfList">
+      <label><input type="checkbox">胸痛、胸悶或胸口壓迫感，可能延伸到手臂、下巴、背部，休息也不緩解</label>
+      <label><input type="checkbox">心悸合併暈倒、快要昏過去、眼前發黑</label>
+      <label><input type="checkbox">突然喘不過氣、冒冷汗、噁心</label>
+      <label><input type="checkbox">心跳突然非常快或非常慢，或手錶多次提示心律不規則</label>
+      <label><input type="checkbox">突然單側手腳無力、臉歪、說話不清楚</label>
+      <label><input type="checkbox">心情持續低落、焦慮到影響生活，或出現傷害自己的念頭</label>
+    </div>
+    <div class="prog" aria-hidden="true"><i id="rfBar"></i></div>
+    <p><b id="rfCount">0 / 6</b>　<span id="rfMsg">勾選符合你的情況。</span></p>
+    <div class="redflag"><b>前五項是急症警訊：</b>請立刻撥 <b>119</b> 或到急診，不要等手錶「再量一次」，也不要自己開車去醫院（平時也請記得：開車不喝酒，喝酒不開車）。第六項請撥 <b>1925</b> 安心專線或 <b>1995</b> 生命線，有立即危險撥 119。</div>
+    <p class="note">這份清單<b>不是診斷工具</b>，勾選內容不會被儲存，重新整理就清空。</p>
+  </div>
+</section>
+
+<section class="sec" id="s11" style="--c:var(--blue)">
+  <div class="wrap">
+    <div class="sec-head"><div class="num">11</div><div><div class="eyebrow">What evidence supports</div><h2>能說／不能說</h2></div></div>
+    <div class="cansay">
+      <div class="card yes"><h3>✅ 證據支持這樣說</h3><ul>
+        <li>HRV 是心跳間隔的變化，RMSSD、HF 主要反映迷走神經調節。<a class="src" href="#ref1">參考 1</a><a class="src" href="#ref2">參考 2</a></li>
+        <li>壓力、焦慮、憂鬱常伴隨 HRV 下降。<a class="src" href="#ref7">參考 7</a><a class="src" href="#ref11">參考 11</a></li>
+        <li>族群裡 HRV 較低的人，之後心血管事件較多（觀察性關聯）。<a class="src" href="#ref8">參考 8</a></li>
+        <li>HRV 隨年齡自然下降，喝酒會讓當晚睡眠時的 HRV 變差。<a class="src" href="#ref10">參考 10</a><a class="src" href="#ref15">參考 15</a></li>
+        <li>慢呼吸練習時與剛練完，HRV 會上升。<a class="src" href="#ref19">參考 19</a></li>
+        <li>手錶適合看「自己的趨勢」，靜止時較可信。<a class="src" href="#ref12">參考 12</a><a class="src" href="#ref14">參考 14</a></li>
+      </ul></div>
+      <div class="card no"><h3>❌ 證據不支持這樣說</h3><ul>
+        <li>「HRV 就是壓力分數」：睡眠、酒精、疾病、藥物、年齡都會影響。<a class="src" href="#ref11">參考 11</a></li>
+        <li>「LF/HF 高就是交感神經太興奮」。<a class="src" href="#ref3">參考 3</a></li>
+        <li>「HRV 可以算出生物年齡或預測壽命」。</li>
+        <li>「把 HRV 拉高就能預防心臟病、抑制發炎」：沒有隨機試驗證明。<a class="src" href="#ref6">參考 6</a></li>
+        <li>「我的 HRV 比朋友低，所以比較不健康」：個人差異大，常模不能互套。<a class="src" href="#ref2">參考 2</a></li>
+        <li>「β 阻斷劑讓 HRV 上升，代表壓力變小」。<a class="src" href="#ref16">參考 16</a></li>
+      </ul></div>
+    </div>
+  </div>
+</section>
+
+<section class="sec alt" id="quiz" style="--c:var(--mint);--c-l:var(--mint-l)">
+  <div class="wrap">
+    <div class="sec-head"><div class="num">12</div><div><div class="eyebrow">Quick quiz</div><h2>情境小測驗</h2></div></div>
+    <div class="qz card" data-ans="1"><p><b>1.</b> 王阿姨早上看到手錶 HRV 比平常低 20%，前一晚參加喜宴喝了兩杯酒。最合理的解讀是？</p><div class="opts"><button class="op">A. 她一定有慢性壓力，要馬上看身心科</button><button class="op">B. 喝酒可能讓當晚 HRV 下降，先看接下來幾天的趨勢</button><button class="op">C. 手錶壞了</button></div><div class="exp">大型真實世界研究看到，喝酒會依劑量讓睡眠前幾小時的 HRV 恢復指標變差，連少量也有影響。喝酒有害健康，一天的數字先別緊張，看趨勢。</div></div>
+    <div class="qz card" data-ans="2"><p><b>2.</b> 哪一句對 LF/HF 比值的說法比較正確？</p><div class="opts"><button class="op">A. 比值越高，交感神經一定越興奮</button><button class="op">B. 比值是判斷焦慮症的標準</button><button class="op">C. 它受呼吸、血壓反射影響，不能準確代表交感／副交感平衡</button></div><div class="exp">LF 不是純交感指標，兩種神經也不是單純此消彼長。LF/HF 只能當粗略參考。</div></div>
+    <div class="qz card" data-ans="0"><p><b>3.</b> 陳伯伯 72 歲，手錶 HRV 比他 40 歲的兒子低很多。下列哪個說法最恰當？</p><div class="opts"><button class="op">A. HRV 隨年齡自然下降，跟自己的過去比較有意義</button><button class="op">B. 代表陳伯伯壓力比兒子大</button><button class="op">C. 代表陳伯伯一定有心臟病</button></div><div class="exp">健康人的 HRV 也會隨年齡下降，RMSSD 到 50 多歲約剩年輕時一半。不同年齡的人直接比數字沒有意義。</div></div>
+    <div class="qz card" data-ans="1"><p><b>4.</b> 林先生練了 5 分鐘「吸 4 吐 6」，手錶 HRV 馬上變高。這代表什麼？</p><div class="opts"><button class="op">A. 他的長期心血管風險已經下降</button><button class="op">B. 慢呼吸讓當下 HRV 上升，但不等於長期基線已經改變</button><button class="op">C. 手錶在騙人</button></div><div class="exp">慢呼吸的急性效果很一致，但幾週後靜止 HRV 會不會變高，研究結果不一，也沒有證據說能直接降低心臟病風險。</div></div>
+    <p id="qscore" aria-live="polite">作答完會在這裡顯示分數。</p>
+  </div>
+</section>
+
+<section class="sec" id="refs" style="--c:var(--ink-2)">
+  <div class="wrap">
+    <div class="sec-head"><div class="num">✦</div><div><div class="eyebrow">References</div><h2>參考資料</h2></div></div>
+    <ol class="refs">
+      <li id="ref1">Task Force of the European Society of Cardiology and the North American Society of Pacing and Electrophysiology. Heart rate variability: standards of measurement, physiological interpretation and clinical use. <i>Circulation</i>. 1996;93(5):1043–1065. <a href="https://doi.org/10.1161/01.CIR.93.5.1043">doi:10.1161/01.CIR.93.5.1043</a>｜<a href="https://pubmed.ncbi.nlm.nih.gov/8598068/">PMID 8598068</a>；同文刊於 <i>Eur Heart J</i>. 1996;17(3):354–381（<a href="https://pubmed.ncbi.nlm.nih.gov/8737210/">PMID 8737210</a>）<span class="gist">共識標準：定義時域、頻域指標（HF 0.15–0.4 Hz、LF 0.04–0.15 Hz）與 5 分鐘、24 小時紀錄。</span></li>
+      <li id="ref2">Shaffer F, Ginsberg JP. An overview of heart rate variability metrics and norms. <i>Frontiers in Public Health</i>. 2017;5:258. <a href="https://doi.org/10.3389/fpubh.2017.00258">doi:10.3389/fpubh.2017.00258</a>｜<a href="https://pubmed.ncbi.nlm.nih.gov/29034226/">PMID 29034226</a><span class="gist">回顧：各指標意義與常模；紀錄長度、年齡、性別影響基線，不同長度常模不能互換。</span></li>
+      <li id="ref3">Billman GE. The LF/HF ratio does not accurately measure cardiac sympatho-vagal balance. <i>Frontiers in Physiology</i>. 2013;4:26. <a href="https://doi.org/10.3389/fphys.2013.00026">doi:10.3389/fphys.2013.00026</a>｜<a href="https://pubmed.ncbi.nlm.nih.gov/23431279/">PMID 23431279</a><span class="gist">觀點：LF 非純交感指標，LF/HF 不能準確代表交感／副交感平衡。</span></li>
+      <li id="ref4">Thayer JF, Lane RD. Claude Bernard and the heart-brain connection: further elaboration of a model of neurovisceral integration. <i>Neuroscience &amp; Biobehavioral Reviews</i>. 2009;33(2):81–88. <a href="https://doi.org/10.1016/j.neubiorev.2008.08.004">doi:10.1016/j.neubiorev.2008.08.004</a>｜<a href="https://pubmed.ncbi.nlm.nih.gov/18771686/">PMID 18771686</a><span class="gist">神經內臟整合模型：前額葉經抑制性路徑調節杏仁核與心臟輸出；低迷走 HRV 是身心疾病風險因子。</span></li>
+      <li id="ref5">Tracey KJ. The inflammatory reflex. <i>Nature</i>. 2002;420(6917):853–859. <a href="https://doi.org/10.1038/nature01321">doi:10.1038/nature01321</a>｜<a href="https://pubmed.ncbi.nlm.nih.gov/12490958/">PMID 12490958</a><span class="gist">提出發炎反射：膽鹼能神經可反射性抑制急性發炎（如 TNF-α）。</span></li>
+      <li id="ref6">Pavlov VA. Cholinergic modulation of inflammation. <i>International Journal of Clinical and Experimental Medicine</i>. 2008;1(3):203–212. <a href="https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2592596/">PMC2592596</a>｜<a href="https://pubmed.ncbi.nlm.nih.gov/19079659/">PMID 19079659</a><span class="gist">回顧：迷走神經與 α7 菸鹼型受體可抑制過度發炎，證據多來自動物模型。</span></li>
+      <li id="ref7">Kim HG, Cheon EJ, Bai DS, Lee YH, Koo BH. Stress and heart rate variability: a meta-analysis and review of the literature. <i>Psychiatry Investigation</i>. 2018;15(3):235–245. <a href="https://doi.org/10.30773/pi.2017.08.17">doi:10.30773/pi.2017.08.17</a>｜<a href="https://pubmed.ncbi.nlm.nih.gov/29486547/">PMID 29486547</a><span class="gist">整理 37 篇研究：壓力下 HRV 多有改變，最常見為副交感活性降低（HF 下降）。</span></li>
+      <li id="ref8">Hillebrand S, Gast KB, de Mutsert R, et al. Heart rate variability and first cardiovascular event in populations without known cardiovascular disease: meta-analysis and dose-response meta-regression. <i>Europace</i>. 2013;15(5):742–749. <a href="https://doi.org/10.1093/europace/eus341">doi:10.1093/europace/eus341</a>｜<a href="https://pubmed.ncbi.nlm.nih.gov/23370966/">PMID 23370966</a><span class="gist">8 篇、21,988 人：SDNN 最低 vs 最高 RR 1.35（1.10–1.67）；LF 1.45（1.12–1.87）；HF 1.32（0.96–1.81）；SDNN 每高 1% 風險約低 1%。</span></li>
+      <li id="ref9">Kleiger RE, Miller JP, Bigger JT, Moss AJ. Decreased heart rate variability and its association with increased mortality after acute myocardial infarction. <i>American Journal of Cardiology</i>. 1987;59(4):256–262. <a href="https://doi.org/10.1016/0002-9149(87)90795-8">doi:10.1016/0002-9149(87)90795-8</a>｜<a href="https://pubmed.ncbi.nlm.nih.gov/3812275/">PMID 3812275</a><span class="gist">808 位心肌梗塞存活者、平均追蹤 31 個月：24 小時 SDNN &lt; 50 ms 者死亡相對風險為 &gt; 100 ms 者的 5.3 倍。</span></li>
+      <li id="ref10">Umetani K, Singer DH, McCraty R, Atkinson M. Twenty-four hour time domain heart rate variability and heart rate: relations to age and gender over nine decades. <i>Journal of the American College of Cardiology</i>. 1998;31(3):593–601. <a href="https://doi.org/10.1016/s0735-1097(97)00554-8">doi:10.1016/s0735-1097(97)00554-8</a>｜<a href="https://pubmed.ncbi.nlm.nih.gov/9502641/">PMID 9502641</a><span class="gist">260 位 10–99 歲健康者：HRV 隨年齡下降；RMSSD 到 60 歲前後約剩 10 多歲時的 47%，SDNN 到 90 多歲約剩 60%。</span></li>
+      <li id="ref11">Sammito S, Thielmann B, Klussmann A, et al. Guideline for the application of heart rate and heart rate variability in occupational medicine and occupational health science. <i>Journal of Occupational Medicine and Toxicology</i>. 2024;19(1):15. <a href="https://doi.org/10.1186/s12995-024-00414-9">doi:10.1186/s12995-024-00414-9</a>｜<a href="https://pubmed.ncbi.nlm.nih.gov/38741189/">PMID 38741189</a><span class="gist">職業醫學指引：整理影響 HRV 的因素（年齡、疾病、焦慮憂鬱、酒精、吸菸、運動、輪班、藥物），建議先排除心律不整。</span></li>
+      <li id="ref12">Schäfer A, Vagedes J. How accurate is pulse rate variability as an estimate of heart rate variability? A review on studies comparing photoplethysmographic technology with an electrocardiogram. <i>International Journal of Cardiology</i>. 2013;166(1):15–29. <a href="https://doi.org/10.1016/j.ijcard.2012.03.119">doi:10.1016/j.ijcard.2012.03.119</a>｜<a href="https://pubmed.ncbi.nlm.nih.gov/22809539/">PMID 22809539</a><span class="gist">回顧：靜止時 PRV 估 HRV 大致夠準但常高估短時變異；活動時一致性明顯變差。</span></li>
+      <li id="ref13">Georgiou K, Larentzakis AV, Khamis NN, et al. Can wearable devices accurately measure heart rate variability? A systematic review. <i>Folia Medica</i>. 2018;60(1):7–20. <a href="https://doi.org/10.2478/folmed-2018-0012">doi:10.2478/folmed-2018-0012</a>｜<a href="https://pubmed.ncbi.nlm.nih.gov/29668452/">PMID 29668452</a><span class="gist">系統性回顧 18 篇：靜止時與心電圖相關很好到極佳，運動強度越高一致性越差。</span></li>
+      <li id="ref14">Casanova-Lizón A, Sarabia JM, Aracil-Marco A, et al. Pulse vs. R-R interval: validity and reliability of the Garmin Elevate v4 sensor for ultra-short HR and HRV monitoring in healthy adults. <i>Sensors</i>. 2026;26(20):6549. <a href="https://doi.org/10.3390/s26206549">doi:10.3390/s26206549</a>｜<a href="https://pubmed.ncbi.nlm.nih.gov/42944412/">PMID 42944412</a><span class="gist">23 位健康成人：心率與心電圖高度一致（r ≥ 0.94）；RMSSD 個人誤差可達 −43% 至 +52%（躺）、−41% 至 +118%（坐），適合看趨勢。</span></li>
+      <li id="ref15">Pietilä J, Helander E, Korhonen I, et al. Acute effect of alcohol intake on cardiovascular autonomic regulation during the first hours of sleep in a large real-world sample of Finnish employees: observational study. <i>JMIR Mental Health</i>. 2018;5(1):e23. <a href="https://doi.org/10.2196/mental.9519">doi:10.2196/mental.9519</a>｜<a href="https://pubmed.ncbi.nlm.nih.gov/29549064/">PMID 29549064</a><span class="gist">4,098 人自身前後比較：喝酒依劑量讓睡眠前 3 小時副交感調節下降，恢復指標平均降 9.3／24.0／39.2 個百分點（少／中／多量）。</span></li>
+      <li id="ref16">Niemelä MJ, Airaksinen KE, Huikuri HV. Effect of beta-blockade on heart rate variability in patients with coronary artery disease. <i>Journal of the American College of Cardiology</i>. 1994;23(6):1370–1377. <a href="https://doi.org/10.1016/0735-1097(94)90379-4">doi:10.1016/0735-1097(94)90379-4</a>｜<a href="https://pubmed.ncbi.nlm.nih.gov/8176095/">PMID 8176095</a><span class="gist">18 位冠心病患者隨機雙盲交叉試驗：β 阻斷劑讓 24 小時 HF 增加約 62–64%、RMSSD 增加約 62–70%。</span></li>
+      <li id="ref17">Hirten RP, Danieletto M, Tomalin L, et al. Use of physiological data from a wearable device to identify SARS-CoV-2 infection and symptoms and predict COVID-19 diagnosis: observational study. <i>Journal of Medical Internet Research</i>. 2021;23(2):e26107. <a href="https://doi.org/10.2196/26107">doi:10.2196/26107</a>｜<a href="https://pubmed.ncbi.nlm.nih.gov/33529156/">PMID 33529156</a><span class="gist">醫護人員世代：確診前後 7 天，手錶 SDNN 的晝夜節律振幅與未感染期間不同。</span></li>
+      <li id="ref18">Almeida BA, Morales AP, Ribeiro JRC, et al. Impact of caffeine intake strategies on heart rate variability during post-exercise recovery: a systematic review and meta-analysis. <i>Current Cardiology Reviews</i>. 2024;20(3):87–100. <a href="https://doi.org/10.2174/011573403X289842240307114736">doi:10.2174/011573403X289842240307114736</a>｜<a href="https://pubmed.ncbi.nlm.nih.gov/38494935/">PMID 38494935</a><span class="gist">10 篇隨機試驗：運動前咖啡因對運動後 RMSSD、HF 恢復沒有顯著影響（中等確定性）；其他情境結果不一。</span></li>
+      <li id="ref19">Laborde S, Allen MS, Borges U, et al. Effects of voluntary slow breathing on heart rate and heart rate variability: a systematic review and a meta-analysis. <i>Neuroscience &amp; Biobehavioral Reviews</i>. 2022;138:104711. <a href="https://doi.org/10.1016/j.neubiorev.2022.104711">doi:10.1016/j.neubiorev.2022.104711</a>｜<a href="https://pubmed.ncbi.nlm.nih.gov/35623448/">PMID 35623448</a><span class="gist">223 篇研究：慢呼吸練習中、單次練習後與多次介入後，迷走 HRV 皆上升；研究異質性大。</span></li>
+      <li id="ref20">Lehrer P, Kaur K, Sharma A, et al. Heart rate variability biofeedback improves emotional and physical health and performance: a systematic review and meta analysis. <i>Applied Psychophysiology and Biofeedback</i>. 2020;45(3):109–129. <a href="https://doi.org/10.1007/s10484-020-09466-z">doi:10.1007/s10484-020-09466-z</a>｜<a href="https://pubmed.ncbi.nlm.nih.gov/32385728/">PMID 32385728</a><span class="gist">58 篇隨機對照試驗：HRV 生物回饋有小到中等效果，焦慮、憂鬱、憤怒效果較大；適合作為輔助治療。</span></li>
+    </ol>
+  </div>
+</section>
+
+<div class="wrap">
+  <div class="warnbox" role="note" aria-label="重要聲明">
+    <div class="in">
+      <h2 class="hn">⚠ 重要聲明｜請先看這裡</h2>
+      <div class="first">本站資訊僅供參考，實際以醫療專業人員評估為準。</div>
+      <ul>
+        <li>僅供參考：本頁是一般衛教整理，不構成醫療、投資或法律建議，也不能取代診斷。</li>
+        <li>無任何推薦或行銷：本頁不推薦特定手錶、App、產品或服務，也沒有任何業配；文中提到的研究裝置僅為說明研究內容。</li>
+        <li>資料時點：資料以2026年10月底前公開資料為準，查核於2026年11月29日。</li>
+        <li>以專業評估為準：個人狀況、用藥請以醫師、藥師等專業人員的評估為準，勿依手錶數字自行停藥或調藥。</li>
+        <li>使用前查證：研究與指引可能更新，使用前請再查證最新資料。</li>
+      </ul>
+      <p style="margin:12px 0 0">壓力大到撐不住、心情持續低落時，請找人聊聊：</p><div class="help"><span>📞 1925 安心專線（24 小時）</span><span>📞 1995 生命線</span><span>🚑 胸痛、暈倒等緊急狀況請撥 119</span></div>
+    </div>
+  </div>
+</div>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="pals"><svg aria-hidden="true"><use href="#sprout"/></svg><svg aria-hidden="true"><use href="#bird"/></svg><svg aria-hidden="true"><use href="#star"/></svg></div>
+    <p class="motto">每一次多懂一點，都是送給自己的小禮物。</p>
+    <div class="strip">HRV 看趨勢不看單日；胸痛、心悸暈倒，直接就醫別等手錶。</div>
+    <p><a href="../index.html">← 回共好小學堂</a></p>
+    <small>共好小學堂 ✦ 一起學習，一起共好</small>
+    <small>本頁插圖為原創 SVG 卡通繪製｜整理日期 2026-11-29</small>
+  </div>
+</footer>
+<button id="toTop" aria-label="回到頂端">↑</button>
+<script>
+(function(){
+  var tt=document.getElementById('toTop');
+  window.addEventListener('scroll',function(){tt.classList.toggle('show',window.scrollY>600)});
+  tt.addEventListener('click',function(){window.scrollTo({top:0,behavior:'smooth'})});
+  document.querySelectorAll('[role=tablist]').forEach(function(list){
+    var tabs=list.querySelectorAll('[role=tab]');
+    tabs.forEach(function(t){t.addEventListener('click',function(){
+      tabs.forEach(function(o){o.setAttribute('aria-selected','false');var p=document.getElementById(o.getAttribute('aria-controls'));if(p)p.hidden=true});
+      t.setAttribute('aria-selected','true');var p=document.getElementById(t.getAttribute('aria-controls'));if(p)p.hidden=false;
+    })});
+  });
+  var qs=document.querySelectorAll('.qz'),score=0,done=0;
+  qs.forEach(function(q){
+    var ans=+q.dataset.ans,ops=q.querySelectorAll('.op');
+    ops.forEach(function(b,i){b.addEventListener('click',function(){
+      if(q.classList.contains('done'))return;
+      q.classList.add('done');done++;
+      ops[ans].classList.add('ok');
+      if(i===ans){score++}else{b.classList.add('bad')}
+      var s=document.getElementById('qscore');
+      if(s&&done===qs.length){s.textContent='你答對了 '+score+' / '+qs.length+' 題！'+(score===qs.length?'太厲害了 🎉':'看看解說，再複習一下就更穩了。')}
+    })});
+  });
+  window.ksEsc=function(s){return String(s).replace(/[&<>"']/g,function(c){return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]})};
+  window.ksStore={get:function(k){try{return JSON.parse(localStorage.getItem(k))}catch(e){return null}},set:function(k,v){try{localStorage.setItem(k,JSON.stringify(v))}catch(e){}}};
+  window.ksMonday=function(){var d=new Date();var day=(d.getDay()+6)%7;d.setDate(d.getDate()-day);return d.getFullYear()+'-'+String(d.getMonth()+1).padStart(2,'0')+'-'+String(d.getDate()).padStart(2,'0')};
+})();
+
+// HRV: 7-day baseline (demo)
+(function(){
+  var KEY='gungho-ks-hrv-baseline';
+  var $=function(id){return document.getElementById(id)};
+  var wrap=$('hvDays'),labs=['第 1 天','第 2 天','第 3 天','第 4 天','第 5 天','第 6 天','第 7 天','今天'];
+  wrap.innerHTML=labs.map(function(l,i){return '<label class="'+(i===7?'today':'')+'">'+l+'<input type="number" inputmode="decimal" min="1" max="300" step="1" data-i="'+i+'" aria-label="'+l+' HRV（毫秒）"></label>'}).join('');
+  var ins=[].slice.call(wrap.querySelectorAll('input'));
+  var saved=ksStore.get(KEY);if(Array.isArray(saved))ins.forEach(function(x,i){if(saved[i]!=null&&saved[i]!=='')x.value=saved[i]});
+  function vals(){return ins.map(function(x){var v=parseFloat(x.value);return isFinite(v)&&v>0&&v<=300?v:null})}
+  function save(){ksStore.set(KEY,ins.map(function(x){return x.value}))}
+  function chart(v,m,sd){
+    var svg=$('hvChart'),W=640,H=220,top=20,bot=40,max=0;
+    v.forEach(function(x){if(x!=null&&x>max)max=x});if(m!=null)max=Math.max(max,m+sd);max=max?max*1.15:100;
+    var y=function(x){return H-bot-(x/max)*(H-top-bot)},bw=50,gap=(W-40-8*bw)/7,s='';
+    if(m!=null){s+='<rect x="20" y="'+y(m+sd).toFixed(1)+'" width="600" height="'+(y(m-sd)-y(m+sd)).toFixed(1)+'" fill="#dcf7ec"/>';s+='<line x1="20" x2="620" y1="'+y(m).toFixed(1)+'" y2="'+y(m).toFixed(1)+'" stroke="#2bb88a" stroke-width="3" stroke-dasharray="8 6"/>'}
+    v.forEach(function(x,i){var X=20+i*(bw+gap);
+      if(x!=null){s+='<rect x="'+X.toFixed(1)+'" y="'+y(x).toFixed(1)+'" width="'+bw+'" height="'+(H-bot-y(x)).toFixed(1)+'" rx="8" fill="'+(i===7?'#ffc93c':'#38b6ff')+'" stroke="#1f2a44" stroke-width="3"/>';
+        s+='<text x="'+(X+bw/2).toFixed(1)+'" y="'+(y(x)-6).toFixed(1)+'" text-anchor="middle" font-size="15" fill="#1f2a44">'+Math.round(x)+'</text>'}
+      s+='<text x="'+(X+bw/2).toFixed(1)+'" y="'+(H-14)+'" text-anchor="middle" font-size="14" fill="#4a5674">'+(i===7?'今天':'D'+(i+1))+'</text>'});
+    s+='<line x1="20" x2="620" y1="'+(H-bot)+'" y2="'+(H-bot)+'" stroke="#1f2a44" stroke-width="3"/>';
+    svg.innerHTML=s;
+  }
+  function calc(){
+    var v=vals(),base=v.slice(0,7).filter(function(x){return x!=null}),t=v[7];save();
+    if(base.length<5){$('hvMsg').textContent='至少要填 5 天的數字，才比較能看出你的平常範圍。';$('hvMean').textContent='—';$('hvRange').textContent='—';$('hvDiff').textContent='—';chart(v,null,0);return}
+    var m=base.reduce(function(a,b){return a+b},0)/base.length;
+    var sd=Math.sqrt(base.reduce(function(a,b){return a+(b-m)*(b-m)},0)/(base.length-1));
+    $('hvMean').textContent=m.toFixed(1)+' ms';$('hvRange').textContent=Math.max(0,m-sd).toFixed(0)+'–'+(m+sd).toFixed(0);
+    chart(v,m,sd);
+    if(t==null){$('hvDiff').textContent='—';$('hvMsg').textContent='你的 7 天平均約 '+m.toFixed(1)+' 毫秒，平常起伏大約在 '+Math.max(0,m-sd).toFixed(0)+'–'+(m+sd).toFixed(0)+' 之間。填入今天的數字就能比較。';return}
+    var pct=(t-m)/m*100,z=sd>0?(t-m)/sd:0;
+    $('hvDiff').textContent=(pct>=0?'+':'')+pct.toFixed(0)+'%';
+    var msg;
+    if(Math.abs(z)<=1)msg='今天落在你平常的起伏範圍內。一天高一點、低一點都很正常，不用特別在意。';
+    else if(z<-1)msg='今天比你平常低了一截（超過 1 個標準差）。先回想：睡得夠嗎？有沒有喝酒、感冒發燒、運動太累或壓力事件？如果連續好幾天都偏低，再調整作息；合併胸痛、心悸、發燒等不舒服，請就醫。';
+    else msg='今天比你平常高（超過 1 個標準差）。可能是睡得好、休息夠，也可能是量測時姿勢不同、訊號雜訊，或心律不規則讓數字假性偏高。看趨勢比看單日重要。';
+    $('hvMsg').textContent=msg+'（示範計算，不是醫療判讀）';
+  }
+  $('hvCalc').addEventListener('click',calc);
+  $('hvDemo').addEventListener('click',function(){[38,42,35,40,44,37,41,29].forEach(function(x,i){ins[i].value=x});calc()});
+  $('hvClear').addEventListener('click',function(){ins.forEach(function(x){x.value=''});save();$('hvMsg').textContent='填好數字後按「計算我的基線」。';$('hvMean').textContent='—';$('hvRange').textContent='—';$('hvDiff').textContent='—';chart(vals(),null,0)});
+  if(vals().slice(0,7).filter(function(x){return x!=null}).length>=5)calc();else chart(vals(),null,0);
+})();
+// HRV: sorting game
+(function(){
+  var C=['常讓 HRV 下降','常讓 HRV 上升','不一定／要看情況'];
+  var items=[
+    ['🍷 晚上喝酒',0,'喝酒有害健康。大型研究看到喝酒會依劑量讓當晚睡眠的副交感調節下降，少量也有影響。','15'],
+    ['😴 熬夜、輪夜班',0,'職業醫學指引整理：含夜班的輪班工作常讓交感活化、副交感下降，輪班年資越長 HRV 越低。','11'],
+    ['🤒 發燒、感染',0,'發炎與感染時常見迷走神經撤退；穿戴研究也看到確診前後 HRV 型態改變。','17'],
+    ['🎂 年紀增加',0,'健康人的 HRV 也會隨年齡自然下降，所以不要和年輕人比數字。','10'],
+    ['🚬 吸菸、二手菸',0,'吸菸會讓 HRV 下降而且和量有關，連二手菸也有影響。','11'],
+    ['😟 焦慮、憂鬱',0,'焦慮症、恐慌、重度憂鬱的人，HRV 通常較低。','11'],
+    ['🏃 長期規律耐力運動',1,'規律有氧運動通常讓 HRV 上升；但剛做完激烈運動、或高強度比賽期間，HRV 可能暫時下降。','11'],
+    ['💊 β 阻斷劑（降血壓、心臟藥）',1,'隨機試驗中，β 阻斷劑讓 RMSSD、HF 上升約六到七成。這是藥物作用，不代表壓力變小；請勿自行停藥。','16'],
+    ['☕ 喝咖啡',2,'咖啡因對 HRV 的研究結果不一；運動前喝咖啡的統合分析，看不到對運動後 HRV 恢復的明顯影響。','18'],
+    ['💓 心房顫動等心律不整',2,'心跳亂跳會讓算出來的 HRV「假性偏高」，不是放鬆的表現。分析 HRV 前應先排除心律不整。','11']
+  ];
+  var g=document.getElementById('hvGame'),done=0,ok=0;
+  g.innerHTML=items.map(function(it,i){return '<div class="hv-item" data-i="'+i+'"><div class="nm">'+ksEsc(it[0])+'</div><div class="ch">'+C.map(function(c,j){return '<button type="button" data-j="'+j+'">'+c+'</button>'}).join('')+'</div><div class="fb">'+ksEsc(it[2])+' <a class="src" href="#ref'+it[3]+'">參考 '+it[3]+'</a></div></div>'}).join('');
+  g.addEventListener('click',function(e){
+    var b=e.target.closest('button');if(!b)return;var card=b.closest('.hv-item');if(card.classList.contains('done'))return;
+    var it=items[+card.dataset.i],j=+b.dataset.j,bs=card.querySelectorAll('button');
+    card.classList.add('done');done++;bs[it[1]].classList.add('ok');if(j===it[1])ok++;else b.classList.add('bad');
+    var fb=card.querySelector('.fb');fb.insertAdjacentText('afterbegin',(j===it[1]?'✔ 答對！':'✘ 正解是「'+C[it[1]]+'」。'));
+    if(done===items.length)document.getElementById('gScore').textContent='你分對了 '+ok+' / '+items.length+' 張！'+(ok>=8?'很會看 HRV 了 🎉':'看看解說，HRV 真的很容易被各種事情推動。');
+    else document.getElementById('gScore').textContent='已完成 '+done+' / '+items.length+' 張';
+  });
+})();
+// HRV: breathing pacer 4-6
+(function(){
+  var $=function(id){return document.getElementById(id)};
+  var ball=$('hvBall'),cnt=$('hvCount'),ph=$('hvPhase'),left=$('hvLeft'),mins=3,timer=null,t=0,total=180;
+  function fmt(s){return Math.floor(s/60)+':'+String(s%60).padStart(2,'0')}
+  [].forEach.call(document.querySelectorAll('#hvLen button'),function(b){b.addEventListener('click',function(){
+    if(timer)return;[].forEach.call(document.querySelectorAll('#hvLen button'),function(o){o.setAttribute('aria-pressed','false')});
+    b.setAttribute('aria-pressed','true');mins=+b.dataset.m;total=mins*60;left.textContent='剩餘時間 '+fmt(total)})});
+  function tick(){
+    var c=t%10;
+    if(c===0){ball.style.transitionDuration='4s';ball.style.transform='scale(1.9)';ph.textContent='吸氣… 慢慢吸';}
+    if(c===4){ball.style.transitionDuration='6s';ball.style.transform='scale(1)';ph.textContent='吐氣… 慢慢吐';}
+    cnt.textContent=c<4?String(4-c):String(10-c);
+    left.textContent='剩餘時間 '+fmt(total-t)+'｜第 '+(Math.floor(t/10)+1)+' 次呼吸';
+    t++;
+    if(t>total){stop(true)}
+  }
+  function stop(fin){if(timer)clearInterval(timer);timer=null;t=0;ball.style.transitionDuration='1s';ball.style.transform='scale(1)';cnt.textContent=fin?'完成':'準備';
+    ph.textContent=fin?'做完了！感覺一下身體有沒有比較放鬆？':'按開始，跟著圓圈呼吸';left.textContent='剩餘時間 '+fmt(total);$('hvGo').textContent='▶ 開始'}
+  $('hvGo').addEventListener('click',function(){if(timer)return;t=0;$('hvGo').textContent='練習中…';tick();timer=setInterval(tick,1000)});
+  $('hvStop').addEventListener('click',function(){stop(false)});
+})();
+// HRV: red-flag list (not stored)
+(function(){
+  var boxes=[].slice.call(document.querySelectorAll('#rfList input'));
+  function upd(){var n=boxes.filter(function(b){return b.checked}).length;
+    document.getElementById('rfCount').textContent=n+' / '+boxes.length;
+    document.getElementById('rfBar').style.width=(n/boxes.length*100)+'%';
+    var urgent=boxes.slice(0,5).some(function(b){return b.checked});
+    document.getElementById('rfMsg').textContent=n===0?'勾選符合你的情況。':(urgent?'有急症警訊：請立刻撥 119 或到急診，不要等手錶再量。':'請撥 1925 安心專線或 1995 生命線找人聊聊；有立即危險請撥 119。');}
+  boxes.forEach(function(b){b.addEventListener('change',upd)});upd();
+})();
+</script>
+</body>
+</html>
