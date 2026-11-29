@@ -1,0 +1,760 @@
+<!doctype html>
+<html lang="zh-Hant-TW">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#2455c7">
+<title>住長照機構，錢夠用嗎？｜共好小學堂</title>
+<meta name="description" content="住長照機構的錢怎麼算？整理115年住宿式補助、長照給付與長照扣除額的差別、研究證據，附照顧組合比較、三年現金流試算與防剝削清單。">
+<link rel="canonical" href="https://www.gungho.idv.tw/KS/LTCFUND/">
+<meta property="og:type" content="article">
+<meta property="og:title" content="住長照機構，錢夠用嗎？｜共好小學堂">
+<meta property="og:description" content="住長照機構的錢怎麼算？整理115年住宿式補助、長照給付與長照扣除額的差別、研究證據，附照顧組合比較、三年現金流試算與防剝削清單。">
+<meta property="og:url" content="https://www.gungho.idv.tw/KS/LTCFUND/">
+<meta property="og:site_name" content="共好小學堂">
+<meta property="og:locale" content="zh_TW">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 120 130'%3E%3Cpath d='M60 30 C44 10 22 14 20 26 C34 36 50 36 60 30Z' fill='%235ad6a4' stroke='%231f2a44' stroke-width='4'/%3E%3Cpath d='M60 24 C74 4 98 8 100 20 C86 32 70 32 60 24Z' fill='%237ee3b8' stroke='%231f2a44' stroke-width='4'/%3E%3Cellipse cx='60' cy='88' rx='40' ry='38' fill='%237ee3b8' stroke='%231f2a44' stroke-width='5'/%3E%3Ccircle cx='46' cy='84' r='5' fill='%231f2a44'/%3E%3Ccircle cx='74' cy='84' r='5' fill='%231f2a44'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Huninn&family=Noto+Sans+TC:wght@400;500;700;900&display=swap" rel="stylesheet">
+<style>
+:root{--blue:#2455c7;--blue-d:#173a8f;--blue-l:#e6eeff;--sun:#ffc93c;--sun-l:#fff5d6;--coral:#ff6b6b;--coral-l:#ffe5e5;--mint:#2bb88a;--mint-l:#dcf7ec;--grape:#8a5cf6;--grape-l:#efe8ff;--sky:#38b6ff;--sky-l:#e0f4ff;--orange:#ff9f43;--orange-l:#fff0e0;--ink:#1f2a44;--ink-2:#4a5674;--line:#e3e8f3;--bg:#fffdf7}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:"Noto Sans TC",system-ui,sans-serif;font-size:17px;line-height:1.85;overflow-x:hidden}
+h1,h2,h3,.hn{font-family:"Huninn","Noto Sans TC",sans-serif;font-weight:400;line-height:1.35}
+a{color:var(--blue)}
+img,svg{max-width:100%}
+.wrap{max-width:1080px;margin:0 auto;padding:0 24px}
+.hl{background:linear-gradient(transparent 58%,var(--sun) 58%);padding:0 .1em;white-space:nowrap}
+/* top bar */
+.topbar{position:sticky;top:0;z-index:50;background:rgba(255,253,247,.95);backdrop-filter:blur(6px);border-bottom:3px solid var(--ink)}
+.topbar .wrap{display:flex;align-items:center;gap:14px;padding-top:8px;padding-bottom:8px}
+.brand{display:flex;align-items:center;gap:8px;text-decoration:none;color:var(--ink)}
+.brand svg{width:38px;height:40px}
+.brand b{font-family:Huninn,sans-serif;font-weight:400;font-size:19px;display:block;line-height:1.1}
+.brand small{font-size:10px;letter-spacing:.12em;color:var(--ink-2)}
+.navpills{margin-left:auto;display:flex;gap:6px;flex-wrap:wrap;justify-content:flex-end}
+.navpills a{font-size:14px;text-decoration:none;color:var(--ink);border:2px solid var(--ink);border-radius:99px;padding:2px 12px;background:#fff}
+.navpills a:hover{background:var(--sun-l)}
+.navpills a.home{background:var(--blue);color:#fff}
+/* hero */
+.hero{position:relative;overflow:hidden;padding:56px 0 90px;background:linear-gradient(180deg,var(--sky-l),var(--bg))}
+.hero .blob{position:absolute;border-radius:50%;opacity:.5}
+.hero-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:28px;align-items:center;position:relative}
+.tag{display:inline-block;font-family:Huninn,sans-serif;background:var(--sun);border:3px solid var(--ink);border-radius:99px;padding:2px 16px;box-shadow:0 3px 0 var(--ink);font-size:15px}
+.hero h1{font-size:clamp(32px,5.4vw,54px);margin:18px 0 12px}
+.hero p.lead{font-size:19px;color:var(--ink-2);margin:0 0 22px}
+.btn{display:inline-block;font-family:Huninn,sans-serif;text-decoration:none;color:var(--ink);background:#fff;border:3px solid var(--ink);border-radius:16px;padding:8px 20px;box-shadow:0 4px 0 var(--ink);margin:0 10px 10px 0;cursor:pointer;font-size:17px}
+.btn.pri{background:var(--blue);color:#fff}
+.btn:active{transform:translateY(3px);box-shadow:0 1px 0 var(--ink)}
+.wave{position:absolute;left:0;right:0;bottom:-1px;height:60px;width:100%}
+.float{animation:float 4s ease-in-out infinite}
+.float.d2{animation-delay:1.3s}.float.d3{animation-delay:2.4s}
+@keyframes float{0%,100%{transform:translateY(0)}50%{transform:translateY(-8px)}}
+@media (prefers-reduced-motion:reduce){.float{animation:none}html{scroll-behavior:auto}}
+/* sections */
+section.sec{padding:56px 0}
+section.alt{background:linear-gradient(180deg,var(--c-l,var(--blue-l)),var(--bg))}
+.sec-head{display:flex;align-items:center;gap:16px;margin-bottom:22px}
+.num{flex:none;width:58px;height:58px;display:grid;place-items:center;font-family:Huninn,sans-serif;font-size:28px;color:#fff;background:var(--c,var(--blue));border:3px solid var(--ink);border-radius:16px;transform:rotate(-6deg);box-shadow:0 4px 0 var(--ink)}
+.eyebrow{font-size:13px;letter-spacing:.16em;color:var(--c,var(--blue));font-weight:700;text-transform:uppercase}
+.sec-head h2{font-size:clamp(24px,3.6vw,34px);margin:0}
+.card{background:#fff;border:3px solid var(--ink);border-radius:22px;padding:20px 22px;box-shadow:0 4px 0 var(--ink);min-width:0}
+.card h3{margin:0 0 6px;font-size:21px}
+.grid2,.grid3,.grid4{display:grid;gap:18px}
+.grid2{grid-template-columns:repeat(2,1fr)}
+.grid3{grid-template-columns:repeat(3,1fr)}
+.grid4{grid-template-columns:repeat(4,1fr)}
+.grid2>*,.grid3>*,.grid4>*{min-width:0}
+.icon-wrap{width:110px;height:110px;margin:0 auto 8px;display:block}
+.dashed{border:0;border-top:3px dashed var(--line);margin:26px 0}
+.pt{font-weight:700;margin-top:10px}
+/* speech */
+.talk{display:flex;gap:14px;align-items:flex-start;margin:14px 0}
+.talk svg.av{flex:none;width:72px;height:76px}
+.bubble{position:relative;background:#fff;border:3px solid var(--ink);border-radius:20px;padding:12px 18px;box-shadow:4px 4px 0 var(--sun);min-width:0;flex:1}
+.bubble b.who-n{font-family:Huninn,sans-serif;font-weight:400;color:var(--blue-d)}
+.remind{background:var(--coral-l);border:3px solid var(--ink);border-radius:18px;padding:12px 18px;margin-top:14px}
+/* evidence */
+.lv{display:inline-block;font-size:13px;font-weight:700;border:2px solid var(--ink);border-radius:99px;padding:0 10px;margin-right:6px;background:var(--sun-l)}
+.lv.hi{background:var(--mint-l)}.lv.mid{background:var(--sun-l)}.lv.lo{background:var(--coral-l)}
+.bignum{font-family:Huninn,sans-serif;font-size:44px;line-height:1.1;color:var(--c,var(--blue))}
+.cansay{display:grid;grid-template-columns:1fr 1fr;gap:18px}
+.cansay .yes{background:var(--mint-l)}.cansay .no{background:var(--coral-l)}
+.cansay ul{margin:6px 0 0;padding-left:1.2em}
+.tblw{overflow-x:auto;-webkit-overflow-scrolling:touch;border:3px solid var(--ink);border-radius:18px;background:#fff}
+table.t{border-collapse:collapse;width:100%;min-width:560px;font-size:16px}
+table.t th,table.t td{border-bottom:2px solid var(--line);padding:10px 12px;text-align:left;vertical-align:top}
+table.t th{background:var(--blue);color:#fff;font-family:Huninn,sans-serif;font-weight:400}
+/* tabs */
+.tabs{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:14px}
+.tabs button{font:inherit;font-family:Huninn,sans-serif;border:3px solid var(--ink);background:#fff;border-radius:14px;padding:6px 16px;cursor:pointer;box-shadow:0 3px 0 var(--ink)}
+.tabs button[aria-selected="true"]{background:var(--c,var(--blue));color:#fff}
+.tabpanel[hidden]{display:none}
+/* checklist */
+.chk{display:grid;gap:10px}
+.chk label{display:flex;gap:12px;align-items:flex-start;background:#fff;border:3px solid var(--ink);border-radius:16px;padding:10px 14px;cursor:pointer}
+.chk input{appearance:none;-webkit-appearance:none;flex:none;width:26px;height:26px;border:3px solid var(--ink);border-radius:8px;background:#fff;margin-top:3px;cursor:pointer;display:grid;place-items:center}
+.chk input:checked{background:var(--mint)}
+.chk input:checked::after{content:"✓";color:#fff;font-weight:900;font-size:16px;line-height:1}
+.prog{height:22px;border:3px solid var(--ink);border-radius:99px;background:#fff;overflow:hidden;margin:12px 0 4px}
+.prog i{display:block;height:100%;width:0;background:repeating-linear-gradient(45deg,var(--mint),var(--mint) 10px,#5ad6a4 10px,#5ad6a4 20px);transition:width .3s}
+.note{font-size:14px;color:var(--ink-2)}
+/* quiz */
+.qz{margin-bottom:16px}
+.qz .opts{display:grid;gap:8px;margin-top:8px}
+.qz button.op{font:inherit;text-align:left;border:3px solid var(--ink);background:#fff;border-radius:14px;padding:8px 14px;cursor:pointer}
+.qz button.op.ok{background:var(--mint-l)}
+.qz button.op.bad{background:var(--coral-l)}
+.qz .exp{display:none;margin-top:8px;background:var(--sun-l);border-radius:12px;padding:8px 12px}
+.qz.done .exp{display:block}
+#qscore{font-family:Huninn,sans-serif;font-size:22px}
+/* tools */
+input[type=range]{width:100%;accent-color:var(--blue)}
+.field{display:block;margin:8px 0}
+.field input,.field select{font:inherit;border:3px solid var(--ink);border-radius:12px;padding:6px 10px;width:100%;max-width:100%;background:#fff}
+.out{background:var(--blue-l);border:3px solid var(--ink);border-radius:16px;padding:12px 16px;margin-top:10px}
+/* refs */
+a.src{display:inline-block;font-size:12px;line-height:1.6;text-decoration:none;background:var(--blue-l);color:var(--blue-d);border:1.5px solid var(--blue);border-radius:99px;padding:0 8px;margin:0 2px;vertical-align:2px;white-space:nowrap}
+ol.refs{padding-left:1.4em}
+ol.refs li{margin-bottom:12px;scroll-margin-top:90px}
+ol.refs li:target{background:var(--sun-l);border-radius:10px}
+ol.refs .gist{display:block;font-size:15px;color:var(--ink-2)}
+/* disclaimer */
+.warnbox{background:var(--coral);border:4px solid var(--ink);border-radius:24px;padding:10px;box-shadow:0 6px 0 var(--ink);margin:40px 0}
+.warnbox .in{border:3px dashed #fff;border-radius:18px;padding:18px 20px;color:#fff}
+.warnbox h2{margin:0 0 10px;font-size:26px}
+.warnbox .first{background:#fff;color:#d62828;font-weight:900;border-radius:12px;padding:8px 14px;margin-bottom:10px}
+.warnbox ul{margin:0;padding-left:1.2em}
+.warnbox a{color:#fff}
+.help{display:flex;flex-wrap:wrap;gap:8px;margin-top:12px}
+.help span{background:#fff;color:var(--ink);border:2px solid var(--ink);border-radius:12px;padding:2px 12px;font-weight:700}
+/* footer */
+footer{background:var(--blue-d);color:#fff;padding:40px 0 30px;text-align:center}
+footer .pals{display:flex;justify-content:center;gap:16px}
+footer .pals svg{width:78px;height:82px}
+footer .motto{font-family:Huninn,sans-serif;font-size:22px;margin:10px 0}
+footer .strip{display:inline-block;background:var(--sun);color:var(--ink);font-weight:700;border-radius:12px;padding:6px 16px;margin:8px 0}
+footer a{color:#fff}
+footer small{display:block;opacity:.85;margin-top:8px}
+#toTop{position:fixed;right:16px;bottom:16px;width:52px;height:52px;border-radius:50%;border:3px solid var(--ink);background:var(--sun);font-size:24px;box-shadow:0 4px 0 var(--ink);cursor:pointer;display:none;z-index:60}
+#toTop.show{display:block}
+@media (max-width:820px){
+.wrap{padding:0 16px}
+.hero{padding:32px 0 76px}
+.hero-grid,.grid2,.grid3,.grid4,.cansay{grid-template-columns:1fr}
+.navpills a:not(.home){display:none}
+.talk svg.av{width:56px;height:60px}
+.bignum{font-size:36px}
+section.sec{padding:40px 0}
+}
+/* LTCFUND */
+section.sec{scroll-margin-top:64px}
+.hero-art{position:relative;min-width:0}
+.hero-art svg.scene{width:100%;height:auto;display:block}
+.hero-say{position:absolute;left:4%;top:2%;background:#fff;border:3px solid var(--ink);border-radius:18px;padding:6px 14px;font-family:Huninn,sans-serif;font-size:17px;box-shadow:3px 3px 0 var(--sun);max-width:64%;line-height:1.5}
+.hero-say:after{content:"";position:absolute;left:28px;bottom:-12px;width:16px;height:16px;background:#fff;border-right:3px solid var(--ink);border-bottom:3px solid var(--ink);transform:rotate(45deg)}
+.tc{text-align:center}
+.lf-mech{position:relative;padding-top:28px}
+.lf-mech .badge{position:absolute;top:-14px;left:18px;background:var(--c,var(--blue));color:#fff;font-family:Huninn,sans-serif;border:3px solid var(--ink);border-radius:99px;padding:0 14px;font-size:15px}
+.statx{background:var(--sky-l);border:3px dashed var(--ink);border-radius:16px;padding:10px 16px;margin-top:12px}
+.redflag{background:var(--coral-l);border:3px solid var(--ink);border-radius:16px;padding:10px 16px;margin-top:10px}
+.lf-pills{display:flex;flex-wrap:wrap;gap:6px;margin:8px 0}
+.lf-pills span{font-size:14px;border:2px solid var(--ink);border-radius:99px;padding:0 10px;background:#fff}
+.lf-pills span.y{background:var(--mint-l)}.lf-pills span.n{background:var(--coral-l)}.lf-pills span.m{background:var(--sun-l)}
+.lf-cost{list-style:none;margin:8px 0 0;padding:0;display:grid;gap:6px}
+.lf-cost li{border-left:6px solid var(--c,var(--blue));background:#fff;border-radius:8px;padding:4px 10px}
+.lf-flow{display:grid;grid-template-columns:1fr auto 1fr auto 1fr;gap:10px;align-items:center}
+.lf-flow>*{min-width:0}
+.lf-flow .arrow{font-family:Huninn,sans-serif;font-size:28px;text-align:center}
+.lf-flow .box{background:#fff;border:3px solid var(--ink);border-radius:16px;padding:10px 12px;text-align:center}
+.lf-calc{display:grid;grid-template-columns:1fr 1fr;gap:20px}
+.lf-calc>*{min-width:0}
+.lf-in{display:grid;grid-template-columns:1fr 1fr;gap:4px 12px}
+.lf-in>*{min-width:0}
+.lf-in label{font-size:14px;font-weight:700}
+.lf-chart{width:100%;height:auto;display:block;background:#fff;border:3px solid var(--ink);border-radius:16px;margin-top:10px}
+.lf-res{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin-top:10px}
+.lf-res>div{background:#fff;border:3px solid var(--ink);border-radius:14px;padding:6px 8px;text-align:center;font-size:14px;min-width:0}
+.lf-res b{display:block;font-family:Huninn,sans-serif;font-weight:400;font-size:24px;color:var(--blue-d)}
+.lf-ok{color:#13795b}.lf-bad{color:#c0392b}
+.lf-helpgrid{display:grid;grid-template-columns:repeat(3,1fr);gap:12px}
+.lf-helpgrid>div{background:#fff;border:3px solid var(--ink);border-radius:16px;padding:10px 14px;min-width:0}
+.lf-helpgrid b{font-family:Huninn,sans-serif;font-weight:400;font-size:26px;color:var(--coral);display:block}
+@media (max-width:820px){
+.lf-calc,.lf-helpgrid{grid-template-columns:1fr}
+.lf-flow{grid-template-columns:1fr}
+.lf-flow .arrow{transform:rotate(90deg);line-height:1}
+.lf-res b{font-size:18px}.lf-res>div{font-size:12px;padding:4px}
+.hero-say{font-size:15px;max-width:72%}
+}
+@media (max-width:420px){.lf-in{grid-template-columns:1fr}}
+</style>
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+<defs>
+<symbol id="sprout" viewBox="0 0 120 130">
+<path d="M60 52 C60 38 60 30 60 22" stroke="#2bb88a" stroke-width="5" stroke-linecap="round" fill="none"/>
+<path d="M60 30 C44 10 22 14 20 26 C34 36 50 36 60 30Z" fill="#5ad6a4" stroke="#1f2a44" stroke-width="3"/>
+<path d="M60 24 C74 4 98 8 100 20 C86 32 70 32 60 24Z" fill="#7ee3b8" stroke="#1f2a44" stroke-width="3"/>
+<ellipse cx="60" cy="88" rx="40" ry="38" fill="#7ee3b8" stroke="#1f2a44" stroke-width="3.5"/>
+<circle cx="46" cy="84" r="5" fill="#1f2a44"/><circle cx="74" cy="84" r="5" fill="#1f2a44"/>
+<circle cx="47.5" cy="82.5" r="1.6" fill="#fff"/><circle cx="75.5" cy="82.5" r="1.6" fill="#fff"/>
+<ellipse cx="36" cy="96" rx="7" ry="4" fill="#ff9aa2" opacity=".8"/><ellipse cx="84" cy="96" rx="7" ry="4" fill="#ff9aa2" opacity=".8"/>
+<path d="M52 98 Q60 106 68 98" stroke="#1f2a44" stroke-width="3" fill="none" stroke-linecap="round"/>
+</symbol>
+<symbol id="bird" viewBox="0 0 120 110">
+<path d="M22 60 L6 50 L14 66Z" fill="#2455c7" stroke="#1f2a44" stroke-width="3" stroke-linejoin="round"/>
+<ellipse cx="60" cy="60" rx="42" ry="38" fill="#38b6ff" stroke="#1f2a44" stroke-width="3.5"/>
+<ellipse cx="64" cy="72" rx="26" ry="20" fill="#e0f4ff"/>
+<path d="M40 58 C30 70 34 84 50 82 C52 72 50 64 40 58Z" fill="#2455c7" stroke="#1f2a44" stroke-width="3" stroke-linejoin="round"/>
+<path d="M52 24 C50 12 62 10 64 22" fill="#2455c7" stroke="#1f2a44" stroke-width="3"/>
+<circle cx="74" cy="50" r="5.5" fill="#1f2a44"/><circle cx="75.6" cy="48.4" r="1.8" fill="#fff"/>
+<path d="M96 54 L112 60 L96 66Z" fill="#ffb020" stroke="#1f2a44" stroke-width="3" stroke-linejoin="round"/>
+<ellipse cx="82" cy="64" rx="6" ry="3.5" fill="#ff9aa2" opacity=".8"/>
+<path d="M52 98 v8 M68 98 v8" stroke="#ff9f43" stroke-width="4" stroke-linecap="round"/>
+</symbol>
+<symbol id="star" viewBox="0 0 120 120">
+<path d="M60 8 L74 42 L110 44 L82 66 L92 102 L60 82 L28 102 L38 66 L10 44 L46 42Z" fill="#ffc93c" stroke="#1f2a44" stroke-width="3.5" stroke-linejoin="round"/>
+<circle cx="50" cy="56" r="4.5" fill="#1f2a44"/><circle cx="70" cy="56" r="4.5" fill="#1f2a44"/>
+<circle cx="51.2" cy="54.8" r="1.4" fill="#fff"/><circle cx="71.2" cy="54.8" r="1.4" fill="#fff"/>
+<path d="M53 66 Q60 72 67 66" stroke="#1f2a44" stroke-width="3" fill="none" stroke-linecap="round"/>
+<ellipse cx="42" cy="64" rx="5" ry="3" fill="#ff9aa2" opacity=".8"/><ellipse cx="78" cy="64" rx="5" ry="3" fill="#ff9aa2" opacity=".8"/>
+</symbol>
+<symbol id="carehome" viewBox="0 0 120 120">
+<path d="M14 56 L60 18 L106 56" fill="none" stroke="#1f2a44" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M22 50 L60 22 L98 50 L98 104 L22 104Z" fill="#fff0e0" stroke="#1f2a44" stroke-width="3.5" stroke-linejoin="round"/>
+<path d="M14 56 L60 18 L106 56 L100 60 L60 28 L20 60Z" fill="#ff6b6b" stroke="#1f2a44" stroke-width="3" stroke-linejoin="round"/>
+<rect x="50" y="76" width="20" height="28" rx="4" fill="#38b6ff" stroke="#1f2a44" stroke-width="3"/>
+<rect x="30" y="62" width="14" height="14" rx="3" fill="#ffc93c" stroke="#1f2a44" stroke-width="3"/>
+<rect x="76" y="62" width="14" height="14" rx="3" fill="#ffc93c" stroke="#1f2a44" stroke-width="3"/>
+<circle cx="53" cy="52" r="3.5" fill="#1f2a44"/><circle cx="67" cy="52" r="3.5" fill="#1f2a44"/>
+<circle cx="54" cy="51" r="1.2" fill="#fff"/><circle cx="68" cy="51" r="1.2" fill="#fff"/>
+<ellipse cx="46" cy="58" rx="4" ry="2.5" fill="#ff9aa2" opacity=".8"/><ellipse cx="74" cy="58" rx="4" ry="2.5" fill="#ff9aa2" opacity=".8"/>
+<path d="M55 58 Q60 63 65 58" stroke="#1f2a44" stroke-width="2.6" fill="none" stroke-linecap="round"/>
+<path d="M60 36 v10 M55 41 h10" stroke="#ff6b6b" stroke-width="3.5" stroke-linecap="round"/>
+</symbol>
+<symbol id="piggy" viewBox="0 0 120 120">
+<rect x="48" y="10" width="24" height="10" rx="3" fill="#ffc93c" stroke="#1f2a44" stroke-width="3"/>
+<ellipse cx="60" cy="66" rx="44" ry="34" fill="#ffb3c1" stroke="#1f2a44" stroke-width="3.5"/>
+<path d="M30 40 L26 24 L42 34Z" fill="#ff8fa3" stroke="#1f2a44" stroke-width="3" stroke-linejoin="round"/>
+<path d="M50 34 h20" stroke="#1f2a44" stroke-width="3.5" stroke-linecap="round"/>
+<ellipse cx="100" cy="68" rx="10" ry="12" fill="#ff8fa3" stroke="#1f2a44" stroke-width="3"/>
+<circle cx="97" cy="66" r="2" fill="#1f2a44"/><circle cx="103" cy="66" r="2" fill="#1f2a44"/>
+<circle cx="70" cy="56" r="5" fill="#1f2a44"/><circle cx="84" cy="56" r="5" fill="#1f2a44"/>
+<circle cx="71.4" cy="54.6" r="1.6" fill="#fff"/><circle cx="85.4" cy="54.6" r="1.6" fill="#fff"/>
+<ellipse cx="66" cy="70" rx="6" ry="3.5" fill="#ff6b8a" opacity=".8"/>
+<path d="M72 76 Q78 81 84 76" stroke="#1f2a44" stroke-width="3" fill="none" stroke-linecap="round"/>
+<path d="M36 96 v12 M56 98 v12 M74 98 v12" stroke="#1f2a44" stroke-width="5" stroke-linecap="round"/>
+<path d="M16 64 Q6 60 10 50" stroke="#1f2a44" stroke-width="3" fill="none" stroke-linecap="round"/>
+</symbol>
+<symbol id="clipboard" viewBox="0 0 120 120">
+<rect x="22" y="16" width="76" height="96" rx="10" fill="#8a5cf6" stroke="#1f2a44" stroke-width="3.5"/>
+<rect x="30" y="26" width="60" height="78" rx="6" fill="#fff" stroke="#1f2a44" stroke-width="3"/>
+<rect x="44" y="8" width="32" height="16" rx="5" fill="#ffc93c" stroke="#1f2a44" stroke-width="3"/>
+<path d="M38 44 l5 5 l9 -10 M38 64 l5 5 l9 -10" stroke="#2bb88a" stroke-width="4" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M58 46 h22 M58 66 h22 M40 86 h40" stroke="#c9d2e6" stroke-width="4" stroke-linecap="round"/>
+<circle cx="98" cy="96" r="16" fill="#7ee3b8" stroke="#1f2a44" stroke-width="3"/>
+<circle cx="93" cy="93" r="2.6" fill="#1f2a44"/><circle cx="103" cy="93" r="2.6" fill="#1f2a44"/>
+<path d="M93 100 Q98 104 103 100" stroke="#1f2a44" stroke-width="2.4" fill="none" stroke-linecap="round"/>
+</symbol>
+<symbol id="shield" viewBox="0 0 120 120">
+<path d="M60 10 L100 24 L100 58 C100 86 82 102 60 112 C38 102 20 86 20 58 L20 24Z" fill="#38b6ff" stroke="#1f2a44" stroke-width="3.5" stroke-linejoin="round"/>
+<path d="M60 22 L88 32 L88 58 C88 78 76 90 60 98 C44 90 32 78 32 58 L32 32Z" fill="#e0f4ff" stroke="#1f2a44" stroke-width="3" stroke-linejoin="round"/>
+<circle cx="50" cy="56" r="4.5" fill="#1f2a44"/><circle cx="70" cy="56" r="4.5" fill="#1f2a44"/>
+<circle cx="51.4" cy="54.6" r="1.4" fill="#fff"/><circle cx="71.4" cy="54.6" r="1.4" fill="#fff"/>
+<ellipse cx="42" cy="66" rx="5" ry="3" fill="#ff9aa2" opacity=".8"/><ellipse cx="78" cy="66" rx="5" ry="3" fill="#ff9aa2" opacity=".8"/>
+<path d="M52 70 Q60 77 68 70" stroke="#1f2a44" stroke-width="3" fill="none" stroke-linecap="round"/>
+</symbol>
+<symbol id="coin" viewBox="0 0 120 120">
+<circle cx="60" cy="60" r="44" fill="#ffc93c" stroke="#1f2a44" stroke-width="3.5"/>
+<circle cx="60" cy="60" r="32" fill="none" stroke="#ff9f43" stroke-width="4"/>
+<text x="60" y="74" text-anchor="middle" font-family="Huninn,sans-serif" font-size="40" fill="#1f2a44">$</text>
+</symbol>
+</defs>
+</svg>
+
+<header class="topbar">
+<div class="wrap">
+<a class="brand" href="../index.html"><svg aria-hidden="true"><use href="#sprout"/></svg><span><b>共好小學堂</b><small>GROW &amp; LEARN TOGETHER</small></span></a>
+<nav class="navpills" aria-label="章節">
+<a href="#s1">重點</a><a href="#s2">補助</a><a href="#s3">組合</a><a href="#s4">研究</a><a href="#s5">試算</a><a href="#s6">清單</a><a href="#s7">警訊</a><a href="#quiz">測驗</a><a href="#refs">參考</a>
+<a class="home" href="../index.html">← 回小學堂</a>
+</nav>
+</div>
+</header>
+
+<main>
+<section class="hero">
+<div class="blob" style="width:340px;height:340px;background:var(--sun-l);left:-90px;top:-80px"></div>
+<div class="blob" style="width:260px;height:260px;background:var(--mint-l);right:-60px;top:40px"></div>
+<div class="wrap hero-grid">
+<div>
+<span class="tag">✦ 退休理財小知識</span>
+<h1>住長照機構，<span class="hl">錢夠用嗎？</span></h1>
+<p class="lead">家人失能、需要入住機構時，最常問的不是「哪間好」，而是「我們撐得了多久」。我們一起把補助、長照給付、報稅扣除和家裡的現金流分開算清楚，也學會看出有人動了長輩的錢。</p>
+<a class="btn pri" href="#s1">開始認識</a><a class="btn" href="#s5">直接跳試算區</a>
+</div>
+<div class="hero-art">
+<div class="hero-say">先算現金流，再選照顧方式！</div>
+<svg class="scene" viewBox="0 40 420 290" role="img" aria-label="小芽、藍鳥與星星站在草地上，旁邊有照顧機構小屋、小豬撲滿和金幣">
+<ellipse cx="210" cy="298" rx="190" ry="26" fill="#dcf7ec"/>
+<g class="float d2"><use href="#carehome" x="296" y="96" width="110" height="110"/></g>
+<g class="float d3"><use href="#coin" x="20" y="214" width="56" height="56"/></g>
+<g class="float"><use href="#piggy" x="10" y="140" width="70" height="70"/></g>
+<use href="#bird" x="74" y="170" width="120" height="110"/>
+<use href="#sprout" x="172" y="140" width="130" height="140"/>
+<use href="#star" x="294" y="204" width="90" height="90"/>
+</svg>
+</div>
+</div>
+<svg class="wave" viewBox="0 0 1200 60" preserveAspectRatio="none" aria-hidden="true"><path d="M0 30 Q150 0 300 30 T600 30 T900 30 T1200 30 V60 H0Z" fill="var(--bg)"/></svg>
+</section>
+
+<section class="sec" id="s1" style="--c:var(--blue)">
+<div class="wrap">
+<div class="sec-head"><div class="num">1</div><div><div class="eyebrow">Key points</div><h2>先說重點</h2></div></div>
+<div class="talk"><svg class="av" aria-hidden="true"><use href="#sprout"/></svg><div class="bubble"><b class="who-n">小芽：</b>115 年起，入住住宿式機構、長照需要等級 4 級以上（或持中度以上身障證明）的住民，補助上限從每月 1 萬元提高到 <b>每月 1 萬 5 千元、全年最高 18 萬元</b>，並追溯到 115 年 1 月 1 日。但這是「最高」，要符合資格、按實際入住月份計算，不是每個人都能領滿。<a class="src" href="#ref2">參考 2</a><a class="src" href="#ref4">參考 4</a></div></div>
+<div class="talk"><svg class="av" aria-hidden="true"><use href="#bird"/></svg><div class="bubble"><b class="who-n">藍鳥：</b>「住宿式補助」「長照居家社區服務額度」「報稅的長照特別扣除額」「商業保單理賠」是四件不同的事，各有資格和規則，<b>不能直接加起來當成每個月一定拿得到的現金</b>。<a class="src" href="#ref5">參考 5</a><a class="src" href="#ref7">參考 7</a></div></div>
+<div class="talk"><svg class="av" aria-hidden="true"><use href="#star"/></svg><div class="bubble"><b class="who-n">星星：</b>家裡要算的是「每個月進來多少、出去多少、存款能撐幾個月」，不是只看名下有多少房子或存款。試算請做「入住前 6 個月到入住後 3 年」，並把醫療耗材、交通和家人請假的成本也放進去。</div></div>
+<div class="remind"><b>要分清楚：</b>研究常看到「住機構的人財產花得比較快」，但住進機構的人，原本就多半失能較重、有失智或缺少家人照顧。這些因素本身就會讓花費變高，所以不能直接說「是住機構害家裡變窮」。<a class="src" href="#ref11">參考 11</a><a class="src" href="#ref12">參考 12</a></div>
+</div>
+</section>
+
+<section class="sec alt" id="s2" style="--c:var(--coral);--c-l:var(--coral-l)">
+<div class="wrap">
+<div class="sec-head"><div class="num">2</div><div><div class="eyebrow">Subsidies in Taiwan</div><h2>住宿式補助，怎麼領？</h2></div></div>
+<div class="grid3">
+<div class="card tc"><svg class="icon-wrap" aria-hidden="true" viewBox="0 0 120 120"><circle cx="60" cy="60" r="50" fill="var(--coral-l)"/><use href="#coin" x="20" y="20" width="80" height="80"/></svg><div class="bignum" style="--c:var(--coral)">1.5 萬／月</div><p>中重度失能住民每月最高補助，由 1 萬元調高 5 千元；全年最高 18 萬元，比原制多 6 萬元。<a class="src" href="#ref2">參考 2</a></p></div>
+<div class="card tc"><svg class="icon-wrap" aria-hidden="true" viewBox="0 0 120 120"><circle cx="60" cy="60" r="50" fill="var(--orange-l)"/><use href="#carehome" x="15" y="15" width="90" height="90"/></svg><div class="bignum" style="--c:var(--orange)">住滿半個月</div><p>按月認列：當月實際入住達該月日曆天數一半以上，就算 1 個月。地方政府上、下半年分 2 次檢核撥款。<a class="src" href="#ref2">參考 2</a></p></div>
+<div class="card tc"><svg class="icon-wrap" aria-hidden="true" viewBox="0 0 120 120"><circle cx="60" cy="60" r="50" fill="var(--sun-l)"/><use href="#clipboard" x="15" y="15" width="90" height="90"/></svg><div class="bignum" style="--c:var(--blue)">9/14 起受理</div><p>115 年度補助自 115 年 9 月 14 日起受理，向最近一次入住機構所在地的縣市政府申請。<a class="src" href="#ref3">參考 3</a></p></div>
+</div>
+<hr class="dashed">
+<div class="grid2">
+<div class="card">
+<h3>誰可以領？</h3>
+<ul>
+<li>入住依法設立的住宿式機構，例如一般護理之家、精神護理之家、住宿式長照機構、老人福利機構（安養床除外）、身心障礙福利機構等。<a class="src" href="#ref5">參考 5</a></li>
+<li>經評估<b>長照需要等級第 4 級以上</b>，或持有<b>中度以上身心障礙證明</b>。<a class="src" href="#ref2">參考 2</a></li>
+<li>既有住民：112 年 1 月 1 日前已入住並持續住著，就算沒評估或評估未達 4 級，仍每月補助 5 千元。<a class="src" href="#ref2">參考 2</a></li>
+<li>排富：112 年起已取消排富規定；115 年加碼的公告也沒有另設排富條件。<a class="src" href="#ref1">參考 1</a><a class="src" href="#ref2">參考 2</a></li>
+</ul>
+</div>
+<div class="card">
+<h3>哪些情況不能重複領？</h3>
+<ul>
+<li>同年度已領「身心障礙者日間照顧及住宿式照顧費用補助」、中低收入失能老人機構公費安置、榮家公費養護床等政府補助者，本方案不予補助。<a class="src" href="#ref5">參考 5</a><a class="src" href="#ref15">參考 15</a></li>
+<li>住宿式機構的住民<b>不適用</b>長照居家社區服務的給付；領這項補助，就不能同時用那些服務。<a class="src" href="#ref5">參考 5</a></li>
+<li>中度以上身障者另有每月 5 千元的住宿費用加碼，需另外申請。<a class="src" href="#ref3">參考 3</a><a class="src" href="#ref4">參考 4</a></li>
+</ul>
+</div>
+</div>
+<hr class="dashed">
+<h3 class="hn">申請三步驟</h3>
+<div class="lf-flow">
+<div class="box"><b>① 確認資格</b><br>拿到長照需要等級核定函或身障證明；打 1966 可問評估。</div>
+<div class="arrow" aria-hidden="true">→</div>
+<div class="box"><b>② 備齊文件</b><br>申請書、身分證、入住契約、繳費收據、存摺影本。<a class="src" href="#ref5">參考 5</a></div>
+<div class="arrow" aria-hidden="true">→</div>
+<div class="box"><b>③ 送件追期限</b><br>送最近一次入住機構所在地縣市政府；記下截止日。<a class="src" href="#ref3">參考 3</a></div>
+</div>
+<div class="statx"><b>期限怎麼看？</b>114 年度版申請書寫明「申請期限至 115 年 3 月 1 日止，逾期不予受理」；高雄市 115 年度流程圖則分兩階段（115 年下半年、116 年 1 月 1 日至 3 月 1 日）。<b>各年度、各縣市期限可能不同</b>，請以縣市政府最新公告為準。<a class="src" href="#ref5">參考 5</a><a class="src" href="#ref15">參考 15</a></div>
+<div class="talk"><svg class="av" aria-hidden="true"><use href="#bird"/></svg><div class="bubble"><b class="who-n">藍鳥：</b>好消息是：114 年度已核定、115 年還住同一間、資格沒變的人，<b>不用重新申請</b>，只要用新版申請書補正資料。但換機構、換資格類別、要申請身障加碼、領加碼的人換戶籍，就要重新申請。<a class="src" href="#ref3">參考 3</a></div></div>
+</div>
+</section>
+
+<section class="sec" id="s3" style="--c:var(--orange)">
+<div class="wrap">
+<div class="sec-head"><div class="num">3</div><div><div class="eyebrow">Care combinations</div><h2>四種照顧組合，錢花在哪？</h2></div></div>
+<p>每個家庭的照顧方式不一樣，費用結構也不一樣。下面只列「會花錢的項目」和「可能適用的制度」，<b>不寫任何特定機構或仲介的價格</b>；實際金額請向機構、仲介和 1966 逐項問清楚。點點看：</p>
+<div class="tabs" role="tablist" aria-label="照顧組合" style="--c:var(--orange)">
+<button role="tab" aria-selected="true" aria-controls="c-1" id="c-1-t">🏠 居家服務</button>
+<button role="tab" aria-selected="false" aria-controls="c-2" id="c-2-t">🚐 日間照顧</button>
+<button role="tab" aria-selected="false" aria-controls="c-3" id="c-3-t">🤝 聘外籍看護</button>
+<button role="tab" aria-selected="false" aria-controls="c-4" id="c-4-t">🏥 住宿式機構</button>
+</div>
+<div class="tabpanel card" role="tabpanel" id="c-1" aria-labelledby="c-1-t" style="--c:var(--orange)">
+<h3>住在家裡，居服員到府</h3>
+<div class="lf-pills"><span class="y">長照照顧及專業服務額度</span><span class="y">交通接送、輔具、喘息</span><span class="m">報稅扣除額（用長照服務者）</span><span class="n">住宿式補助</span></div>
+<p>政府依長照需要等級給每月「照顧及專業服務」額度：第 2 級 10,020 元、第 3 級 15,460 元、第 4 級 18,580 元、第 5 級 24,100 元、第 6 級 28,070 元、第 7 級 32,090 元、第 8 級 36,180 元。額度內，一般戶自付 16%、中低收入戶 5%、低收入戶 0%；超過額度的部分要自費。<a class="src" href="#ref6">參考 6</a></p>
+<ul class="lf-cost"><li>額度內的部分負擔、超出額度的自費時數</li><li>居服員沒來的時段：家人照顧（請假、減班的收入損失）</li><li>尿布、營養品、耗材、就醫交通</li><li>居家無障礙改善、輔具（另有 3 年額度）<a class="src" href="#ref6">參考 6</a></li></ul>
+<div class="statx"><b>示範算一次：</b>第 4 級一般戶，若把 18,580 元額度用滿，自付約 18,580 × 16% ≈ 2,973 元。這只是「額度內」；家人缺的照顧人力，往往才是最大的隱形成本。</div>
+</div>
+<div class="tabpanel card" role="tabpanel" id="c-2" aria-labelledby="c-2-t" style="--c:var(--orange)" hidden>
+<h3>白天去日照，晚上回家</h3>
+<div class="lf-pills"><span class="y">長照照顧及專業服務額度</span><span class="y">交通接送額度</span><span class="n">住宿式補助</span></div>
+<p>日間照顧屬於社區式服務，同樣用長照需要等級的額度支付、依身分別部分負擔。交通接送依地區另有每月額度（第 1 類至第 4 類地區 1,680–2,400 元），一般戶部分負擔約 21%–30%。<a class="src" href="#ref6">參考 6</a></p>
+<ul class="lf-cost"><li>日照服務費的部分負擔與超額自費</li><li>餐費、尿布等日照可能另收的項目（依各單位規定）</li><li>接送時間外的照顧：清晨、晚上、假日</li><li>家人仍要負責夜間照顧，睡眠與工作會受影響</li></ul>
+</div>
+<div class="tabpanel card" role="tabpanel" id="c-3" aria-labelledby="c-3-t" style="--c:var(--orange)" hidden>
+<h3>聘外籍家庭看護工</h3>
+<div class="lf-pills"><span class="m">照顧及專業服務額度只剩 30%</span><span class="y">報稅扣除額（符合聘僱資格者）</span><span class="n">住宿式補助</span></div>
+<p>有聘外籍家庭看護工的家庭，照顧及專業服務額度只給原額度的 30%，而且可使用的服務項目有限制（不能拿來買一般居家照顧服務），細節請問 1966。<a class="src" href="#ref6">參考 6</a></p>
+<ul class="lf-cost"><li>薪資、加班費、健保與相關保險、就業安定費、仲介服務費（依契約）</li><li>看護的食宿、休假時的替代照顧</li><li>被照顧者的尿布、營養品、耗材、就醫交通</li><li>換人、空窗期的臨時照顧費用</li></ul>
+</div>
+<div class="tabpanel card" role="tabpanel" id="c-4" aria-labelledby="c-4-t" style="--c:var(--orange)" hidden>
+<h3>住進護理之家或長照機構</h3>
+<div class="lf-pills"><span class="y">住宿式補助（符合資格）</span><span class="y">報稅扣除額（全年入住達 90 日）</span><span class="n">長照居家社區服務額度</span></div>
+<p>入住後改領住宿式補助（最高每月 1.5 萬元），不能再用居家社區服務的額度。補助分上、下半年撥款，所以<b>前幾個月要先自己墊</b>。<a class="src" href="#ref2">參考 2</a><a class="src" href="#ref5">參考 5</a></p>
+<ul class="lf-cost"><li>月費（照顧、食宿）；入住時可能有保證金或一次性費用</li><li>月費以外的項目：尿布、耗材、特殊營養、個人用品</li><li>就醫、住院時的陪同、交通與看護費</li><li>契約中的調價、退費與保留床位規則</li></ul>
+</div>
+<div class="talk"><svg class="av" aria-hidden="true"><use href="#star"/></svg><div class="bubble"><b class="who-n">星星：</b>很多家庭會「混搭」：先居家、再加日照、最後才住機構。每換一次方式，可用的制度就跟著變，記得每次都重新打 1966 確認。</div></div>
+</div>
+</section>
+
+<section class="sec alt" id="tax" style="--c:var(--mint);--c-l:var(--mint-l)">
+<div class="wrap">
+<div class="sec-head"><div class="num">4</div><div><div class="eyebrow">Income tax deduction</div><h2>報稅時的長照特別扣除額</h2></div></div>
+<div class="grid2">
+<div class="card">
+<div class="bignum" style="--c:var(--mint)">每人每年 18 萬</div>
+<p>常聽到的「每人 12 萬」是舊數字。財政部說明：自 114 年 1 月 1 日起，符合資格的身心失能者，每人每年可扣除 <b>180,000 元</b>。<a class="src" href="#ref7">參考 7</a></p>
+<p>符合下列<b>任一</b>即可（以 114 年度申報為例）：</p>
+<ul>
+<li>符合聘僱外籍家庭看護工資格的被看護者（實際聘僱者附有效聘僱許可函）</li>
+<li>入住住宿式服務機構或團體家屋，<b>全年累計達 90 日</b>（附繳費收據）</li>
+<li>長照需要等級第 2–8 級，且當年度有使用長照給付服務</li>
+</ul>
+</div>
+<div class="card" style="background:var(--coral-l)">
+<h3>這些情況不能扣（排富）</h3>
+<ul>
+<li>扣除後，全年綜合所得稅適用稅率在 <b>20% 以上</b>（或薪資等分開計稅後稅率 20% 以上）</li>
+<li>股利及盈餘選擇按 28% 分開計稅</li>
+<li>基本所得額超過規定金額（114 年度為 750 萬元）</li>
+</ul>
+<p class="pt">扣除額是「少繳一點稅」，不是領現金；家裡本來就不用繳稅的，就沒有節稅效果。<a class="src" href="#ref7">參考 7</a></p>
+</div>
+</div>
+</div>
+</section>
+
+<section class="sec" id="s4" style="--c:var(--sky)">
+<div class="wrap">
+<div class="sec-head"><div class="num">5</div><div><div class="eyebrow">What research says</div><h2>是住機構讓家裡變窮嗎？</h2></div></div>
+<p>「因病致貧」很常聽到，但要判斷「誰造成誰」，得先看研究是怎麼做的。</p>
+<div class="grid3">
+<div class="card lf-mech" style="--c:var(--sky)"><span class="badge">發現 1</span><p>美國 77 份縱貫研究的統合分析：日常生活活動有 3 項以上需要協助，入住機構的勝算約為 3.25 倍（95% 信賴區間 2.56–4.09）；有認知障礙約 2.54 倍。<a class="src" href="#ref11">參考 11</a></p><p class="pt">失能和失智，本來就是入住的主因。</p></div>
+<div class="card lf-mech" style="--c:var(--coral)"><span class="badge">發現 2</span><p>美國健康與退休調查的回溯世代：失智者過世前 5 年自付醫療照護費用，中位數約 3.7 萬美元，占 5 年前家庭財富的 32%；非失智者只占 11%。獨居或喪偶女性、教育程度較低者比例更高。<a class="src" href="#ref12">參考 12</a></p><p class="pt">病情越重，自費越多，弱勢家庭最吃力。</p></div>
+<div class="card lf-mech" style="--c:var(--grape)"><span class="badge">發現 3</span><p>西班牙失能者全國調查：自付長期照顧費用與落入貧窮有關，估計讓落入貧窮的機率增加約 18.9%；高齡、單身或喪偶、低收入、失能程度高者，更容易出現「災難性支出」。<a class="src" href="#ref13">參考 13</a></p><p class="pt">制度保障越少，家庭越容易被拖垮。</p></div>
+</div>
+<hr class="dashed">
+<div class="grid2">
+<div>
+<h3 class="hn">為什麼不能直接說「住機構害的」？</h3>
+<svg viewBox="0 0 360 200" role="img" aria-label="混雜因素示意圖：失能與失智同時影響入住機構與財務耗損" style="width:100%;height:auto;background:#fff;border:3px solid var(--ink);border-radius:16px">
+<rect x="110" y="14" width="140" height="48" rx="12" fill="#fff5d6" stroke="#1f2a44" stroke-width="3"/>
+<text x="180" y="35" text-anchor="middle" font-size="15" font-family="Huninn,sans-serif" fill="#1f2a44">原本的失能、失智</text>
+<text x="180" y="54" text-anchor="middle" font-size="13" fill="#4a5674">缺少家人照顧</text>
+<rect x="14" y="136" width="130" height="46" rx="12" fill="#ffe5e5" stroke="#1f2a44" stroke-width="3"/>
+<text x="79" y="164" text-anchor="middle" font-size="15" font-family="Huninn,sans-serif" fill="#1f2a44">入住機構</text>
+<rect x="216" y="136" width="130" height="46" rx="12" fill="#e0f4ff" stroke="#1f2a44" stroke-width="3"/>
+<text x="281" y="164" text-anchor="middle" font-size="15" font-family="Huninn,sans-serif" fill="#1f2a44">財務耗損</text>
+<path d="M140 62 L90 132" stroke="#1f2a44" stroke-width="3" marker-end="url(#lfArr)"/>
+<path d="M220 62 L270 132" stroke="#1f2a44" stroke-width="3" marker-end="url(#lfArr)"/>
+<path d="M146 159 L212 159" stroke="#ff6b6b" stroke-width="3" stroke-dasharray="6 5" marker-end="url(#lfArr2)"/>
+<text x="180" y="150" text-anchor="middle" font-size="13" fill="#c0392b">？</text>
+<defs><marker id="lfArr" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 L10 5 L0 10Z" fill="#1f2a44"/></marker><marker id="lfArr2" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 L10 5 L0 10Z" fill="#ff6b6b"/></marker></defs>
+</svg>
+<p>失能、失智（上方）同時推高「入住機率」和「花費」。如果只比較「住機構的人」和「沒住的人」，看到的差別一大部分其實來自原本的病情，這叫<b>混雜因素</b>。要回答「入住本身多花了多少」，需要長期追蹤同一群人、在入住前就測量失能程度，並用統計方法調整。</p>
+</div>
+<div>
+<h3 class="hn">白話統計小教室</h3>
+<div class="card">
+<p><b>勝算比（OR）3.25：</b>有 3 項以上日常活動需要協助的人，入住機構的「勝算」約是其他人的 3 倍多。它說的是「相對」差距，不是「每 100 人有 325 人入住」。<a class="src" href="#ref11">參考 11</a></p>
+<p><b>95% 信賴區間 2.56–4.09：</b>真正的倍數大概落在這個範圍；區間沒有跨過 1，代表比較像真的有差。</p>
+<p><b>中位數：</b>把所有人的花費排隊，站在正中間那個人的數字。醫療花費常有少數人極高，中位數比平均更貼近「一般家庭」。<a class="src" href="#ref12">參考 12</a></p>
+<p><b>橫斷 vs 世代研究：</b>西班牙研究是一次性的橫斷調查，只能說「有關」；美國研究是回溯追蹤，能看時間先後，但仍是觀察性研究，不是隨機試驗。<a class="src" href="#ref13">參考 13</a></p>
+</div>
+</div>
+</div>
+<div class="tblw" style="margin-top:18px"><table class="t" style="min-width:740px">
+<thead><tr><th>研究</th><th>設計</th><th>對象</th><th>重點</th><th>證據</th></tr></thead>
+<tbody>
+<tr><td>Gaugler 2007<a class="src" href="#ref11">參考 11</a></td><td>縱貫研究的統合分析</td><td>美國社區長者，77 份報告、12 個資料來源</td><td>失能、認知障礙、曾住機構是入住最強預測因子</td><td><span class="lv hi">中–高</span>只限美國</td></tr>
+<tr><td>Kelley 2015<a class="src" href="#ref12">參考 12</a></td><td>回溯世代</td><td>1,702 位 70 歲以上過世的 Medicare 受益人</td><td>失智者自付費用占財富比例遠高於其他死因</td><td><span class="lv mid">中</span>部分費用為推估</td></tr>
+<tr><td>Del Pozo-Rubio 2019<a class="src" href="#ref13">參考 13</a></td><td>橫斷調查＋迴歸分析</td><td>西班牙失能者全國調查</td><td>自付長照費用與落入貧窮有關</td><td><span class="lv lo">低–中</span>無法看時間先後</td></tr>
+<tr><td>Burnes 2017<a class="src" href="#ref14">參考 14</a></td><td>系統性回顧與統合分析</td><td>美國 12 份研究、41,711 人</td><td>長者遭詐騙的盛行率約 5.6%</td><td><span class="lv mid">中</span>可能低估</td></tr>
+</tbody>
+</table></div>
+<div class="talk"><svg class="av" aria-hidden="true"><use href="#sprout"/></svg><div class="bubble"><b class="who-n">小芽：</b>這些都是國外資料，制度和台灣不同。例如美國國家老化研究所提醒，美國的 Medicare 並不給付長期照顧，很多人要靠自己的錢；台灣有長照給付和住宿式補助，數字不能直接搬過來用。<a class="src" href="#ref8">參考 8</a></div></div>
+</div>
+</section>
+
+<section class="sec alt" id="s5" style="--c:var(--sun);--c-l:var(--sun-l)">
+<div class="wrap">
+<div class="sec-head"><div class="num">6</div><div><div class="eyebrow">Cash-flow sandbox</div><h2>小工具：存款能撐幾個月？</h2></div></div>
+<p>從「入住前 6 個月」（還在家照顧）一路算到「入住後 3 年」，共 42 個月。所有預設值都是<b>示範假設</b>，不是任何機構的實際價格，請換成你家問到的數字。美國國家老化研究所也提醒：長照費用可能吃掉每月收入的一大部分，連自認存夠的人也一樣。<a class="src" href="#ref8">參考 8</a></p>
+<div class="card lf-calc">
+<div>
+<div class="lf-in">
+<label class="field">入住前每月自付照顧費<input type="number" id="cPre" min="0" step="1000" value="20000"></label>
+<label class="field">入住後機構月費<input type="number" id="cFee" min="0" step="1000" value="40000"></label>
+<label class="field">月費外雜支（耗材、醫療、交通）<input type="number" id="cExtra" min="0" step="500" value="5000"></label>
+<label class="field">入住時一次性費用<input type="number" id="cOnce" min="0" step="1000" value="30000"></label>
+<label class="field">每月補助（確認資格後填）<input type="number" id="cSub" min="0" max="15000" step="1000" value="15000"></label>
+<label class="field">每月年金、退休金等收入<input type="number" id="cInc" min="0" step="1000" value="18000"></label>
+<label class="field">可動用存款<input type="number" id="cSave" min="0" step="10000" value="800000"></label>
+<label class="field">每年費用調漲（%）<input type="number" id="cRise" min="0" max="20" step="0.5" value="3"></label>
+</div>
+<label style="display:flex;gap:8px;align-items:center;margin-top:6px"><input type="checkbox" id="cLag" checked style="width:20px;height:20px">補助每半年才撥一次（先墊錢）</label>
+<button class="btn" id="cReset" style="margin-top:8px">↺ 回到示範值</button>
+</div>
+<div>
+<div class="lf-res">
+<div>入住後每月缺口<b id="rGap">—</b></div>
+<div>存款可撐到<b id="rLast">—</b></div>
+<div>第 3 年底餘額<b id="rEnd">—</b></div>
+</div>
+<svg class="lf-chart" id="cChart" viewBox="0 0 420 200" role="img" aria-label="42 個月存款餘額長條圖"></svg>
+<p id="rMsg" aria-live="polite" style="margin:8px 0 0"></p>
+</div>
+</div>
+<p class="note">試算規則：每月餘額 ＝ 上月餘額 ＋ 收入 ＋ 補助 － 支出；入住後每滿 12 個月依調漲率提高月費與雜支。補助勾選「每半年撥一次」時，在入住後第 6、12、18…個月一次撥入。本工具沒有計入稅、保險理賠、利息與資產變現成本。輸入值只存在你自己的瀏覽器（localStorage）。</p>
+<div class="talk"><svg class="av" aria-hidden="true"><use href="#bird"/></svg><div class="bubble"><b class="who-n">藍鳥：</b>試試把「每月補助」改成 0，看看如果資格還沒核定，前半年要多墊多少；再把「調漲」改成 5%，看看第 3 年的差別。這就是「財務韌性」：留一點緩衝，不讓一次變化就把家裡壓垮。</div></div>
+</div>
+</section>
+
+<section class="sec" id="s6" style="--c:var(--grape)">
+<div class="wrap">
+<div class="sec-head"><div class="num">7</div><div><div class="eyebrow">Before you apply</div><h2>申請前準備清單</h2></div></div>
+<div class="chk" id="prepList">
+<label><input type="checkbox">打 1966 申請長照需要等級評估，拿到核定函；或確認身心障礙證明的等級與效期</label>
+<label><input type="checkbox">確認機構是依法立案的住宿式機構，並記下機構所在縣市</label>
+<label><input type="checkbox">讀完入住契約：月費包含什麼、不含什麼、調價與退費規則、住院保留床位怎麼算</label>
+<label><input type="checkbox">列出長輩每月固定收入（年金、退休金、租金等）</label>
+<label><input type="checkbox">盤點可動用存款，以及需要時間才能變現的資產</label>
+<label><input type="checkbox">翻出保單，確認長照險、失能險、醫療險的實際理賠條件</label>
+<label><input type="checkbox">準備文件影本：身分證、入住契約、繳費收據、本人存摺</label>
+<label><input type="checkbox">寫下補助申請期限與受理的縣市政府</label>
+<label><input type="checkbox">家人開會講清楚：誰出錢、各出多少、誰管帳、多久對一次帳，並寫下來</label>
+<label><input type="checkbox">保存全年繳費收據，報稅時評估能否用長照特別扣除額</label>
+<label><input type="checkbox">好好問長輩本人：想住哪裡、最在意什麼</label>
+<label><input type="checkbox">另外留一筆緊急預備金，應付住院、陪病等意外支出</label>
+</div>
+<div class="prog" aria-hidden="true"><i id="prepBar"></i></div>
+<p><b id="prepCount">0 / 12</b>　<span id="prepMsg">一項一項來，不用一天做完。</span>　<button class="xbtn" id="prepClear">全部取消</button></p>
+<p class="note">勾選狀態只存在你自己的瀏覽器（localStorage），不會上傳。</p>
+<div class="talk"><svg class="av" aria-hidden="true"><use href="#star"/></svg><div class="bubble"><b class="who-n">星星：</b>決定住機構時，家人常有內疚感，長輩也可能擔心「被送走」。把錢算清楚、把本人的意願放進討論，反而能讓大家比較安心。城鄉的床位與交通也差很多，探視方不方便，也是要考慮的成本。</div></div>
+</div>
+</section>
+
+<section class="sec alt" id="s7" style="--c:var(--coral);--c-l:var(--coral-l)">
+<div class="wrap">
+<div class="sec-head"><div class="num">8</div><div><div class="eyebrow">Financial exploitation</div><h2>有人動了長輩的錢？警訊清單</h2></div></div>
+<p>長輩失能後，常要由家人或照顧者代為管錢。美國消費者金融保護局（CFPB）提供給代管人的指引，強調代管他人財產要角色清楚、帳務可以追溯；它的法律程序不適用台灣，但「帳要清楚、錢要分開」的原則很值得參考。<a class="src" href="#ref10">參考 10</a> 下面的警訊整理自 CFPB：<a class="src" href="#ref9">參考 9</a></p>
+<div class="grid2">
+<div class="chk" id="fxList">
+<label><input type="checkbox">帳戶裡的錢不見了，或長輩說錢、財物不見了</label>
+<label><input type="checkbox">長輩好像害怕某位親友或照顧者</label>
+<label><input type="checkbox">有人不讓長輩見訪客、接電話</label>
+<label><input type="checkbox">帳戶出現說不清楚的提款、大額匯款，或頻繁使用提款機</label>
+<label><input type="checkbox">本來會繳的帳單突然沒繳</label>
+<label><input type="checkbox">帳戶多了不認識的名字，或收不到對帳單、帳單</label>
+<label><input type="checkbox">突然送家人或他人不尋常的大禮</label>
+<label><input type="checkbox">突然更改遺囑、保險或退休金的受益人，或突然讓某人開始管錢</label>
+</div>
+<div>
+<svg class="icon-wrap" aria-hidden="true" viewBox="0 0 120 120" style="width:140px;height:140px"><circle cx="60" cy="60" r="50" fill="var(--sky-l)"/><use href="#shield" x="15" y="15" width="90" height="90"/></svg>
+<div class="prog" aria-hidden="true"><i id="fxBar"></i></div>
+<p><b id="fxCount">0 / 8</b>　<span id="fxMsg">勾選你觀察到的情況。</span></p>
+<p class="note">這份清單<b>不是診斷或判定工具</b>，勾選內容不會被儲存，重新整理就清空。出現警訊不代表一定有人做壞事，但值得多問一句、多看一眼。</p>
+<div class="redflag"><b>怎麼辦？</b>懷疑長輩被欺負或被控制，可撥 <b>113 保護專線</b>；懷疑詐騙可撥 <b>165 反詐騙諮詢專線</b>；有立即危險請撥 <b>110</b>。</div>
+</div>
+</div>
+<div class="talk"><svg class="av" aria-hidden="true"><use href="#sprout"/></svg><div class="bubble"><b class="who-n">小芽：</b>不只是熟人，陌生人的詐騙也很常見。美國 12 份全國或州層級研究的統合分析估計，長者一年內遭遇財務詐騙的比例約 5.4%，大約每 18 人就有 1 人，而且很可能還低估了。<a class="src" href="#ref14">參考 14</a></div></div>
+</div>
+</section>
+
+<section class="sec" id="s9" style="--c:var(--blue)">
+<div class="wrap">
+<div class="sec-head"><div class="num">9</div><div><div class="eyebrow">What evidence supports</div><h2>能說／不能說</h2></div></div>
+<div class="cansay">
+<div class="card yes"><h3>✅ 可以這樣說</h3><ul>
+<li>115 年住宿式補助上限是每月 1.5 萬元、全年 18 萬元，需符合資格、按月認列。<a class="src" href="#ref2">參考 2</a></li>
+<li>住機構和用居家社區長照服務是兩套制度，不能同時領。<a class="src" href="#ref5">參考 5</a></li>
+<li>長照特別扣除額現在是每人每年 18 萬元，但有排富條件。<a class="src" href="#ref7">參考 7</a></li>
+<li>失能、失智越重，越可能入住機構，花費也越高。<a class="src" href="#ref11">參考 11</a><a class="src" href="#ref12">參考 12</a></li>
+<li>自付長照費用越高、保障越少，越容易讓弱勢家庭陷入財務困境。<a class="src" href="#ref13">參考 13</a></li>
+</ul></div>
+<div class="card no"><h3>❌ 不能這樣說</h3><ul>
+<li>「住機構每個月都可以領 1.5 萬」：要看等級、入住天數與是否領其他補助。</li>
+<li>「補助、長照額度、扣除額加起來，每月有好幾萬可以領」：三者規則不同，扣除額也不是現金。</li>
+<li>「住機構一定會讓家裡破產」：研究多為觀察性，原本的病情是重要混雜因素。</li>
+<li>「某某機構一個月多少錢」：價格依地區、床型、照顧需求差很多，要逐家問。</li>
+<li>「國外研究的比例可以直接套到台灣」：制度不同，只能參考方向。<a class="src" href="#ref8">參考 8</a></li>
+</ul></div>
+</div>
+</div>
+</section>
+
+<section class="sec alt" id="quiz" style="--c:var(--mint);--c-l:var(--mint-l)">
+<div class="wrap">
+<div class="sec-head"><div class="num">10</div><div><div class="eyebrow">Quick quiz</div><h2>情境小測驗</h2></div></div>
+<div class="qz card" data-ans="2"><p><b>1.</b> 林伯伯剛住進護理之家，女兒聽說「每月補助 1.5 萬」。下列哪個說法最正確？</p><div class="opts"><button class="op">A. 只要住進去，每個月一定領 1.5 萬</button><button class="op">B. 補助會由機構每月直接扣掉，不用申請</button><button class="op">C. 1.5 萬是上限，要符合等級等資格、當月住滿一半天數，並向縣市政府申請</button></div><div class="exp">115 年補助上限每月 1.5 萬元，需長照需要等級 4 級以上或中度以上身障證明，按月認列，由地方政府上下半年分 2 次撥款。</div></div>
+<div class="qz card" data-ans="0"><p><b>2.</b> 陳媽媽住在長照機構，家人想再申請長照居家服務額度，請居服員到機構幫忙。可以嗎？</p><div class="opts"><button class="op">A. 不行，住宿式機構住民不適用居家社區服務給付</button><button class="op">B. 可以，兩種一起領</button><button class="op">C. 可以，但只能用一半</button></div><div class="exp">住宿式機構的服務使用者不適用「長期照顧服務申請及給付辦法」的服務；領住宿式補助者也不能使用那些服務。</div></div>
+<div class="qz card" data-ans="1"><p><b>3.</b> 新聞說「住機構的人，財產花得比住家裡的人快很多」。比較好的解讀是？</p><div class="opts"><button class="op">A. 證明住機構會讓人變窮</button><button class="op">B. 住機構的人原本多半失能較重，要考慮病情這個混雜因素</button><button class="op">C. 所以千萬不要住機構</button></div><div class="exp">失能與失智同時推高入住機率與花費。要知道「入住本身」的影響，需要縱貫追蹤並調整原本的病情。</div></div>
+<div class="qz card" data-ans="2"><p><b>4.</b> 阿玉姨的姪子最近開始幫她管錢，她的對帳單不再寄來，還說不想讓其他親戚來看她。該怎麼辦？</p><div class="opts"><button class="op">A. 家務事，別管</button><button class="op">B. 等過年再問</button><button class="op">C. 這些是財務剝削警訊，可以關心並撥 113 保護專線諮詢</button></div><div class="exp">收不到對帳單、隔離長輩、突然換人管錢都是 CFPB 列出的警訊。不一定有人做壞事，但值得及早了解；涉及詐騙可撥 165，有立即危險撥 110。</div></div>
+<p id="qscore" aria-live="polite">作答完會在這裡顯示分數。</p>
+</div>
+</section>
+
+<section class="sec" id="refs" style="--c:var(--ink-2)">
+<div class="wrap">
+<div class="sec-head"><div class="num">✦</div><div><div class="eyebrow">References</div><h2>參考資料</h2></div></div>
+<ol class="refs">
+<li id="ref1">衛生福利部長期照顧司。住宿式服務使用者補助方案（長照專區）。<a href="https://1966.gov.tw/LTC/cp-6457-69925-207.html">1966.gov.tw</a>（查閱 2026-11-29）<span class="gist">108 年起辦理；112 年起每年最高 12 萬元並取消排富；115 年起每月最高 1.5 萬元、每年最高 18 萬元，按月認列、分 2 期撥付。</span></li>
+<li id="ref2">衛生福利部（2026-09-10）。長照3.0中重度照顧支持升級 機構住民補助每年最高18萬。<a href="https://www.mohw.gov.tw/cp-16-87895-1.html">mohw.gov.tw</a><span class="gist">長照需要等級 4 級以上或中度以上身障證明；當月入住達日曆天數一半以上認列 1 個月；既有住民每月 5 千元；上下半年分 2 次撥付；追溯 115 年 1 月 1 日。</span></li>
+<li id="ref3">衛生福利部（2026-09-14）。住宿式機構使用者補助月增5000元 9/14起開放申請、符合3條件免重新辦理。<a href="https://www.mohw.gov.tw/cp-16-87934-1.html">mohw.gov.tw</a><span class="gist">9 月 14 日起受理；三條件免重新申請；四種情形須重新申請；由最近一次入住機構所在地縣市政府受理。</span></li>
+<li id="ref4">行政院（2026-09-10）。住宿式服務機構補助加碼 卓揆：中重度失能者每月最高補助1萬5,000元。<a href="https://www.ey.gov.tw/Page/88F151FFCE5C741E/36a49c68-c706-4479-9e69-e84c62b74540">ey.gov.tw</a><span class="gist">每月由 1 萬元提高至 1.5 萬元、每年由 12 萬元增至 18 萬元；中度以上身障者另加碼每月 5 千元住宿費；長照 3.0 首年投入 1,153 億元。</span></li>
+<li id="ref5">衛生福利部。行政院補助「住宿式服務機構使用者補助費」申請書（114 年度版）。<a href="https://www.mohw.gov.tw/dl-89306-85e21e11-6d95-428a-8ef5-330c4200ecaf.html">mohw.gov.tw</a><span class="gist">適用機構類型、應備文件、不得重複領取的補助、住宿式住民不適用長照給付辦法服務；申請期限至 115 年 3 月 1 日。</span></li>
+<li id="ref6">衛生福利部。長期照顧服務申請及給付辦法部分條文修正（114 年 6 月 19 日修正發布，114 年 9 月 1 日施行）。<a href="https://www.mohw.gov.tw/dl-95450-0fdec091-da73-42eb-9828-b897fac2a165.html">mohw.gov.tw</a><span class="gist">照顧及專業服務每月額度第 2–8 級 10,020–36,180 元；部分負擔一般戶 16%、中低收 5%、低收 0%；交通接送 1,680–2,400 元；聘外籍看護者額度為 30%。</span></li>
+<li id="ref7">財政部稅務入口網。長期照顧特別扣除額問答（更新 2026-04-10）。<a href="https://www.etax.nat.gov.tw/etwmain/tax-info/understanding/tax-q-and-a/national/individual-income-tax/exemption-scope/filling/Q93kjbx">etax.nat.gov.tw</a><span class="gist">自 114 年 1 月 1 日起每人每年 18 萬元；三類適用資格（含入住機構全年達 90 日）；稅率 20% 以上、股利分開計稅、基本所得額超過 750 萬元者不適用。</span></li>
+<li id="ref8">National Institute on Aging. Paying for Long-Term Care（content reviewed 2023-10-12）. <a href="https://www.nia.nih.gov/health/long-term-care/paying-long-term-care">nia.nih.gov</a><span class="gist">長照費用可能用掉每月收入的一大部分；美國 Medicare 不給付長期照顧；支付來源需逐項核對。</span></li>
+<li id="ref9">Consumer Financial Protection Bureau. How can I tell if a friend, neighbor, or family member is a victim of financial exploitation?（reviewed 2025-09-05）. <a href="https://www.consumerfinance.gov/ask-cfpb/how-can-i-tell-if-a-friend-neighbor-or-family-member-is-a-victim-of-financial-exploitation-en-1933/">consumerfinance.gov</a><span class="gist">列出錢財不見、害怕照顧者、被隔離、異常提款匯款、更換受益人等財務剝削警訊。</span></li>
+<li id="ref10">Consumer Financial Protection Bureau. Managing someone else's money. <a href="https://www.consumerfinance.gov/consumer-tools/managing-someone-elses-money/">consumerfinance.gov</a>（查閱 2026-11-29）<span class="gist">給代理人、監護人、受託人與政府指定代管人的白話指引（美國法制）。</span></li>
+<li id="ref11">Gaugler JE, Duval S, Anderson KA, Kane RL. Predicting nursing home admission in the U.S: a meta-analysis. <i>BMC Geriatrics</i>. 2007;7:13. <a href="https://doi.org/10.1186/1471-2318-7-13">doi:10.1186/1471-2318-7-13</a>｜<a href="https://pubmed.ncbi.nlm.nih.gov/17578574/">PMID 17578574</a><span class="gist">77 份縱貫研究：ADL 依賴 ≥3 項 OR 3.25（2.56–4.09）、認知障礙 OR 2.54（1.44–4.51）、曾住機構 OR 3.47。</span></li>
+<li id="ref12">Kelley AS, McGarry K, Gorges R, Skinner JS. The burden of health care costs for patients with dementia in the last 5 years of life. <i>Annals of Internal Medicine</i>. 2015;163(10):729–736. <a href="https://doi.org/10.7326/M15-0381">doi:10.7326/M15-0381</a>｜<a href="https://pubmed.ncbi.nlm.nih.gov/26502320/">PMID 26502320</a><span class="gist">HRS 回溯世代 1,702 人：失智者自付費用中位數 36,919 美元，占 5 年前財富 32%（非失智 11%）。</span></li>
+<li id="ref13">Del Pozo-Rubio R, Mínguez-Salido R, Pardo-García I, Escribano-Sotos F. Catastrophic long-term care expenditure: associated socio-demographic and economic factors. <i>European Journal of Health Economics</i>. 2019;20(5):691–701. <a href="https://doi.org/10.1007/s10198-019-01031-8">doi:10.1007/s10198-019-01031-8</a>｜<a href="https://pubmed.ncbi.nlm.nih.gov/30656482/">PMID 30656482</a><span class="gist">西班牙失能調查：自付長照費用使落入貧窮機率增加 18.9%；高齡、單身喪偶、低收入、高失能與災難性支出有關。</span></li>
+<li id="ref14">Burnes D, Henderson CR, Sheppard C, Zhao R, Pillemer K, Lachs MS. Prevalence of financial fraud and scams among older adults in the United States: a systematic review and meta-analysis. <i>American Journal of Public Health</i>. 2017;107(8):e13–e21. <a href="https://doi.org/10.2105/AJPH.2017.303821">doi:10.2105/AJPH.2017.303821</a>｜<a href="https://pubmed.ncbi.nlm.nih.gov/28640686/">PMID 28640686</a><span class="gist">12 份研究、41,711 人：長者詐騙盛行率 5.6%（95% CI 4.0–7.8%），一年盛行率 5.4%。</span></li>
+<li id="ref15">高雄市政府。115 年度「住宿式服務機構使用者補助方案」申請流程圖。<a href="https://orgws.kcg.gov.tw/001/KcgOrgUploadFiles/455/RelFile/76685/67002/b150e5ff-b2aa-436e-af82-052fe9098bba.pdf">kcg.gov.tw（PDF）</a><span class="gist">兩階段申請（116 年 3 月 1 日前）、「算進不算出」天數規則、不予補助的公費安置對象；金額部分為 9 月加碼前版本。</span></li>
+</ol>
+</div>
+</section>
+
+<div class="wrap">
+<div class="warnbox" role="note" aria-label="重要聲明">
+<div class="in">
+<h2 class="hn">⚠ 重要聲明｜請先看這裡</h2>
+<div class="first">本站資訊僅供參考，實際以政府機關公告與各機構契約等官方資料為準。</div>
+<ul>
+<li>僅供參考：本頁是一般知識整理，不構成投資、保險、稅務或法律建議。</li>
+<li>無任何推薦或行銷：本頁不推薦特定機構、仲介、保單或服務，也沒有任何業配。</li>
+<li>資料時點：資料以2026年10月底前公開資料為準，查核於2026年11月29日。</li>
+<li>以契約與專業評估為準：補助資格以縣市政府核定為準，費用以機構契約為準，個案請洽 1966、會計師或律師。</li>
+<li>使用前查證：補助金額、申請期限與稅法每年可能調整，使用前請再查證最新官方資料。</li>
+</ul>
+<p style="margin:12px 0 0">照顧壓力大、擔心長輩被欺負或被騙時，請找人幫忙：</p><div class="help"><span>📞 1966 長照專線</span><span>📞 113 保護專線</span><span>📞 165 反詐騙諮詢</span><span>📞 1925 安心專線</span><span>📞 1995 生命線</span><span>🚓 110 報案</span><span>🚑 119 緊急救護</span></div>
+</div>
+</div>
+</div>
+</main>
+
+<footer>
+<div class="wrap">
+<div class="pals"><svg aria-hidden="true"><use href="#sprout"/></svg><svg aria-hidden="true"><use href="#bird"/></svg><svg aria-hidden="true"><use href="#star"/></svg></div>
+<p class="motto">每一次多懂一點，都是送給自己的小禮物。</p>
+<div class="strip">補助是上限不是保證：先算 42 個月現金流，再選照顧方式。</div>
+<p><a href="../index.html">← 回共好小學堂</a></p>
+<small>共好小學堂 ✦ 一起學習，一起共好</small>
+<small>本頁插圖為原創 SVG 卡通繪製｜整理日期 2026-11-29</small>
+</div>
+</footer>
+<button id="toTop" aria-label="回到頂端">↑</button>
+<script>
+(function(){
+// back to top
+var tt=document.getElementById('toTop');
+window.addEventListener('scroll',function(){tt.classList.toggle('show',window.scrollY>600)});
+tt.addEventListener('click',function(){window.scrollTo({top:0,behavior:'smooth'})});
+// tabs: <div class="tabs" role="tablist" data-tabs="x"><button role="tab" aria-selected="true" aria-controls="x-1" id="x-1-t">…</button>…</div><div class="tabpanel" role="tabpanel" id="x-1" aria-labelledby="x-1-t">…</div>
+document.querySelectorAll('[role=tablist]').forEach(function(list){
+var tabs=list.querySelectorAll('[role=tab]');
+tabs.forEach(function(t){t.addEventListener('click',function(){
+tabs.forEach(function(o){o.setAttribute('aria-selected','false');var p=document.getElementById(o.getAttribute('aria-controls'));if(p)p.hidden=true});
+t.setAttribute('aria-selected','true');var p=document.getElementById(t.getAttribute('aria-controls'));if(p)p.hidden=false;
+})});
+});
+// quiz: <div class="qz" data-ans="1"><p>題目</p><div class="opts"><button class="op">A</button>…</div><div class="exp">解說</div></div>, score in #qscore
+var qs=document.querySelectorAll('.qz'),score=0,done=0;
+qs.forEach(function(q){
+var ans=+q.dataset.ans,ops=q.querySelectorAll('.op');
+ops.forEach(function(b,i){b.addEventListener('click',function(){
+if(q.classList.contains('done'))return;
+q.classList.add('done');done++;
+ops[ans].classList.add('ok');
+if(i===ans){score++}else{b.classList.add('bad')}
+var s=document.getElementById('qscore');
+if(s&&done===qs.length){s.textContent='你答對了 '+score+' / '+qs.length+' 題！'+(score===qs.length?'太厲害了 🎉':'看看解說，再複習一下就更穩了。')}
+})});
+});
+// helper for escaping user text
+window.ksEsc=function(s){return String(s).replace(/[&<>"']/g,function(c){return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]})};
+window.ksStore={get:function(k){try{return JSON.parse(localStorage.getItem(k))}catch(e){return null}},set:function(k,v){try{localStorage.setItem(k,JSON.stringify(v))}catch(e){}}};
+window.ksMonday=function(){var d=new Date();var day=(d.getDay()+6)%7;d.setDate(d.getDate()-day);return d.getFullYear()+'-'+String(d.getMonth()+1).padStart(2,'0')+'-'+String(d.getDate()).padStart(2,'0')};
+})();
+// LTCFUND: cash-flow sandbox
+(function(){
+var KEY='gungho-ks-ltcfund-calc';
+var ids=['cPre','cFee','cExtra','cOnce','cSub','cInc','cSave','cRise'];
+var defs={cPre:20000,cFee:40000,cExtra:5000,cOnce:30000,cSub:15000,cInc:18000,cSave:800000,cRise:3,cLag:true};
+var $=function(id){return document.getElementById(id)};
+var saved=ksStore.get(KEY);
+if(saved&&typeof saved==='object'){ids.forEach(function(k){if(typeof saved[k]==='number'&&isFinite(saved[k]))$(k).value=saved[k]});if(typeof saved.cLag==='boolean')$('cLag').checked=saved.cLag}
+function num(k){var v=parseFloat($(k).value);return isFinite(v)&&v>=0?v:0}
+function money(v){var s=v<0?'-':'';v=Math.abs(Math.round(v));return s+(v>=10000?(Math.round(v/1000)/10)+' 萬':v.toLocaleString('zh-TW')+' 元')}
+function calc(){
+var p={};ids.forEach(function(k){p[k]=num(k)});p.cSub=Math.min(p.cSub,15000);var lag=$('cLag').checked;
+var bal=p.cSave,series=[],broke=null,owed=0;
+for(var m=-6;m<36;m++){
+var out,inn=p.cInc;
+if(m<0){out=p.cPre}else{
+var f=Math.pow(1+p.cRise/100,Math.floor(m/12));
+out=(p.cFee+p.cExtra)*f+(m===0?p.cOnce:0);
+if(lag){owed+=p.cSub;if((m+1)%6===0){inn+=owed;owed=0}}else{inn+=p.cSub}
+}
+bal+=inn-out;series.push(bal);
+if(broke===null&&bal<0)broke=m;
+}
+var gap=p.cFee+p.cExtra-p.cSub-p.cInc;
+$('rGap').textContent=gap>0?money(gap):'無缺口';
+$('rGap').className=gap>0?'lf-bad':'lf-ok';
+if(broke===null){$('rLast').textContent='撐過 3 年';$('rLast').className='lf-ok'}
+else{$('rLast').textContent=broke<0?'入住前第 '+(-broke)+' 月':'入住後第 '+(broke+1)+' 月';$('rLast').className='lf-bad'}
+$('rEnd').textContent=money(series[series.length-1]);
+var msg;
+if(broke===null){msg='在這組示範假設下，42 個月內存款不會用完。也別忘了留緊急預備金，並每年重新試算。'}
+else if(broke<0){msg='還沒入住，存款就先不夠了。可以先問 1966 能用哪些長照服務額度，並和家人討論分攤方式。'}
+else{msg='在這組示範假設下，存款會在入住後第 '+(broke+1)+' 個月用完。可以檢查：補助資格是否已申請、家人分攤、保單理賠，或比較其他照顧組合。'}
+if(lag&&p.cSub>0)msg+=' 補助每半年才撥入，前幾個月要先自己墊。';
+$('rMsg').textContent=msg;
+draw(series,p.cSave);
+var s={};ids.forEach(function(k){s[k]=p[k]});s.cLag=lag;ksStore.set(KEY,s);
+}
+function draw(series,start){
+var W=420,H=200,pl=8,pr=8,pt=14,pb=26;
+var mx=Math.max(start,1),mn=0;series.forEach(function(v){if(v>mx)mx=v;if(v<mn)mn=v});
+var sc=function(v){return pt+(mx-v)/(mx-mn)*(H-pt-pb)};
+var bw=(W-pl-pr)/series.length,z=sc(0),h='';
+h+='<rect x="'+(pl)+'" y="'+pt+'" width="'+(bw*6)+'" height="'+(H-pt-pb)+'" fill="#efe8ff"/>';
+series.forEach(function(v,i){var y=sc(v),x=pl+i*bw;h+='<rect x="'+(x+1).toFixed(1)+'" y="'+Math.min(y,z).toFixed(1)+'" width="'+Math.max(bw-2,1).toFixed(1)+'" height="'+Math.max(Math.abs(z-y),1).toFixed(1)+'" fill="'+(v<0?'#ff6b6b':(i<6?'#8a5cf6':'#2bb88a'))+'"/>'});
+h+='<line x1="'+pl+'" x2="'+(W-pr)+'" y1="'+z.toFixed(1)+'" y2="'+z.toFixed(1)+'" stroke="#1f2a44" stroke-width="2"/>';
+[[0,'入住前 6 月'],[6,'入住'],[18,'第 1 年底'],[30,'第 2 年底'],[41,'第 3 年底']].forEach(function(t){var x=pl+t[0]*bw+bw/2;h+='<text x="'+Math.min(Math.max(x,30),W-30).toFixed(1)+'" y="'+(H-8)+'" font-size="11" text-anchor="middle" fill="#4a5674">'+t[1]+'</text>'});
+$('cChart').innerHTML=h;
+}
+ids.forEach(function(k){$(k).addEventListener('input',calc)});$('cLag').addEventListener('change',calc);
+$('cReset').addEventListener('click',function(){ids.forEach(function(k){$(k).value=defs[k]});$('cLag').checked=true;calc()});
+calc();
+})();
+// LTCFUND: checklists
+(function(){
+function setup(listId,barId,countId,msgId,key,msgs){
+var boxes=[].slice.call(document.querySelectorAll('#'+listId+' input'));
+if(key){var st=ksStore.get(key);if(Array.isArray(st))boxes.forEach(function(b,i){b.checked=!!st[i]})}
+function upd(){var n=boxes.filter(function(b){return b.checked}).length;
+document.getElementById(countId).textContent=n+' / '+boxes.length;
+document.getElementById(barId).style.width=(n/boxes.length*100)+'%';
+document.getElementById(msgId).textContent=msgs(n,boxes.length);
+if(key)ksStore.set(key,boxes.map(function(b){return b.checked}));}
+boxes.forEach(function(b){b.addEventListener('change',upd)});upd();
+return function(){boxes.forEach(function(b){b.checked=false});upd()};
+}
+var clr=setup('prepList','prepBar','prepCount','prepMsg','gungho-ks-ltcfund-prep',function(n,t){return n===t?'全部準備好了！帶著這份清單去送件，心裡更踏實 🎉':(n===0?'一項一項來，不用一天做完。':'已完成 '+n+' 項，繼續加油！')});
+document.getElementById('prepClear').addEventListener('click',clr);
+setup('fxList','fxBar','fxCount','fxMsg',null,function(n){return n===0?'勾選你觀察到的情況。':'有 '+n+' 項符合：先溫和地關心長輩，必要時撥 113 或 165 諮詢。'});
+})();
+</script>
+</body>
+</html>
