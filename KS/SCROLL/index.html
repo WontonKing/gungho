@@ -1,0 +1,739 @@
+<!doctype html>
+<html lang="zh-Hant-TW">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#2455c7">
+<title>一直滑短影音，是上癮嗎？｜共好小學堂</title>
+<meta name="description" content="停不下來的短影音，背後是獎勵預測與無限捲動設計。整理多巴胺研究、ICD-11 界線與證據強弱，附滑滑模擬器、兩週觀察表、自我檢核與數位阻力清單。">
+<link rel="canonical" href="https://www.gungho.idv.tw/KS/SCROLL/">
+<meta property="og:type" content="article">
+<meta property="og:title" content="一直滑短影音，是上癮嗎？｜共好小學堂">
+<meta property="og:description" content="停不下來的短影音，背後是獎勵預測與無限捲動設計。整理多巴胺研究、ICD-11 界線與證據強弱，附滑滑模擬器、兩週觀察表、自我檢核與數位阻力清單。">
+<meta property="og:url" content="https://www.gungho.idv.tw/KS/SCROLL/">
+<meta property="og:site_name" content="共好小學堂">
+<meta property="og:locale" content="zh_TW">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 120 130'%3E%3Cpath d='M60 30 C44 10 22 14 20 26 C34 36 50 36 60 30Z' fill='%235ad6a4' stroke='%231f2a44' stroke-width='4'/%3E%3Cpath d='M60 24 C74 4 98 8 100 20 C86 32 70 32 60 24Z' fill='%237ee3b8' stroke='%231f2a44' stroke-width='4'/%3E%3Cellipse cx='60' cy='88' rx='40' ry='38' fill='%237ee3b8' stroke='%231f2a44' stroke-width='5'/%3E%3Ccircle cx='46' cy='84' r='5' fill='%231f2a44'/%3E%3Ccircle cx='74' cy='84' r='5' fill='%231f2a44'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Huninn&family=Noto+Sans+TC:wght@400;500;700;900&display=swap" rel="stylesheet">
+<style>
+:root{--blue:#2455c7;--blue-d:#173a8f;--blue-l:#e6eeff;--sun:#ffc93c;--sun-l:#fff5d6;--coral:#ff6b6b;--coral-l:#ffe5e5;--mint:#2bb88a;--mint-l:#dcf7ec;--grape:#8a5cf6;--grape-l:#efe8ff;--sky:#38b6ff;--sky-l:#e0f4ff;--orange:#ff9f43;--orange-l:#fff0e0;--ink:#1f2a44;--ink-2:#4a5674;--line:#e3e8f3;--bg:#fffdf7}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:"Noto Sans TC",system-ui,sans-serif;font-size:17px;line-height:1.85;overflow-x:hidden}
+h1,h2,h3,.hn{font-family:"Huninn","Noto Sans TC",sans-serif;font-weight:400;line-height:1.35}
+a{color:var(--blue)}
+img,svg{max-width:100%}
+.wrap{max-width:1080px;margin:0 auto;padding:0 24px}
+.hl{background:linear-gradient(transparent 58%,var(--sun) 58%);padding:0 .1em;white-space:nowrap}
+/* top bar */
+.topbar{position:sticky;top:0;z-index:50;background:rgba(255,253,247,.95);backdrop-filter:blur(6px);border-bottom:3px solid var(--ink)}
+.topbar .wrap{display:flex;align-items:center;gap:14px;padding-top:8px;padding-bottom:8px}
+.brand{display:flex;align-items:center;gap:8px;text-decoration:none;color:var(--ink)}
+.brand svg{width:38px;height:40px}
+.brand b{font-family:Huninn,sans-serif;font-weight:400;font-size:19px;display:block;line-height:1.1}
+.brand small{font-size:10px;letter-spacing:.12em;color:var(--ink-2)}
+.navpills{margin-left:auto;display:flex;gap:6px;flex-wrap:wrap;justify-content:flex-end}
+.navpills a{font-size:14px;text-decoration:none;color:var(--ink);border:2px solid var(--ink);border-radius:99px;padding:2px 12px;background:#fff}
+.navpills a:hover{background:var(--sun-l)}
+.navpills a.home{background:var(--blue);color:#fff}
+/* hero */
+.hero{position:relative;overflow:hidden;padding:56px 0 90px;background:linear-gradient(180deg,var(--sky-l),var(--bg))}
+.hero .blob{position:absolute;border-radius:50%;opacity:.5}
+.hero-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:28px;align-items:center;position:relative}
+.tag{display:inline-block;font-family:Huninn,sans-serif;background:var(--sun);border:3px solid var(--ink);border-radius:99px;padding:2px 16px;box-shadow:0 3px 0 var(--ink);font-size:15px}
+.hero h1{font-size:clamp(32px,5.4vw,54px);margin:18px 0 12px}
+.hero p.lead{font-size:19px;color:var(--ink-2);margin:0 0 22px}
+.btn{display:inline-block;font-family:Huninn,sans-serif;text-decoration:none;color:var(--ink);background:#fff;border:3px solid var(--ink);border-radius:16px;padding:8px 20px;box-shadow:0 4px 0 var(--ink);margin:0 10px 10px 0;cursor:pointer;font-size:17px}
+.btn.pri{background:var(--blue);color:#fff}
+.btn:active{transform:translateY(3px);box-shadow:0 1px 0 var(--ink)}
+.wave{position:absolute;left:0;right:0;bottom:-1px;height:60px;width:100%}
+.float{animation:float 4s ease-in-out infinite}
+.float.d2{animation-delay:1.3s}.float.d3{animation-delay:2.4s}
+@keyframes float{0%,100%{transform:translateY(0)}50%{transform:translateY(-8px)}}
+@media (prefers-reduced-motion:reduce){.float{animation:none}html{scroll-behavior:auto}}
+/* sections */
+section.sec{padding:56px 0}
+section.alt{background:linear-gradient(180deg,var(--c-l,var(--blue-l)),var(--bg))}
+.sec-head{display:flex;align-items:center;gap:16px;margin-bottom:22px}
+.num{flex:none;width:58px;height:58px;display:grid;place-items:center;font-family:Huninn,sans-serif;font-size:28px;color:#fff;background:var(--c,var(--blue));border:3px solid var(--ink);border-radius:16px;transform:rotate(-6deg);box-shadow:0 4px 0 var(--ink)}
+.eyebrow{font-size:13px;letter-spacing:.16em;color:var(--c,var(--blue));font-weight:700;text-transform:uppercase}
+.sec-head h2{font-size:clamp(24px,3.6vw,34px);margin:0}
+.card{background:#fff;border:3px solid var(--ink);border-radius:22px;padding:20px 22px;box-shadow:0 4px 0 var(--ink);min-width:0}
+.card h3{margin:0 0 6px;font-size:21px}
+.grid2,.grid3,.grid4{display:grid;gap:18px}
+.grid2{grid-template-columns:repeat(2,1fr)}
+.grid3{grid-template-columns:repeat(3,1fr)}
+.grid2>*,.grid3>*,.grid4>*{min-width:0}
+.icon-wrap{width:110px;height:110px;margin:0 auto 8px;display:block}
+.dashed{border:0;border-top:3px dashed var(--line);margin:26px 0}
+.pt{font-weight:700;margin-top:10px}
+/* speech */
+.talk{display:flex;gap:14px;align-items:flex-start;margin:14px 0}
+.talk svg.av{flex:none;width:72px;height:76px}
+.bubble{position:relative;background:#fff;border:3px solid var(--ink);border-radius:20px;padding:12px 18px;box-shadow:4px 4px 0 var(--sun);min-width:0;flex:1}
+.bubble b.who-n{font-family:Huninn,sans-serif;font-weight:400;color:var(--blue-d)}
+.remind{background:var(--coral-l);border:3px solid var(--ink);border-radius:18px;padding:12px 18px;margin-top:14px}
+/* evidence */
+.lv{display:inline-block;font-size:13px;font-weight:700;border:2px solid var(--ink);border-radius:99px;padding:0 10px;margin-right:6px;background:var(--sun-l)}
+.lv.hi{background:var(--mint-l)}.lv.mid{background:var(--sun-l)}.lv.lo{background:var(--coral-l)}
+.bignum{font-family:Huninn,sans-serif;font-size:44px;line-height:1.1;color:var(--c,var(--blue))}
+.cansay{display:grid;grid-template-columns:1fr 1fr;gap:18px}
+.cansay .yes{background:var(--mint-l)}.cansay .no{background:var(--coral-l)}
+.cansay ul{margin:6px 0 0;padding-left:1.2em}
+.tblw{overflow-x:auto;-webkit-overflow-scrolling:touch;border:3px solid var(--ink);border-radius:18px;background:#fff}
+table.t{border-collapse:collapse;width:100%;min-width:560px;font-size:16px}
+table.t th,table.t td{border-bottom:2px solid var(--line);padding:10px 12px;text-align:left;vertical-align:top}
+table.t th{background:var(--blue);color:#fff;font-family:Huninn,sans-serif;font-weight:400}
+/* checklist */
+.chk{display:grid;gap:10px}
+.chk label{display:flex;gap:12px;align-items:flex-start;background:#fff;border:3px solid var(--ink);border-radius:16px;padding:10px 14px;cursor:pointer}
+.chk input{appearance:none;-webkit-appearance:none;flex:none;width:26px;height:26px;border:3px solid var(--ink);border-radius:8px;background:#fff;margin-top:3px;cursor:pointer;display:grid;place-items:center}
+.chk input:checked{background:var(--mint)}
+.chk input:checked::after{content:"✓";color:#fff;font-weight:900;font-size:16px;line-height:1}
+.prog{height:22px;border:3px solid var(--ink);border-radius:99px;background:#fff;overflow:hidden;margin:12px 0 4px}
+.prog i{display:block;height:100%;width:0;background:repeating-linear-gradient(45deg,var(--mint),var(--mint) 10px,#5ad6a4 10px,#5ad6a4 20px);transition:width .3s}
+.note{font-size:14px;color:var(--ink-2)}
+/* quiz */
+.qz{margin-bottom:16px}
+.qz .opts{display:grid;gap:8px;margin-top:8px}
+.qz button.op{font:inherit;text-align:left;border:3px solid var(--ink);background:#fff;border-radius:14px;padding:8px 14px;cursor:pointer}
+.qz button.op.ok{background:var(--mint-l)}
+.qz button.op.bad{background:var(--coral-l)}
+.qz .exp{display:none;margin-top:8px;background:var(--sun-l);border-radius:12px;padding:8px 12px}
+.qz.done .exp{display:block}
+#qscore{font-family:Huninn,sans-serif;font-size:22px}
+/* story */
+.story{background:var(--grape-l);border:3px solid var(--ink);border-radius:22px;padding:18px 20px;box-shadow:6px 6px 0 var(--grape)}
+/* tools */
+input[type=range]{width:100%;accent-color:var(--blue)}
+.field{display:block;margin:8px 0}
+.field input,.field select{font:inherit;border:3px solid var(--ink);border-radius:12px;padding:6px 10px;width:100%;max-width:100%;background:#fff}
+.out{background:var(--blue-l);border:3px solid var(--ink);border-radius:16px;padding:12px 16px;margin-top:10px}
+/* refs */
+a.src{display:inline-block;font-size:12px;line-height:1.6;text-decoration:none;background:var(--blue-l);color:var(--blue-d);border:1.5px solid var(--blue);border-radius:99px;padding:0 8px;margin:0 2px;vertical-align:2px;white-space:nowrap}
+ol.refs{padding-left:1.4em}
+ol.refs li{margin-bottom:12px;scroll-margin-top:90px}
+ol.refs li:target{background:var(--sun-l);border-radius:10px}
+ol.refs .gist{display:block;font-size:15px;color:var(--ink-2)}
+/* disclaimer */
+.warnbox{background:var(--coral);border:4px solid var(--ink);border-radius:24px;padding:10px;box-shadow:0 6px 0 var(--ink);margin:40px 0}
+.warnbox .in{border:3px dashed #fff;border-radius:18px;padding:18px 20px;color:#fff}
+.warnbox h2{margin:0 0 10px;font-size:26px}
+.warnbox .first{background:#fff;color:#d62828;font-weight:900;border-radius:12px;padding:8px 14px;margin-bottom:10px}
+.warnbox ul{margin:0;padding-left:1.2em}
+.warnbox a{color:#fff}
+.help{display:flex;flex-wrap:wrap;gap:8px;margin-top:12px}
+.help span{background:#fff;color:var(--ink);border:2px solid var(--ink);border-radius:12px;padding:2px 12px;font-weight:700}
+/* footer */
+footer{background:var(--blue-d);color:#fff;padding:40px 0 30px;text-align:center}
+footer .pals{display:flex;justify-content:center;gap:16px}
+footer .pals svg{width:78px;height:82px}
+footer .motto{font-family:Huninn,sans-serif;font-size:22px;margin:10px 0}
+footer .strip{display:inline-block;background:var(--sun);color:var(--ink);font-weight:700;border-radius:12px;padding:6px 16px;margin:8px 0}
+footer a{color:#fff}
+footer small{display:block;opacity:.85;margin-top:8px}
+#toTop{position:fixed;right:16px;bottom:16px;width:52px;height:52px;border-radius:50%;border:3px solid var(--ink);background:var(--sun);font-size:24px;box-shadow:0 4px 0 var(--ink);cursor:pointer;display:none;z-index:60}
+#toTop.show{display:block}
+@media (max-width:820px){
+  .wrap{padding:0 16px}
+  .hero{padding:32px 0 76px}
+  .hero-grid,.grid2,.grid3,.grid4,.cansay{grid-template-columns:1fr}
+  .navpills a:not(.home){display:none}
+  .talk svg.av{width:56px;height:60px}
+  .bignum{font-size:36px}
+  section.sec{padding:40px 0}
+}
+/* SCROLL */
+section.sec{scroll-margin-top:64px}
+.hero-art{position:relative;min-width:0}
+.hero-art svg.scene{width:100%;height:auto;display:block}
+.hero-say{position:absolute;left:4%;top:2%;background:#fff;border:3px solid var(--ink);border-radius:18px;padding:6px 14px;font-family:Huninn,sans-serif;font-size:17px;box-shadow:3px 3px 0 var(--sun);max-width:64%;line-height:1.5}
+.hero-say:after{content:"";position:absolute;left:28px;bottom:-12px;width:16px;height:16px;background:#fff;border-right:3px solid var(--ink);border-bottom:3px solid var(--ink);transform:rotate(45deg)}
+.tc{text-align:center}
+.sc-mech{position:relative;padding-top:28px}
+.sc-mech .badge{position:absolute;top:-14px;left:18px;background:var(--c,var(--blue));color:#fff;font-family:Huninn,sans-serif;border:3px solid var(--ink);border-radius:99px;padding:0 14px;font-size:15px}
+.ladder{display:grid;gap:10px}
+.ladder .rung{display:flex;gap:12px;align-items:flex-start;background:#fff;border:3px solid var(--ink);border-radius:16px;padding:10px 14px}
+.ladder .rung b.step{flex:none;font-family:Huninn,sans-serif;width:34px;height:34px;border-radius:50%;display:grid;place-items:center;border:3px solid var(--ink);background:var(--sun-l)}
+.statx{background:var(--sky-l);border:3px dashed var(--ink);border-radius:16px;padding:10px 16px;margin-top:12px}
+.redflag{background:var(--coral-l);border:3px solid var(--ink);border-radius:16px;padding:10px 16px;margin-top:10px}
+/* rpe trio */
+.rpe3{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+.rpe3>*{min-width:0}
+.rpe3 svg{width:100%;height:auto;display:block;background:var(--bg);border:2px solid var(--line);border-radius:12px}
+/* simulator */
+.sim{display:grid;grid-template-columns:260px 1fr;gap:22px;align-items:center}
+.sim>*{min-width:0}
+.sim-phone{width:220px;margin:0 auto;border:4px solid var(--ink);border-radius:30px;background:var(--ink);padding:14px 10px 20px;box-shadow:6px 6px 0 var(--sun)}
+.sim-screen{height:250px;border-radius:18px;background:var(--sky-l);display:grid;place-items:center;text-align:center;font-family:Huninn,sans-serif;font-size:20px;padding:10px;transition:background .2s}
+.sim-screen .em{font-size:56px;line-height:1.1;display:block}
+.sim-screen.g1{background:#eef1f6}.sim-screen.g2{background:var(--sun-l)}.sim-screen.g3{background:var(--coral-l)}
+.meter{position:relative;height:150px;border:3px solid var(--ink);border-radius:16px;background:#fff;overflow:hidden}
+.meter .zero{position:absolute;left:0;right:0;top:50%;border-top:3px dashed var(--ink-2)}
+.meter .bar0{position:absolute;left:50%;width:46px;margin-left:-23px;transition:all .35s;border:3px solid var(--ink);border-radius:8px}
+.meter .lab{position:absolute;left:10px;font-size:13px;color:var(--ink-2)}
+.sim-stats{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin-top:10px}
+.sim-stats>div{background:#fff;border:3px solid var(--ink);border-radius:14px;padding:6px 10px;text-align:center;min-width:0;font-size:14px}
+.sim-stats b{display:block;font-family:Huninn,sans-serif;font-weight:400;font-size:24px;color:var(--blue-d)}
+.seg{display:inline-flex;border:3px solid var(--ink);border-radius:14px;overflow:hidden;margin:0 0 10px}
+.seg button{font:inherit;font-size:15px;border:0;background:#fff;padding:4px 14px;cursor:pointer}
+.seg button[aria-pressed="true"]{background:var(--grape);color:#fff}
+/* criteria compare */
+.vs{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+.vs>*{min-width:0}
+.vs .card h3{font-size:19px}
+.chip{display:inline-block;font-size:13px;font-weight:700;border:2px solid var(--ink);border-radius:99px;padding:0 10px;background:#fff}
+.chip.ok{background:var(--mint-l)}.chip.mid{background:var(--sun-l)}.chip.no{background:var(--coral-l)}
+/* log form */
+.sc-form{display:grid;grid-template-columns:repeat(5,1fr);gap:10px;align-items:end}
+.sc-form>*{min-width:0}
+.sc-form label{font-size:14px;font-weight:700}
+.sc-sum{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin-top:12px}
+.sc-sum>div{background:#fff;border:3px solid var(--ink);border-radius:16px;padding:8px 10px;text-align:center;min-width:0;font-size:14px}
+.sc-sum b{display:block;font-family:Huninn,sans-serif;font-size:26px;color:var(--blue-d);font-weight:400}
+.xbtn{font:inherit;font-size:14px;border:2px solid var(--ink);border-radius:10px;background:#fff;cursor:pointer;padding:0 8px}
+.spark{display:flex;align-items:flex-end;gap:4px;height:70px;margin-top:10px;border-bottom:3px solid var(--ink);padding:0 4px}
+.spark i{flex:1;min-width:0;background:var(--grape);border:2px solid var(--ink);border-bottom:0;border-radius:6px 6px 0 0}
+.spark i.bed{background:var(--coral)}
+.elder{display:grid;grid-template-columns:repeat(4,1fr);gap:14px}
+.elder>*{min-width:0}
+.elder .bignum{font-size:38px}
+@media (max-width:820px){
+  .rpe3,.sim,.vs,.elder{grid-template-columns:1fr}
+  .sc-form{grid-template-columns:1fr 1fr}
+  .sc-sum{grid-template-columns:1fr 1fr;gap:8px}.sc-sum b{font-size:20px}
+  .sim-stats b{font-size:18px}
+  .hero-say{font-size:15px;max-width:72%}
+}
+</style>
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+<defs>
+<symbol id="sprout" viewBox="0 0 120 130">
+  <path d="M60 52 C60 38 60 30 60 22" stroke="#2bb88a" stroke-width="5" stroke-linecap="round" fill="none"/>
+  <path d="M60 30 C44 10 22 14 20 26 C34 36 50 36 60 30Z" fill="#5ad6a4" stroke="#1f2a44" stroke-width="3"/>
+  <path d="M60 24 C74 4 98 8 100 20 C86 32 70 32 60 24Z" fill="#7ee3b8" stroke="#1f2a44" stroke-width="3"/>
+  <ellipse cx="60" cy="88" rx="40" ry="38" fill="#7ee3b8" stroke="#1f2a44" stroke-width="3.5"/>
+  <circle cx="46" cy="84" r="5" fill="#1f2a44"/><circle cx="74" cy="84" r="5" fill="#1f2a44"/>
+  <circle cx="47.5" cy="82.5" r="1.6" fill="#fff"/><circle cx="75.5" cy="82.5" r="1.6" fill="#fff"/>
+  <ellipse cx="36" cy="96" rx="7" ry="4" fill="#ff9aa2" opacity=".8"/><ellipse cx="84" cy="96" rx="7" ry="4" fill="#ff9aa2" opacity=".8"/>
+  <path d="M52 98 Q60 106 68 98" stroke="#1f2a44" stroke-width="3" fill="none" stroke-linecap="round"/>
+</symbol>
+<symbol id="bird" viewBox="0 0 120 110">
+  <path d="M22 60 L6 50 L14 66Z" fill="#2455c7" stroke="#1f2a44" stroke-width="3" stroke-linejoin="round"/>
+  <ellipse cx="60" cy="60" rx="42" ry="38" fill="#38b6ff" stroke="#1f2a44" stroke-width="3.5"/>
+  <ellipse cx="64" cy="72" rx="26" ry="20" fill="#e0f4ff"/>
+  <path d="M40 58 C30 70 34 84 50 82 C52 72 50 64 40 58Z" fill="#2455c7" stroke="#1f2a44" stroke-width="3" stroke-linejoin="round"/>
+  <path d="M52 24 C50 12 62 10 64 22" fill="#2455c7" stroke="#1f2a44" stroke-width="3"/>
+  <circle cx="74" cy="50" r="5.5" fill="#1f2a44"/><circle cx="75.6" cy="48.4" r="1.8" fill="#fff"/>
+  <path d="M96 54 L112 60 L96 66Z" fill="#ffb020" stroke="#1f2a44" stroke-width="3" stroke-linejoin="round"/>
+  <ellipse cx="82" cy="64" rx="6" ry="3.5" fill="#ff9aa2" opacity=".8"/>
+  <path d="M52 98 v8 M68 98 v8" stroke="#ff9f43" stroke-width="4" stroke-linecap="round"/>
+</symbol>
+<symbol id="star" viewBox="0 0 120 120">
+  <path d="M60 8 L74 42 L110 44 L82 66 L92 102 L60 82 L28 102 L38 66 L10 44 L46 42Z" fill="#ffc93c" stroke="#1f2a44" stroke-width="3.5" stroke-linejoin="round"/>
+  <circle cx="50" cy="56" r="4.5" fill="#1f2a44"/><circle cx="70" cy="56" r="4.5" fill="#1f2a44"/>
+  <circle cx="51.2" cy="54.8" r="1.4" fill="#fff"/><circle cx="71.2" cy="54.8" r="1.4" fill="#fff"/>
+  <path d="M53 66 Q60 72 67 66" stroke="#1f2a44" stroke-width="3" fill="none" stroke-linecap="round"/>
+  <ellipse cx="42" cy="64" rx="5" ry="3" fill="#ff9aa2" opacity=".8"/><ellipse cx="78" cy="64" rx="5" ry="3" fill="#ff9aa2" opacity=".8"/>
+</symbol>
+<symbol id="phone" viewBox="0 0 120 120">
+  <rect x="30" y="8" width="60" height="104" rx="12" fill="#8a5cf6" stroke="#1f2a44" stroke-width="3.5"/>
+  <rect x="37" y="18" width="46" height="78" rx="6" fill="#efe8ff" stroke="#1f2a44" stroke-width="3"/>
+  <path d="M54 30 L68 38 L54 46Z" fill="#ff6b6b" stroke="#1f2a44" stroke-width="2.5" stroke-linejoin="round"/>
+  <circle cx="51" cy="62" r="4" fill="#1f2a44"/><circle cx="69" cy="62" r="4" fill="#1f2a44"/>
+  <circle cx="52.2" cy="60.8" r="1.3" fill="#fff"/><circle cx="70.2" cy="60.8" r="1.3" fill="#fff"/>
+  <ellipse cx="45" cy="72" rx="4.5" ry="2.8" fill="#ff9aa2" opacity=".8"/><ellipse cx="75" cy="72" rx="4.5" ry="2.8" fill="#ff9aa2" opacity=".8"/>
+  <path d="M54 74 Q60 80 66 74" stroke="#1f2a44" stroke-width="2.8" fill="none" stroke-linecap="round"/>
+  <path d="M60 88 v-6 M54 86 l6 4 l6 -4" stroke="#8a5cf6" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="60" cy="104" r="3.5" fill="#efe8ff" stroke="#1f2a44" stroke-width="2"/>
+</symbol>
+<symbol id="spark" viewBox="0 0 120 120">
+  <path d="M60 10 C76 34 92 50 92 72 C92 92 78 106 60 106 C42 106 28 92 28 72 C28 50 44 34 60 10Z" fill="#ff9f43" stroke="#1f2a44" stroke-width="3.5" stroke-linejoin="round"/>
+  <path d="M60 40 C68 54 76 62 76 76 C76 88 68 94 60 94 C52 94 44 88 44 76 C44 62 52 54 60 40Z" fill="#ffc93c"/>
+  <circle cx="52" cy="72" r="4" fill="#1f2a44"/><circle cx="68" cy="72" r="4" fill="#1f2a44"/>
+  <circle cx="53.2" cy="70.8" r="1.3" fill="#fff"/><circle cx="69.2" cy="70.8" r="1.3" fill="#fff"/>
+  <ellipse cx="45" cy="82" rx="4.5" ry="2.8" fill="#ff9aa2" opacity=".8"/><ellipse cx="75" cy="82" rx="4.5" ry="2.8" fill="#ff9aa2" opacity=".8"/>
+  <path d="M55 84 Q60 89 65 84" stroke="#1f2a44" stroke-width="2.8" fill="none" stroke-linecap="round"/>
+  <path d="M16 30 l6 6 M104 30 l-6 6 M14 64 h8 M98 64 h8" stroke="#ff6b6b" stroke-width="3.5" stroke-linecap="round"/>
+</symbol>
+<symbol id="moonbed" viewBox="0 0 120 120">
+  <path d="M84 14 A22 22 0 1 0 106 42 A17 17 0 1 1 84 14Z" fill="#ffc93c" stroke="#1f2a44" stroke-width="3"/>
+  <rect x="10" y="66" width="100" height="30" rx="8" fill="#38b6ff" stroke="#1f2a44" stroke-width="3.5"/>
+  <rect x="14" y="54" width="34" height="18" rx="8" fill="#fff" stroke="#1f2a44" stroke-width="3"/>
+  <path d="M14 96 v14 M106 96 v14" stroke="#1f2a44" stroke-width="4" stroke-linecap="round"/>
+  <path d="M60 78 Q66 83 72 78 M80 78 Q86 83 92 78" stroke="#1f2a44" stroke-width="3" fill="none" stroke-linecap="round"/>
+  <ellipse cx="58" cy="88" rx="4.5" ry="2.6" fill="#ff9aa2" opacity=".8"/><ellipse cx="94" cy="88" rx="4.5" ry="2.6" fill="#ff9aa2" opacity=".8"/>
+  <text x="30" y="40" font-family="Huninn,sans-serif" font-size="18" fill="#8a5cf6" stroke="#1f2a44" stroke-width="1">z</text>
+  <text x="44" y="26" font-family="Huninn,sans-serif" font-size="14" fill="#8a5cf6" stroke="#1f2a44" stroke-width="1">z</text>
+</symbol>
+<symbol id="granny" viewBox="0 0 120 120">
+  <circle cx="60" cy="20" r="12" fill="#e3e8f3" stroke="#1f2a44" stroke-width="3"/>
+  <path d="M26 118 C26 90 40 78 60 78 C80 78 94 90 94 118Z" fill="#ff6b6b" stroke="#1f2a44" stroke-width="3.5" stroke-linejoin="round"/>
+  <circle cx="60" cy="52" r="28" fill="#ffd9b8" stroke="#1f2a44" stroke-width="3.5"/>
+  <path d="M33 46 C36 26 84 26 87 46 C78 36 42 36 33 46Z" fill="#e3e8f3" stroke="#1f2a44" stroke-width="3" stroke-linejoin="round"/>
+  <circle cx="49" cy="52" r="7" fill="none" stroke="#1f2a44" stroke-width="2.5"/><circle cx="71" cy="52" r="7" fill="none" stroke="#1f2a44" stroke-width="2.5"/>
+  <path d="M56 52 h8" stroke="#1f2a44" stroke-width="2.5"/>
+  <circle cx="49" cy="52" r="2.6" fill="#1f2a44"/><circle cx="71" cy="52" r="2.6" fill="#1f2a44"/>
+  <ellipse cx="42" cy="63" rx="4.5" ry="2.8" fill="#ff9aa2" opacity=".8"/><ellipse cx="78" cy="63" rx="4.5" ry="2.8" fill="#ff9aa2" opacity=".8"/>
+  <path d="M54 66 Q60 71 66 66" stroke="#1f2a44" stroke-width="2.8" fill="none" stroke-linecap="round"/>
+  <rect x="50" y="88" width="20" height="28" rx="4" fill="#8a5cf6" stroke="#1f2a44" stroke-width="3"/>
+</symbol>
+<symbol id="brake" viewBox="0 0 120 120">
+  <path d="M30 10 H90 M30 110 H90" stroke="#1f2a44" stroke-width="5" stroke-linecap="round"/>
+  <path d="M36 12 C36 44 56 50 56 60 C56 70 36 76 36 108 H84 C84 76 64 70 64 60 C64 50 84 44 84 12Z" fill="#e0f4ff" stroke="#1f2a44" stroke-width="3.5" stroke-linejoin="round"/>
+  <path d="M42 104 C46 88 56 84 60 82 C64 84 74 88 78 104Z" fill="#ffc93c"/>
+  <circle cx="51" cy="34" r="3.6" fill="#1f2a44"/><circle cx="69" cy="34" r="3.6" fill="#1f2a44"/>
+  <path d="M55 42 Q60 46 65 42" stroke="#1f2a44" stroke-width="2.6" fill="none" stroke-linecap="round"/>
+</symbol>
+</defs>
+</svg>
+
+<header class="topbar">
+  <div class="wrap">
+    <a class="brand" href="../index.html"><svg aria-hidden="true"><use href="#sprout"/></svg><span><b>共好小學堂</b><small>GROW &amp; LEARN TOGETHER</small></span></a>
+    <nav class="navpills" aria-label="章節">
+      <a href="#s1">重點</a><a href="#s2">多巴胺</a><a href="#s3">停不下來</a><a href="#s4">界線</a><a href="#s5">研究</a><a href="#s7">阻力清單</a><a href="#s8">觀察表</a><a href="#quiz">測驗</a><a href="#refs">參考</a>
+      <a class="home" href="../index.html">← 回小學堂</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+<section class="hero">
+  <div class="blob" style="width:340px;height:340px;background:var(--grape-l);left:-90px;top:-80px"></div>
+  <div class="blob" style="width:260px;height:260px;background:var(--sun-l);right:-60px;top:40px"></div>
+  <div class="wrap hero-grid">
+    <div>
+      <span class="tag">✦ 科技生活小知識</span>
+      <h1>一直滑短影音，<span class="hl">是上癮嗎？</span></h1>
+      <p class="lead">說好「再一支就睡」，結果一抬頭已經半夜。這不全是意志力的問題：大腦的「獎勵預測」加上手機的無限捲動設計，很容易讓人停不下來。我們一起分清楚「習慣」和「失控」的界線，再動手幫手機加一點「煞車」。</p>
+      <a class="btn pri" href="#s1">開始認識</a><a class="btn" href="#s2b">直接跳互動區</a>
+    </div>
+    <div class="hero-art">
+      <div class="hero-say">再一支就好……真的嗎？</div>
+      <svg class="scene" viewBox="0 40 420 290" role="img" aria-label="小芽、藍鳥與星星站在草地上，旁邊漂浮著會笑的手機和沙漏">
+        <ellipse cx="210" cy="298" rx="190" ry="26" fill="#dcf7ec"/>
+        <g class="float d2"><use href="#phone" x="306" y="96" width="96" height="96"/></g>
+        <g class="float d3"><use href="#brake" x="10" y="196" width="72" height="72"/></g>
+        <use href="#bird" x="70" y="170" width="120" height="110"/>
+        <use href="#sprout" x="170" y="140" width="130" height="140"/>
+        <use href="#star" x="290" y="200" width="90" height="90"/>
+      </svg>
+    </div>
+  </div>
+  <svg class="wave" viewBox="0 0 1200 60" preserveAspectRatio="none" aria-hidden="true"><path d="M0 30 Q150 0 300 30 T600 30 T900 30 T1200 30 V60 H0Z" fill="var(--bg)"/></svg>
+</section>
+
+<section class="sec" id="s1" style="--c:var(--blue)">
+  <div class="wrap">
+    <div class="sec-head"><div class="num">1</div><div><div class="eyebrow">Key points</div><h2>先說重點</h2></div></div>
+    <div class="talk"><svg class="av" aria-hidden="true"><use href="#sprout"/></svg><div class="bubble"><b class="who-n">小芽：</b>多巴胺常被叫做「快樂物質」，其實不太對。經典研究發現，多巴胺神經元比較像在報告「<b>結果比預期好還是差</b>」，叫做「獎勵預測誤差」；它推動的是「想要、再來一次」，不等於「很快樂」。<a class="src" href="#ref1">參考 1</a><a class="src" href="#ref3">參考 3</a></div></div>
+    <div class="talk"><svg class="av" aria-hidden="true"><use href="#bird"/></svg><div class="bubble"><b class="who-n">藍鳥：</b>短影音的「下一支不知道好不好看」、滑不到底、自動接著播，都讓人很難找到自然的停止點。這是設計的問題，不只是你自制力差。<a class="src" href="#ref4">參考 4</a><a class="src" href="#ref2">參考 2</a></div></div>
+    <div class="talk"><svg class="av" aria-hidden="true"><use href="#star"/></svg><div class="bubble"><b class="who-n">星星：</b>「短影音成癮」目前<b>不是正式診斷</b>。國際疾病分類 ICD-11 正式列入的是「遊戲障礙」，要看三件事：失去控制、越來越優先、明知有害還繼續，而且通常持續 12 個月、影響到生活功能。<a class="src" href="#ref5">參考 5</a><a class="src" href="#ref6">參考 6</a></div></div>
+    <div class="remind"><b>要分清楚：</b>「滑很多」不等於「生病」，但也不代表沒事。研究看到滑越多的人，注意力、睡眠、壓力分數平均較差，可是大多是問卷「相關」研究，還不能說誰造成誰。<a class="src" href="#ref8">參考 8</a><a class="src" href="#ref9">參考 9</a> 若已經影響工作、睡眠、家人關係，或心情低落到撐不住，請找心理或精神科專業人員聊聊。</div>
+  </div>
+</section>
+
+<section class="sec alt" id="s2" style="--c:var(--coral);--c-l:var(--coral-l)">
+  <div class="wrap">
+    <div class="sec-head"><div class="num">2</div><div><div class="eyebrow">Dopamine &amp; prediction</div><h2>多巴胺不是「快樂物質」</h2></div></div>
+    <p>1997 年 Schultz、Dayan、Montague 在《Science》整理猴子實驗與學習理論：中腦的多巴胺神經元，放電的高低像在算「實際結果 − 原本預期」。這個差值就叫<b>獎勵預測誤差</b>（reward prediction error）。<a class="src" href="#ref1">參考 1</a></p>
+    <div class="rpe3">
+      <div class="card"><h3>😲 沒預期卻得到</h3>
+        <svg viewBox="0 0 200 90" aria-label="多巴胺訊號在獎勵出現時往上衝"><path d="M10 60 H90 L96 14 L102 60 H190" stroke="#ff6b6b" stroke-width="4" fill="none" stroke-linejoin="round"/><circle cx="96" cy="80" r="6" fill="#ffc93c" stroke="#1f2a44" stroke-width="2"/><text x="106" y="84" font-size="11" fill="#4a5674">獎勵</text></svg>
+        <p>突然得到好東西 → 多巴胺訊號<b>往上衝</b>（正的誤差）。大腦記下：「剛剛那樣做，值得再來一次。」</p></div>
+      <div class="card"><h3>😐 早就料到了</h3>
+        <svg viewBox="0 0 200 90" aria-label="訊號轉移到提示出現時，獎勵本身不再引起反應"><path d="M10 60 H40 L46 22 L52 60 H190" stroke="#2455c7" stroke-width="4" fill="none" stroke-linejoin="round"/><rect x="40" y="72" width="12" height="12" fill="#38b6ff" stroke="#1f2a44" stroke-width="2"/><text x="56" y="84" font-size="11" fill="#4a5674">提示</text><circle cx="130" cy="80" r="6" fill="#ffc93c" stroke="#1f2a44" stroke-width="2"/><text x="140" y="84" font-size="11" fill="#4a5674">獎勵</text></svg>
+        <p>學會「看到提示就會有獎勵」後，興奮<b>提早到提示出現時</b>；真的拿到獎勵時，訊號反而平平的。</p></div>
+      <div class="card"><h3>😞 說好的沒來</h3>
+        <svg viewBox="0 0 200 90" aria-label="預期的獎勵沒出現，訊號往下掉"><path d="M10 50 H40 L46 16 L52 50 H124 L130 80 L136 50 H190" stroke="#8a5cf6" stroke-width="4" fill="none" stroke-linejoin="round"/><rect x="40" y="72" width="12" height="12" fill="#38b6ff" stroke="#1f2a44" stroke-width="2"/><text x="138" y="84" font-size="11" fill="#4a5674">沒獎勵</text></svg>
+        <p>預期會有，結果沒有 → 訊號<b>往下掉</b>（負的誤差），大腦慢慢調低期待。</p></div>
+    </div>
+    <div class="talk"><svg class="av" aria-hidden="true"><use href="#bird"/></svg><div class="bubble"><b class="who-n">藍鳥：</b>2003 年同一個團隊再做實驗：給獎勵的機率從 0 到 100% 變化，結果在「一半一半、最不確定」的時候，多巴胺神經元出現一種慢慢升高的持續活動。<b>不確定會不會中</b>，本身就很抓人。<a class="src" href="#ref2">參考 2</a></div></div>
+    <hr class="dashed">
+    <div class="grid2">
+      <div class="card"><h3>「想要」和「喜歡」是兩回事</h3><p>密西根大學 Berridge 與 Robinson 的研究整理：大腦裡負責「想要」（incentive salience，被吸引、想去拿）的系統很大、很強，和多巴胺密切相關；真正「喜歡、享受」的感覺，由比較小又脆弱的系統負責，<b>不依賴多巴胺</b>。所以可能出現「越滑越不開心，卻還是想滑」的狀況。<a class="src" href="#ref3">參考 3</a></p></div>
+      <div class="card"><h3>這些研究的「級數」</h3><p><span class="lv mid">機轉研究</span>Schultz 與 Fiorillo 是猴子單一神經元紀錄，能說明大腦怎麼學習「預期」，但<b>不能直接證明某個 App 會讓人上癮</b>。<a class="src" href="#ref1">參考 1</a><a class="src" href="#ref2">參考 2</a></p><p><span class="lv mid">理論回顧</span>「想要 vs 喜歡」的理論主要來自藥物成癮研究，作者說它正延伸到行為成癮，但仍在累積證據。<a class="src" href="#ref3">參考 3</a></p></div>
+    </div>
+  </div>
+</section>
+
+<section class="sec" id="s2b" style="--c:var(--grape)">
+  <div class="wrap">
+    <div class="sec-head"><div class="num">✦</div><div><div class="eyebrow">Try it</div><h2>互動：滑滑看模擬器</h2></div></div>
+    <p>按「往下滑」，每支影片是隨機的：大多普通，偶爾好笑，很少才會「超好看」。右邊的柱子是<b>預測誤差</b>（這支的好看程度 − 你大腦目前的期待）。換成「固定獎勵」模式比較看看。</p>
+    <div class="card sim">
+      <div>
+        <div class="sim-phone"><div class="sim-screen" id="simScreen" aria-live="polite"><span><span class="em">📱</span>按下面的按鈕開始滑</span></div></div>
+        <div class="tc" style="margin-top:12px"><button class="btn pri" id="simGo">👆 往下滑</button><button class="btn" id="simReset">↺ 重來</button></div>
+      </div>
+      <div>
+        <div class="seg" role="group" aria-label="獎勵模式"><button id="mVar" aria-pressed="true">🎰 隨機獎勵</button><button id="mFix" aria-pressed="false">📦 固定獎勵</button></div>
+        <div class="meter" aria-hidden="true"><span class="lab" style="top:4px">比預期好 ↑</span><span class="lab" style="bottom:4px">比預期差 ↓</span><div class="zero"></div><div class="bar0" id="simBar" style="top:50%;height:0;background:var(--coral)"></div></div>
+        <div class="sim-stats">
+          <div>滑了幾支<b id="simN">0</b></div>
+          <div>大腦的期待<b id="simV">0.0</b></div>
+          <div>這次誤差<b id="simD">—</b></div>
+        </div>
+        <p id="simMsg" class="note" aria-live="polite" style="margin-top:8px">小提醒：這是用簡單學習公式做的示範，不是在測量你的多巴胺。</p>
+      </div>
+    </div>
+    <div class="talk"><svg class="av" aria-hidden="true"><use href="#star"/></svg><div class="bubble"><b class="who-n">星星：</b>多按幾次會發現：「固定獎勵」很快就沒有驚喜，柱子變平；「隨機獎勵」偶爾冒出大驚喜，柱子一直跳。這就是為什麼「下一支說不定很好看」特別難停。<a class="src" href="#ref1">參考 1</a><a class="src" href="#ref4">參考 4</a></div></div>
+  </div>
+</section>
+
+<section class="sec alt" id="s3" style="--c:var(--orange);--c-l:var(--orange-l)">
+  <div class="wrap">
+    <div class="sec-head"><div class="num">3</div><div><div class="eyebrow">Why it is hard to stop</div><h2>為什麼停不下來？四張機制卡</h2></div></div>
+    <p>德國烏爾姆大學 Montag 等人分析熱門 App，整理出六種會拉長使用時間的設計，並把它們連到經典心理學理論。以下挑出和短影音最相關的四種。<a class="src" href="#ref4">參考 4</a></p>
+    <div class="grid2">
+      <div class="card sc-mech" style="--c:var(--coral)"><span class="badge">機制 1　不定時的獎勵</span><p>偶爾才滑到真正有趣的內容，類似心理學說的「間歇增強」：獎勵什麼時候出現不一定，行為反而最難消退。作者也拿它和吃角子老虎機的機制相比。<a class="src" href="#ref4">參考 4</a><a class="src" href="#ref2">參考 2</a></p><p class="pt">「說不定下一支更好看」最勾人。</p></div>
+      <div class="card sc-mech" style="--c:var(--orange)"><span class="badge">機制 2　無限捲動</span><p>內容永遠滑不到底，沒有「一集結束」那種<b>自然停止點</b>。以前看報紙會翻到最後一頁，現在沒有最後一頁。<a class="src" href="#ref4">參考 4</a></p><p class="pt">沒有終點，就要自己畫終點。</p></div>
+      <div class="card sc-mech" style="--c:var(--grape)"><span class="badge">機制 3　自動播放</span><p>一支結束、下一支馬上開始，而且常是類似內容；「自動播放」又是預設開啟。要停下來，反而得多花力氣。<a class="src" href="#ref4">參考 4</a></p><p class="pt">預設值，決定了你大部分的行為。</p></div>
+      <div class="card sc-mech" style="--c:var(--sky)"><span class="badge">機制 4　只給你愛看的</span><p>系統依你的停留與按讚，推更多你喜歡的內容；加上按讚、留言帶來的社群回饋與比較，讓人一直想回來看。<a class="src" href="#ref4">參考 4</a></p><p class="pt">越懂你，越難放下。</p></div>
+    </div>
+    <div class="statx"><b>證據等級提醒：</b>這是一篇<b>設計分析與理論回顧</b>，作者自己也說，單一設計元素到底延長多少使用時間，需要平台內部數據才能驗證，獨立研究者通常拿不到。所以它說明「可能的機制」，不是「已證實的因果」。<a class="src" href="#ref4">參考 4</a></div>
+    <div class="talk"><svg class="av" aria-hidden="true"><use href="#sprout"/></svg><div class="bubble"><b class="who-n">小芽：</b>心情也會參與：壓力大、睡不夠、想逃開煩惱的時候，最容易一滑停不了。與其只怪自己，不如把「環境」改一改，下面第 7 章就有清單。</div></div>
+  </div>
+</section>
+
+<section class="sec" id="s4" style="--c:var(--mint)">
+  <div class="wrap">
+    <div class="sec-head"><div class="num">4</div><div><div class="eyebrow">Habit or disorder</div><h2>是習慣，還是失控？看正式診斷怎麼說</h2></div></div>
+    <div class="vs">
+      <div class="card"><span class="chip ok">正式診斷</span><h3>ICD-11「遊戲障礙」6C51</h3><p>世界衛生組織《國際疾病分類》第 11 版的正式診斷。要件：<b>①失去控制</b>（開始、頻率、多久、何時停都控制不了）<b>②越來越優先</b>（勝過其他興趣與日常）<b>③出現負面後果仍持續或加重</b>；並造成個人、家庭、社交、學業或工作上的明顯困擾或功能受損，<b>通常要持續至少 12 個月</b>，症狀很嚴重時可縮短。<a class="src" href="#ref6">參考 6</a><a class="src" href="#ref5">參考 5</a></p></div>
+      <div class="card"><span class="chip mid">需要更多研究</span><h3>DSM-5-TR「網路遊戲障礙」</h3><p>美國精神醫學會的診斷手冊，把網路遊戲障礙放在「<b>需要進一步研究的狀況</b>」章節，還不是正式診斷。提議的標準是 9 項症狀中，一年內出現 5 項以上。<a class="src" href="#ref7">參考 7</a></p></div>
+      <div class="card"><span class="chip no">不是正式診斷</span><h3>「短影音成癮」「手機成癮」</h3><p>目前兩大診斷系統都沒有這個病名。研究裡常用「問題性手機使用」（problematic smartphone use）這類問卷分數來描述，屬於研究工具，不等於醫師診斷。<a class="src" href="#ref9">參考 9</a><a class="src" href="#ref6">參考 6</a></p></div>
+    </div>
+    <div class="talk"><svg class="av" aria-hidden="true"><use href="#bird"/></svg><div class="bubble"><b class="who-n">藍鳥：</b>WHO 也說，研究顯示遊戲障礙只影響「一小部分」玩遊戲的人。喜歡、常用，和「障礙」中間還有很長一段距離。<a class="src" href="#ref5">參考 5</a></div></div>
+    <hr class="dashed">
+    <h3 class="hn">自我檢核：用 ICD-11 的角度看看自己的短影音使用</h3>
+    <p>下面借用遊戲障礙的三要件，換成短影音的說法，<b>只是幫你自我覺察</b>。短影音沒有正式診斷，所以這份清單<b>不是診斷工具</b>，勾選內容不會被儲存，重新整理就清空。</p>
+    <div class="chk" id="icdList">
+      <label><input type="checkbox">① 失去控制：常常想停卻停不下來，開始滑、滑多久、什麼時候停，都很難照自己的計畫</label>
+      <label><input type="checkbox">② 越來越優先：滑影片排擠了原本的興趣、運動、吃飯、跟家人相處或睡覺</label>
+      <label><input type="checkbox">③ 有後果還繼續：已經睡不夠、工作出錯、被家人抱怨，或自己很後悔，仍照滑甚至更多</label>
+      <label><input type="checkbox">④ 明顯影響生活：在家庭、社交、工作或學業上造成明顯困擾或功能受損</label>
+      <label><input type="checkbox">⑤ 持續很久：上面的情況已經持續好幾個月，接近一年或更久</label>
+    </div>
+    <div class="prog" aria-hidden="true"><i id="icdBar"></i></div>
+    <p><b id="icdCount">0 / 5</b>　<span id="icdMsg">勾選符合你的情況。</span></p>
+  </div>
+</section>
+
+<section class="sec alt" id="s5" style="--c:var(--sky);--c-l:var(--sky-l)">
+  <div class="wrap">
+    <div class="sec-head"><div class="num">5</div><div><div class="eyebrow">What research shows</div><h2>研究怎麼說？先看研究設計</h2></div></div>
+    <div class="grid3">
+      <div class="card tc"><svg class="icon-wrap" aria-hidden="true" viewBox="0 0 120 120"><circle cx="60" cy="60" r="50" fill="var(--sky-l)"/><use href="#phone" x="15" y="15" width="90" height="90"/></svg><div class="bignum" style="--c:var(--sky)">r = −0.38</div><p>2025 年統合分析：71 篇研究、98,299 人。短影音用越多，<b>注意力</b>分數越差（r = −0.38）；抑制控制 r = −0.41、整體認知 r = −0.34；心理健康整體 r = −0.21。<a class="src" href="#ref8">參考 8</a></p></div>
+      <div class="card tc"><svg class="icon-wrap" aria-hidden="true" viewBox="0 0 120 120"><circle cx="60" cy="60" r="50" fill="var(--grape-l)"/><use href="#moonbed" x="15" y="15" width="90" height="90"/></svg><div class="bignum" style="--c:var(--grape)">OR 2.60</div><p>兒少「問題性手機使用」統合分析：41 篇（其中 38 篇橫斷面）。有問題性使用者睡眠品質差的勝算，約是其他人的 2.6 倍（95% 信賴區間 1.39–4.85）。<a class="src" href="#ref9">參考 9</a></p></div>
+      <div class="card tc"><svg class="icon-wrap" aria-hidden="true" viewBox="0 0 120 120"><circle cx="60" cy="60" r="50" fill="var(--coral-l)"/><use href="#spark" x="15" y="15" width="90" height="90"/></svg><div class="bignum" style="--c:var(--coral)">OR 2.17</div><p>睡前用手機或平板的孩子，睡眠時間不足的勝算約 2.17 倍；就算只是「放在房間、沒用」，也有 1.79 倍。20 篇全是橫斷面研究、12 萬多人。<a class="src" href="#ref10">參考 10</a></p></div>
+    </div>
+    <div class="talk"><svg class="av" aria-hidden="true"><use href="#star"/></svg><div class="bubble"><b class="who-n">星星：</b>成人也有類似結果：2024 年一篇整理 55 篇論文、4 萬多人的統合分析，一般電子媒體使用和睡眠品質較差有關（r = 0.28），「問題性使用」和睡眠問題的關聯是 r = 0.33。<a class="src" href="#ref11">參考 11</a></div></div>
+    <hr class="dashed">
+    <div class="grid2">
+      <div>
+        <h3 class="hn">白話統計小教室</h3>
+        <div class="card">
+          <p><b>相關係數 r：</b>介於 −1 到 1，0 代表沒關係。r = −0.38 的負號代表「滑越多，注意力分數越低」，大小屬於中等。但它只說兩件事「一起變動」，<b>不說誰造成誰</b>：可能滑多讓人分心，也可能本來就容易分心的人比較愛滑。<a class="src" href="#ref8">參考 8</a></p>
+          <p><b>勝算比 OR：</b>OR 2.60 是說「睡不好」的勝算是對照組的 2.6 倍，不是說「2.6 倍的人會睡不好」。OR = 1 代表沒差。<a class="src" href="#ref9">參考 9</a></p>
+          <p><b>95% 信賴區間：</b>1.39–4.85 這麼寬，表示真正的數值可能小到 1.4、也可能大到快 5，結果還不夠精準；區間沒跨過 1，才比較像真的有關。<a class="src" href="#ref9">參考 9</a></p>
+          <p><b>異質性 I²：</b>睡前用手機那篇 I² 高達 90%，代表各研究結果差很多，合併起來的數字要保守看待。<a class="src" href="#ref10">參考 10</a></p>
+        </div>
+      </div>
+      <div>
+        <h3 class="hn">證據梯子</h3>
+        <div class="ladder">
+          <div class="rung"><b class="step">1</b><div><span class="lv hi">較強</span><b>隨機對照試驗（RCT）</b>：把人隨機分成「減少手機」和「照常用」兩組再比較，最能看因果。例：111 位大學生，3 週把手機螢幕時間降到每天 2 小時內，憂鬱症狀、壓力、睡眠、幸福感都小幅到中度改善。<a class="src" href="#ref12">參考 12</a></div></div>
+          <div class="rung"><b class="step">2</b><div><span class="lv mid">中等</span><b>世代研究</b>：同一群人追蹤一段時間，能看先後順序，但還是可能有其他因素干擾。兒少手機統合分析裡只有 3 篇是世代研究。<a class="src" href="#ref9">參考 9</a></div></div>
+          <div class="rung"><b class="step">3</b><div><span class="lv lo">較弱</span><b>橫斷面問卷</b>：某一時間點一起問「滑多久」和「睡得好不好」，目前短影音、手機研究大多是這種，只能說「相關」。<a class="src" href="#ref10">參考 10</a><a class="src" href="#ref8">參考 8</a></div></div>
+          <div class="rung"><b class="step">4</b><div><span class="lv mid">另一條線</span><b>機轉研究</b>：動物神經元紀錄告訴我們大腦怎麼學習預期，但無法直接推到「某支 App 造成臨床成癮」。<a class="src" href="#ref1">參考 1</a></div></div>
+        </div>
+      </div>
+    </div>
+    <div class="story" style="margin-top:22px">
+      <h3 class="hn" style="margin-top:0">🔬 那個 RCT 的細節與限制</h3>
+      <p>奧地利研究團隊招募 111 位健康大學生（平均每天用手機約 276 分鐘），隨機分組。3 週後，減量組的憂鬱症狀分數比對照組低約 2.11 分（95% 信賴區間 0.87–3.36），睡眠分數差約 2.59 分（0.66–4.51）；壓力差 6.91 分，但區間是 0.01–13.81，下限幾乎貼著 0，要保守看。<a class="src" href="#ref12">參考 12</a></p>
+      <p><b>限制：</b>參與者知道自己在哪一組（沒有盲化）、都是年輕學生、症狀是自己填問卷；而且實驗結束後，螢幕時間很快又回升，6 週後接近原本水準。所以「減量有幫助」有初步因果證據，但「怎麼維持」才是難題。<a class="src" href="#ref12">參考 12</a></p>
+    </div>
+  </div>
+</section>
+
+<section class="sec" id="s6" style="--c:var(--sun)">
+  <div class="wrap">
+    <div class="sec-head"><div class="num">6</div><div><div class="eyebrow">Elders scroll too</div><h2>不是只有年輕人，長輩也會滑</h2></div></div>
+    <p>財團法人台灣網路資訊中心（TWNIC）《2025 台灣網路報告》用電話訪問（市話加手機）台灣 18 歲以上民眾，有效樣本 2,142 份，2025 年 7 月底到 9 月初調查。<a class="src" href="#ref15">參考 15</a></p>
+    <div class="elder">
+      <div class="card tc"><div class="bignum" style="--c:var(--blue)">78.46%</div><p>過去 3 個月看過短影音的比例。</p></div>
+      <div class="card tc"><div class="bignum" style="--c:var(--coral)">58.04%</div><p>全體受訪者中，每天都看短影音的比例。</p></div>
+      <div class="card tc"><div class="bignum" style="--c:var(--mint)">85%</div><p>60–69 歲過去 3 個月有上網的比例。</p></div>
+      <div class="card tc"><div class="bignum" style="--c:var(--grape)">31.40%</div><p>70 歲以上看過短影音的比例；同年齡層上網率 53.80%。</p></div>
+    </div>
+    <div class="talk"><svg class="av" aria-hidden="true"><use href="#granny"/></svg><div class="bubble"><b class="who-n">小芽：</b>退休後時間多了、家人不在身邊，長輩一滑就是一下午很常見。這不是壞事，看影片也能學東西、跟孫子有話題；重點是留意<b>有沒有擠掉睡眠、散步和跟人見面的時間</b>。這些數字是「有沒有看」，不代表長輩有成癮問題。<a class="src" href="#ref15">參考 15</a></div></div>
+    <div class="redflag"><b>家人可以怎麼做：</b>不要一把搶走手機或罵「整天滑」，那常讓人更想躲起來滑。可以一起把通知關掉、約好一起散步的時間，或教長輩設定「螢幕使用時間」看看自己一天滑多久。</div>
+  </div>
+</section>
+
+<section class="sec alt" id="s7" style="--c:var(--mint);--c-l:var(--mint-l)">
+  <div class="wrap">
+    <div class="sec-head"><div class="num">7</div><div><div class="eyebrow">Add friction</div><h2>數位阻力清單：幫手機加一點煞車</h2></div></div>
+    <p>與其靠意志力硬撐，不如讓「滑」變得麻煩一點、讓「停」變得容易一點，這叫「阻力設計」。勾一勾你已經做到的：</p>
+    <div class="chk" id="frList">
+      <label><input type="checkbox"><span><b>關掉非必要通知</b>：只留電話、家人訊息等真正重要的，其他 App 的推播全關。</span></label>
+      <label><input type="checkbox"><span><b>關掉自動播放</b>：在 App 設定裡找「自動播放」，能關就關。<a class="src" href="#ref4">參考 4</a></span></label>
+      <label><input type="checkbox"><span><b>先設停止點</b>：打開前先決定「看 15 分鐘」或「看完這 5 支」，用計時器或系統的「App 使用時間限制」提醒。</span></label>
+      <label><input type="checkbox"><span><b>手機放臥室外充電</b>：睡前用、甚至只是放在房間，都和睡不夠有關聯；改用傳統鬧鐘。<a class="src" href="#ref10">參考 10</a></span></label>
+      <label><input type="checkbox"><span><b>睡前一小時不滑</b>：上床後就不再開短影音。</span></label>
+      <label><input type="checkbox"><span><b>試試灰階模式</b>：把螢幕調成黑白，一項 112 人的實驗中，灰階組的實測螢幕時間馬上明顯減少。<a class="src" href="#ref13">參考 13</a></span></label>
+      <label><input type="checkbox"><span><b>把 App 移出主畫面</b>：放進資料夾第二頁，或每次用完就登出，多一個步驟就多一次思考。</span></label>
+      <label><input type="checkbox"><span><b>準備替代活動</b>：想滑的時候改去散步、伸展、打電話給朋友、做家事或看紙本書。</span></label>
+      <label><input type="checkbox"><span><b>每週看一次螢幕使用報告</b>：用數字取代感覺，搭配下一章的兩週觀察表。</span></label>
+    </div>
+    <div class="prog" aria-hidden="true"><i id="frBar"></i></div>
+    <p><b id="frCount">0 / 9</b>　<span id="frMsg">從最簡單的一項開始就好。</span></p>
+    <p class="note">勾選狀態只存在你自己的瀏覽器（localStorage），不會上傳。</p>
+    <div class="grid2" style="margin-top:14px">
+      <div class="card"><h3>🌙 睡前滑，為什麼特別傷？</h3><p>睡前滑會把上床時間一路往後推，而短影音又沒有自然停止點。兒少研究看到睡前使用和睡眠不足、睡眠品質差、白天嗜睡都有關聯（橫斷面）。<a class="src" href="#ref10">參考 10</a> 成人的 RCT 裡，減少手機時間後睡眠分數也有改善。<a class="src" href="#ref12">參考 12</a></p><p class="pt">最簡單的一步：手機不進臥室。</p></div>
+      <div class="card"><h3>⚖️ 灰階有效，但別期待太神奇</h3><p>同一個灰階實驗也發現：螢幕時間雖然減少了，短期內幸福感與課業表現<b>沒有跟著明顯改善</b>；「自己設時間上限」那組效果比較小、比較慢。<a class="src" href="#ref13">參考 13</a></p><p class="pt">工具能幫忙減量，生活要靠替代活動填滿。</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="sec" id="s8" style="--c:var(--grape)">
+  <div class="wrap">
+    <div class="sec-head"><div class="num">8</div><div><div class="eyebrow">Two-week log</div><h2>兩週使用自我觀察表</h2></div></div>
+    <p>先別急著戒，<b>先觀察兩週</b>：每天從手機的「螢幕使用時間」抄下短影音分鐘數，記下睡前有沒有滑、睡得如何、滑完的感覺。兩週後你會比較清楚，問題是在「量」、在「時間點」，還是在「心情」。</p>
+    <div class="card">
+      <div class="sc-form">
+        <label class="field">日期<input type="date" id="lgDate"></label>
+        <label class="field">短影音分鐘數<input type="number" id="lgMin" min="0" max="1440" value="60"></label>
+        <label class="field">上床後還滑嗎<select id="lgBed"><option value="0">沒有</option><option value="1">有</option></select></label>
+        <label class="field">睡眠品質（1–5）<select id="lgSleep"><option value="1">1 很差</option><option value="2">2 偏差</option><option value="3" selected>3 普通</option><option value="4">4 不錯</option><option value="5">5 很好</option></select></label>
+        <label class="field">滑完的感覺<select id="lgFeel"><option>放鬆</option><option selected>普通</option><option>後悔</option><option>更累</option></select></label>
+      </div>
+      <label class="field">備註（例如：在等公車、心情煩、睡不著）<input type="text" id="lgNote" maxlength="60" placeholder="選填"></label>
+      <button class="btn pri" id="lgAdd">＋ 加入這一天</button><button class="btn" id="lgClearAll">清空全部</button>
+      <div class="sc-sum">
+        <div>平均每天<b id="sumMin">—</b></div>
+        <div>上床後還滑<b id="sumBed">—</b></div>
+        <div>平均睡眠品質<b id="sumSleep">—</b></div>
+        <div>覺得後悔/更累<b id="sumFeel">—</b></div>
+      </div>
+      <div class="spark" id="lgSpark" aria-hidden="true"></div>
+      <p class="note" style="margin-top:4px">柱子是每天分鐘數；紅色是「上床後還滑」的日子。</p>
+      <p id="lgMsg" class="note" aria-live="polite"></p>
+      <div class="tblw" style="margin-top:10px"><table class="t"><thead><tr><th>日期</th><th>分鐘</th><th>上床後滑</th><th>睡眠</th><th>感覺</th><th>備註</th><th></th></tr></thead><tbody id="lgBody"><tr><td colspan="7">還沒有紀錄，從今天開始吧！</td></tr></tbody></table></div>
+      <p class="note">紀錄只存在你自己的瀏覽器（localStorage），不會上傳；最多保留最近 14 筆。這是自我觀察，不是評估或診斷。</p>
+    </div>
+  </div>
+</section>
+
+<section class="sec alt" id="s9" style="--c:var(--blue);--c-l:var(--blue-l)">
+  <div class="wrap">
+    <div class="sec-head"><div class="num">9</div><div><div class="eyebrow">What evidence supports</div><h2>能說／不能說</h2></div></div>
+    <div class="cansay">
+      <div class="card yes"><h3>✅ 證據支持這樣說</h3><ul>
+        <li>多巴胺神經元的訊號和「獎勵預測誤差」有關，推動學習與「想要」，不等於快樂本身。<a class="src" href="#ref1">參考 1</a><a class="src" href="#ref3">參考 3</a></li>
+        <li>無限捲動、自動播放、不定時獎勵是會拉長使用時間的可能設計。<a class="src" href="#ref4">參考 4</a></li>
+        <li>ICD-11 正式列入的是「遊戲障礙」，要件是失控、優先、負面後果仍持續，通常 12 個月。<a class="src" href="#ref6">參考 6</a></li>
+        <li>短影音或手機使用多，和注意力、睡眠、壓力較差「有關聯」。<a class="src" href="#ref8">參考 8</a><a class="src" href="#ref9">參考 9</a></li>
+        <li>大學生的 RCT 顯示，減少手機時間 3 週，心理健康與睡眠小幅到中度改善。<a class="src" href="#ref12">參考 12</a></li>
+      </ul></div>
+      <div class="card no"><h3>❌ 證據不支持這樣說</h3><ul>
+        <li>「短影音成癮」「手機成癮」是正式疾病：兩大診斷系統都沒有。<a class="src" href="#ref7">參考 7</a></li>
+        <li>「滑短影音會讓多巴胺基線下降、大腦迴路永久受損」：目前沒有直接的人體證據。</li>
+        <li>「多巴胺排毒（dopamine fasting）能清掉多巴胺」：它不是醫學療法；避開刺激並不會讓多巴胺真的下降。這個做法原本是借用認知行為治療的「減少誘因」概念，被網路誤解成禁慾式挑戰。<a class="src" href="#ref14">參考 14</a></li>
+        <li>「問卷研究證明短影音造成注意力變差」：多數是橫斷面相關，方向還不確定。<a class="src" href="#ref8">參考 8</a></li>
+        <li>「全部禁用才是唯一辦法」：懲罰式全面禁止不見得持久，RCT 結束後使用量很快回升。<a class="src" href="#ref12">參考 12</a></li>
+      </ul></div>
+    </div>
+    <div class="talk"><svg class="av" aria-hidden="true"><use href="#sprout"/></svg><div class="bubble"><b class="who-n">小芽：</b>購物、工作、遊戲、短影音，被叫做「成癮」的證據程度都不一樣，不能一概而論。我們能做的是：先觀察、加阻力、找替代，真的影響生活再找專業幫忙。</div></div>
+  </div>
+</section>
+
+<section class="sec" id="quiz" style="--c:var(--coral)">
+  <div class="wrap">
+    <div class="sec-head"><div class="num">10</div><div><div class="eyebrow">Quick quiz</div><h2>情境小測驗</h2></div></div>
+    <div class="qz card" data-ans="1"><p><b>1.</b> 朋友說：「多巴胺就是快樂物質，滑影片很快樂所以多巴胺很多。」比較正確的說法是？</p><div class="opts"><button class="op">A. 對，多巴胺越多越快樂</button><button class="op">B. 多巴胺訊號比較像在報告「比預期好或差」，推動的是「想要」</button><button class="op">C. 多巴胺跟滑手機完全無關</button></div><div class="exp">Schultz 等人的研究指出多巴胺神經元訊號和獎勵預測誤差有關；Berridge 的理論則區分「想要」與「喜歡」，享受感不依賴多巴胺。</div></div>
+    <div class="qz card" data-ans="2"><p><b>2.</b> 阿芳阿姨每天滑短影音 2 小時，但睡得好、照常跳舞、跟朋友聚會，也能說停就停。比較適合的判斷是？</p><div class="opts"><button class="op">A. 一定是短影音成癮</button><button class="op">B. 已經符合 ICD-11 遊戲障礙</button><button class="op">C. 用很多，但沒有失控、也沒影響生活，比較像習慣</button></div><div class="exp">ICD-11 的重點是失控、越來越優先、有後果仍持續，加上功能受損與時間長度；「短影音成癮」也不是正式診斷。</div></div>
+    <div class="qz card" data-ans="0"><p><b>3.</b> 一篇新聞寫「研究證實短影音害注意力變差」，研究是一次性的問卷調查。你會怎麼看？</p><div class="opts"><button class="op">A. 這只能說兩者有關聯，不能確定誰造成誰</button><button class="op">B. 已經證明因果，一定要立刻全面禁用</button><button class="op">C. 問卷研究沒用，完全不用理</button></div><div class="exp">橫斷面研究只能看到「一起變動」；可能是滑多讓人分心，也可能是容易分心的人比較愛滑。要看因果需要 RCT 或長期追蹤。</div></div>
+    <div class="qz card" data-ans="1"><p><b>4.</b> 老王每晚躺床滑到一點，隔天很累。下列哪個做法最有研究線索、也最容易開始？</p><div class="opts"><button class="op">A. 來一次 48 小時「多巴胺排毒」</button><button class="op">B. 手機放臥室外充電，關掉自動播放和通知</button><button class="op">C. 換一支更大的手機</button></div><div class="exp">睡前使用、甚至只是手機在房間，都和睡不夠有關；關通知、關自動播放、放遠一點，是低成本的阻力設計。「多巴胺排毒」不是醫學方法。</div></div>
+    <p id="qscore" aria-live="polite">作答完會在這裡顯示分數。</p>
+  </div>
+</section>
+
+<section class="sec alt" id="refs" style="--c:var(--ink-2);--c-l:var(--blue-l)">
+  <div class="wrap">
+    <div class="sec-head"><div class="num">✦</div><div><div class="eyebrow">References</div><h2>參考資料</h2></div></div>
+    <ol class="refs">
+      <li id="ref1">Schultz W, Dayan P, Montague PR. A neural substrate of prediction and reward. <i>Science</i>. 1997;275(5306):1593–1599. <a href="https://doi.org/10.1126/science.275.5306.1593">doi:10.1126/science.275.5306.1593</a>｜<a href="https://pubmed.ncbi.nlm.nih.gov/9054347/">PMID 9054347</a><span class="gist">回顧與理論：靈長類多巴胺神經元的放電變化，像是在傳遞「獎勵預測誤差」。</span></li>
+      <li id="ref2">Fiorillo CD, Tobler PN, Schultz W. Discrete coding of reward probability and uncertainty by dopamine neurons. <i>Science</i>. 2003;299(5614):1898–1902. <a href="https://doi.org/10.1126/science.1077349">doi:10.1126/science.1077349</a>｜<a href="https://pubmed.ncbi.nlm.nih.gov/12649484/">PMID 12649484</a><span class="gist">猴子實驗：短暫反應隨獎勵機率變化；另有一種持續反應隨「不確定性」升高，機率 0.5 時最大。</span></li>
+      <li id="ref3">Berridge KC, Robinson TE. Liking, wanting, and the incentive-sensitization theory of addiction. <i>American Psychologist</i>. 2016;71(8):670–679. <a href="https://doi.org/10.1037/amp0000059">doi:10.1037/amp0000059</a>｜<a href="https://pubmed.ncbi.nlm.nih.gov/27977239/">PMID 27977239</a><span class="gist">「想要」由含中腦邊緣多巴胺的大系統產生；「喜歡」由較小系統負責、不依賴多巴胺；理論正延伸到行為成癮。</span></li>
+      <li id="ref4">Montag C, Lachmann B, Herrlich M, Zweig K. Addictive features of social media/messenger platforms and freemium games against the background of psychological and economic theories. <i>Int J Environ Res Public Health</i>. 2019;16(14):2612. <a href="https://doi.org/10.3390/ijerph16142612">doi:10.3390/ijerph16142612</a>｜<a href="https://pubmed.ncbi.nlm.nih.gov/31340426/">PMID 31340426</a><span class="gist">分析出六種延長使用的設計（含無限捲動／串流、自動播放、推薦你愛看的、社群比較），並指出單一元素效果需平台數據才能驗證。</span></li>
+      <li id="ref5">World Health Organization. Addictive behaviours: Gaming disorder（問與答）. <a href="https://www.who.int/news-room/questions-and-answers/item/addictive-behaviours-gaming-disorder">who.int</a>（查閱 2026-11-29）<span class="gist">三項特徵、通常至少 12 個月、只影響一小部分玩家。</span></li>
+      <li id="ref6">World Health Organization. ICD-11 for Mortality and Morbidity Statistics: 6C51 Gaming disorder. <a href="https://icd.who.int/browse/2024-01/mms/en#1448597234">icd.who.int</a>（查閱 2026-11-29）<span class="gist">正式定義：失控、優先程度提高、負面後果仍持續或加重；明顯困擾或功能受損；通常至少 12 個月，症狀嚴重可縮短。</span></li>
+      <li id="ref7">American Psychiatric Association. Internet Gaming（病人與家屬衛教頁）. <a href="https://www.psychiatry.org/patients-families/internet-gaming">psychiatry.org</a>（查閱 2026-11-29）<span class="gist">DSM-5-TR 將網路遊戲障礙列在「需要進一步研究的狀況」；提議標準為一年內 9 項中出現 5 項以上。</span></li>
+      <li id="ref8">Nguyen L, Walters J, Paul S, et al. Feeds, feelings, and focus: a systematic review and meta-analysis examining the cognitive and mental health correlates of short-form video use. <i>Psychological Bulletin</i>. 2025;151(9):1125–1146. <a href="https://doi.org/10.1037/bul0000498">doi:10.1037/bul0000498</a>｜<a href="https://pubmed.ncbi.nlm.nih.gov/41231585/">PMID 41231585</a><span class="gist">71 篇、98,299 人：認知 r = −.34（注意力 −.38、抑制控制 −.41）、心理健康 r = −.21；與身體意象、自尊無關聯。</span></li>
+      <li id="ref9">Sohn SY, Rees P, Wildridge B, Kalk NJ, Carter B. Prevalence of problematic smartphone usage and associated mental health outcomes amongst children and young people: a systematic review, meta-analysis and GRADE of the evidence. <i>BMC Psychiatry</i>. 2019;19(1):356. <a href="https://doi.org/10.1186/s12888-019-2350-x">doi:10.1186/s12888-019-2350-x</a>｜<a href="https://pubmed.ncbi.nlm.nih.gov/31779637/">PMID 31779637</a><span class="gist">41 篇（38 篇橫斷面、3 篇世代）：問題性使用中位盛行率 23.3%；睡眠品質差 OR 2.60（1.39–4.85）。</span></li>
+      <li id="ref10">Carter B, Rees P, Hale L, Bhattacharjee D, Paradkar MS. Association between portable screen-based media device access or use and sleep outcomes: a systematic review and meta-analysis. <i>JAMA Pediatrics</i>. 2016;170(12):1202–1208. <a href="https://doi.org/10.1001/jamapediatrics.2016.2341">doi:10.1001/jamapediatrics.2016.2341</a>｜<a href="https://pubmed.ncbi.nlm.nih.gov/27802500/">PMID 27802500</a><span class="gist">20 篇橫斷面、125,198 名兒少：睡前使用與睡眠不足 OR 2.17（1.42–3.32，I² 90%）；只放房間沒用 OR 1.79。</span></li>
+      <li id="ref11">Han X, Zhou E, Liu D. Electronic media use and sleep quality: updated systematic review and meta-analysis. <i>Journal of Medical Internet Research</i>. 2024;26:e48356. <a href="https://doi.org/10.2196/48356">doi:10.2196/48356</a>｜<a href="https://pubmed.ncbi.nlm.nih.gov/38533835/">PMID 38533835</a><span class="gist">55 篇、41,716 人：一般使用與睡眠品質下降 r = 0.28；問題性使用與睡眠問題 r = 0.33。</span></li>
+      <li id="ref12">Pieh C, Humer E, Hoenigl A, et al. Smartphone screen time reduction improves mental health: a randomized controlled trial. <i>BMC Medicine</i>. 2025;23(1):107. <a href="https://doi.org/10.1186/s12916-025-03944-z">doi:10.1186/s12916-025-03944-z</a>｜<a href="https://pubmed.ncbi.nlm.nih.gov/39985031/">PMID 39985031</a><span class="gist">111 位大學生、3 週每天 ≤2 小時：憂鬱、壓力、睡眠、幸福感小到中度改善；追蹤時螢幕時間回升。</span></li>
+      <li id="ref13">Zimmermann L, Sobolev M. Digital strategies for screen time reduction: a randomized field experiment. <i>Cyberpsychology, Behavior, and Social Networking</i>. 2023;26(1):42–49. <a href="https://doi.org/10.1089/cyber.2022.0027">doi:10.1089/cyber.2022.0027</a>｜<a href="https://pubmed.ncbi.nlm.nih.gov/36577008/">PMID 36577008</a><span class="gist">112 人田野實驗：灰階模式立即減少實測螢幕時間；設定時限效果較小較慢；短期幸福感與課業無明顯改變。</span></li>
+      <li id="ref14">Grinspoon P. Dopamine fasting: Misunderstanding science spawns a maladaptive fad. Harvard Health Publishing（哈佛健康出版部落格）. 2020-02-26. <a href="https://www.health.harvard.edu/blog/dopamine-fasting-misunderstanding-science-spawns-a-maladaptive-fad-2020022618917">health.harvard.edu</a>（查閱 2026-11-29）<span class="gist">避開刺激並不會讓多巴胺下降；原始構想是以認知行為治療為基礎的誘因控制，被廣泛誤解。</span></li>
+      <li id="ref15">財團法人台灣網路資訊中心（TWNIC）. 2025 台灣網路報告（摘要版）. <a href="https://report.twnic.tw/2025/en/assets/download/TWNIC_TaiwanInternetReport_2025_CH_summary.pdf">report.twnic.tw</a>（查閱 2026-11-29）<span class="gist">電話調查 2,142 份：78.46% 看過短影音、58.04% 每天看；60–69 歲上網率 85%、70 歲以上 53.80%，70 歲以上看短影音 31.40%。</span></li>
+    </ol>
+  </div>
+</section>
+
+<div class="wrap">
+  <div class="warnbox" role="note" aria-label="重要聲明">
+    <div class="in">
+      <h2 class="hn">⚠ 重要聲明｜請先看這裡</h2>
+      <div class="first">本站資訊僅供參考，實際以醫療專業人員評估為準。</div>
+      <ul>
+        <li>僅供參考：本頁是一般衛教整理，不構成醫療、投資或法律建議，也不能取代診斷；頁面上的檢核清單與模擬器都不是診斷工具。</li>
+        <li>無任何推薦或行銷：本頁不推薦特定 App、產品或服務，也沒有任何業配。</li>
+        <li>資料時點：資料以2026年10月底前公開資料為準，查核於2026年11月29日。</li>
+        <li>以專業評估為準：個人狀況請以醫師、臨床心理師等專業人員的評估為準。</li>
+        <li>使用前查證：診斷分類、調查數據與 App 設定方式可能更新，使用前請再查證最新官方資料。</li>
+      </ul>
+      <p style="margin:12px 0 0">心情持續低落、壓力大到撐不住，或用滑手機來躲開難受的感覺時，請找人聊聊：</p><div class="help"><span>📞 1925 安心專線（24 小時）</span><span>📞 1995 生命線</span><span>🚑 緊急危險請撥 119</span></div>
+    </div>
+  </div>
+</div>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="pals"><svg aria-hidden="true"><use href="#sprout"/></svg><svg aria-hidden="true"><use href="#bird"/></svg><svg aria-hidden="true"><use href="#star"/></svg></div>
+    <p class="motto">每一次多懂一點，都是送給自己的小禮物。</p>
+    <div class="strip">滑不到底的時候，自己畫一個終點：關通知、設停止點、手機不進臥室。</div>
+    <p><a href="../index.html">← 回共好小學堂</a></p>
+    <small>共好小學堂 ✦ 一起學習，一起共好</small>
+    <small>本頁插圖為原創 SVG 卡通繪製｜整理日期 2026-11-29</small>
+  </div>
+</footer>
+<button id="toTop" aria-label="回到頂端">↑</button>
+<script>
+(function(){
+  var tt=document.getElementById('toTop');
+  window.addEventListener('scroll',function(){tt.classList.toggle('show',window.scrollY>600)});
+  tt.addEventListener('click',function(){window.scrollTo({top:0,behavior:'smooth'})});
+  var qs=document.querySelectorAll('.qz'),score=0,done=0;
+  qs.forEach(function(q){
+    var ans=+q.dataset.ans,ops=q.querySelectorAll('.op');
+    ops.forEach(function(b,i){b.addEventListener('click',function(){
+      if(q.classList.contains('done'))return;
+      q.classList.add('done');done++;
+      ops[ans].classList.add('ok');
+      if(i===ans){score++}else{b.classList.add('bad')}
+      var s=document.getElementById('qscore');
+      if(s&&done===qs.length){s.textContent='你答對了 '+score+' / '+qs.length+' 題！'+(score===qs.length?'太厲害了 🎉':'看看解說，再複習一下就更穩了。')}
+    })});
+  });
+  window.ksEsc=function(s){return String(s).replace(/[&<>"']/g,function(c){return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]})};
+  window.ksStore={get:function(k){try{return JSON.parse(localStorage.getItem(k))}catch(e){return null}},set:function(k,v){try{localStorage.setItem(k,JSON.stringify(v))}catch(e){}}};
+})();
+
+// SCROLL: reward prediction simulator (demo model)
+(function(){
+  var $=function(id){return document.getElementById(id)};
+  var mode='var',V=0,n=0,ALPHA=0.3;
+  var clips=[{p:.7,r:1,em:'😐',t:'普通的影片',c:'g1'},{p:.2,r:3,em:'😄',t:'有點好笑！',c:'g2'},{p:.1,r:8,em:'🤩',t:'超好看！',c:'g3'}];
+  function draw(){
+    if(mode==='fix')return {r:2,em:'🙂',t:'還不錯的影片',c:'g2'};
+    var x=Math.random(),a=0;for(var i=0;i<clips.length;i++){a+=clips[i].p;if(x<a)return clips[i]}return clips[0];
+  }
+  function setBar(d){
+    var bar=$('simBar'),h=Math.min(70,Math.abs(d)*10);
+    if(d>=0){bar.style.top=(75-h)+'px';bar.style.height=h+'px';bar.style.background='var(--coral)'}
+    else{bar.style.top='75px';bar.style.height=h+'px';bar.style.background='var(--grape)'}
+  }
+  $('simGo').addEventListener('click',function(){
+    var c=draw(),d=c.r-V;V=V+ALPHA*d;n++;
+    var s=$('simScreen');s.className='sim-screen '+c.c;s.innerHTML='<span><span class="em">'+c.em+'</span>'+c.t+'</span>';
+    $('simN').textContent=n;$('simV').textContent=V.toFixed(1);$('simD').textContent=(d>0?'+':'')+d.toFixed(1);setBar(d);
+    var m;
+    if(d>2)m='大驚喜！正的預測誤差很大，大腦記下「再滑一支說不定又有」。';
+    else if(d>0.3)m='比預期好一點，訊號微微往上。';
+    else if(d<-0.3)m='比預期差，訊號往下；但下一支「說不定」很好看……';
+    else m='跟預期差不多，訊號平平的，沒什麼驚喜。';
+    if(mode==='fix'&&n>=6)m+=' 固定獎勵滑久了，期待追上實際，誤差趨近 0。';
+    $('simMsg').textContent=m;
+  });
+  function reset(){V=0;n=0;$('simN').textContent='0';$('simV').textContent='0.0';$('simD').textContent='—';setBar(0);$('simScreen').className='sim-screen';$('simScreen').innerHTML='<span><span class="em">📱</span>按下面的按鈕開始滑</span>';$('simMsg').textContent='小提醒：這是用簡單學習公式做的示範，不是在測量你的多巴胺。'}
+  $('simReset').addEventListener('click',reset);
+  function setMode(m){mode=m;$('mVar').setAttribute('aria-pressed',m==='var');$('mFix').setAttribute('aria-pressed',m==='fix');reset()}
+  $('mVar').addEventListener('click',function(){setMode('var')});
+  $('mFix').addEventListener('click',function(){setMode('fix')});
+})();
+
+// SCROLL: ICD-11 self-check (not stored)
+(function(){
+  var boxes=[].slice.call(document.querySelectorAll('#icdList input'));
+  function upd(){var n=boxes.filter(function(b){return b.checked}).length,core=boxes.slice(0,3).every(function(b){return b.checked});
+    document.getElementById('icdCount').textContent=n+' / '+boxes.length;
+    document.getElementById('icdBar').style.width=(n/boxes.length*100)+'%';
+    var m;
+    if(n===0)m='勾選符合你的情況。';
+    else if(core&&boxes[3].checked)m='三個核心情況都有，而且已影響生活：這已經不只是「習慣」，建議找身心科、臨床心理師或家醫科談談，讓專業的人幫你評估。';
+    else if(n>=2)m='有幾項符合：先用下面的阻力清單和兩週觀察表看看能不能調回來；若越來越難控制，請找專業人員聊聊。';
+    else m='有 1 項符合：很多人都會這樣，留意它有沒有變多就好。';
+    document.getElementById('icdMsg').textContent=m;}
+  boxes.forEach(function(b){b.addEventListener('change',upd)});upd();
+})();
+
+// SCROLL: friction checklist (stored)
+(function(){
+  var KEY='gungho-ks-scroll-friction';
+  var boxes=[].slice.call(document.querySelectorAll('#frList input'));
+  var saved=ksStore.get(KEY);if(Array.isArray(saved))boxes.forEach(function(b,i){b.checked=!!saved[i]});
+  function upd(){var n=boxes.filter(function(b){return b.checked}).length;
+    document.getElementById('frCount').textContent=n+' / '+boxes.length;
+    document.getElementById('frBar').style.width=(n/boxes.length*100)+'%';
+    document.getElementById('frMsg').textContent=n===0?'從最簡單的一項開始就好。':n===boxes.length?'全部完成！你的手機已經裝好煞車了 🎉':'已完成 '+n+' 項，再挑一項試試看。';}
+  boxes.forEach(function(b){b.addEventListener('change',function(){ksStore.set(KEY,boxes.map(function(x){return x.checked}));upd()})});upd();
+})();
+
+// SCROLL: two-week log (stored)
+(function(){
+  var KEY='gungho-ks-scroll-log';
+  var rows=ksStore.get(KEY);if(!Array.isArray(rows))rows=[];
+  var $=function(id){return document.getElementById(id)};
+  var d=new Date();$('lgDate').value=d.getFullYear()+'-'+String(d.getMonth()+1).padStart(2,'0')+'-'+String(d.getDate()).padStart(2,'0');
+  function render(){
+    var tb=$('lgBody'),sp=$('lgSpark');
+    if(!rows.length){tb.innerHTML='<tr><td colspan="7">還沒有紀錄，從今天開始吧！</td></tr>';sp.innerHTML='';['sumMin','sumBed','sumSleep','sumFeel'].forEach(function(k){$(k).textContent='—'});$('lgMsg').textContent='';return}
+    rows.sort(function(a,b){return a.date<b.date?-1:1});
+    tb.innerHTML=rows.map(function(r,i){return '<tr><td>'+ksEsc(r.date)+'</td><td>'+ksEsc(r.min)+'</td><td>'+(+r.bed?'有':'沒有')+'</td><td>'+ksEsc(r.sleep)+'</td><td>'+ksEsc(r.feel)+'</td><td>'+ksEsc(r.note||'')+'</td><td><button class="xbtn" data-i="'+i+'" aria-label="刪除這筆">刪除</button></td></tr>'}).join('');
+    var mx=Math.max.apply(null,rows.map(function(r){return +r.min}).concat([1]));
+    sp.innerHTML=rows.map(function(r){return '<i class="'+(+r.bed?'bed':'')+'" style="height:'+Math.max(4,Math.round(+r.min/mx*100))+'%" title="'+ksEsc(r.date)+'"></i>'}).join('');
+    var n=rows.length,m=0,b=0,s=0,f=0;rows.forEach(function(r){m+=+r.min;b+=+r.bed;s+=+r.sleep;if(r.feel==='後悔'||r.feel==='更累')f++});
+    $('sumMin').textContent=Math.round(m/n)+' 分';$('sumBed').textContent=b+' / '+n+' 天';$('sumSleep').textContent=(s/n).toFixed(1)+' / 5';$('sumFeel').textContent=f+' 天';
+    var msg='已記錄 '+n+' / 14 天。';
+    if(n>=7){
+      var bs=0,bn=0,ns=0,nn=0;rows.forEach(function(r){if(+r.bed){bs+=+r.sleep;bn++}else{ns+=+r.sleep;nn++}});
+      if(bn&&nn&&bs/bn<ns/nn-0.4)msg+=' 你「上床後還滑」的日子，睡眠品質平均比較差，可以先從手機不進臥室開始。';
+      if(f/n>=0.5)msg+=' 有一半以上的日子滑完覺得後悔或更累，值得想想：那時候是不是累了、煩了，想找個地方躲一下？';
+    }
+    $('lgMsg').textContent=msg;
+  }
+  $('lgAdd').addEventListener('click',function(){
+    var feels=['放鬆','普通','後悔','更累'];
+    var r={date:$('lgDate').value,min:Math.max(0,Math.min(1440,parseInt($('lgMin').value,10)||0)),bed:$('lgBed').value==='1'?1:0,sleep:Math.max(1,Math.min(5,parseInt($('lgSleep').value,10)||3)),feel:feels.indexOf($('lgFeel').value)>=0?$('lgFeel').value:'普通',note:$('lgNote').value.slice(0,60)};
+    if(!r.date){$('lgMsg').textContent='請先選日期。';return}
+    rows=rows.filter(function(x){return x.date!==r.date});rows.push(r);
+    rows.sort(function(a,b){return a.date<b.date?-1:1});if(rows.length>14)rows=rows.slice(rows.length-14);
+    ksStore.set(KEY,rows);$('lgNote').value='';render();
+  });
+  $('lgBody').addEventListener('click',function(e){var b=e.target.closest('.xbtn');if(!b)return;rows.splice(+b.dataset.i,1);ksStore.set(KEY,rows);render()});
+  $('lgClearAll').addEventListener('click',function(){if(!confirm('確定要清空全部紀錄嗎？'))return;rows=[];ksStore.set(KEY,rows);render()});
+  render();
+})();
+</script>
+</body>
+</html>
