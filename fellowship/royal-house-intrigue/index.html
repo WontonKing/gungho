@@ -1,0 +1,439 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>帝王家的權與謀</title>
+<meta name="description" content="撒母耳記下第十五章查經：押沙龍的偽善與欺騙、大衛的退讓與信心，以及十個妃嬪留下的伏筆。">
+<meta property="og:type" content="article">
+<meta property="og:title" content="帝王家的權與謀">
+<meta property="og:description" content="人的計謀，與神的護理">
+<meta property="og:url" content="https://www.gungho.idv.tw/fellowship/royal-house-intrigue/">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;500;700&family=Noto+Serif+TC:wght@500;700;900&display=swap">
+<style>
+:root{
+  --bg:#FBF8F1; --paper:#FFFDF8; --ink:#2E2A24; --ink2:#5A5146; --line:#E8DFCC;
+  --gold:#B8893B; --gold-soft:#F3E6C8; --sky:#5E8FBF; --sky-soft:#E4EEF7;
+  --clay:#B9562F; --clay-soft:#F6E2D8; --olive:#6F8A5A; --olive-soft:#E7EEDF;
+  --serif:'Noto Serif TC','PMingLiU',Georgia,serif; --sans:'Noto Sans TC','Microsoft JhengHei',Arial,sans-serif;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:64px}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:var(--sans);font-size:18px;line-height:1.85;
+  background-image:radial-gradient(1200px 600px at 85% -10%,rgba(184,137,59,.14),transparent 60%),radial-gradient(900px 500px at -10% 30%,rgba(94,143,191,.10),transparent 60%);
+  background-attachment:fixed}
+h1,h2,h3,h4{font-family:var(--serif);line-height:1.35;margin:0}
+a{color:var(--sky)}
+#progress{position:fixed;top:0;left:0;height:3px;width:0;background:linear-gradient(90deg,var(--gold),var(--clay));z-index:60}
+header.top{position:sticky;top:0;z-index:50;background:rgba(251,248,241,.92);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+.top .in{max-width:1080px;margin:0 auto;display:flex;align-items:center;gap:16px;padding:10px 20px}
+.brand{font-family:var(--serif);font-weight:700;color:var(--ink);text-decoration:none;white-space:nowrap}
+nav.toc{display:flex;gap:4px;overflow-x:auto;scrollbar-width:none}
+nav.toc::-webkit-scrollbar{display:none}
+nav.toc a{font-size:15px;color:var(--ink2);text-decoration:none;padding:4px 10px;border-radius:999px;white-space:nowrap}
+nav.toc a:hover,nav.toc a.on{background:var(--gold-soft);color:var(--ink)}
+main{max-width:880px;margin:0 auto;padding:0 20px 40px}
+.hero{position:relative;text-align:center;padding:96px 0 72px}
+.hero::before{content:"";position:absolute;left:50%;top:40px;width:520px;height:520px;max-width:100%;transform:translateX(-50%);
+  background:radial-gradient(circle,rgba(243,230,200,.9),rgba(243,230,200,0) 65%);z-index:-1}
+.eyebrow{font-size:15px;letter-spacing:.18em;color:var(--gold);font-weight:700}
+.hero h1{font-size:clamp(40px,7vw,68px);font-weight:900;margin:14px 0 12px;letter-spacing:.06em}
+.hero .sub{font-family:var(--serif);font-size:clamp(19px,3vw,24px);color:var(--ink2);margin:0}
+.hero .meta{margin-top:22px;font-size:15px;color:var(--ink2)}
+section.sec{padding:56px 0 24px;border-top:1px solid var(--line)}
+.sec>.eyebrow{display:block;margin-bottom:6px}
+.sec h2{font-size:clamp(26px,4.4vw,34px);margin-bottom:20px}
+.sec h3{font-size:22px;margin:30px 0 12px}
+p{margin:0 0 16px}
+blockquote.verse{margin:0 0 14px;padding:12px 18px;border-left:4px solid var(--gold);background:var(--paper);border-radius:0 12px 12px 0;font-family:var(--serif);font-size:19px}
+.ref{font-family:var(--sans);font-size:14px;font-weight:700;color:var(--sky);background:var(--sky-soft);border:1px solid #C9DBEC;border-radius:999px;padding:1px 10px;margin:0 2px;cursor:pointer;vertical-align:1px;line-height:1.6}
+.ref:hover,.ref:focus-visible{background:#D3E3F2;outline:none}
+.takeaway{margin:24px 0 8px;padding:6px 0 6px 18px;border-left:4px solid var(--gold);font-family:var(--serif);font-size:20px;font-weight:700;color:var(--ink)}
+.reflect{background:var(--olive-soft);border-radius:14px;padding:18px 22px;margin:22px 0}
+.reflect h4{font-size:17px;color:var(--olive);margin-bottom:6px;font-family:var(--sans)}
+.reflect ol,.reflect ul{margin:0;padding-left:22px}
+.reflect li{margin-bottom:6px}
+.aside{border:2px dashed #D9C79F;border-radius:12px;padding:12px 18px;margin:18px 0;font-size:16px;color:var(--ink2)}
+.aside b{color:var(--gold)}
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:16px;margin:18px 0}
+.cards.four{grid-template-columns:repeat(4,1fr)}
+@media (max-width:820px){.cards.four{grid-template-columns:1fr 1fr}}
+.card{background:var(--paper);border:1px solid var(--line);border-radius:14px;padding:18px 20px}
+.card h4{font-size:19px;margin-bottom:6px}
+.card .tag{font-size:13px;font-weight:700;color:var(--clay);letter-spacing:.08em}
+.card p{margin:0;font-size:16.5px;color:var(--ink2)}
+.card.hl{background:var(--clay-soft);border-color:#EBC7B6}
+.pair{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin:18px 0}
+.pair .card h4{color:var(--sky)}
+.pair .card.b h4{color:var(--olive)}
+.pills{display:flex;flex-wrap:wrap;align-items:center;gap:8px;margin:18px 0}
+.pill{background:var(--paper);border:1px solid var(--line);border-radius:999px;padding:6px 16px;font-weight:700;font-size:16px}
+.pill small{color:var(--clay);font-weight:700;margin-right:6px}
+.pill.hl{background:var(--gold-soft);border-color:#E4CF9F}
+.arrow{color:var(--gold);font-weight:700}
+.statement{text-align:center;padding:36px 24px;margin:12px 0 24px;background:linear-gradient(180deg,var(--gold-soft),rgba(243,230,200,.2));border-radius:18px}
+.statement q{display:block;font-family:var(--serif);font-size:clamp(22px,3.6vw,30px);font-weight:700;line-height:1.6;quotes:"「" "」"}
+.statement p{margin:14px 0 0;color:var(--ink2)}
+.timeline{list-style:none;margin:18px 0;padding:0;position:relative}
+.timeline::before{content:"";position:absolute;left:92px;top:8px;bottom:8px;width:2px;background:var(--line)}
+.timeline li{display:grid;grid-template-columns:80px 1fr;gap:28px;padding:10px 0;position:relative}
+.timeline li::before{content:"";position:absolute;left:87px;top:20px;width:12px;height:12px;border-radius:50%;background:var(--paper);border:2px solid var(--gold)}
+.timeline li.key::before{background:var(--clay);border-color:var(--clay)}
+.timeline .when{text-align:right}
+.timeline .what b{display:block;font-family:var(--serif);font-size:17px;color:var(--clay)}
+.timeline .what span{font-size:16.5px;color:var(--ink2)}
+.chat{display:flex;flex-direction:column;gap:12px;margin:18px 0}
+.bubble{max-width:82%;padding:12px 16px;border-radius:16px;font-size:16.5px;position:relative}
+.bubble .who{display:block;font-size:13px;font-weight:700;letter-spacing:.06em;margin-bottom:2px}
+.bubble.l{align-self:flex-start;background:var(--sky-soft);border-bottom-left-radius:4px}
+.bubble.l .who{color:var(--sky)}
+.bubble.r{align-self:flex-end;background:var(--gold-soft);border-bottom-right-radius:4px}
+.bubble.r .who{color:var(--gold)}
+table.cmp{width:100%;border-collapse:collapse;margin:18px 0;background:var(--paper);border-radius:14px;overflow:hidden;font-size:16.5px}
+.cmp th{background:var(--ink);color:#FBF5EA;font-family:var(--serif);text-align:left;padding:10px 14px}
+.cmp td{padding:10px 14px;border-bottom:1px solid var(--line);vertical-align:top}
+.cmp td:first-child{font-weight:700;color:var(--clay);white-space:nowrap}
+.steps{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin:20px 0;counter-reset:st}
+.step{background:var(--paper);border:1px solid var(--line);border-radius:14px;padding:18px;position:relative}
+.step .no{display:inline-block;width:30px;height:30px;border-radius:50%;background:var(--gold);color:#fff;text-align:center;line-height:30px;font-weight:700;margin-bottom:8px}
+.step h4{font-size:18px;margin-bottom:8px}
+.step ul{margin:0;padding-left:20px;font-size:16px;color:var(--ink2)}
+.step:not(:last-child)::after{content:"→";position:absolute;right:-13px;top:44%;color:var(--gold);font-weight:700;font-size:20px;background:var(--bg);line-height:1}
+.conclusion{background:var(--ink);color:#F6EEDF;border-radius:16px;padding:20px 24px;margin:16px 0}
+.conclusion b{color:#E8C27A;font-family:var(--serif);font-size:20px;display:block;margin-bottom:4px}
+.prayer{background:linear-gradient(135deg,var(--sky-soft),var(--paper));border:1px solid #C9DBEC;border-radius:16px;padding:22px 26px;margin:24px 0;font-family:var(--serif)}
+.prayer h4{color:var(--sky);margin-bottom:8px;font-family:var(--sans);font-size:17px}
+figure.illus{margin:28px 0;background:var(--paper);border:1px solid var(--line);border-radius:16px;overflow:hidden;position:relative}
+figure.illus svg{display:block;width:100%;height:auto}
+figure.illus figcaption{padding:10px 16px 12px;font-size:15px;color:var(--ink2);border-top:1px solid var(--line)}
+figure.illus .badge{position:absolute;right:10px;bottom:52px;font-size:12px;color:var(--ink2);background:rgba(255,253,248,.85);border-radius:6px;padding:1px 8px}
+.refs h3{font-size:19px}
+.refs ol{padding-left:22px;font-size:15.5px}
+.refs li{margin-bottom:4px}
+footer{text-align:center;color:var(--ink2);font-size:14px;padding:36px 20px 48px;border-top:1px solid var(--line);max-width:880px;margin:0 auto}
+dialog{border:none;border-radius:18px;padding:0;max-width:640px;width:calc(100% - 32px);box-shadow:0 20px 60px rgba(46,42,36,.25);background:var(--paper);color:var(--ink)}
+dialog::backdrop{background:rgba(46,42,36,.35)}
+.dlg-h{display:flex;justify-content:space-between;align-items:center;padding:16px 20px;border-bottom:1px solid var(--line)}
+.dlg-h h3{font-size:20px}
+.dlg-x{border:none;background:var(--gold-soft);border-radius:999px;width:34px;height:34px;font-size:18px;cursor:pointer}
+.dlg-b{padding:16px 20px;max-height:55vh;overflow:auto;font-family:var(--serif);font-size:18px}
+.dlg-b sup{color:var(--clay);font-family:var(--sans);font-weight:700;font-size:12px;margin-right:4px}
+.dlg-b p{margin:0 0 8px}
+.dlg-f{padding:12px 20px 16px;border-top:1px solid var(--line);font-size:14px;display:flex;flex-wrap:wrap;gap:8px 14px;color:var(--ink2)}
+.reveal{opacity:0;transform:translateY(14px);transition:opacity .6s ease,transform .6s ease}
+.reveal.in{opacity:1;transform:none}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}.reveal{opacity:1;transform:none;transition:none}}
+@media (max-width:640px){
+  body{font-size:17px}
+  .pair{grid-template-columns:1fr}
+  .steps{grid-template-columns:1fr}
+  .step:not(:last-child)::after{content:"↓";right:auto;left:50%;top:auto;bottom:-16px;transform:translateX(-50%)}
+  .timeline::before{left:62px}
+  .timeline li{grid-template-columns:54px 1fr;gap:24px}
+  .timeline li::before{left:57px}
+  .bubble{max-width:94%}
+  .brand{font-size:15px}
+}
+@media print{
+  header.top,#progress,dialog,.dlg-x{display:none!important}
+  body{background:#fff;font-size:12pt}
+  .reveal{opacity:1;transform:none}
+  section.sec{break-inside:auto}
+  figure.illus,.card,.step,table.cmp{break-inside:avoid}
+  .ref{border:none;background:none;padding:0;color:var(--ink)}
+}
+</style>
+</head>
+<body>
+<div id="progress"></div>
+<header class="top"><div class="in">
+<a class="brand" href="#top">帝王家的權與謀</a>
+<nav class="toc">
+<a href="#structure">結構</a><a href="#plot">謀叛</a><a href="#flight">出逃</a><a href="#concubines">十個妃嬪</a><a href="#journey">同行</a><a href="#mount">上山</a><a href="#contrast">主軸</a><a href="#family">父與子</a><a href="#summary">總結</a><a href="#apply">回應</a><a href="#refs">參考</a>
+</nav></div></header>
+
+<main id="top">
+<section class="hero">
+<span class="eyebrow">查經討論 ｜ 舊約 ｜ 撒母耳記下 15:1–37</span>
+<h1>帝王家的權與謀</h1>
+<p class="sub">人的計謀，與神的護理</p>
+<p class="meta">經文引用：《和合本》 · 點選藍色經文標籤可展開全文</p>
+</section>
+
+<section class="sec reveal" id="structure">
+<span class="eyebrow">全章結構</span>
+<h2>一章四段：從城門到橄欖山頂</h2>
+<div class="pills">
+<span class="pill"><small>1–12</small>謀叛</span><span class="arrow">→</span>
+<span class="pill hl"><small>13–16</small>出逃</span><span class="arrow">→</span>
+<span class="pill"><small>17–29</small>同行</span><span class="arrow">→</span>
+<span class="pill"><small>30–37</small>上山</span>
+</div>
+<div class="cards four">
+<div class="card"><span class="tag">1–12 節</span><h4>謀叛</h4><p>押沙龍在城門口收買人心，借還願之名到希伯崙稱王。</p></div>
+<div class="card hl"><span class="tag">13–16 節</span><h4>出逃</h4><p>大衛決定離城，帶全家出去，卻留下十個妃嬪看守宮殿。</p></div>
+<div class="card"><span class="tag">17–29 節</span><h4>同行</h4><p>以太誓死跟隨；大衛把約櫃送回城，把結果交給神。</p></div>
+<div class="card"><span class="tag">30–37 節</span><h4>上山</h4><p>大衛哀哭上山、禱告，戶篩被差回城破壞亞希多弗的計謀。</p></div>
+</div>
+<p class="takeaway">第 16 節落在「謀叛」和「出逃」的交界，一句話單獨成段，是全章的轉折，也是連到前後章的線頭。</p>
+</section>
+
+<section class="sec reveal" id="plot">
+<span class="eyebrow">一｜偽善　1–6 節</span>
+<h2>站在城門口的「好人」</h2>
+<blockquote class="verse">押沙龍常常早晨起來，站在城門的道旁……押沙龍對他說：「你的事有情有理，無奈王沒有委人聽你伸訴。」<button class="ref" data-r="2Sa15:1-6">撒下 15:2–3</button></blockquote>
+<blockquote class="verse">「恨不得我作國中的士師！凡有爭訟求審判的到我這裡來，我必秉公判斷。」<button class="ref" data-r="2Sa15:1-6">撒下 15:4</button></blockquote>
+<blockquote class="verse">押沙龍就伸手拉住他，與他親嘴……這樣，押沙龍暗中得了以色列人的心。<button class="ref" data-r="2Sa15:1-6">撒下 15:5–6</button></blockquote>
+<p>第 1 節的車馬和五十人，是在擺出王的排場。第 6 節「暗中得了人心」，原文有「偷」的意思：他偷走的不是王位，是人心。</p>
+<figure class="illus" id="ill-gate"><svg viewBox="0 0 800 360" role="img" aria-label="清晨的城門與道旁，一個身影伸手拉住前來的人" xmlns="http://www.w3.org/2000/svg"><defs><linearGradient id="g1" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#F8EBD0"/><stop offset="1" stop-color="#FBF8F1"/></linearGradient><radialGradient id="g1s"><stop offset="0" stop-color="#F6D58E"/><stop offset="1" stop-color="#F6D58E" stop-opacity="0"/></radialGradient></defs><rect width="800" height="360" fill="url(#g1)"/><circle cx="150" cy="96" r="90" fill="url(#g1s)"/><circle cx="150" cy="96" r="30" fill="#F2C66D"/><path d="M0 270 L800 250 L800 360 L0 360 Z" fill="#E9DCC0"/><path d="M380 120 L800 120 L800 262 L380 268 Z" fill="#D8C7A4"/><rect x="384" y="104" width="22" height="18" fill="#D8C7A4"/><rect x="422" y="104" width="22" height="18" fill="#D8C7A4"/><rect x="460" y="104" width="22" height="18" fill="#D8C7A4"/><rect x="498" y="104" width="22" height="18" fill="#D8C7A4"/><rect x="536" y="104" width="22" height="18" fill="#D8C7A4"/><rect x="574" y="104" width="22" height="18" fill="#D8C7A4"/><rect x="612" y="104" width="22" height="18" fill="#D8C7A4"/><rect x="650" y="104" width="22" height="18" fill="#D8C7A4"/><rect x="688" y="104" width="22" height="18" fill="#D8C7A4"/><rect x="726" y="104" width="22" height="18" fill="#D8C7A4"/><rect x="764" y="104" width="22" height="18" fill="#D8C7A4"/><rect x="392" y="136" width="30" height="2" fill="#C9B58D" opacity=".7"/><rect x="433" y="136" width="30" height="2" fill="#C9B58D" opacity=".7"/><rect x="474" y="136" width="30" height="2" fill="#C9B58D" opacity=".7"/><rect x="515" y="136" width="30" height="2" fill="#C9B58D" opacity=".7"/><rect x="556" y="136" width="30" height="2" fill="#C9B58D" opacity=".7"/><rect x="597" y="136" width="30" height="2" fill="#C9B58D" opacity=".7"/><rect x="638" y="136" width="30" height="2" fill="#C9B58D" opacity=".7"/><rect x="679" y="136" width="30" height="2" fill="#C9B58D" opacity=".7"/><rect x="720" y="136" width="30" height="2" fill="#C9B58D" opacity=".7"/><rect x="761" y="136" width="30" height="2" fill="#C9B58D" opacity=".7"/><rect x="410" y="174" width="30" height="2" fill="#C9B58D" opacity=".7"/><rect x="451" y="174" width="30" height="2" fill="#C9B58D" opacity=".7"/><rect x="492" y="174" width="30" height="2" fill="#C9B58D" opacity=".7"/><rect x="533" y="174" width="30" height="2" fill="#C9B58D" opacity=".7"/><rect x="574" y="174" width="30" height="2" fill="#C9B58D" opacity=".7"/><rect x="615" y="174" width="30" height="2" fill="#C9B58D" opacity=".7"/><rect x="656" y="174" width="30" height="2" fill="#C9B58D" opacity=".7"/><rect x="697" y="174" width="30" height="2" fill="#C9B58D" opacity=".7"/><rect x="738" y="174" width="30" height="2" fill="#C9B58D" opacity=".7"/><rect x="779" y="174" width="30" height="2" fill="#C9B58D" opacity=".7"/><rect x="392" y="212" width="30" height="2" fill="#C9B58D" opacity=".7"/><rect x="433" y="212" width="30" height="2" fill="#C9B58D" opacity=".7"/><rect x="474" y="212" width="30" height="2" fill="#C9B58D" opacity=".7"/><rect x="515" y="212" width="30" height="2" fill="#C9B58D" opacity=".7"/><rect x="556" y="212" width="30" height="2" fill="#C9B58D" opacity=".7"/><rect x="597" y="212" width="30" height="2" fill="#C9B58D" opacity=".7"/><rect x="638" y="212" width="30" height="2" fill="#C9B58D" opacity=".7"/><rect x="679" y="212" width="30" height="2" fill="#C9B58D" opacity=".7"/><rect x="720" y="212" width="30" height="2" fill="#C9B58D" opacity=".7"/><rect x="761" y="212" width="30" height="2" fill="#C9B58D" opacity=".7"/><path d="M530 266 L530 186 Q570 146 610 186 L610 264 Z" fill="#7C6A51"/><path d="M534 266 Q470 300 300 330 L120 360 L330 360 Q500 318 606 264 Z" fill="#F3E8CF"/><g fill="#4A4238" opacity="0.9"><circle cx="470.0" cy="231.0" r="10.35"/><path d="M456.2 244.8 L483.8 244.8 L491.85 300 L448.15 300 Z"/></g><line x1="479.2" y1="251.7" x2="430" y2="268" stroke="#4A4238" stroke-width="5.75" stroke-linecap="round" opacity="0.9"/><g fill="#6E6254" opacity="0.9"><circle cx="406.2" cy="255.0" r="8.549999999999999"/><path d="M396.32000000000005 266.4 L419.12 266.4 L428.05 312 L391.95 312 Z"/></g><g fill="#8A7E6E" opacity="0.75"><circle cx="300.0" cy="290.0" r="6.75"/><path d="M291.0 299.0 L309.0 299.0 L314.25 335 L285.75 335 Z"/></g><line x1="316.5" y1="282.5" x2="319.5" y2="335" stroke="#8A7E6E" stroke-width="2.25" stroke-linecap="round" opacity="0.75"/><g fill="#8A7E6E" opacity="0.6"><circle cx="230.0" cy="311.0" r="5.8500000000000005"/><path d="M222.2 318.8 L237.8 318.8 L242.35 350 L217.65 350 Z"/></g><rect x="696" y="330" width="94" height="22" rx="6" fill="#FFFDF8" opacity=".85"/><text x="743" y="346" text-anchor="middle" font-size="13" fill="#5A5146" font-family="Noto Sans TC,sans-serif">象徵示意</text></svg><figcaption>押沙龍常常早晨起來，站在城門的道旁，凡有爭訟要去求王判斷的，就叫他過來。<button class="ref" data-r="2Sa15:1-6">撒下 15:2</button></figcaption></figure>
+<div class="aside"><b>旁白</b>　押沙龍大概是最早在城門口開「服務處」的人：天天早起站崗、握手、聽陳情，政見只有一句：「都是王沒有派人聽你。」</div>
+<div class="reflect"><h4>討論</h4><p>押沙龍說的話未必是假的，那他的偽善在哪裡？我們何時也會「替人說話，其實是為自己」？</p></div>
+
+<span class="eyebrow" style="display:block;margin-top:44px">二｜欺騙　7–12 節</span>
+<h2>用「還願」包裝的叛變</h2>
+<blockquote class="verse">「求你准我往希伯崙去，還我向耶和華所許的願。」<button class="ref" data-r="2Sa15:7-12">撒下 15:7</button></blockquote>
+<blockquote class="verse">押沙龍打發探子走遍以色列各支派，說：「你們一聽見角聲就說：『押沙龍在希伯崙作王了！』」<button class="ref" data-r="2Sa15:10">撒下 15:10</button></blockquote>
+<blockquote class="verse">二百人……都是誠誠實實去的，並不知道其中的真情。<button class="ref" data-r="2Sa15:7-12">撒下 15:11</button></blockquote>
+<blockquote class="verse">於是叛逆的勢派甚大；因為隨從押沙龍的人民，日漸增多。<button class="ref" data-r="2Sa15:7-12">撒下 15:12</button></blockquote>
+<p>希伯崙是大衛最初作王的地方<button class="ref" data-r="2Sa2:4">撒下 2:4</button>，押沙龍選這裡有象徵意義。第 12 節亞希多弗加入，為下一段埋下伏筆。</p>
+<figure class="illus" id="ill-horn"><svg viewBox="0 0 800 360" role="img" aria-label="一支羊角，聲波越過層層山嶺傳到遠方的帳棚" xmlns="http://www.w3.org/2000/svg"><defs><linearGradient id="g2" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#E4EEF7"/><stop offset="1" stop-color="#FBF5E6"/></linearGradient></defs><rect width="800" height="360" fill="url(#g2)"/><path d="M0 220 Q140 170 280 205 T560 190 T800 200 L800 360 L0 360 Z" fill="#C9D5BC"/><path d="M0 262 Q180 222 360 252 T800 240 L800 360 L0 360 Z" fill="#A9BC96"/><path d="M0 305 Q220 280 420 300 T800 292 L800 360 L0 360 Z" fill="#8AA275"/><path d="M457.2 196 L470 181.6 L482.8 196 Z" fill="#F3E8CF" stroke="#8A7E6E" stroke-width="1.5"/><path d="M588.8 186 L600 173.4 L611.2 186 Z" fill="#F3E8CF" stroke="#8A7E6E" stroke-width="1.5"/><path d="M708.0 196 L720 182.5 L732.0 196 Z" fill="#F3E8CF" stroke="#8A7E6E" stroke-width="1.5"/><path d="M365.6 246 L380 229.8 L394.4 246 Z" fill="#F3E8CF" stroke="#8A7E6E" stroke-width="1.5"/><path d="M645.6 240 L660 223.8 L674.4 240 Z" fill="#F3E8CF" stroke="#8A7E6E" stroke-width="1.5"/><path d="M259.0 117.0 A60 60 0 0 1 259.0 183.0" fill="none" stroke="#B8893B" stroke-width="4.0" stroke-linecap="round" opacity="0.85" transform="translate(0 0)"/><path d="M266.5 89.5 A110 110 0 0 1 266.5 210.5" fill="none" stroke="#B8893B" stroke-width="3.3" stroke-linecap="round" opacity="0.7" transform="translate(30 0)"/><path d="M274.75 59.249999999999986 A165 165 0 0 1 274.75 240.75" fill="none" stroke="#B8893B" stroke-width="2.6" stroke-linecap="round" opacity="0.55" transform="translate(60 0)"/><path d="M283.75 26.249999999999986 A225 225 0 0 1 283.75 273.75" fill="none" stroke="#B8893B" stroke-width="1.9000000000000004" stroke-linecap="round" opacity="0.4" transform="translate(90 0)"/><path d="M70 250 C60 180 120 120 200 128 C232 131 252 142 262 150 L250 170 C238 160 222 154 204 153 C150 150 112 196 116 250 Z" fill="#C4954F" stroke="#8C6430" stroke-width="3" stroke-linejoin="round"/><path d="M110 200 q8 -10 18 -12" stroke="#8C6430" stroke-width="2" fill="none" opacity=".6"/><path d="M138 186 q8 -10 18 -12" stroke="#8C6430" stroke-width="2" fill="none" opacity=".6"/><path d="M166 172 q8 -10 18 -12" stroke="#8C6430" stroke-width="2" fill="none" opacity=".6"/><path d="M194 158 q8 -10 18 -12" stroke="#8C6430" stroke-width="2" fill="none" opacity=".6"/><path d="M222 144 q8 -10 18 -12" stroke="#8C6430" stroke-width="2" fill="none" opacity=".6"/><rect x="696" y="330" width="94" height="22" rx="6" fill="#FFFDF8" opacity=".85"/><text x="743" y="346" text-anchor="middle" font-size="13" fill="#5A5146" font-family="Noto Sans TC,sans-serif">象徵示意</text></svg><figcaption>押沙龍打發探子走遍以色列各支派：「你們一聽見角聲就說：押沙龍在希伯崙作王了！」<button class="ref" data-r="2Sa15:10">撒下 15:10</button></figcaption></figure>
+<div class="aside"><b>旁白</b>　請假理由寫「回老家還願」，王還回他一句「你平平安安地去吧」（9 節）。最會利用信任的人，往往拿著最體面的假單。</div>
+<div class="reflect"><h4>討論</h4><p>信仰的語言何時會被拿來包裝私心？那二百個「誠誠實實」的人，給我們什麼提醒？</p></div>
+<p class="takeaway">押沙龍偷走的不是王位，而是人心；他用來包裝野心的，竟是敬拜的語言。</p>
+</section>
+
+<section class="sec reveal" id="flight">
+<span class="eyebrow">三｜害怕，還是退讓？　13–14 節</span>
+<h2>大衛為什麼不守城？</h2>
+<blockquote class="verse">「我們要起來逃走，不然都不能躲避押沙龍了；要速速地去，恐怕他忽然來到，加害於我們，用刀殺盡合城的人。」<button class="ref" data-r="2Sa15:14">撒下 15:14</button></blockquote>
+<div class="pair">
+<div class="card"><h4>讀成害怕</h4><p>「速速地去」：消息來得突然，大衛確實驚慌。</p></div>
+<div class="card b"><h4>讀成退讓</h4><p>「殺盡合城的人」：他顧慮全城流血，寧可自己離開。</p></div>
+</div>
+<p>13 節的消息是：「以色列人的心都歸向押沙龍了！」大衛若守城，耶路撒冷就會變成戰場。</p>
+<figure class="illus" id="ill-map"><svg viewBox="0 0 800 620" role="img" aria-label="示意地圖：大衛由耶路撒冷經橄欖山往曠野，押沙龍由希伯崙往耶路撒冷" xmlns="http://www.w3.org/2000/svg"><defs><marker id="ah" viewBox="0 0 10 10" refX="7" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 L10 5 L0 10 Z" fill="#B8893B"/></marker><marker id="ah2" viewBox="0 0 10 10" refX="7" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 L10 5 L0 10 Z" fill="#B9562F"/></marker></defs><rect width="800" height="620" fill="#F7F0E0"/><path d="M400 0 L651 0 L491 671 L263 671 Z" fill="#EADAB8" opacity=".7"/><path d="M594 215 L709 215 L720 295 L697 430 L720 671 L549 671 L537 456 L571 322 Z" fill="#BFD6EA" stroke="#5E8FBF" stroke-width="1.5"/><path d="M680 0 L691 54 L683 107 L697 161 L669 215" fill="none" stroke="#5E8FBF" stroke-width="3"/><path d="M330 191 L342 189 Q475 159 615 87" fill="none" stroke="#B8893B" stroke-width="4" stroke-dasharray="10 7" marker-end="url(#ah)"/><path d="M172 513 Q196 356 320 203" fill="none" stroke="#B9562F" stroke-width="4" stroke-dasharray="4 7" stroke-linecap="round" marker-end="url(#ah2)"/><circle cx="326" cy="191" r="8" fill="#2E2A24"/><text x="312" y="197" text-anchor="end" font-size="20" font-weight="700" fill="#2E2A24" font-family="Noto Serif TC,serif">耶路撒冷</text><circle cx="344" cy="189" r="5" fill="#6F8A5A"/><text x="354" y="217" font-size="17" fill="#4F6640" font-family="Noto Sans TC,sans-serif">橄欖山（汲淪溪以東）</text><circle cx="166" cy="521" r="8" fill="#2E2A24"/><text x="152" y="527" text-anchor="end" font-size="20" font-weight="700" fill="#2E2A24" font-family="Noto Serif TC,serif">希伯崙</text><circle cx="565" cy="67" r="5" fill="#8A7E6E"/><text x="555" y="55" text-anchor="end" font-size="16" fill="#5A5146" font-family="Noto Sans TC,sans-serif">耶利哥（參考位置）</text><text x="434" y="349" text-anchor="middle" font-size="20" fill="#8C6A3A" font-family="Noto Serif TC,serif" letter-spacing="6">猶大曠野</text><text x="634" y="403" text-anchor="middle" font-size="17" fill="#3E6C96" font-family="Noto Sans TC,sans-serif">鹽海</text><text x="726" y="27" font-size="16" fill="#3E6C96" font-family="Noto Sans TC,sans-serif">約但河</text><rect x="20" y="20" width="300" height="84" rx="10" fill="#FFFDF8" opacity=".92"/><line x1="36" y1="48" x2="86" y2="48" stroke="#B8893B" stroke-width="4" stroke-dasharray="10 7"/><text x="96" y="54" font-size="17" fill="#2E2A24" font-family="Noto Sans TC,sans-serif">大衛出城往曠野（15:23、30）</text><line x1="36" y1="82" x2="86" y2="82" stroke="#B9562F" stroke-width="4" stroke-dasharray="4 7" stroke-linecap="round"/><text x="96" y="88" font-size="17" fill="#2E2A24" font-family="Noto Sans TC,sans-serif">押沙龍進耶路撒冷（15:37）</text><text x="20" y="606" font-size="13" fill="#5A5146" font-family="Noto Sans TC,sans-serif">示意地圖：位置依經緯度概略投影，路線為示意，非實際行進路線。</text><rect x="696" y="590" width="94" height="22" rx="6" fill="#FFFDF8" opacity=".85"/><text x="743" y="606" text-anchor="middle" font-size="13" fill="#5A5146" font-family="Noto Sans TC,sans-serif">象徵示意</text></svg><figcaption>大衛出城，眾民往曠野去；押沙龍則從希伯崙進了耶路撒冷。<button class="ref" data-r="2Sa15:23">撒下 15:23</button></figcaption></figure>
+<div class="reflect"><h4>討論</h4><p>你把大衛的出逃讀成軟弱還是智慧？兩者有可能同時成立嗎？</p></div>
+</section>
+
+<section class="sec reveal" id="concubines">
+<span class="eyebrow">樞紐經文 ｜ 15:16</span>
+<h2>留下來的十個人</h2>
+<div class="statement"><q>於是王帶著全家的人出去了，但留下十個妃嬪看守宮殿。</q><p>一句單獨的敘述，像一顆埋下的種子。這十個人，在第 16 章和第 20 章還會再出現。<button class="ref" data-r="2Sa15:16">撒下 15:16</button></p></div>
+<h3>前後呼應：平頂上的罪，平頂上的報應</h3>
+<ul class="timeline">
+<li><span class="when"><button class="ref" data-r="2Sa11:2-3">11:2</button></span><span class="what"><b>罪的開始</b><span>大衛在王宮的平頂上遊行，看見一個婦人沐浴。</span></span></li>
+<li><span class="when"><button class="ref" data-r="2Sa12:11-13">12:11</button></span><span class="what"><b>拿單的預言</b><span>「我必在你眼前把你的妃嬪賜給別人……你在暗中行這事，我卻要在以色列眾人面前，日光之下，報應你。」</span></span></li>
+<li class="key"><span class="when"><button class="ref" data-r="2Sa15:16">15:16</button></span><span class="what"><b>伏筆</b><span>留下十個妃嬪看守宮殿。</span></span></li>
+<li><span class="when"><button class="ref" data-r="2Sa16:21-22">16:21</button></span><span class="what"><b>預言應驗</b><span>人為押沙龍在宮殿的平頂上支搭帳棚，押沙龍在以色列眾人眼前，與他父的妃嬪親近。</span></span></li>
+<li><span class="when"><button class="ref" data-r="2Sa20:3">20:3</button></span><span class="what"><b>無聲的代價</b><span>把十個妃嬪禁閉在冷宮……她們如同寡婦被禁，直到死的日子。</span></span></li>
+</ul>
+<p>同一個「平頂」，同一句「眾人眼前、日光之下」。大衛在平頂上暗中犯的罪，在同一個平頂上被公開報應。</p>
+<figure class="illus" id="ill-palace"><svg viewBox="0 0 800 360" role="img" aria-label="黃昏的平頂宮殿，十扇窗裡亮著燈，一行人往城外走去" xmlns="http://www.w3.org/2000/svg"><defs><linearGradient id="g4" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#D9E3EE"/><stop offset=".7" stop-color="#F4E2C2"/><stop offset="1" stop-color="#F1D6A8"/></linearGradient><radialGradient id="g4l"><stop offset="0" stop-color="#F6D58E"/><stop offset="1" stop-color="#F6D58E" stop-opacity="0"/></radialGradient></defs><rect width="800" height="360" fill="url(#g4)"/><path d="M0 290 L800 284 L800 360 L0 360 Z" fill="#D9C39A"/><rect x="300" y="96" width="420" height="192" fill="#CDB58B"/><rect x="290" y="84" width="440" height="14" fill="#B79E73"/><rect x="294" y="70" width="20" height="14" fill="#B79E73"/><rect x="331" y="70" width="20" height="14" fill="#B79E73"/><rect x="368" y="70" width="20" height="14" fill="#B79E73"/><rect x="405" y="70" width="20" height="14" fill="#B79E73"/><rect x="442" y="70" width="20" height="14" fill="#B79E73"/><rect x="479" y="70" width="20" height="14" fill="#B79E73"/><rect x="516" y="70" width="20" height="14" fill="#B79E73"/><rect x="553" y="70" width="20" height="14" fill="#B79E73"/><rect x="590" y="70" width="20" height="14" fill="#B79E73"/><rect x="627" y="70" width="20" height="14" fill="#B79E73"/><rect x="664" y="70" width="20" height="14" fill="#B79E73"/><rect x="701" y="70" width="20" height="14" fill="#B79E73"/><circle cx="345" cy="136" r="26" fill="url(#g4l)"/><path d="M330 156 L330 128 Q345 112 360 128 L360 156 Z" fill="#7C6A51"/><path d="M345 132 Q352 142 345 148 Q338 142 345 132 Z" fill="#F2C66D"/><circle cx="425" cy="136" r="26" fill="url(#g4l)"/><path d="M410 156 L410 128 Q425 112 440 128 L440 156 Z" fill="#7C6A51"/><path d="M425 132 Q432 142 425 148 Q418 142 425 132 Z" fill="#F2C66D"/><circle cx="505" cy="136" r="26" fill="url(#g4l)"/><path d="M490 156 L490 128 Q505 112 520 128 L520 156 Z" fill="#7C6A51"/><path d="M505 132 Q512 142 505 148 Q498 142 505 132 Z" fill="#F2C66D"/><circle cx="585" cy="136" r="26" fill="url(#g4l)"/><path d="M570 156 L570 128 Q585 112 600 128 L600 156 Z" fill="#7C6A51"/><path d="M585 132 Q592 142 585 148 Q578 142 585 132 Z" fill="#F2C66D"/><circle cx="665" cy="136" r="26" fill="url(#g4l)"/><path d="M650 156 L650 128 Q665 112 680 128 L680 156 Z" fill="#7C6A51"/><path d="M665 132 Q672 142 665 148 Q658 142 665 132 Z" fill="#F2C66D"/><circle cx="345" cy="198" r="26" fill="url(#g4l)"/><path d="M330 218 L330 190 Q345 174 360 190 L360 218 Z" fill="#7C6A51"/><path d="M345 194 Q352 204 345 210 Q338 204 345 194 Z" fill="#F2C66D"/><circle cx="425" cy="198" r="26" fill="url(#g4l)"/><path d="M410 218 L410 190 Q425 174 440 190 L440 218 Z" fill="#7C6A51"/><path d="M425 194 Q432 204 425 210 Q418 204 425 194 Z" fill="#F2C66D"/><circle cx="505" cy="198" r="26" fill="url(#g4l)"/><path d="M490 218 L490 190 Q505 174 520 190 L520 218 Z" fill="#7C6A51"/><path d="M505 194 Q512 204 505 210 Q498 204 505 194 Z" fill="#F2C66D"/><circle cx="585" cy="198" r="26" fill="url(#g4l)"/><path d="M570 218 L570 190 Q585 174 600 190 L600 218 Z" fill="#7C6A51"/><path d="M585 194 Q592 204 585 210 Q578 204 585 194 Z" fill="#F2C66D"/><circle cx="665" cy="198" r="26" fill="url(#g4l)"/><path d="M650 218 L650 190 Q665 174 680 190 L680 218 Z" fill="#7C6A51"/><path d="M665 194 Q672 204 665 210 Q658 204 665 194 Z" fill="#F2C66D"/><path d="M484 288 L484 252 Q510 230 536 252 L536 288 Z" fill="#6A5A44"/><g fill="#6E6254" opacity="0.85"><circle cx="246.0" cy="264.0" r="7.2"/><path d="M238.0 273.6 L257.20000000000005 273.6 L265.2 312 L234.8 312 Z"/></g><line x1="267.6" y1="256.0" x2="270.8" y2="312" stroke="#6E6254" stroke-width="2.4000000000000004" stroke-linecap="round" opacity="0.85"/><g fill="#6E6254" opacity="0.79"><circle cx="206.1" cy="267.2" r="7.0200000000000005"/><path d="M198.29999999999998 276.56 L217.02 276.56 L224.82 314 L195.18 314 Z"/></g><g fill="#6E6254" opacity="0.73"><circle cx="168.2" cy="270.4" r="6.84"/><path d="M160.6 279.52 L178.84 279.52 L186.44 316 L157.56 316 Z"/></g><line x1="188.72" y1="262.8" x2="191.76" y2="316" stroke="#6E6254" stroke-width="2.2800000000000002" stroke-linecap="round" opacity="0.73"/><g fill="#6E6254" opacity="0.6699999999999999"><circle cx="132.3" cy="273.6" r="6.66"/><path d="M124.9 282.48 L142.66 282.48 L150.06 318 L121.94 318 Z"/></g><g fill="#6E6254" opacity="0.61"><circle cx="96.4" cy="276.8" r="6.4799999999999995"/><path d="M89.2 285.44 L106.48 285.44 L113.68 320 L86.32 320 Z"/></g><line x1="115.84" y1="269.6" x2="118.72" y2="320" stroke="#6E6254" stroke-width="2.16" stroke-linecap="round" opacity="0.61"/><g fill="#6E6254" opacity="0.55"><circle cx="60.5" cy="280.0" r="6.3"/><path d="M53.5 288.4 L70.30000000000001 288.4 L77.3 322 L50.7 322 Z"/></g><rect x="696" y="330" width="94" height="22" rx="6" fill="#FFFDF8" opacity=".85"/><text x="743" y="346" text-anchor="middle" font-size="13" fill="#5A5146" font-family="Noto Sans TC,sans-serif">象徵示意</text></svg><figcaption>於是王帶著全家的人出去了，但留下十個妃嬪看守宮殿。<button class="ref" data-r="2Sa15:16">撒下 15:16</button></figcaption></figure>
+<h3>罪得赦免了，後果卻還在</h3>
+<div class="card"><span class="tag">值得留意的線索（推論）</span><p>拔示巴是以連的女兒<button class="ref" data-r="2Sa11:2-3">撒下 11:3</button>，以連是亞希多弗的兒子<button class="ref" data-r="2Sa23:34">撒下 23:34</button>。若是同一人，在 16 章獻計要押沙龍「在眾人眼前」親近妃嬪的亞希多弗，就是拔示巴的祖父。聖經沒有直接說明，只能說是「可能」。</p></div>
+<div class="reflect"><h4>討論</h4><ol>
+<li>拿單說「耶和華已經除掉你的罪」<button class="ref" data-r="2Sa12:11-13">撒下 12:13</button>，為什麼後果仍然臨到大衛家？</li>
+<li>十個妃嬪沒有犯錯，卻承擔了最重的代價。罪的後果常常落在誰身上？</li>
+<li>大衛「暗中」做的事，在「日光之下」被報應。這對我們有什麼警惕？</li></ol></div>
+<p class="takeaway">神赦免了罪，罪種下的果子卻在家中長出來，而且常常落在無辜的人身上。</p>
+</section>
+
+<section class="sec reveal" id="journey">
+<span class="eyebrow">四｜忠誠　15–22 節</span>
+<h2>外邦人比兒子更忠心</h2>
+<blockquote class="verse">王的臣僕對王說：「我主我王所定的，僕人都願遵行。」<button class="ref" data-r="2Sa15:13-18">撒下 15:15</button></blockquote>
+<div class="chat">
+<div class="bubble l"><span class="who">大衛</span>「你是外邦逃來的人，為甚麼與我們同去呢？……你來的日子不多，我今日怎好叫你與我們一同飄流、沒有一定的住處呢？」<button class="ref" data-r="2Sa15:19-23">撒下 15:19–20</button></div>
+<div class="bubble r"><span class="who">迦特人以太</span>「我指著永生的耶和華起誓，又敢在王面前起誓：無論生死，王在哪裡，僕人也必在那裡。」<button class="ref" data-r="2Sa15:19-23">撒下 15:21</button></div>
+<div class="bubble l"><span class="who">大衛</span>「你前去過河吧！」<button class="ref" data-r="2Sa15:19-23">撒下 15:22</button></div>
+</div>
+<div class="card" style="margin:18px 0"><span class="tag">人物小檔案</span><h4>迦特人以太是誰？</h4>
+<ul style="margin:6px 0 0;padding-left:22px;font-size:16.5px;color:var(--ink2)">
+<li><b>背景與身分：</b>來自非利士人的城市迦特，是外邦人。大衛說他「來的日子不多」，可見押沙龍叛變時，他才剛投靠大衛不久。<button class="ref" data-r="2Sa15:19-23">撒下 15:19–20</button></li>
+<li><b>對大衛的忠誠：</b>大衛逃亡時勸他回去跟隨新王，或回本地去；以太卻指著永生的耶和華起誓，無論生死都要跟隨王，並帶著跟隨他的人和婦人孩子一同過河。<button class="ref" data-r="2Sa15:19-23">撒下 15:21–22</button></li>
+<li><b>隨行的人：</b>15:18 提到「從迦特跟隨王來的六百人」，許多解經者認為以太就是這批人的首領，但經文沒有明說。<button class="ref" data-r="2Sa15:13-18">撒下 15:18</button></li>
+<li><b>軍事地位：</b>後來大衛把軍隊分為三隊，分別交給約押、亞比篩和以太，以太與兩位元老將領並列。<button class="ref" data-r="2Sa18:2">撒下 18:2</button></li>
+</ul></div>
+<p>大衛沒有要求以太同行，反而勸他回去，忠誠是以太自己選的。最親的兒子背叛，來的日子不多的外邦人卻誓死跟隨。</p>
+<div class="aside"><b>旁白</b>　以太才剛「到職」不久，老闆勸他另謀高就，他卻成了最不肯走的那一位。</div>
+<div class="reflect"><h4>討論</h4><p>以太的話讓你想起哪位外邦人？<button class="ref" data-r="Ru1:16-17">得 1:16–17</button>你跟隨神，是「無論生死」嗎？</p></div>
+<figure class="illus" id="ill-brook"><svg viewBox="0 0 800 360" role="img" aria-label="一行人涉過溪水，往曠野的山丘走去" xmlns="http://www.w3.org/2000/svg"><defs><linearGradient id="g5" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#EAF1F7"/><stop offset="1" stop-color="#FBF5E6"/></linearGradient></defs><rect width="800" height="360" fill="url(#g5)"/><path d="M0 230 Q160 200 330 225 Q420 240 520 280 L520 360 L0 360 Z" fill="#B9C9A4"/><path d="M260 250 Q380 200 520 170 Q620 152 700 168 T800 158 L800 360 L260 360 Z" fill="#E3CFA6"/><path d="M0 290 Q200 262 400 280 T800 268 L800 360 L0 360 Z" fill="#E9DCC0"/><path d="M330 360 C360 300 400 260 470 236 L520 236 C450 262 420 300 400 360 Z" fill="#9EC1E0"/><path d="M360 340 q14 -8 28 0 M392 300 q14 -8 28 0 M430 268 q14 -8 28 0" stroke="#FFFFFF" stroke-width="2.5" fill="none" opacity=".8"/><g fill="#5F5548" opacity="0.88"><circle cx="254.5" cy="246.0" r="8.1"/><path d="M241.89999999999998 256.8 L263.5 256.8 L267.1 300 L232.9 300 Z"/></g><g fill="#5F5548" opacity="0.84"><circle cx="304.5" cy="242.0" r="8.1"/><path d="M291.9 252.8 L313.5 252.8 L317.1 296 L282.9 296 Z"/></g><line x1="319.8" y1="233.0" x2="323.4" y2="296" stroke="#5F5548" stroke-width="2.7" stroke-linecap="round" opacity="0.84"/><g fill="#5F5548" opacity="0.8"><circle cx="376.25" cy="241.0" r="7.6499999999999995"/><path d="M364.35 251.2 L384.75 251.2 L388.15 292 L355.85 292 Z"/></g><g fill="#5F5548" opacity="0.76"><circle cx="456.0" cy="214.0" r="7.2"/><path d="M444.79999999999995 223.6 L464.0 223.6 L467.2 262 L436.8 262 Z"/></g><g fill="#5F5548" opacity="0.72"><circle cx="523.75" cy="199.0" r="6.75"/><path d="M513.25 208.0 L531.25 208.0 L534.25 244 L505.75 244 Z"/></g><line x1="536.5" y1="191.5" x2="539.5" y2="244" stroke="#5F5548" stroke-width="2.25" stroke-linecap="round" opacity="0.72"/><g fill="#5F5548" opacity="0.6799999999999999"><circle cx="583.5" cy="190.0" r="6.3"/><path d="M573.7 198.4 L590.5 198.4 L593.3 232 L566.7 232 Z"/></g><g fill="#5F5548" opacity="0.64"><circle cx="643.25" cy="183.0" r="5.8500000000000005"/><path d="M634.1500000000001 190.8 L649.75 190.8 L652.35 222 L627.65 222 Z"/></g><line x1="654.3" y1="176.5" x2="656.9" y2="222" stroke="#5F5548" stroke-width="1.9500000000000002" stroke-linecap="round" opacity="0.64"/><g fill="#5F5548" opacity="0.6"><circle cx="703.0" cy="178.0" r="5.3999999999999995"/><path d="M694.5999999999999 185.2 L709.0 185.2 L711.4 214 L688.6 214 Z"/></g><rect x="696" y="330" width="94" height="22" rx="6" fill="#FFFDF8" opacity=".85"/><text x="743" y="346" text-anchor="middle" font-size="13" fill="#5A5146" font-family="Noto Sans TC,sans-serif">象徵示意</text></svg><figcaption>本地的人都放聲大哭。眾民盡都過去，王也過了汲淪溪；眾民往曠野去了。<button class="ref" data-r="2Sa15:23">撒下 15:23</button></figcaption></figure>
+
+<span class="eyebrow" style="display:block;margin-top:44px">五｜信心　24–29 節</span>
+<h2>不把約櫃當護身符</h2>
+<blockquote class="verse">王對撒督說：「你將神的約櫃抬回城去。我若在耶和華眼前蒙恩，他必使我回來，再見約櫃和他的居所。」<button class="ref" data-r="2Sa15:25-26">撒下 15:25</button></blockquote>
+<blockquote class="verse">「倘若他說：『我不喜悅你』，看哪，我在這裡，願他憑自己的意旨待我！」<button class="ref" data-r="2Sa15:25-26">撒下 15:26</button></blockquote>
+<div class="pair">
+<div class="card"><h4>經文脈絡</h4><p>撒母耳記上第 4 章，以色列人把約櫃抬上戰場，想靠它打勝仗，結果大敗，約櫃被擄。<button class="ref" data-r="1Sa4:3-4">撒上 4:3–4</button><button class="ref" data-r="1Sa4:10-11">撒上 4:10–11</button></p></div>
+<div class="card b"><h4>靈修應用</h4><p>大衛做了相反的選擇：神的同在不是可以帶著走的護身符。26 節是全章信心的高峰。</p></div>
+</div>
+<figure class="illus" id="ill-ark"><svg viewBox="0 0 800 360" role="img" aria-label="兩位抬約櫃的人沿著路，把約櫃抬回遠方的城" xmlns="http://www.w3.org/2000/svg"><defs><linearGradient id="g6" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#F8EED8"/><stop offset="1" stop-color="#FBF8F1"/></linearGradient><radialGradient id="g6l"><stop offset="0" stop-color="#F6D58E" stop-opacity=".9"/><stop offset="1" stop-color="#F6D58E" stop-opacity="0"/></radialGradient></defs><rect width="800" height="360" fill="url(#g6)"/><path d="M0 250 Q300 220 520 200 T800 180 L800 360 L0 360 Z" fill="#E3D3AE"/><path d="M560 196 L560 150 L590 150 L590 136 L612 136 L612 150 L660 150 L660 128 L684 128 L684 150 L730 150 L730 190 Z" fill="#C7B28A"/><path d="M140 360 Q340 300 560 206 L600 204 Q400 300 300 360 Z" fill="#F3E8CF"/><circle cx="330" cy="250" r="110" fill="url(#g6l)"/><g fill="#5F5548" opacity="0.9"><circle cx="254.2" cy="237.0" r="9.450000000000001"/><path d="M239.92000000000002 249.6 L265.12 249.6 L269.95 300 L230.05 300 Z"/></g><g fill="#5F5548" opacity="0.9"><circle cx="414.0" cy="226.0" r="9.0"/><path d="M400.4 238.0 L424.4 238.0 L429.0 286 L391.0 286 Z"/></g><line x1="228" y1="252" x2="440" y2="232" stroke="#8C6430" stroke-width="6" stroke-linecap="round"/><rect x="290" y="210" width="96" height="44" rx="3" fill="#D4A54E" stroke="#8C6430" stroke-width="3" transform="rotate(-5 338 232)"/><rect x="286" y="202" width="104" height="10" rx="2" fill="#C4954F" stroke="#8C6430" stroke-width="2" transform="rotate(-5 338 207)"/><path d="M306 202 Q318 172 336 194 M372 196 Q360 168 342 192" fill="none" stroke="#B8893B" stroke-width="5" stroke-linecap="round"/><rect x="696" y="330" width="94" height="22" rx="6" fill="#FFFDF8" opacity=".85"/><text x="743" y="346" text-anchor="middle" font-size="13" fill="#5A5146" font-family="Noto Sans TC,sans-serif">象徵示意</text></svg><figcaption>王對撒督說：「你將神的約櫃抬回城去。我若在耶和華眼前蒙恩，他必使我回來。」<button class="ref" data-r="2Sa15:25-26">撒下 15:25</button></figcaption></figure>
+<div class="reflect"><h4>討論</h4><p>大衛為什麼不帶走約櫃？「看哪，我在這裡」，你能對神說這句話嗎？</p></div>
+<p class="takeaway">信心不是把神帶在身邊當保障，而是把自己交在神手中。</p>
+</section>
+
+<section class="sec reveal" id="mount">
+<span class="eyebrow">六｜哀哭與禱告　30–32 節</span>
+<h2>蒙頭赤腳上橄欖山</h2>
+<blockquote class="verse">大衛蒙頭赤腳上橄欖山，一面上一面哭。跟隨他的人也都蒙頭哭著上去。<button class="ref" data-r="2Sa15:30-32">撒下 15:30</button></blockquote>
+<blockquote class="verse">大衛禱告說：「耶和華啊，求你使亞希多弗的計謀變為愚拙！」<button class="ref" data-r="2Sa15:30-32">撒下 15:31</button></blockquote>
+<blockquote class="verse">大衛到了山頂、敬拜神的地方，見亞基人戶篩，衣服撕裂，頭蒙灰塵來迎接他。<button class="ref" data-r="2Sa15:30-32">撒下 15:32</button></blockquote>
+<p>31 到 32 節的順序很重要：先禱告，再到敬拜神的地方，然後戶篩出現。神回應禱告，常常是差一個人來。</p>
+<figure class="illus" id="ill-olives"><svg viewBox="0 0 800 360" role="img" aria-label="一行蒙頭的人沿著有橄欖樹的山坡往上走，山頂有微光" xmlns="http://www.w3.org/2000/svg"><defs><linearGradient id="g7" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#E1E6EC"/><stop offset="1" stop-color="#F6EEDF"/></linearGradient><radialGradient id="g7l"><stop offset="0" stop-color="#F8E3B0"/><stop offset="1" stop-color="#F8E3B0" stop-opacity="0"/></radialGradient></defs><rect width="800" height="360" fill="url(#g7)"/><circle cx="660" cy="92" r="120" fill="url(#g7l)"/><path d="M0 340 Q300 300 520 180 Q600 130 660 120 Q720 130 800 160 L800 360 L0 360 Z" fill="#B7C3A2"/><path d="M0 360 Q320 330 560 230 Q680 190 800 220 L800 360 Z" fill="#9CAE86"/><path d="M120 348 Q116 330 120 326" stroke="#6B5B45" stroke-width="5" fill="none"/><ellipse cx="120" cy="300" rx="39.0" ry="30" fill="#6F8A5A" opacity=".9"/><path d="M230 324 Q226 306 230 302" stroke="#6B5B45" stroke-width="5" fill="none"/><ellipse cx="230" cy="280" rx="33.800000000000004" ry="26" fill="#6F8A5A" opacity=".9"/><path d="M440 258 Q436 240 440 236" stroke="#6B5B45" stroke-width="5" fill="none"/><ellipse cx="440" cy="214" rx="33.800000000000004" ry="26" fill="#6F8A5A" opacity=".9"/><path d="M560 220 Q556 202 560 198" stroke="#6B5B45" stroke-width="5" fill="none"/><ellipse cx="560" cy="180" rx="28.6" ry="22" fill="#6F8A5A" opacity=".9"/><path d="M760 210 Q756 192 760 188" stroke="#6B5B45" stroke-width="5" fill="none"/><ellipse cx="760" cy="168" rx="31.200000000000003" ry="24" fill="#6F8A5A" opacity=".9"/><path d="M330 302 Q326 284 330 280" stroke="#6B5B45" stroke-width="5" fill="none"/><ellipse cx="330" cy="262" rx="28.6" ry="22" fill="#6F8A5A" opacity=".9"/><g fill="#4F463B" opacity="0.9"><path d="M176.79999999999998 286.8 Q185.6 269.2 194.4 286.8 L196.0 293.2 L175.2 293.2 Z"/><path d="M173.76000000000002 291.6 L192.96 291.6 L195.2 330 L164.8 330 Z"/></g><g fill="#4F463B" opacity="0.85"><path d="M236.88 275.88 Q245.46 258.71999999999997 254.04000000000002 275.88 L255.60000000000002 282.12 L235.32 282.12 Z"/><path d="M233.916 280.56 L252.63600000000002 280.56 L254.82 318 L225.18 318 Z"/></g><g fill="#4F463B" opacity="0.8"><path d="M296.96 262.96 Q305.32 246.23999999999998 313.68 262.96 L315.2 269.03999999999996 L295.44 269.03999999999996 Z"/><path d="M294.072 267.52 L312.312 267.52 L314.44 304 L285.56 304 Z"/></g><g fill="#4F463B" opacity="0.75"><path d="M357.04 248.04 Q365.18 231.76 373.32 248.04 L374.8 253.95999999999998 L355.56 253.95999999999998 Z"/><path d="M354.228 252.48000000000002 L371.988 252.48000000000002 L374.06 288 L345.94 288 Z"/></g><g fill="#4F463B" opacity="0.7"><path d="M417.12 229.12 Q425.04 213.28 432.96000000000004 229.12 L434.40000000000003 234.88000000000002 L415.68 234.88000000000002 Z"/><path d="M414.384 233.44 L431.664 233.44 L433.68 268 L406.32 268 Z"/></g><g fill="#4F463B" opacity="0.65"><path d="M477.2 208.2 Q484.9 192.8 492.59999999999997 208.2 L494.0 213.8 L475.79999999999995 213.8 Z"/><path d="M474.54 212.4 L491.34 212.4 L493.3 246 L466.7 246 Z"/></g><rect x="696" y="330" width="94" height="22" rx="6" fill="#FFFDF8" opacity=".85"/><text x="743" y="346" text-anchor="middle" font-size="13" fill="#5A5146" font-family="Noto Sans TC,sans-serif">象徵示意</text></svg><figcaption>大衛蒙頭赤腳上橄欖山，一面上一面哭；到了山頂、敬拜神的地方。<button class="ref" data-r="2Sa15:30-32">撒下 15:30–32</button></figcaption></figure>
+<div class="reflect"><h4>討論</h4><p>大衛在最低谷時做了什麼？你遇到危機時，第一個反應是什麼？</p></div>
+
+<span class="eyebrow" style="display:block;margin-top:44px">七｜反間　33–37 節</span>
+<h2>禱告之後，盡人的本分</h2>
+<blockquote class="verse">「你若回城去，對押沙龍說：『王啊，我願作你的僕人；我向來作你父親的僕人，現在我也照樣作你的僕人。』這樣，你就可以為我破壞亞希多弗的計謀。」<button class="ref" data-r="2Sa15:30-37">撒下 15:34</button></blockquote>
+<blockquote class="verse">於是，大衛的朋友戶篩進了城；押沙龍也進了耶路撒冷。<button class="ref" data-r="2Sa15:30-37">撒下 15:37</button></blockquote>
+<div class="card" style="margin:18px 0"><span class="tag">人物小檔案</span><h4>戶篩是誰？</h4>
+<ul style="margin:6px 0 0;padding-left:22px;font-size:16.5px;color:var(--ink2)">
+<li><b>身分：</b>亞基人，經文稱他是「大衛的朋友」，在宮中作「王的陪伴」。<button class="ref" data-r="2Sa16:16">撒下 16:16</button><button class="ref" data-r="1Ch27:33">代上 27:33</button></li>
+<li><b>回城作內應：</b>依大衛吩咐回耶路撒冷，向押沙龍說「願王萬歲」，暗中把消息經祭司撒督、亞比亞他傳給大衛。<button class="ref" data-r="2Sa15:30-37">撒下 15:34–36</button><button class="ref" data-r="2Sa17:15-16">17:15–16</button></li>
+<li><b>破壞亞希多弗的計謀：</b>勸押沙龍不要連夜追擊，先招聚全以色列再親自出戰；押沙龍聽從了，大衛因此得以連夜過約旦河。<button class="ref" data-r="2Sa17:7-11">撒下 17:7–11</button><button class="ref" data-r="2Sa17:22">17:22</button></li>
+<li><b>後代：</b>所羅門所立、供給王家食物的十二個官吏中，有「戶篩的兒子巴拿」，一般認為就是他的兒子。<button class="ref" data-r="1Ki4:7">王上 4:7</button><button class="ref" data-r="1Ki4:16">4:16</button></li>
+</ul></div>
+<div class="card" style="margin:18px 0"><span class="tag">人物小檔案</span><h4>亞希多弗是誰？</h4>
+<ul style="margin:6px 0 0;padding-left:22px;font-size:16.5px;color:var(--ink2)">
+<li><b>卓越的謀士：</b>基羅人，原是大衛的謀士。他出的主意「好像人問神的話一樣」，大衛和押沙龍都信服。<button class="ref" data-r="2Sa15:7-12">撒下 15:12</button><button class="ref" data-r="2Sa16:23">16:23</button></li>
+<li><b>可能的動機（推測）：</b>他的兒子以連，可能就是拔示巴的父親。若是如此，大衛殺烏利亞、娶拔示巴，就可能是他倒戈的原因。<button class="ref" data-r="2Sa23:34">撒下 23:34</button><button class="ref" data-r="2Sa11:2-3">11:3</button></li>
+<li><b>兩條毒計：</b>要押沙龍在眾人眼前親近父親的妃嬪，表明決裂；又要親領一萬二千人連夜追殺疲乏的大衛。<button class="ref" data-r="2Sa16:21-22">撒下 16:21</button><button class="ref" data-r="2Sa17:1-3">17:1–3</button></li>
+<li><b>結局：</b>戶篩的計謀勝過了他，這是耶和華定意破壞他的良謀。他回到本城，留下遺言，吊死了。<button class="ref" data-r="2Sa17:14">撒下 17:14</button><button class="ref" data-r="2Sa17:23">17:23</button></li>
+<li><b>信仰意義：</b>大衛詩中「吃過我飯的也用腳踢我」，常被認為與這次背叛有關；耶穌也引用這句指出猶大，而亞希多弗背叛受膏者後自縊，常被視為猶大的預表。<button class="ref" data-r="Ps41:9">詩 41:9</button><button class="ref" data-r="Ps55:12-14">55:12–14</button><button class="ref" data-r="Jn13:18">約 13:18</button><button class="ref" data-r="Mt27:5">太 27:5</button></li>
+</ul></div>
+<p>35–36 節還安排了撒督、亞比亞他的兒子傳遞消息。結局在 17:14：「這是因耶和華定意破壞亞希多弗的良謀，為要降禍與押沙龍。」<button class="ref" data-r="2Sa17:14">撒下 17:14</button></p>
+<div class="reflect"><h4>討論</h4><p>大衛先求神破壞亞希多弗的計謀，又派戶篩去做這件事。信靠神和人的策略，矛盾嗎？</p></div>
+<p class="takeaway">大衛盡了人的本分，成敗仍在神手中。</p>
+</section>
+
+<section class="sec reveal" id="contrast">
+<span class="eyebrow">全章主軸</span>
+<h2>兩種王的樣子</h2>
+<table class="cmp">
+<tr><th></th><th>押沙龍</th><th>大衛</th></tr>
+<tr><td>對人心</td><td>用手段「偷」人心</td><td>讓人自己選擇去留</td></tr>
+<tr><td>對信仰</td><td>拿還願當藉口</td><td>把約櫃送回，交託神</td></tr>
+<tr><td>對危機</td><td>吹角、集結、奪權</td><td>退讓、哀哭、禱告</td></tr>
+<tr><td>對計謀</td><td>倚靠亞希多弗</td><td>求神使計謀變為愚拙</td></tr>
+</table>
+<p class="takeaway">前半章是人的計謀，後半章是神的護理。但第 16 節提醒我們：大衛也在收割自己過去種下的。</p>
+</section>
+
+<section class="sec reveal" id="family">
+<span class="eyebrow">帝王家 ｜ 從第 13 章看到列王紀上第 1 章</span>
+<h2>權謀背後的父與子</h2>
+<div class="cards">
+<div class="card"><h4>王儲爭奪</h4><span class="tag"><button class="ref" data-r="2Sa3:2-3">撒下 3:2–3</button><button class="ref" data-r="2Sa13:28-29">13:28</button><button class="ref" data-r="1Ki1:5-6">王上 1:5</button></span><p>長子暗嫩被三子押沙龍所殺，押沙龍又自立為王。後來亞多尼雅「為自己預備車輛、馬兵，又派五十人在他前頭奔走」，跟 15:1 如出一轍。</p></div>
+<div class="card"><h4>王心的痛：哀與愛</h4><span class="tag"><button class="ref" data-r="2Sa15:30-32">撒下 15:30</button><button class="ref" data-r="2Sa18:5">18:5</button><button class="ref" data-r="2Sa18:33">18:33</button></span><p>大衛哭著上橄欖山，出兵前卻囑咐「要為我的緣故寬待那少年人押沙龍」。聽到死訊，他說：「我恨不得替你死。」</p></div>
+<div class="card"><h4>帝王家的愛恨與權謀</h4><span class="tag"><button class="ref" data-r="2Sa13:38">撒下 13:38</button><button class="ref" data-r="2Sa14:28">14:28</button></span><p>他瑪受辱，押沙龍隱忍兩年後殺了暗嫩，逃亡三年，回京又兩年不得見王的面。愛恨交纏，最後化成奪位的權謀。</p></div>
+<div class="card hl"><h4>父親的身教</h4><span class="tag"><button class="ref" data-r="2Sa13:21">撒下 13:21</button><button class="ref" data-r="1Ki1:5-6">王上 1:6</button></span><p>大衛犯了姦淫和殺人，兒子們走上同樣的路。他聽見暗嫩的事「甚發怒」，卻沒有處置；對亞多尼雅也「素來沒有使他憂悶」。</p></div>
+</div>
+<div class="reflect"><h4>討論</h4><ol>
+<li>大衛沒有清楚處理繼承與管教，留下了什麼？</li>
+<li>大衛對押沙龍是愛得太多，還是愛得不對？</li>
+<li>第 15 章裡，大衛的謙卑、順服和禱告，也是一種身教嗎？他的兒子們有沒有看見？</li>
+<li>我們的孩子，會從我們身上學到什麼？</li></ol></div>
+</section>
+
+<section class="sec reveal" id="summary">
+<span class="eyebrow">總結 ｜ 父權與身教</span>
+<h2>權力會消逝，身教會留存</h2>
+<div class="steps">
+<div class="step"><span class="no">1</span><h4>父權的失能<br><small>從權威到被動退讓</small></h4><ul><li>押沙龍經營人心，大衛未察覺（1–6）</li><li>面對叛變，選擇出走（14）</li></ul></div>
+<div class="step"><span class="no">2</span><h4>身教的悲劇<br><small>兒子複製父親的陰暗面</small></h4><ul><li>以「還願」包裝野心（7–8）</li><li>收買人心成了權謀（6）</li><li>為奪位不顧親情（13 章）</li></ul></div>
+<div class="step"><span class="no">3</span><h4>破碎中的微光<br><small>剝去權力後的信仰身教</small></h4><ul><li>約櫃送回城，降服於神（25–26）</li><li>尊重以太去留的自由（19–20）</li></ul></div>
+</div>
+<div class="conclusion"><b>結論</b>只靠地位與權威，孩子學到的是最功利、最防衛的一面；大衛放下權力、在眼淚與謙卑中面對神，才找回父親與領袖的高度。</div>
+</section>
+
+<section class="sec reveal" id="apply">
+<span class="eyebrow">回家思想</span>
+<h2>把這一章帶回生活</h2>
+<div class="reflect"><h4>省察</h4><ol>
+<li>我在哪些地方像押沙龍，用好聽的話經營自己？</li>
+<li>我身邊有沒有「無論生死」同行的以太？我是別人的以太嗎？</li>
+<li>有哪一件事，我需要對神說：「看哪，我在這裡，願他憑自己的意旨待我」？</li>
+<li>過去的罪雖蒙赦免，留下的後果，我要怎麼面對？</li></ol></div>
+<div class="prayer"><h4>回應禱告</h4>
+<p>主啊，我們常像押沙龍，想用自己的方法得人心、保地位；也常像大衛，在失敗的家裡流淚。求你使人的計謀變為愚拙，使我們學會把自己交在你手中：「看哪，我在這裡，願你憑自己的意旨待我。」求你醫治我們留給下一代的傷，讓他們從我們身上看見的，是謙卑、順服與禱告。奉主耶穌的名，阿們。</p></div>
+</section>
+
+<section class="sec refs" id="refs">
+<span class="eyebrow">參考資料</span>
+<h2>經文與資源</h2>
+<h3>本文引用經文（依出現順序）</h3>
+<ol id="ref-list"></ol>
+<h3>和合本線上資源</h3>
+<ul>
+<li><a href="https://bible.fhl.net/" target="_blank" rel="noopener">信望愛站 聖經工具</a></li>
+<li><a href="https://www.biblegateway.com/versions/Chinese-Union-Version-Modern-Punctuation-Traditional-CUVMPT-Bible/" target="_blank" rel="noopener">Bible Gateway 和合本（新標點，繁體）</a></li>
+</ul>
+<h3>其他</h3>
+<ul>
+<li><a href="https://www.britannica.com/place/Mount-of-Olives" target="_blank" rel="noopener">Britannica：Mount of Olives（橄欖山）</a></li>
+<li><a href="https://www.britannica.com/place/Hebron" target="_blank" rel="noopener">Britannica：Hebron（希伯崙）</a></li>
+</ul>
+</section>
+</main>
+
+<footer>帝王家的權與謀 ｜ 撒母耳記下第十五章查經 ｜ 經文引自《和合本》（公有領域）</footer>
+
+<dialog id="dlg" aria-labelledby="dlg-t">
+<div class="dlg-h"><h3 id="dlg-t"></h3><button class="dlg-x" id="dlg-x" aria-label="關閉">×</button></div>
+<div class="dlg-b" id="dlg-b"></div>
+<div class="dlg-f" id="dlg-f"></div>
+</dialog>
+
+<script>
+const BIBLE_VER = "CUVMPT";
+const bg = (en, ver) => `https://www.biblegateway.com/passage/?search=${encodeURIComponent(en)}&version=${ver}`;
+const V = {"2Sa15:1-6":{"zh":"撒母耳記下 15:1–6","en":"2 Samuel 15:1-6","v":[[1,"此後，押沙龍為自己預備車馬，又派五十人在他前頭奔走。"],[2,"押沙龍常常早晨起來，站在城門的道旁，凡有爭訟要去求王判斷的，押沙龍就叫他過來，問他說：「你是哪一城的人？」回答說：「僕人是以色列某支派的人。」"],[3,"押沙龍對他說：「你的事有情有理，無奈王沒有委人聽你伸訴。」"],[4,"押沙龍又說：「恨不得我作國中的士師！凡有爭訟求審判的到我這裡來，我必秉公判斷。」"],[5,"若有人近前來要拜押沙龍，押沙龍就伸手拉住他，與他親嘴。"],[6,"以色列人中，凡去見王求判斷的，押沙龍都是如此待他們。這樣，押沙龍暗中得了以色列人的心。"]]},"2Sa15:7-12":{"zh":"撒母耳記下 15:7–12","en":"2 Samuel 15:7-12","v":[[7,"滿了四十年（有作四年的），押沙龍對王說：「求你准我往希伯崙去，還我向耶和華所許的願。"],[8,"因為僕人住在亞蘭的基述，曾許願說：『耶和華若使我再回耶路撒冷，我必事奉他。』」"],[9,"王說：「你平平安安地去吧！」押沙龍就起身，往希伯崙去了。"],[10,"押沙龍打發探子走遍以色列各支派，說：「你們一聽見角聲就說：『押沙龍在希伯崙作王了！』」"],[11,"押沙龍在耶路撒冷請了二百人與他同去，都是誠誠實實去的，並不知道其中的真情。"],[12,"押沙龍獻祭的時候，打發人去將大衛的謀士、基羅人亞希多弗從他本城請了來。於是叛逆的勢派甚大；因為隨從押沙龍的人民，日漸增多。"]]},"2Sa15:13-18":{"zh":"撒母耳記下 15:13–18","en":"2 Samuel 15:13-18","v":[[13,"有人報告大衛說：「以色列人的心都歸向押沙龍了！」"],[14,"大衛就對耶路撒冷跟隨他的臣僕說：「我們要起來逃走，不然都不能躲避押沙龍了；要速速地去，恐怕他忽然來到，加害於我們，用刀殺盡合城的人。」"],[15,"王的臣僕對王說：「我主我王所定的，僕人都願遵行。」"],[16,"於是王帶著全家的人出去了，但留下十個妃嬪看守宮殿。"],[17,"王出去，眾民都跟隨他，到伯墨哈，就住下了。"],[18,"王的臣僕都在他面前過去。基利提人、比利提人，就是從迦特跟隨王來的六百人，也都在他面前過去。"]]},"2Sa15:19-23":{"zh":"撒母耳記下 15:19–23","en":"2 Samuel 15:19-23","v":[[19,"王對迦特人以太說：「你是外邦逃來的人，為甚麼與我們同去呢？你可以回去與新王同住，或者回你本地去吧！"],[20,"你來的日子不多，我今日怎好叫你與我們一同飄流、沒有一定的住處呢？你不如帶你的弟兄回去吧！願耶和華用慈愛誠實待你。」"],[21,"以太對王說：「我指著永生的耶和華起誓，又敢在王面前起誓：無論生死，王在哪裡，僕人也必在那裡。」"],[22,"大衛對以太說：「你前去過河吧！」於是迦特人以太帶著跟隨他的人和所有的婦人孩子，就都過去了。"],[23,"本地的人都放聲大哭。眾民盡都過去，王也過了汲淪溪；眾民往曠野去了。"]]},"2Sa15:30-37":{"zh":"撒母耳記下 15:30–37","en":"2 Samuel 15:30-37","v":[[30,"大衛蒙頭赤腳上橄欖山，一面上一面哭。跟隨他的人也都蒙頭哭著上去；"],[31,"有人告訴大衛說：「亞希多弗也在叛黨之中，隨從押沙龍。」大衛禱告說：「耶和華啊，求你使亞希多弗的計謀變為愚拙！」"],[32,"大衛到了山頂、敬拜神的地方，見亞基人戶篩，衣服撕裂，頭蒙灰塵來迎接他。"],[33,"大衛對他說：「你若與我同去，必累贅我；"],[34,"你若回城去，對押沙龍說：『王啊，我願作你的僕人；我向來作你父親的僕人，現在我也照樣作你的僕人。』這樣，你就可以為我破壞亞希多弗的計謀。"],[35,"祭司撒督和亞比亞他豈不都在那裡嗎？你在王宮裡聽見甚麼，就要告訴祭司撒督和亞比亞他。"],[36,"撒督的兒子亞希瑪斯，亞比亞他的兒子約拿單，也都在那裡。凡你們所聽見的可以託這二人來報告我。」"],[37,"於是，大衛的朋友戶篩進了城；押沙龍也進了耶路撒冷。"]]},"2Sa15:10":{"zh":"撒母耳記下 15:10","en":"2 Samuel 15:10","v":[[10,"押沙龍打發探子走遍以色列各支派，說：「你們一聽見角聲就說：『押沙龍在希伯崙作王了！』」"]]},"2Sa15:14":{"zh":"撒母耳記下 15:14","en":"2 Samuel 15:14","v":[[14,"大衛就對耶路撒冷跟隨他的臣僕說：「我們要起來逃走，不然都不能躲避押沙龍了；要速速地去，恐怕他忽然來到，加害於我們，用刀殺盡合城的人。」"]]},"2Sa15:16":{"zh":"撒母耳記下 15:16","en":"2 Samuel 15:16","v":[[16,"於是王帶著全家的人出去了，但留下十個妃嬪看守宮殿。"]]},"2Sa15:23":{"zh":"撒母耳記下 15:23","en":"2 Samuel 15:23","v":[[23,"本地的人都放聲大哭。眾民盡都過去，王也過了汲淪溪；眾民往曠野去了。"]]},"2Sa15:25-26":{"zh":"撒母耳記下 15:25–26","en":"2 Samuel 15:25-26","v":[[25,"王對撒督說：「你將神的約櫃抬回城去。我若在耶和華眼前蒙恩，他必使我回來，再見約櫃和他的居所。"],[26,"倘若他說：『我不喜悅你』，看哪，我在這裡，願他憑自己的意旨待我！」"]]},"2Sa15:30-32":{"zh":"撒母耳記下 15:30–32","en":"2 Samuel 15:30-32","v":[[30,"大衛蒙頭赤腳上橄欖山，一面上一面哭。跟隨他的人也都蒙頭哭著上去；"],[31,"有人告訴大衛說：「亞希多弗也在叛黨之中，隨從押沙龍。」大衛禱告說：「耶和華啊，求你使亞希多弗的計謀變為愚拙！」"],[32,"大衛到了山頂、敬拜神的地方，見亞基人戶篩，衣服撕裂，頭蒙灰塵來迎接他。"]]},"2Sa2:4":{"zh":"撒母耳記下 2:4","en":"2 Samuel 2:4","v":[[4,"猶大人來到希伯崙，在那裡膏大衛作猶大家的王。有人告訴大衛說：「葬埋掃羅的是基列‧雅比人。」"]]},"2Sa3:2-3":{"zh":"撒母耳記下 3:2–3","en":"2 Samuel 3:2-3","v":[[2,"大衛在希伯崙得了幾個兒子：長子暗嫩是耶斯列人亞希暖所生的；"],[3,"次子基利押（在歷代上三章一節作但以利）是作過迦密人拿八的妻亞比該所生的；三子押沙龍是基述王達買的女兒瑪迦所生的；"]]},"2Sa11:2-3":{"zh":"撒母耳記下 11:2–3","en":"2 Samuel 11:2-3","v":[[2,"一日，太陽平西，大衛從床上起來，在王宮的平頂上遊行，看見一個婦人沐浴，容貌甚美，"],[3,"大衛就差人打聽那婦人是誰。有人說：「她是以連的女兒，赫人烏利亞的妻拔示巴。」"]]},"2Sa12:11-13":{"zh":"撒母耳記下 12:11–13","en":"2 Samuel 12:11-13","v":[[11,"耶和華如此說：『我必從你家中興起禍患攻擊你；我必在你眼前把你的妃嬪賜給別人，他在日光之下就與她們同寢。"],[12,"你在暗中行這事，我卻要在以色列眾人面前，日光之下，報應你。』」"],[13,"大衛對拿單說：「我得罪耶和華了！」拿單說：「耶和華已經除掉你的罪，你必不至於死。"]]},"2Sa13:21":{"zh":"撒母耳記下 13:21","en":"2 Samuel 13:21","v":[[21,"大衛王聽見這事，就甚發怒。"]]},"2Sa13:28-29":{"zh":"撒母耳記下 13:28–29","en":"2 Samuel 13:28-29","v":[[28,"押沙龍吩咐僕人說：「你們注意，看暗嫩飲酒暢快的時候，我對你們說殺暗嫩，你們便殺他，不要懼怕。這不是我吩咐你們的嗎？你們只管壯膽奮勇！」"],[29,"押沙龍的僕人就照押沙龍所吩咐的，向暗嫩行了。王的眾子都起來，各人騎上騾子，逃跑了。"]]},"2Sa13:38":{"zh":"撒母耳記下 13:38","en":"2 Samuel 13:38","v":[[38,"押沙龍逃到基述，在那裡住了三年。"]]},"2Sa14:28":{"zh":"撒母耳記下 14:28","en":"2 Samuel 14:28","v":[[28,"押沙龍住在耶路撒冷足有二年，沒有見王的面。"]]},"2Sa16:21-22":{"zh":"撒母耳記下 16:21–22","en":"2 Samuel 16:21-22","v":[[21,"亞希多弗對押沙龍說：「你父所留下看守宮殿的妃嬪，你可以與她們親近。以色列眾人聽見你父親憎惡你，凡歸順你人的手就更堅強。」"],[22,"於是人為押沙龍在宮殿的平頂上支搭帳棚；押沙龍在以色列眾人眼前，與他父的妃嬪親近。"]]},"2Sa16:23":{"zh":"撒母耳記下 16:23","en":"2 Samuel 16:23","v":[[23,"那時亞希多弗所出的主意好像人問神的話一樣；他昔日給大衛，今日給押沙龍所出的主意，都是這樣。"]]},"2Sa17:1-3":{"zh":"撒母耳記下 17:1–3","en":"2 Samuel 17:1-3","v":[[1,"亞希多弗又對押沙龍說：「求你准我挑選一萬二千人，今夜我就起身追趕大衛，"],[2,"趁他疲乏手軟，我忽然追上他，使他驚惶；跟隨他的民必都逃跑，我就單殺王一人，"],[3,"使眾民都歸順你。你所尋找的人既然死了，眾民就如已經歸順你；這樣，也都平安無事了。」"]]},"2Sa17:23":{"zh":"撒母耳記下 17:23","en":"2 Samuel 17:23","v":[[23,"亞希多弗見不依從他的計謀，就備上驢，歸回本城；到了家，留下遺言，便吊死了，葬在他父親的墳墓裡。"]]},"Ps41:9":{"zh":"詩篇 41:9","en":"Psalm 41:9","v":[[9,"連我知己的朋友，我所倚靠、吃過我飯的也用腳踢我。"]]},"Ps55:12-14":{"zh":"詩篇 55:12–14","en":"Psalm 55:12-14","v":[[12,"原來不是仇敵辱罵我，若是仇敵，還可忍耐；也不是恨我的人向我狂大，若是恨我的人就必躲避他。"],[13,"不料是你；你原與我平等，是我的同伴，是我知己的朋友！"],[14,"我們素常彼此談論，以為甘甜；我們與群眾在神的殿中同行。"]]},"Jn13:18":{"zh":"約翰福音 13:18","en":"John 13:18","v":[[18,"我這話不是指著你們眾人說的，我知道我所揀選的是誰。現在要應驗經上的話，說：『同我吃飯的人用腳踢我。』"]]},"Mt27:5":{"zh":"馬太福音 27:5","en":"Matthew 27:5","v":[[5,"猶大就把那銀錢丟在殿裡，出去吊死了。"]]},"2Sa16:16":{"zh":"撒母耳記下 16:16","en":"2 Samuel 16:16","v":[[16,"大衛的朋友亞基人戶篩去見押沙龍，對他說：「願王萬歲！願王萬歲！」"]]},"2Sa17:7-11":{"zh":"撒母耳記下 17:7–11","en":"2 Samuel 17:7-11","v":[[7,"戶篩對押沙龍說：「亞希多弗這次所定的謀不善。」"],[8,"戶篩又說：「你知道，你父親和跟隨他的人都是勇士，現在他們心裡惱怒，如同田野丟崽子的母熊一般，而且你父親是個戰士，必不和民一同住宿。"],[9,"他現今或藏在坑中或在別處，若有人首先被殺，凡聽見的必說：『跟隨押沙龍的民被殺了。』"],[10,"雖有人膽大如獅子，他的心也必消化；因為以色列人都知道你父親是英雄，跟隨他的人也都是勇士。"],[11,"依我之計，不如將以色列眾人─從但直到別是巴，如同海邊的沙那樣多─聚集到你這裡來，你也親自率領他們出戰。"]]},"2Sa17:15-16":{"zh":"撒母耳記下 17:15–16","en":"2 Samuel 17:15-16","v":[[15,"戶篩對祭司撒督和亞比亞他說：「亞希多弗為押沙龍和以色列的長老所定的計謀是如此如此，我所定的計謀是如此如此。"],[16,"現在你們要急速打發人去，告訴大衛說：『今夜不可住在曠野的渡口，務要過河，免得王和跟隨他的人都被吞滅。』」"]]},"2Sa17:22":{"zh":"撒母耳記下 17:22","en":"2 Samuel 17:22","v":[[22,"於是大衛和跟隨他的人都起來，過約旦河。到了天亮，無一人不過約旦河的。"]]},"1Ch27:33":{"zh":"歷代志上 27:33","en":"1 Chronicles 27:33","v":[[33,"亞希多弗也作王的謀士。亞基人戶篩作王的陪伴。"]]},"1Ki4:7":{"zh":"列王紀上 4:7","en":"1 Kings 4:7","v":[[7,"所羅門在以色列全地立了十二個官吏，使他們供給王和王家的食物，每年各人供給一月。"]]},"1Ki4:16":{"zh":"列王紀上 4:16","en":"1 Kings 4:16","v":[[16,"在亞設和亞祿有戶篩的兒子巴拿；"]]},"2Sa17:14":{"zh":"撒母耳記下 17:14","en":"2 Samuel 17:14","v":[[14,"押沙龍和以色列眾人說：「亞基人戶篩的計謀比亞希多弗的計謀更好！」這是因耶和華定意破壞亞希多弗的良謀，為要降禍與押沙龍。"]]},"2Sa18:2":{"zh":"撒母耳記下 18:2","en":"2 Samuel 18:2","v":[[2,"大衛打發軍兵出戰，分為三隊：一隊在約押手下，一隊在洗魯雅的兒子、約押兄弟亞比篩手下，一隊在迦特人以太手下。大衛對軍兵說：「我必與你們一同出戰。」"]]},"2Sa18:5":{"zh":"撒母耳記下 18:5","en":"2 Samuel 18:5","v":[[5,"王囑咐約押、亞比篩、以太說：「你們要為我的緣故寬待那少年人押沙龍。」王為押沙龍囑咐眾將的話，兵都聽見了。"]]},"2Sa18:33":{"zh":"撒母耳記下 18:33","en":"2 Samuel 18:33","v":[[33,"王就心裡傷慟，上城門樓去哀哭，一面走一面說：「我兒押沙龍啊！我兒，我兒押沙龍啊！我恨不得替你死，押沙龍啊，我兒！我兒！」"]]},"2Sa20:3":{"zh":"撒母耳記下 20:3","en":"2 Samuel 20:3","v":[[3,"大衛王來到耶路撒冷，進了宮殿，就把從前留下看守宮殿的十個妃嬪禁閉在冷宮，養活她們，不與她們親近。她們如同寡婦被禁，直到死的日子。"]]},"2Sa23:34":{"zh":"撒母耳記下 23:34","en":"2 Samuel 23:34","v":[[34,"瑪迦人亞哈拜的兒子以利法列，基羅人亞希多弗的兒子以連，"]]},"1Ki1:5-6":{"zh":"列王紀上 1:5–6","en":"1 Kings 1:5-6","v":[[5,"那時，哈及的兒子亞多尼雅自尊，說：「我必作王」，就為自己預備車輛、馬兵，又派五十人在他前頭奔走。"],[6,"他父親素來沒有使他憂悶，說：「你是做甚麼呢？」他甚俊美，生在押沙龍之後。"]]},"Ru1:16-17":{"zh":"路得記 1:16–17","en":"Ruth 1:16-17","v":[[16,"路得說：「不要催我回去不跟隨你。你往哪裡去，我也往那裡去；你在哪裡住宿，我也在那裡住宿；你的國就是我的國，你的神就是我的神。"],[17,"你在哪裡死，我也在那裡死，也葬在那裡。除非死能使你我相離！不然，願耶和華重重地降罰與我。」"]]},"1Sa4:3-4":{"zh":"撒母耳記上 4:3–4","en":"1 Samuel 4:3-4","v":[[3,"百姓回到營裡，以色列的長老說：「耶和華今日為何使我們敗在非利士人面前呢？我們不如將耶和華的約櫃從示羅抬到我們這裡來，好在我們中間救我們脫離敵人的手。」"],[4,"於是百姓打發人到示羅，從那裡將坐在二基路伯上萬軍之耶和華的約櫃抬來。以利的兩個兒子何弗尼、非尼哈與神的約櫃同來。"]]},"1Sa4:10-11":{"zh":"撒母耳記上 4:10–11","en":"1 Samuel 4:10-11","v":[[10,"非利士人和以色列人打仗，以色列人敗了，各向各家奔逃，被殺的人甚多，以色列的步兵仆倒了三萬。"],[11,"神的約櫃被擄去，以利的兩個兒子何弗尼、非尼哈也都被殺了。"]]}};
+const dlg = document.getElementById('dlg');
+const esc = s => s.replace(/[&<>]/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;'}[c]));
+function openRef(k){
+  const v = V[k]; if(!v) return;
+  document.getElementById('dlg-t').textContent = v.zh;
+  document.getElementById('dlg-b').innerHTML = v.v.map(([n,t]) => `<p><sup>${n}</sup>${esc(t)}</p>`).join('');
+  document.getElementById('dlg-f').innerHTML =
+    `<a href="${bg(v.en, BIBLE_VER)}" target="_blank" rel="noopener">Bible Gateway 和合本新標點</a>` +
+    `<a href="${bg(v.en, 'CUV')}" target="_blank" rel="noopener">和合本 CUV</a>` +
+    `<a href="${bg(v.en, 'KJV')}" target="_blank" rel="noopener">KJV</a>`;
+  if (dlg.showModal) dlg.showModal(); else dlg.setAttribute('open','');
+}
+document.addEventListener('click', e => {
+  const b = e.target.closest('.ref'); if (b) { openRef(b.dataset.r); }
+});
+document.getElementById('dlg-x').addEventListener('click', () => dlg.close());
+dlg.addEventListener('click', e => { if (e.target === dlg) dlg.close(); });
+
+// 參考資料：依出現順序去重
+(function(){
+  const seen = new Set(), ol = document.getElementById('ref-list');
+  document.querySelectorAll('.ref').forEach(b => {
+    const k = b.dataset.r; if (seen.has(k) || !V[k]) return; seen.add(k);
+    const li = document.createElement('li');
+    li.innerHTML = `${V[k].zh}　<a href="${bg(V[k].en, BIBLE_VER)}" target="_blank" rel="noopener">Bible Gateway</a>`;
+    ol.appendChild(li);
+  });
+})();
+
+// 閱讀進度、導覽高亮、淡入
+const bar = document.getElementById('progress');
+const links = [...document.querySelectorAll('nav.toc a')];
+const secs = links.map(a => document.querySelector(a.getAttribute('href')));
+function onScroll(){
+  const h = document.documentElement;
+  bar.style.width = (h.scrollTop / Math.max(1, h.scrollHeight - h.clientHeight) * 100) + '%';
+  let cur = 0; secs.forEach((s,i) => { if (s && s.getBoundingClientRect().top < 120) cur = i; });
+  links.forEach((a,i) => a.classList.toggle('on', i === cur));
+}
+addEventListener('scroll', onScroll, {passive:true}); onScroll();
+if ('IntersectionObserver' in window && !matchMedia('(prefers-reduced-motion: reduce)').matches) {
+  const io = new IntersectionObserver(es => es.forEach(e => { if (e.isIntersecting) { e.target.classList.add('in'); io.unobserve(e.target); } }), {rootMargin:'0px 0px -8% 0px'});
+  document.querySelectorAll('.reveal').forEach(el => io.observe(el));
+} else document.querySelectorAll('.reveal').forEach(el => el.classList.add('in'));
+</script>
+</body>
+</html>
