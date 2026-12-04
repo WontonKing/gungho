@@ -21,6 +21,7 @@ window.SITE_CONFIG = {
   notesHeading: "讀經筆記",
 
   notes: [
+{  title: "聖經中的字母詩",  subtitle: "從希伯來詩行讀到基督的教導",  url: "biblical-acrostics/",},    
 {  title: "神與人同住",  subtitle: "帳幕、承受與心的歸轉",  url: "god-dwells-with-us/",},    
 {  title: "寶石的聖經啟示",  subtitle: "從伊甸園到新耶路撒冷",  url: "bible-gemstones/",},    
 {  title: "才德的婦人",  subtitle: "敬畏耶和華的智慧生活，與台語歌《祖母的話》對讀",  url: "woman-of-valor/",},    
