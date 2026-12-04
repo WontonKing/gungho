@@ -21,6 +21,7 @@ window.SITE_CONFIG = {
   notesHeading: "讀經筆記",
 
   notes: [
+{  title: "才德的婦人",  subtitle: "敬畏耶和華的智慧生活，與台語歌《祖母的話》對讀",  url: "woman-of-valor/",},    
 {  title: "帝王家的權與謀",  subtitle: "人的計謀，與神的護理",  url: "royal-house-intrigue/",},    
 {  title: "聖經中的赤裸、坦誠、羞恥與白衣",  subtitle: "從羞恥與遮掩，到在基督裡領受義袍白衣",  url: "nakedness-shame-white-robe/",},    
 {  title: "傳道書中的人生提點",  subtitle: "在有限的日光之下，忠實工作、愛人、行善與感恩",  url: "ecclesiastes-life-lessons/",},    
