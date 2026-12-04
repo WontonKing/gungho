@@ -1,0 +1,545 @@
+<!DOCTYPE html>
+<html lang="zh-Hant-TW">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>才德的婦人</title>
+<meta name="description" content="敬畏耶和華的智慧生活，與台語歌《祖母的話》對讀">
+<meta property="og:type" content="article">
+<meta property="og:title" content="才德的婦人">
+<meta property="og:description" content="敬畏耶和華的智慧生活，與台語歌《祖母的話》對讀">
+<meta property="og:url" content="https://www.gungho.idv.tw/fellowship/woman-of-valor/">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;500;700&family=Noto+Serif+TC:wght@500;700;900&display=swap" rel="stylesheet">
+<style>
+:root{
+  --bg:#FBF8F1; --ink:#2E2A24; --muted:#6B6358; --line:#E6DDCB; --card:#FFFDF8;
+  --gold:#B8893B; --gold-soft:#F3E6C8; --sky:#5E8FBF; --sky-soft:#E3EEF7;
+  --clay:#B9562F; --clay-soft:#F6E2D8; --olive:#6F8A5A; --olive-soft:#E6EDDD;
+  --serif:"Noto Serif TC","Songti TC",serif; --sans:"Noto Sans TC","PingFang TC","Microsoft JhengHei",sans-serif;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:64px}
+body{margin:0;font-family:var(--sans);color:var(--ink);line-height:1.85;font-size:17px;
+  background:var(--bg);
+  background-image:radial-gradient(1200px 600px at 85% -10%,rgba(184,137,59,.14),transparent 60%),
+                   radial-gradient(900px 500px at -10% 20%,rgba(94,143,191,.12),transparent 60%);
+  background-attachment:fixed}
+a{color:var(--sky)}
+#progress{position:fixed;top:0;left:0;height:3px;width:0;background:linear-gradient(90deg,var(--gold),var(--clay));z-index:60}
+header.top{position:sticky;top:0;z-index:50;background:rgba(251,248,241,.92);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+.top .in{max-width:1080px;margin:0 auto;display:flex;align-items:center;gap:16px;padding:8px 18px}
+.brand{font-family:var(--serif);font-weight:700;color:var(--ink);text-decoration:none;white-space:nowrap}
+.brand small{color:var(--gold);font-weight:500;margin-left:6px}
+nav.toc{display:flex;gap:4px;overflow-x:auto;scrollbar-width:none;flex:1}
+nav.toc::-webkit-scrollbar{display:none}
+nav.toc a{font-size:14px;color:var(--muted);text-decoration:none;padding:4px 10px;border-radius:99px;white-space:nowrap}
+nav.toc a:hover,nav.toc a.on{background:var(--gold-soft);color:var(--ink)}
+main{max-width:860px;margin:0 auto;padding:0 20px 40px}
+.hero{text-align:center;padding:84px 10px 56px;position:relative}
+.hero::before{content:"";position:absolute;left:50%;top:40px;width:420px;height:420px;max-width:90vw;transform:translateX(-50%);
+  background:radial-gradient(circle,rgba(243,230,200,.9),rgba(243,230,200,0) 65%);z-index:-1;border-radius:50%}
+.eyebrow{display:inline-block;font-size:14px;letter-spacing:.2em;color:var(--gold);border:1px solid var(--gold);border-radius:99px;padding:2px 14px}
+.hero h1{font-family:var(--serif);font-weight:900;font-size:clamp(40px,8vw,68px);margin:18px 0 8px;letter-spacing:.08em}
+.hero .sub{font-family:var(--serif);font-size:clamp(17px,2.6vw,22px);color:var(--muted);margin:0 auto;max-width:34em}
+.hero .key{margin:28px auto 0;max-width:30em;font-family:var(--serif);font-size:19px;background:var(--card);border:1px solid var(--line);border-radius:14px;padding:16px 22px}
+.hero .key .ref{margin-left:6px}
+section{padding:46px 0 10px;border-top:1px solid var(--line)}
+section:first-of-type{border-top:0}
+.sec-no{font-size:13px;color:var(--gold);letter-spacing:.2em}
+h2{font-family:var(--serif);font-size:clamp(25px,4vw,32px);margin:4px 0 18px;line-height:1.4}
+h3{font-family:var(--serif);font-size:21px;margin:30px 0 10px;color:#4a3f30}
+p{margin:0 0 14px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:18px 22px;margin:16px 0;box-shadow:0 1px 0 rgba(0,0,0,.02)}
+.grid2{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin:16px 0}
+.grid2 .card{margin:0}
+.card h4{margin:0 0 6px;font-family:var(--serif);font-size:17px}
+.card.sky{background:var(--sky-soft);border-color:#cddfee}
+.card.olive{background:var(--olive-soft);border-color:#d3dfc6}
+.card.clay{background:var(--clay-soft);border-color:#ecc9b8}
+.tag{display:inline-block;font-size:12px;letter-spacing:.1em;color:#fff;background:var(--sky);border-radius:99px;padding:0 9px;margin-bottom:6px}
+.olive .tag{background:var(--olive)} .clay .tag{background:var(--clay)}
+.takeaway{border-left:4px solid var(--gold);background:linear-gradient(90deg,var(--gold-soft),transparent);padding:10px 16px;margin:22px 0 8px;font-family:var(--serif);font-weight:700;border-radius:0 10px 10px 0}
+.aside{border:1.5px dashed #cdb88e;border-radius:12px;padding:10px 16px;margin:16px 0;font-size:15px;color:#6a5a3c;background:rgba(255,253,248,.7)}
+.aside b{color:var(--gold)}
+.pills{display:flex;flex-wrap:wrap;align-items:center;gap:8px;margin:14px 0}
+.pill{background:var(--card);border:1px solid var(--line);border-radius:99px;padding:6px 14px;font-size:15px}
+.pill b{color:var(--gold);margin-right:4px}
+.arrow{color:var(--gold)}
+.tbl{overflow-x:auto;margin:14px 0;border:1px solid var(--line);border-radius:14px;background:var(--card)}
+table{border-collapse:collapse;width:100%;font-size:15.5px}
+th,td{padding:10px 12px;border-bottom:1px solid var(--line);text-align:left;vertical-align:top}
+th{background:var(--gold-soft);font-family:var(--serif);white-space:nowrap}
+tr:last-child td{border-bottom:0}
+td:first-child{white-space:nowrap;font-weight:500}
+.steps{counter-reset:s;display:grid;gap:10px;margin:14px 0}
+.step{counter-increment:s;background:var(--card);border:1px solid var(--line);border-radius:14px;padding:12px 16px 12px 56px;position:relative}
+.step::before{content:counter(s);position:absolute;left:14px;top:12px;width:30px;height:30px;border-radius:50%;background:var(--gold);color:#fff;font-weight:700;display:grid;place-items:center;font-size:15px}
+.reflect{background:var(--sky-soft);border-radius:16px;padding:16px 22px;margin:20px 0}
+.reflect h4{margin:0 0 8px;font-family:var(--serif);color:#3b6690}
+.reflect ol{margin:0;padding-left:1.4em}
+.prayer{background:linear-gradient(135deg,#fffaf0,#f7eedb);border:1px solid #e9d9b4;border-radius:18px;padding:22px 26px;margin:26px 0;font-family:var(--serif);font-size:18px;line-height:2}
+.prayer h4{margin:0 0 6px;color:var(--gold);font-size:16px;letter-spacing:.2em}
+ul.clean{padding-left:1.2em;margin:8px 0 14px}
+ul.clean li{margin:4px 0}
+.ref{font:inherit;font-size:.82em;border:1px solid #d8c59c;background:#fff8e8;color:#7a5a1f;border-radius:99px;padding:0 8px;margin:0 2px;cursor:pointer;line-height:1.6;vertical-align:1px;white-space:nowrap}
+.ref:hover,.ref:focus-visible{background:var(--gold);color:#fff;border-color:var(--gold);outline:none}
+figure.illus{margin:28px 0;background:var(--card);border:1px solid var(--line);border-radius:18px;overflow:hidden}
+figure.illus svg{display:block;width:100%;height:auto}
+figure.illus figcaption{padding:10px 18px;font-size:15px;color:var(--muted);font-family:var(--serif)}
+dialog{border:0;border-radius:18px;padding:0;max-width:min(620px,92vw);width:100%;box-shadow:0 20px 60px rgba(60,40,10,.25);background:var(--card);color:var(--ink)}
+dialog::backdrop{background:rgba(46,42,36,.35)}
+.dlg-h{display:flex;justify-content:space-between;align-items:center;padding:14px 20px;background:var(--gold-soft);font-family:var(--serif);font-weight:700}
+.dlg-h button{border:0;background:none;font-size:22px;cursor:pointer;color:var(--muted)}
+.dlg-b{padding:16px 22px;max-height:60vh;overflow:auto;font-family:var(--serif);font-size:17.5px}
+.dlg-b sup{color:var(--gold);font-family:var(--sans);font-size:.7em;margin-right:3px}
+.dlg-b .ver{font-family:var(--sans);font-size:13px;color:var(--muted);margin-top:10px}
+.dlg-f{padding:10px 22px 16px;display:flex;flex-wrap:wrap;gap:8px}
+.dlg-f a{font-size:14px;text-decoration:none;border:1px solid var(--line);border-radius:99px;padding:3px 12px;background:#fff}
+.dlg-f a.main{background:var(--sky);color:#fff;border-color:var(--sky)}
+#refs ol{font-size:15px;padding-left:1.6em}
+#refs li{margin:3px 0}
+#scripture-list{columns:2;column-gap:28px}
+footer{text-align:center;color:var(--muted);font-size:14px;padding:30px 20px 50px;border-top:1px solid var(--line);margin-top:30px}
+.fade{opacity:0;transform:translateY(14px);transition:opacity .7s ease,transform .7s ease}
+.fade.in{opacity:1;transform:none}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}.fade{opacity:1;transform:none;transition:none}}
+@media (max-width:700px){
+  body{font-size:16px}
+  .grid2{grid-template-columns:1fr}
+  .brand small{display:none}
+  #scripture-list{columns:1}
+  .hero{padding-top:56px}
+}
+@media print{
+  header.top,#progress,.dlg-f,dialog{display:none!important}
+  body{background:#fff;font-size:12pt}
+  .fade{opacity:1;transform:none}
+  section{page-break-inside:avoid}
+  .ref{border:0;background:none;padding:0;color:#555}
+}
+</style>
+</head>
+<body>
+<div id="progress"></div>
+<header class="top"><div class="in">
+  <a class="brand" href="../">才德的婦人<small>箴言 31</small></a>
+  <nav class="toc" aria-label="章節導覽">
+    <a href="#intro">導讀</a><a href="#context">背景</a><a href="#reading">逐段</a><a href="#theology">神學</a>
+    <a href="#christ">基督</a><a href="#song">祖母的話</a><a href="#misread">誤讀</a><a href="#apply">應用</a><a href="#refs">參考</a>
+  </nav>
+</div></header>
+
+<main>
+<div class="hero">
+  <span class="eyebrow">舊約・箴言 31:10–31</span>
+  <h1>才德的婦人</h1>
+  <p class="sub">敬畏耶和華的智慧生活，與台語歌《祖母的話》對讀</p>
+  <div class="key">艷麗是虛假的，美容是虛浮的；<br>惟敬畏耶和華的婦女必得稱讚。<button class="ref" data-r="Pr31:30">箴 31:30</button></div>
+</div>
+
+<!-- 導讀 -->
+<section id="intro" class="fade">
+  <div class="sec-no">導讀</div>
+  <h2>一首從 א 唱到 ת 的智慧詩</h2>
+  <p>箴言最後二十二節<button class="ref" data-r="Pr31:10-31">箴 31:10–31</button>是一首希伯來字母離合詩，每節依序以一個字母開頭，像是把整本《箴言》的智慧收成一幅圖畫。詩中的「才德」（<i>chayil</i>）同時含有能力與品德：這位婦人勤勞、善於經營、慷慨，開口有智慧，而這一切都立在「敬畏耶和華」的根基上<button class="ref" data-r="Pr31:30">箴 31:30</button>。</p>
+  <p>這首詩不是完美主婦的檢核表，也不是成功學，而是「敬畏神的智慧生活」長出來的樣子。基督徒也在保羅所傳釘十字架的基督裡，重新認識何謂神的能力與智慧<button class="ref" data-r="1Co1:23-24">林前 1:23–24</button>。本篇最後，我們把台語老歌《祖母的話》放在旁邊一起聽：兩者都看重勤勞，但在動機與家人彼此的責任上，有值得細細分辨的地方。</p>
+  <div class="pills">
+    <span class="pill"><b>10–12</b>價值與信任</span><span class="arrow">→</span>
+    <span class="pill"><b>13–19</b>勤勞與經營</span><span class="arrow">→</span>
+    <span class="pill"><b>20–27</b>慈惠與智慧</span><span class="arrow">→</span>
+    <span class="pill"><b>28–31</b>稱讚與總結</span>
+  </div>
+  <p style="font-size:15px;color:var(--muted)">分段方式學者各有不同；本篇採以上四段，並留意第 20 節是由「手作經營」轉向「伸手賙濟」的轉折。</p>
+  <div class="takeaway">才德，是品格與能力合而為一；根基是敬畏耶和華。</div>
+</section>
+
+<!-- 背景 -->
+<section id="context" class="fade">
+  <div class="sec-no">第一段・文本背景</div>
+  <h2>母親的叮嚀，與全書的結語</h2>
+  <h3>前文：利慕伊勒王的母親</h3>
+  <p>箴言 31 章前半<button class="ref" data-r="Pr31:1-9">箴 31:1–9</button>是利慕伊勒王的母親教訓兒子的話：不要沉溺酒色，要為不能自辯的人開口，按公義審判。緊接著的 10–31 節，也與 1–9 章裡擬人化的「智慧」遙相呼應，替全書收尾。</p>
+  <h3>字母離合詩</h3>
+  <p>二十二節對應二十二個希伯來字母，方便記誦，也表示「從頭到尾、完整無缺」。猶太傳統在安息日前夕由丈夫向妻子吟唱這首詩（<i>Eshet Chayil</i>），這是美好的傳統用法，並不是經文的命令。</p>
+  <h3>「才德」（חַיִל, <i>chayil</i>）</h3>
+  <p>這個字的意思涵蓋力量、能力、軍隊、財富與品德。基甸被稱為「大能的勇士」<button class="ref" data-r="Jg6:12">士 6:12</button>，路得被稱為「賢德的女子」<button class="ref" data-r="Ru3:10-11">得 3:10–11</button>，箴言也說「才德的婦人是丈夫的冠冕」<button class="ref" data-r="Pr12:4">箴 12:4</button>，用的都是這個字或同一字根。和合本譯為「才德」並不算錯，只是讀的時候要記得：<b>道德品格與實務能力，在這裡是分不開的。</b></p>
+  <h3>古代以色列的「父家」</h3>
+  <p>「父家」（<i>bet av</i>）是生產、消費、教育與信仰的基本單位，女性在其中常擔任管理角色（Carol Meyers 等學者的研究）。經文本身也有內證：她買田、栽種葡萄園<button class="ref" data-r="Pr31:16">箴 31:16</button>，做細麻衣裳出賣、把腰帶賣給商家<button class="ref" data-r="Pr31:24">箴 31:24</button>。這是學界的主要觀點之一，但不能由一首詩推論每個家庭都是如此。</p>
+  <figure class="illus"><svg viewBox="0 0 640 300" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="夜裡不滅的油燈與紡線竿"><defs><linearGradient id="lw" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#F7EEDB"/><stop offset="1" stop-color="#EBDDBF"/></linearGradient><linearGradient id="ln" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2D4566"/><stop offset="1" stop-color="#4E6E94"/></linearGradient><radialGradient id="lg" cx="0.5" cy="0.5" r="0.5"><stop offset="0" stop-color="#FFE7A8" stop-opacity=".95"/><stop offset=".45" stop-color="#FFD98A" stop-opacity=".35"/><stop offset="1" stop-color="#FFD98A" stop-opacity="0"/></radialGradient></defs><rect width="640" height="300" fill="url(#lw)"/><rect x="50" y="40" width="150" height="130" rx="6" fill="url(#ln)" stroke="#C9B48A" stroke-width="6"/><circle cx="91" cy="110" r="1.3" fill="#FFF6D8" opacity="0.96"/><circle cx="122" cy="114" r="1.8" fill="#FFF6D8" opacity="0.51"/><circle cx="169" cy="79" r="1" fill="#FFF6D8" opacity="0.60"/><circle cx="153" cy="110" r="1.8" fill="#FFF6D8" opacity="0.74"/><circle cx="143" cy="67" r="1.8" fill="#FFF6D8" opacity="0.58"/><circle cx="180" cy="93" r="1" fill="#FFF6D8" opacity="0.84"/><circle cx="68" cy="133" r="1.8" fill="#FFF6D8" opacity="0.52"/><circle cx="161" cy="141" r="1.3" fill="#FFF6D8" opacity="0.74"/><circle cx="153" cy="147" r="1.8" fill="#FFF6D8" opacity="0.89"/><circle cx="116" cy="130" r="1.8" fill="#FFF6D8" opacity="0.72"/><circle cx="182" cy="147" r="1" fill="#FFF6D8" opacity="0.52"/><circle cx="124" cy="78" r="1.8" fill="#FFF6D8" opacity="0.72"/><circle cx="141" cy="83" r="1.8" fill="#FFF6D8" opacity="0.92"/><circle cx="135" cy="109" r="1.3" fill="#FFF6D8" opacity="0.79"/><circle cx="178" cy="125" r="1" fill="#FFF6D8" opacity="0.93"/><circle cx="189" cy="124" r="1" fill="#FFF6D8" opacity="0.85"/><circle cx="102" cy="110" r="1.8" fill="#FFF6D8" opacity="0.78"/><circle cx="153" cy="73" r="1.8" fill="#FFF6D8" opacity="0.63"/><circle cx="76" cy="103" r="1.8" fill="#FFF6D8" opacity="0.99"/><circle cx="72" cy="138" r="1.3" fill="#FFF6D8" opacity="0.95"/><circle cx="63" cy="97" r="1.3" fill="#FFF6D8" opacity="0.94"/><circle cx="66" cy="118" r="1" fill="#FFF6D8" opacity="0.69"/><circle cx="160" cy="75" r="14" fill="#FFF3CF"/><circle cx="166" cy="71" r="12" fill="#3A5679"/><line x1="125" y1="40" x2="125" y2="170" stroke="#C9B48A" stroke-width="4"/><rect x="0" y="232" width="640" height="68" fill="#D9C49A"/><rect x="0" y="226" width="640" height="10" fill="#C8AF7E"/><circle cx="430" cy="170" r="120" fill="url(#lg)"/><path d="M370 214 Q372 190 410 188 L450 188 Q470 190 474 200 L440 206 Q440 222 410 224 Q376 224 370 214Z" fill="#B9562F"/><path d="M440 202 L474 198 Q478 197 476 192 L450 188Z" fill="#A24A28"/><ellipse cx="405" cy="190" rx="18" ry="4" fill="#7E3A1F"/><rect x="384" y="222" width="44" height="8" rx="3" fill="#A24A28"/><path d="M430 192 Q420 176 430 152 Q440 176 430 192Z" fill="#F2A93B"/><path d="M430 190 Q425 180 430 166 Q435 180 430 190Z" fill="#FFF0B8"/><line x1="250" y1="80" x2="262" y2="228" stroke="#8B6A3E" stroke-width="5" stroke-linecap="round"/><g fill="#FFFDF8" stroke="#D9CBB0" stroke-width="1.5"><circle cx="246" cy="92" r="18"/><circle cx="262" cy="100" r="16"/><circle cx="238" cy="108" r="15"/><circle cx="254" cy="114" r="14"/></g><path d="M262 110 Q300 150 300 196" fill="none" stroke="#E8DCC2" stroke-width="2"/><line x1="300" y1="170" x2="300" y2="226" stroke="#8B6A3E" stroke-width="3"/><ellipse cx="300" cy="214" rx="12" ry="4" fill="#8B6A3E"/><ellipse cx="300" cy="196" rx="6" ry="12" fill="#F3E6C8" stroke="#D9CBB0"/><path d="M520 226 L530 196 L600 196 L610 226Z" fill="#B8893B"/><g fill="#FFFDF8" stroke="#D9CBB0"><circle cx="548" cy="192" r="12"/><circle cx="570" cy="188" r="13"/><circle cx="590" cy="193" r="10"/></g><path d="M536 200 L594 200 M532 210 L598 210" stroke="#9A7230" stroke-width="2"/><g><rect x="548" y="270" width="80" height="20" rx="10" fill="#FFFDF8" opacity=".85"/><text x="588" y="284" text-anchor="middle" font-size="11" fill="#8a7a5c" font-family="sans-serif">象徵示意</text></g></svg><figcaption>她手拿撚線竿，她的燈終夜不滅。<button class="ref" data-r="Pr31:18-19">箴 31:18–19</button></figcaption></figure>
+  <div class="takeaway">這首詩站在母親的叮嚀之後，也站在整本智慧書的終點。</div>
+</section>
+
+<!-- 逐段 -->
+<section id="reading" class="fade">
+  <div class="sec-no">第二段・逐段釋義</div>
+  <h2>一節一節，看見她的手與她的心</h2>
+  <div class="tbl"><table>
+    <tr><th>節數</th><th>重點</th><th>經文要義</th></tr>
+    <tr><td><button class="ref" data-r="Pr31:10-12">10–12</button></td><td>價值與信任</td><td>價值遠勝珍珠；丈夫心裡倚靠她，一生使丈夫有益無損。</td></tr>
+    <tr><td><button class="ref" data-r="Pr31:13-15">13–15</button></td><td>勤勞與供應</td><td>尋找羊絨和麻，甘心做工；像商船從遠方運糧；天未亮就起來分食物。</td></tr>
+    <tr><td><button class="ref" data-r="Pr31:16-18">16–18</button></td><td>判斷與投資</td><td>想得田地就買來，用所得之利栽種葡萄園；以能力束腰；燈終夜不滅。</td></tr>
+    <tr><td><button class="ref" data-r="Pr31:19-21">19–21</button></td><td>手工與慈惠</td><td>手拿撚線竿；張手賙濟困苦人；全家穿朱紅衣服，不怕下雪。</td></tr>
+    <tr><td><button class="ref" data-r="Pr31:22-24">22–24</button></td><td>品味與貿易</td><td>為自己製作繡花毯子，穿細麻紫衣；丈夫在城門口；做衣裳出賣、腰帶賣給商家。</td></tr>
+    <tr><td><button class="ref" data-r="Pr31:25-27">25–27</button></td><td>品格與教導</td><td>能力和威儀是她的衣服，想到日後就喜笑；開口有智慧，舌上有仁慈的法則；不吃閒飯。</td></tr>
+    <tr><td><button class="ref" data-r="Pr31:28-31">28–31</button></td><td>稱讚與總結</td><td>兒女丈夫起來稱讚；艷麗虛假，惟敬畏耶和華的必得稱讚；願她享受勞碌所得。</td></tr>
+  </table></div>
+  <div class="aside"><b>旁白｜</b>第 27 節說她「不吃閒飯」——意思是不閒懶，並不是說她連點心都不吃。讀經別讀得比經文還嚴格。</div>
+
+  <h3>從王的口，到婦人的手 <button class="ref" data-r="Pr31:8-9">31:8–9</button><button class="ref" data-r="Pr31:19-20">19–20</button><button class="ref" data-r="Pr31:26">26</button></h3>
+  <p>母親要王為不能替自己申辯的人開口，按公義審判。到了第 19 節，鏡頭落在另一雙手上：她握得住紡織工具；下一節，同一雙手又伸向窮人。王有審判的職分，婦人有能分給人的物資。兩段經文相鄰，讓人看見：照顧弱小，既可以發生在公共的裁決，也可以發生在自家門前。第 26 節又寫她開口就發智慧——她自己也是教導人的人，她的智慧有聲音。</p>
+  <figure class="illus"><svg viewBox="0 0 640 300" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="從遠方運糧的商船"><defs><linearGradient id="ss" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#DCEAF5"/><stop offset="1" stop-color="#FBEBD0"/></linearGradient><linearGradient id="sw" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#7FA6CB"/><stop offset="1" stop-color="#4F7FAD"/></linearGradient></defs><rect width="640" height="300" fill="url(#ss)"/><circle cx="505" cy="120" r="34" fill="#F6C66B"/><circle cx="505" cy="120" r="52" fill="#F6C66B" opacity=".2"/><rect x="0" y="190" width="640" height="110" fill="url(#sw)"/><path d="M505 196 L505 196" /><rect x="470" y="196" width="70" height="3" fill="#F6E2A8" opacity=".7"/><rect x="485" y="206" width="40" height="3" fill="#F6E2A8" opacity=".5"/><path d="M0 222 q20 -8 40 0 t40 0 t40 0 t40 0 t40 0 t40 0 t40 0 t40 0 t40 0 t40 0 t40 0 t40 0 t40 0 t40 0 t40 0 t40 0" fill="none" stroke="#FFFFFF" stroke-opacity="0.5" stroke-width="2"/><path d="M0 248 q20 -8 40 0 t40 0 t40 0 t40 0 t40 0 t40 0 t40 0 t40 0 t40 0 t40 0 t40 0 t40 0 t40 0 t40 0 t40 0 t40 0" fill="none" stroke="#FFFFFF" stroke-opacity="0.4" stroke-width="2"/><path d="M0 274 q20 -8 40 0 t40 0 t40 0 t40 0 t40 0 t40 0 t40 0 t40 0 t40 0 t40 0 t40 0 t40 0 t40 0 t40 0 t40 0 t40 0" fill="none" stroke="#FFFFFF" stroke-opacity="0.35" stroke-width="2"/><path d="M180 206 L400 206 Q390 240 360 244 L216 244 Q192 240 180 206Z" fill="#8B5A2B"/><path d="M180 206 L400 206 L396 214 L184 214Z" fill="#A86E37"/><path d="M400 206 Q420 196 426 180" fill="none" stroke="#8B5A2B" stroke-width="6" stroke-linecap="round"/><line x1="290" y1="70" x2="290" y2="206" stroke="#6E4520" stroke-width="6"/><path d="M222 84 Q290 70 358 84 L350 176 Q290 166 230 176Z" fill="#FBF2DC" stroke="#D8C49C" stroke-width="2"/><path d="M232 120 L348 120 M230 150 L350 150" stroke="#E9D8B2" stroke-width="3"/><path d="M214 206 q-4 -22 12 -26 q16 4 12 26Z" fill="#D9B978" stroke="#B8893B"/><path d="M244 206 q-4 -22 12 -26 q16 4 12 26Z" fill="#D9B978" stroke="#B8893B"/><path d="M330 206 q-4 -22 12 -26 q16 4 12 26Z" fill="#D9B978" stroke="#B8893B"/><path d="M360 206 q-4 -22 12 -26 q16 4 12 26Z" fill="#D9B978" stroke="#B8893B"/><path d="M120 60 q8 -6 16 0 q8 -6 16 0" fill="none" stroke="#6B6358" stroke-width="2"/><path d="M170 44 q6 -5 12 0 q6 -5 12 0" fill="none" stroke="#6B6358" stroke-width="2"/><g><rect x="548" y="270" width="80" height="20" rx="10" fill="#FFFDF8" opacity=".85"/><text x="588" y="284" text-anchor="middle" font-size="11" fill="#8a7a5c" font-family="sans-serif">象徵示意</text></g></svg><figcaption>她好像商船從遠方運糧來——為家人費心取得所需。<button class="ref" data-r="Pr31:14">箴 31:14</button></figcaption></figure>
+
+  <h3>誰在另一個人的勤勞中得到安頓？ <button class="ref" data-r="Pr31:13-18">31:13–18</button><button class="ref" data-r="Pr31:21-25">21–25</button></h3>
+  <p>第 14 節把她比作商船，形容她為家人取得食物所付的心力，並沒有說她本人出海。第 15 節提到婢女，提醒我們這個家裡還有其他工作的人。第 16 節先寫看中田地、買下，再寫用所得栽種葡萄園：詩人花了篇幅描寫她如何判斷與分配資源，家人也信任她採取行動。如果只把這段讀成「太太要勤快」，就漏讀了她有權作決定，也漏看了其他勞動者。</p>
+  <figure class="illus"><svg viewBox="0 0 640 300" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="田地與葡萄園"><defs><linearGradient id="vs" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#E3EEF7"/><stop offset="1" stop-color="#FBF3E0"/></linearGradient></defs><rect width="640" height="300" fill="url(#vs)"/><circle cx="110" cy="70" r="30" fill="#F6CF7A"/><path d="M0 160 Q160 110 330 150 T640 130 L640 300 L0 300Z" fill="#C9D7B2"/><path d="M0 190 Q200 160 380 196 T640 180 L640 300 L0 300Z" fill="#A9BE8C"/><path d="M0 214 L300 200 L320 300 L0 300Z" fill="#C8A878"/><path d="M0 222 L302 206" stroke="#A9895A" stroke-width="2"/><path d="M0 234 L305 220" stroke="#A9895A" stroke-width="2"/><path d="M0 246 L307 234" stroke="#A9895A" stroke-width="2"/><path d="M0 258 L310 248" stroke="#A9895A" stroke-width="2"/><path d="M0 270 L312 262" stroke="#A9895A" stroke-width="2"/><path d="M0 282 L315 276" stroke="#A9895A" stroke-width="2"/><path d="M0 294 L318 290" stroke="#A9895A" stroke-width="2"/><path d="M318 206 l10 0 l2 -16 l-12 -2Z" fill="#BDB2A0"/><line x1="360" y1="206" x2="360" y2="172" stroke="#7A5A33" stroke-width="3"/><ellipse cx="360" cy="172" rx="24" ry="12" fill="#6F8A5A"/><circle cx="368.0" cy="184.0" r="3.0" fill="#7B4F8E"/><circle cx="373.0" cy="184.0" r="3.0" fill="#7B4F8E"/><circle cx="363.0" cy="184.0" r="3.0" fill="#7B4F8E"/><circle cx="370.5" cy="189.0" r="3.0" fill="#7B4F8E"/><circle cx="365.5" cy="189.0" r="3.0" fill="#7B4F8E"/><circle cx="368.0" cy="194.0" r="3.0" fill="#7B4F8E"/><line x1="418" y1="206" x2="418" y2="172" stroke="#7A5A33" stroke-width="3"/><ellipse cx="418" cy="172" rx="24" ry="12" fill="#6F8A5A"/><circle cx="408.0" cy="184.0" r="3.0" fill="#7B4F8E"/><circle cx="413.0" cy="184.0" r="3.0" fill="#7B4F8E"/><circle cx="403.0" cy="184.0" r="3.0" fill="#7B4F8E"/><circle cx="410.5" cy="189.0" r="3.0" fill="#7B4F8E"/><circle cx="405.5" cy="189.0" r="3.0" fill="#7B4F8E"/><circle cx="408.0" cy="194.0" r="3.0" fill="#7B4F8E"/><line x1="476" y1="206" x2="476" y2="172" stroke="#7A5A33" stroke-width="3"/><ellipse cx="476" cy="172" rx="24" ry="12" fill="#6F8A5A"/><circle cx="484.0" cy="184.0" r="3.0" fill="#7B4F8E"/><circle cx="489.0" cy="184.0" r="3.0" fill="#7B4F8E"/><circle cx="479.0" cy="184.0" r="3.0" fill="#7B4F8E"/><circle cx="486.5" cy="189.0" r="3.0" fill="#7B4F8E"/><circle cx="481.5" cy="189.0" r="3.0" fill="#7B4F8E"/><circle cx="484.0" cy="194.0" r="3.0" fill="#7B4F8E"/><line x1="534" y1="206" x2="534" y2="172" stroke="#7A5A33" stroke-width="3"/><ellipse cx="534" cy="172" rx="24" ry="12" fill="#6F8A5A"/><circle cx="524.0" cy="184.0" r="3.0" fill="#7B4F8E"/><circle cx="529.0" cy="184.0" r="3.0" fill="#7B4F8E"/><circle cx="519.0" cy="184.0" r="3.0" fill="#7B4F8E"/><circle cx="526.5" cy="189.0" r="3.0" fill="#7B4F8E"/><circle cx="521.5" cy="189.0" r="3.0" fill="#7B4F8E"/><circle cx="524.0" cy="194.0" r="3.0" fill="#7B4F8E"/><line x1="592" y1="206" x2="592" y2="172" stroke="#7A5A33" stroke-width="3"/><ellipse cx="592" cy="172" rx="24" ry="12" fill="#6F8A5A"/><circle cx="582.0" cy="184.0" r="3.0" fill="#7B4F8E"/><circle cx="587.0" cy="184.0" r="3.0" fill="#7B4F8E"/><circle cx="577.0" cy="184.0" r="3.0" fill="#7B4F8E"/><circle cx="584.5" cy="189.0" r="3.0" fill="#7B4F8E"/><circle cx="579.5" cy="189.0" r="3.0" fill="#7B4F8E"/><circle cx="582.0" cy="194.0" r="3.0" fill="#7B4F8E"/><line x1="340" y1="180" x2="620" y2="180" stroke="#7A5A33" stroke-width="1.2" opacity=".6"/><line x1="366" y1="240" x2="366" y2="201" stroke="#7A5A33" stroke-width="3"/><ellipse cx="366" cy="201" rx="28" ry="14" fill="#6F8A5A"/><circle cx="356.0" cy="214.7" r="3.4" fill="#7B4F8E"/><circle cx="361.8" cy="214.7" r="3.4" fill="#7B4F8E"/><circle cx="350.2" cy="214.7" r="3.4" fill="#7B4F8E"/><circle cx="358.9" cy="220.4" r="3.4" fill="#7B4F8E"/><circle cx="353.1" cy="220.4" r="3.4" fill="#7B4F8E"/><circle cx="356.0" cy="226.2" r="3.4" fill="#7B4F8E"/><line x1="424" y1="240" x2="424" y2="201" stroke="#7A5A33" stroke-width="3"/><ellipse cx="424" cy="201" rx="28" ry="14" fill="#6F8A5A"/><circle cx="432.0" cy="214.7" r="3.4" fill="#7B4F8E"/><circle cx="437.8" cy="214.7" r="3.4" fill="#7B4F8E"/><circle cx="426.2" cy="214.7" r="3.4" fill="#7B4F8E"/><circle cx="434.9" cy="220.4" r="3.4" fill="#7B4F8E"/><circle cx="429.1" cy="220.4" r="3.4" fill="#7B4F8E"/><circle cx="432.0" cy="226.2" r="3.4" fill="#7B4F8E"/><line x1="482" y1="240" x2="482" y2="201" stroke="#7A5A33" stroke-width="3"/><ellipse cx="482" cy="201" rx="28" ry="14" fill="#6F8A5A"/><circle cx="472.0" cy="214.7" r="3.4" fill="#7B4F8E"/><circle cx="477.8" cy="214.7" r="3.4" fill="#7B4F8E"/><circle cx="466.2" cy="214.7" r="3.4" fill="#7B4F8E"/><circle cx="474.9" cy="220.4" r="3.4" fill="#7B4F8E"/><circle cx="469.1" cy="220.4" r="3.4" fill="#7B4F8E"/><circle cx="472.0" cy="226.2" r="3.4" fill="#7B4F8E"/><line x1="540" y1="240" x2="540" y2="201" stroke="#7A5A33" stroke-width="3"/><ellipse cx="540" cy="201" rx="28" ry="14" fill="#6F8A5A"/><circle cx="530.0" cy="214.7" r="3.4" fill="#7B4F8E"/><circle cx="535.8" cy="214.7" r="3.4" fill="#7B4F8E"/><circle cx="524.2" cy="214.7" r="3.4" fill="#7B4F8E"/><circle cx="532.9" cy="220.4" r="3.4" fill="#7B4F8E"/><circle cx="527.1" cy="220.4" r="3.4" fill="#7B4F8E"/><circle cx="530.0" cy="226.2" r="3.4" fill="#7B4F8E"/><line x1="598" y1="240" x2="598" y2="201" stroke="#7A5A33" stroke-width="3"/><ellipse cx="598" cy="201" rx="28" ry="14" fill="#6F8A5A"/><circle cx="588.0" cy="214.7" r="3.4" fill="#7B4F8E"/><circle cx="593.8" cy="214.7" r="3.4" fill="#7B4F8E"/><circle cx="582.2" cy="214.7" r="3.4" fill="#7B4F8E"/><circle cx="590.9" cy="220.4" r="3.4" fill="#7B4F8E"/><circle cx="585.1" cy="220.4" r="3.4" fill="#7B4F8E"/><circle cx="588.0" cy="226.2" r="3.4" fill="#7B4F8E"/><line x1="346" y1="210" x2="620" y2="210" stroke="#7A5A33" stroke-width="1.2" opacity=".6"/><line x1="372" y1="276" x2="372" y2="232" stroke="#7A5A33" stroke-width="3"/><ellipse cx="372" cy="232" rx="31" ry="16" fill="#6F8A5A"/><circle cx="362.0" cy="247.4" r="3.9" fill="#7B4F8E"/><circle cx="368.5" cy="247.4" r="3.9" fill="#7B4F8E"/><circle cx="355.5" cy="247.4" r="3.9" fill="#7B4F8E"/><circle cx="365.2" cy="253.9" r="3.9" fill="#7B4F8E"/><circle cx="358.8" cy="253.9" r="3.9" fill="#7B4F8E"/><circle cx="362.0" cy="260.4" r="3.9" fill="#7B4F8E"/><line x1="430" y1="276" x2="430" y2="232" stroke="#7A5A33" stroke-width="3"/><ellipse cx="430" cy="232" rx="31" ry="16" fill="#6F8A5A"/><circle cx="438.0" cy="247.4" r="3.9" fill="#7B4F8E"/><circle cx="444.5" cy="247.4" r="3.9" fill="#7B4F8E"/><circle cx="431.5" cy="247.4" r="3.9" fill="#7B4F8E"/><circle cx="441.2" cy="253.9" r="3.9" fill="#7B4F8E"/><circle cx="434.8" cy="253.9" r="3.9" fill="#7B4F8E"/><circle cx="438.0" cy="260.4" r="3.9" fill="#7B4F8E"/><line x1="488" y1="276" x2="488" y2="232" stroke="#7A5A33" stroke-width="3"/><ellipse cx="488" cy="232" rx="31" ry="16" fill="#6F8A5A"/><circle cx="496.0" cy="247.4" r="3.9" fill="#7B4F8E"/><circle cx="502.5" cy="247.4" r="3.9" fill="#7B4F8E"/><circle cx="489.5" cy="247.4" r="3.9" fill="#7B4F8E"/><circle cx="499.2" cy="253.9" r="3.9" fill="#7B4F8E"/><circle cx="492.8" cy="253.9" r="3.9" fill="#7B4F8E"/><circle cx="496.0" cy="260.4" r="3.9" fill="#7B4F8E"/><line x1="546" y1="276" x2="546" y2="232" stroke="#7A5A33" stroke-width="3"/><ellipse cx="546" cy="232" rx="31" ry="16" fill="#6F8A5A"/><circle cx="536.0" cy="247.4" r="3.9" fill="#7B4F8E"/><circle cx="542.5" cy="247.4" r="3.9" fill="#7B4F8E"/><circle cx="529.5" cy="247.4" r="3.9" fill="#7B4F8E"/><circle cx="539.2" cy="253.9" r="3.9" fill="#7B4F8E"/><circle cx="532.8" cy="253.9" r="3.9" fill="#7B4F8E"/><circle cx="536.0" cy="260.4" r="3.9" fill="#7B4F8E"/><line x1="604" y1="276" x2="604" y2="232" stroke="#7A5A33" stroke-width="3"/><ellipse cx="604" cy="232" rx="31" ry="16" fill="#6F8A5A"/><circle cx="594.0" cy="247.4" r="3.9" fill="#7B4F8E"/><circle cx="600.5" cy="247.4" r="3.9" fill="#7B4F8E"/><circle cx="587.5" cy="247.4" r="3.9" fill="#7B4F8E"/><circle cx="597.2" cy="253.9" r="3.9" fill="#7B4F8E"/><circle cx="590.8" cy="253.9" r="3.9" fill="#7B4F8E"/><circle cx="594.0" cy="260.4" r="3.9" fill="#7B4F8E"/><line x1="352" y1="242" x2="620" y2="242" stroke="#7A5A33" stroke-width="1.2" opacity=".6"/><g><rect x="548" y="270" width="80" height="20" rx="10" fill="#FFFDF8" opacity=".85"/><text x="588" y="284" text-anchor="middle" font-size="11" fill="#8a7a5c" font-family="sans-serif">象徵示意</text></g></svg><figcaption>她想得田地就買來，用手所得之利栽種葡萄園。<button class="ref" data-r="Pr31:16">箴 31:16</button></figcaption></figure>
+  <p>第 18 節夜裡不滅的燈、第 21 節雪中的朱紅衣服，都讓人想到未雨綢繆。第 22 節說她也為自己製作繡花毯子、穿細麻和紫色衣服——她自己也在被照顧的範圍裡。第 25 節寫她面對將來的從容。不過詩人並沒有應許：只要預備周全，每個家庭都能避開天災、疾病與損失。對正在缺乏中的讀者，第 20 節尤其值得讀給有餘力的人聽。</p>
+  <figure class="illus"><svg viewBox="0 0 640 300" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="雪中的房屋與朱紅衣服"><defs><linearGradient id="ns" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#D5E2EE"/><stop offset="1" stop-color="#EEF2F5"/></linearGradient><radialGradient id="nw" cx=".5" cy=".5" r=".5"><stop offset="0" stop-color="#FFD98A" stop-opacity=".8"/><stop offset="1" stop-color="#FFD98A" stop-opacity="0"/></radialGradient></defs><rect width="640" height="300" fill="url(#ns)"/><path d="M0 230 Q320 214 640 232 L640 300 L0 300Z" fill="#FFFFFF"/><rect x="80" y="130" width="190" height="104" fill="#D9C49A"/><path d="M64 134 L175 70 L286 134Z" fill="#A86E37"/><path d="M60 136 Q100 120 175 66 Q250 120 290 136 Q280 142 175 84 Q70 142 60 136Z" fill="#FFFFFF"/><circle cx="210" cy="172" r="40" fill="url(#nw)"/><rect x="192" y="156" width="36" height="32" fill="#F6CF7A" stroke="#8B6A3E" stroke-width="3"/><rect x="110" y="170" width="34" height="64" fill="#8B5A2B"/><line x1="340" y1="230" x2="340" y2="120" stroke="#7A5A33" stroke-width="5"/><line x1="600" y1="232" x2="600" y2="120" stroke="#7A5A33" stroke-width="5"/><path d="M340 128 Q470 146 600 128" fill="none" stroke="#6B6358" stroke-width="1.5"/><path d="M370 140 l11 -2 l22 0 l11 2 l6 16 l-8 2 l0 48 l-40 0 l0 -48 l-8 -2Z" fill="#B5332A" stroke="#8E2620" stroke-width="1.5"/><path d="M432 146 l12 -2 l25 0 l12 2 l6 16 l-8 2 l0 55 l-46 0 l0 -55 l-8 -2Z" fill="#B5332A" stroke="#8E2620" stroke-width="1.5"/><path d="M500 143 l10 -2 l20 0 l10 2 l6 16 l-8 2 l0 44 l-36 0 l0 -44 l-8 -2Z" fill="#B5332A" stroke="#8E2620" stroke-width="1.5"/><path d="M556 135 l8 -2 l15 0 l8 2 l6 16 l-8 2 l0 33 l-26 0 l0 -33 l-8 -2Z" fill="#B5332A" stroke="#8E2620" stroke-width="1.5"/><circle cx="290" cy="140" r="3.1" fill="#FFFFFF" opacity=".9"/><circle cx="298" cy="127" r="2.5" fill="#FFFFFF" opacity=".9"/><circle cx="118" cy="128" r="2.6" fill="#FFFFFF" opacity=".9"/><circle cx="508" cy="24" r="2.0" fill="#FFFFFF" opacity=".9"/><circle cx="58" cy="202" r="2.7" fill="#FFFFFF" opacity=".9"/><circle cx="27" cy="246" r="3.1" fill="#FFFFFF" opacity=".9"/><circle cx="419" cy="154" r="1.8" fill="#FFFFFF" opacity=".9"/><circle cx="10" cy="132" r="1.6" fill="#FFFFFF" opacity=".9"/><circle cx="122" cy="60" r="1.6" fill="#FFFFFF" opacity=".9"/><circle cx="297" cy="110" r="2.9" fill="#FFFFFF" opacity=".9"/><circle cx="332" cy="160" r="2.3" fill="#FFFFFF" opacity=".9"/><circle cx="424" cy="114" r="2.0" fill="#FFFFFF" opacity=".9"/><circle cx="638" cy="249" r="2.9" fill="#FFFFFF" opacity=".9"/><circle cx="453" cy="79" r="1.9" fill="#FFFFFF" opacity=".9"/><circle cx="185" cy="18" r="2.8" fill="#FFFFFF" opacity=".9"/><circle cx="256" cy="212" r="2.2" fill="#FFFFFF" opacity=".9"/><circle cx="613" cy="212" r="1.5" fill="#FFFFFF" opacity=".9"/><circle cx="134" cy="228" r="2.3" fill="#FFFFFF" opacity=".9"/><circle cx="627" cy="99" r="1.6" fill="#FFFFFF" opacity=".9"/><circle cx="403" cy="195" r="2.0" fill="#FFFFFF" opacity=".9"/><circle cx="56" cy="83" r="3.1" fill="#FFFFFF" opacity=".9"/><circle cx="485" cy="29" r="1.9" fill="#FFFFFF" opacity=".9"/><circle cx="65" cy="15" r="2.9" fill="#FFFFFF" opacity=".9"/><circle cx="114" cy="140" r="2.3" fill="#FFFFFF" opacity=".9"/><circle cx="122" cy="183" r="1.7" fill="#FFFFFF" opacity=".9"/><circle cx="412" cy="29" r="2.2" fill="#FFFFFF" opacity=".9"/><circle cx="136" cy="67" r="3.2" fill="#FFFFFF" opacity=".9"/><circle cx="514" cy="76" r="3.0" fill="#FFFFFF" opacity=".9"/><circle cx="135" cy="99" r="3.0" fill="#FFFFFF" opacity=".9"/><circle cx="411" cy="25" r="3.2" fill="#FFFFFF" opacity=".9"/><circle cx="136" cy="65" r="2.8" fill="#FFFFFF" opacity=".9"/><circle cx="211" cy="74" r="1.6" fill="#FFFFFF" opacity=".9"/><circle cx="58" cy="146" r="1.9" fill="#FFFFFF" opacity=".9"/><circle cx="385" cy="93" r="2.3" fill="#FFFFFF" opacity=".9"/><circle cx="614" cy="121" r="2.5" fill="#FFFFFF" opacity=".9"/><circle cx="555" cy="46" r="1.8" fill="#FFFFFF" opacity=".9"/><circle cx="581" cy="204" r="1.9" fill="#FFFFFF" opacity=".9"/><circle cx="121" cy="185" r="3.1" fill="#FFFFFF" opacity=".9"/><circle cx="126" cy="238" r="3.0" fill="#FFFFFF" opacity=".9"/><circle cx="386" cy="105" r="1.7" fill="#FFFFFF" opacity=".9"/><circle cx="25" cy="241" r="1.9" fill="#FFFFFF" opacity=".9"/><circle cx="451" cy="64" r="2.9" fill="#FFFFFF" opacity=".9"/><circle cx="382" cy="73" r="1.8" fill="#FFFFFF" opacity=".9"/><circle cx="461" cy="17" r="1.9" fill="#FFFFFF" opacity=".9"/><circle cx="358" cy="213" r="2.5" fill="#FFFFFF" opacity=".9"/><circle cx="179" cy="229" r="1.8" fill="#FFFFFF" opacity=".9"/><circle cx="11" cy="67" r="2.3" fill="#FFFFFF" opacity=".9"/><circle cx="39" cy="44" r="2.1" fill="#FFFFFF" opacity=".9"/><circle cx="366" cy="33" r="2.1" fill="#FFFFFF" opacity=".9"/><circle cx="570" cy="245" r="2.6" fill="#FFFFFF" opacity=".9"/><circle cx="442" cy="146" r="1.7" fill="#FFFFFF" opacity=".9"/><circle cx="22" cy="4" r="3.0" fill="#FFFFFF" opacity=".9"/><circle cx="449" cy="241" r="1.5" fill="#FFFFFF" opacity=".9"/><circle cx="407" cy="121" r="2.7" fill="#FFFFFF" opacity=".9"/><circle cx="204" cy="250" r="1.6" fill="#FFFFFF" opacity=".9"/><circle cx="350" cy="184" r="3.0" fill="#FFFFFF" opacity=".9"/><circle cx="472" cy="176" r="2.8" fill="#FFFFFF" opacity=".9"/><circle cx="586" cy="88" r="2.7" fill="#FFFFFF" opacity=".9"/><circle cx="577" cy="218" r="2.2" fill="#FFFFFF" opacity=".9"/><circle cx="506" cy="216" r="2.5" fill="#FFFFFF" opacity=".9"/><circle cx="400" cy="96" r="2.5" fill="#FFFFFF" opacity=".9"/><circle cx="390" cy="20" r="2.6" fill="#FFFFFF" opacity=".9"/><circle cx="636" cy="220" r="2.7" fill="#FFFFFF" opacity=".9"/><circle cx="249" cy="184" r="2.5" fill="#FFFFFF" opacity=".9"/><circle cx="282" cy="210" r="1.6" fill="#FFFFFF" opacity=".9"/><circle cx="480" cy="7" r="2.5" fill="#FFFFFF" opacity=".9"/><circle cx="308" cy="58" r="2.7" fill="#FFFFFF" opacity=".9"/><circle cx="318" cy="154" r="3.1" fill="#FFFFFF" opacity=".9"/><circle cx="164" cy="3" r="2.0" fill="#FFFFFF" opacity=".9"/><circle cx="434" cy="51" r="1.8" fill="#FFFFFF" opacity=".9"/><g><rect x="548" y="270" width="80" height="20" rx="10" fill="#FFFDF8" opacity=".85"/><text x="588" y="284" text-anchor="middle" font-size="11" fill="#8a7a5c" font-family="sans-serif">象徵示意</text></g></svg><figcaption>她不因下雪為家裡的人擔心，全家都穿著朱紅衣服。<button class="ref" data-r="Pr31:21">箴 31:21</button></figcaption></figure>
+
+  <h3>詩的最後一句交給誰實行？ <button class="ref" data-r="Pr31:23">31:23</button><button class="ref" data-r="Pr31:28-31">28–31</button></h3>
+  <p>第 23 節，丈夫在城門口與本地長老同坐；第 31 節再提城門口，這回受讚揚的卻是她自己的工作。丈夫的讚詞在第 29 節已經說完，結尾仍要求聽眾有所行動：讓她享受勞碌所得，讓她的工作得到公開的承認。今天的家人可以問得更具體：如果她照顧一家人多年，她能不能參與決定收入怎麼用？當大家談起家裡走過的難關，有沒有人說得出她做過哪些判斷、付過哪些代價？這樣讀，經文也對受惠的人說話。</p>
+  <figure class="illus"><svg viewBox="0 0 640 300" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="城門口與長老同坐"><defs><linearGradient id="gs" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#FBE9C8"/><stop offset="1" stop-color="#F4F0E6"/></linearGradient></defs><rect width="640" height="300" fill="url(#gs)"/><circle cx="470" cy="40" r="26" fill="#F6CF7A" opacity=".9"/><rect x="0" y="80" width="640" height="170" fill="#D8C39C"/><rect x="-30" y="80" width="58" height="20" fill="none" stroke="#C3AB7F" stroke-width="1.5"/><rect x="30" y="80" width="58" height="20" fill="none" stroke="#C3AB7F" stroke-width="1.5"/><rect x="90" y="80" width="58" height="20" fill="none" stroke="#C3AB7F" stroke-width="1.5"/><rect x="150" y="80" width="58" height="20" fill="none" stroke="#C3AB7F" stroke-width="1.5"/><rect x="210" y="80" width="58" height="20" fill="none" stroke="#C3AB7F" stroke-width="1.5"/><rect x="270" y="80" width="58" height="20" fill="none" stroke="#C3AB7F" stroke-width="1.5"/><rect x="330" y="80" width="58" height="20" fill="none" stroke="#C3AB7F" stroke-width="1.5"/><rect x="390" y="80" width="58" height="20" fill="none" stroke="#C3AB7F" stroke-width="1.5"/><rect x="450" y="80" width="58" height="20" fill="none" stroke="#C3AB7F" stroke-width="1.5"/><rect x="510" y="80" width="58" height="20" fill="none" stroke="#C3AB7F" stroke-width="1.5"/><rect x="570" y="80" width="58" height="20" fill="none" stroke="#C3AB7F" stroke-width="1.5"/><rect x="630" y="80" width="58" height="20" fill="none" stroke="#C3AB7F" stroke-width="1.5"/><rect x="0" y="102" width="58" height="20" fill="none" stroke="#C3AB7F" stroke-width="1.5"/><rect x="60" y="102" width="58" height="20" fill="none" stroke="#C3AB7F" stroke-width="1.5"/><rect x="120" y="102" width="58" height="20" fill="none" stroke="#C3AB7F" stroke-width="1.5"/><rect x="180" y="102" width="58" height="20" fill="none" stroke="#C3AB7F" stroke-width="1.5"/><rect x="240" y="102" width="58" height="20" fill="none" stroke="#C3AB7F" stroke-width="1.5"/><rect x="300" y="102" width="58" height="20" fill="none" stroke="#C3AB7F" stroke-width="1.5"/><rect x="360" y="102" width="58" height="20" fill="none" stroke="#C3AB7F" stroke-width="1.5"/><rect x="420" y="102" width="58" height="20" fill="none" stroke="#C3AB7F" stroke-width="1.5"/><rect x="480" y="102" width="58" height="20" fill="none" stroke="#C3AB7F" stroke-width="1.5"/><rect x="540" y="102" width="58" height="20" fill="none" stroke="#C3AB7F" stroke-width="1.5"/><rect x="600" y="102" width="58" height="20" fill="none" stroke="#C3AB7F" stroke-width="1.5"/><rect x="-30" y="124" width="58" height="20" fill="none" stroke="#C3AB7F" stroke-width="1.5"/><rect x="30" y="124" width="58" height="20" fill="none" stroke="#C3AB7F" stroke-width="1.5"/><rect x="90" y="124" width="58" height="20" fill="none" stroke="#C3AB7F" stroke-width="1.5"/><rect x="150" y="124" width="58" height="20" fill="none" stroke="#C3AB7F" stroke-width="1.5"/><rect x="210" y="124" width="58" height="20" fill="none" stroke="#C3AB7F" stroke-width="1.5"/><rect x="270" y="124" width="58" height="20" fill="none" stroke="#C3AB7F" stroke-width="1.5"/><rect x="330" y="124" width="58" height="20" fill="none" stroke="#C3AB7F" stroke-width="1.5"/><rect x="390" y="124" width="58" height="20" fill="none" stroke="#C3AB7F" stroke-width="1.5"/><rect x="450" y="124" width="58" height="20" fill="none" stroke="#C3AB7F" stroke-width="1.5"/><rect x="510" y="124" width="58" height="20" fill="none" stroke="#C3AB7F" stroke-width="1.5"/><rect x="570" y="124" width="58" height="20" fill="none" stroke="#C3AB7F" stroke-width="1.5"/><rect x="630" y="124" width="58" height="20" fill="none" stroke="#C3AB7F" stroke-width="1.5"/><rect x="0" y="146" width="58" height="20" fill="none" stroke="#C3AB7F" stroke-width="1.5"/><rect x="60" y="146" width="58" height="20" fill="none" stroke="#C3AB7F" stroke-width="1.5"/><rect x="120" y="146" width="58" height="20" fill="none" stroke="#C3AB7F" stroke-width="1.5"/><rect x="180" y="146" width="58" height="20" fill="none" stroke="#C3AB7F" stroke-width="1.5"/><rect x="240" y="146" width="58" height="20" fill="none" stroke="#C3AB7F" stroke-width="1.5"/><rect x="300" y="146" width="58" height="20" fill="none" stroke="#C3AB7F" stroke-width="1.5"/><rect x="360" y="146" width="58" height="20" fill="none" stroke="#C3AB7F" stroke-width="1.5"/><rect x="420" y="146" width="58" height="20" fill="none" stroke="#C3AB7F" stroke-width="1.5"/><rect x="480" y="146" width="58" height="20" fill="none" stroke="#C3AB7F" stroke-width="1.5"/><rect x="540" y="146" width="58" height="20" fill="none" stroke="#C3AB7F" stroke-width="1.5"/><rect x="600" y="146" width="58" height="20" fill="none" stroke="#C3AB7F" stroke-width="1.5"/><rect x="-30" y="168" width="58" height="20" fill="none" stroke="#C3AB7F" stroke-width="1.5"/><rect x="30" y="168" width="58" height="20" fill="none" stroke="#C3AB7F" stroke-width="1.5"/><rect x="90" y="168" width="58" height="20" fill="none" stroke="#C3AB7F" stroke-width="1.5"/><rect x="150" y="168" width="58" height="20" fill="none" stroke="#C3AB7F" stroke-width="1.5"/><rect x="210" y="168" width="58" height="20" fill="none" stroke="#C3AB7F" stroke-width="1.5"/><rect x="270" y="168" width="58" height="20" fill="none" stroke="#C3AB7F" stroke-width="1.5"/><rect x="330" y="168" width="58" height="20" fill="none" stroke="#C3AB7F" stroke-width="1.5"/><rect x="390" y="168" width="58" height="20" fill="none" stroke="#C3AB7F" stroke-width="1.5"/><rect x="450" y="168" width="58" height="20" fill="none" stroke="#C3AB7F" stroke-width="1.5"/><rect x="510" y="168" width="58" height="20" fill="none" stroke="#C3AB7F" stroke-width="1.5"/><rect x="570" y="168" width="58" height="20" fill="none" stroke="#C3AB7F" stroke-width="1.5"/><rect x="630" y="168" width="58" height="20" fill="none" stroke="#C3AB7F" stroke-width="1.5"/><rect x="0" y="190" width="58" height="20" fill="none" stroke="#C3AB7F" stroke-width="1.5"/><rect x="60" y="190" width="58" height="20" fill="none" stroke="#C3AB7F" stroke-width="1.5"/><rect x="120" y="190" width="58" height="20" fill="none" stroke="#C3AB7F" stroke-width="1.5"/><rect x="180" y="190" width="58" height="20" fill="none" stroke="#C3AB7F" stroke-width="1.5"/><rect x="240" y="190" width="58" height="20" fill="none" stroke="#C3AB7F" stroke-width="1.5"/><rect x="300" y="190" width="58" height="20" fill="none" stroke="#C3AB7F" stroke-width="1.5"/><rect x="360" y="190" width="58" height="20" fill="none" stroke="#C3AB7F" stroke-width="1.5"/><rect x="420" y="190" width="58" height="20" fill="none" stroke="#C3AB7F" stroke-width="1.5"/><rect x="480" y="190" width="58" height="20" fill="none" stroke="#C3AB7F" stroke-width="1.5"/><rect x="540" y="190" width="58" height="20" fill="none" stroke="#C3AB7F" stroke-width="1.5"/><rect x="600" y="190" width="58" height="20" fill="none" stroke="#C3AB7F" stroke-width="1.5"/><rect x="-30" y="212" width="58" height="20" fill="none" stroke="#C3AB7F" stroke-width="1.5"/><rect x="30" y="212" width="58" height="20" fill="none" stroke="#C3AB7F" stroke-width="1.5"/><rect x="90" y="212" width="58" height="20" fill="none" stroke="#C3AB7F" stroke-width="1.5"/><rect x="150" y="212" width="58" height="20" fill="none" stroke="#C3AB7F" stroke-width="1.5"/><rect x="210" y="212" width="58" height="20" fill="none" stroke="#C3AB7F" stroke-width="1.5"/><rect x="270" y="212" width="58" height="20" fill="none" stroke="#C3AB7F" stroke-width="1.5"/><rect x="330" y="212" width="58" height="20" fill="none" stroke="#C3AB7F" stroke-width="1.5"/><rect x="390" y="212" width="58" height="20" fill="none" stroke="#C3AB7F" stroke-width="1.5"/><rect x="450" y="212" width="58" height="20" fill="none" stroke="#C3AB7F" stroke-width="1.5"/><rect x="510" y="212" width="58" height="20" fill="none" stroke="#C3AB7F" stroke-width="1.5"/><rect x="570" y="212" width="58" height="20" fill="none" stroke="#C3AB7F" stroke-width="1.5"/><rect x="630" y="212" width="58" height="20" fill="none" stroke="#C3AB7F" stroke-width="1.5"/><rect x="0" y="234" width="58" height="20" fill="none" stroke="#C3AB7F" stroke-width="1.5"/><rect x="60" y="234" width="58" height="20" fill="none" stroke="#C3AB7F" stroke-width="1.5"/><rect x="120" y="234" width="58" height="20" fill="none" stroke="#C3AB7F" stroke-width="1.5"/><rect x="180" y="234" width="58" height="20" fill="none" stroke="#C3AB7F" stroke-width="1.5"/><rect x="240" y="234" width="58" height="20" fill="none" stroke="#C3AB7F" stroke-width="1.5"/><rect x="300" y="234" width="58" height="20" fill="none" stroke="#C3AB7F" stroke-width="1.5"/><rect x="360" y="234" width="58" height="20" fill="none" stroke="#C3AB7F" stroke-width="1.5"/><rect x="420" y="234" width="58" height="20" fill="none" stroke="#C3AB7F" stroke-width="1.5"/><rect x="480" y="234" width="58" height="20" fill="none" stroke="#C3AB7F" stroke-width="1.5"/><rect x="540" y="234" width="58" height="20" fill="none" stroke="#C3AB7F" stroke-width="1.5"/><rect x="600" y="234" width="58" height="20" fill="none" stroke="#C3AB7F" stroke-width="1.5"/><rect x="0" y="64" width="24" height="18" fill="#D8C39C"/><rect x="40" y="64" width="24" height="18" fill="#D8C39C"/><rect x="80" y="64" width="24" height="18" fill="#D8C39C"/><rect x="120" y="64" width="24" height="18" fill="#D8C39C"/><rect x="160" y="64" width="24" height="18" fill="#D8C39C"/><rect x="200" y="64" width="24" height="18" fill="#D8C39C"/><rect x="240" y="64" width="24" height="18" fill="#D8C39C"/><rect x="280" y="64" width="24" height="18" fill="#D8C39C"/><rect x="320" y="64" width="24" height="18" fill="#D8C39C"/><rect x="360" y="64" width="24" height="18" fill="#D8C39C"/><rect x="400" y="64" width="24" height="18" fill="#D8C39C"/><rect x="440" y="64" width="24" height="18" fill="#D8C39C"/><rect x="480" y="64" width="24" height="18" fill="#D8C39C"/><rect x="520" y="64" width="24" height="18" fill="#D8C39C"/><rect x="560" y="64" width="24" height="18" fill="#D8C39C"/><rect x="600" y="64" width="24" height="18" fill="#D8C39C"/><path d="M250 250 L250 150 Q320 90 390 150 L390 250Z" fill="#5E4A33"/><path d="M262 250 L262 154 Q320 104 378 154 L378 250Z" fill="#F7E5BD" opacity=".75"/><rect x="0" y="248" width="640" height="52" fill="#CDB68A"/><rect x="90" y="236" width="130" height="10" fill="#8B6A3E"/><rect x="420" y="236" width="130" height="10" fill="#8B6A3E"/><circle cx="115" cy="190" r="10" fill="#4A3F30"/><path d="M103 202 Q115 196 127 202 L129 228 L141 228 L141 248 L133 248 L133 236 L103 236Z" fill="#4A3F30"/><circle cx="165" cy="190" r="10" fill="#5A4C38"/><path d="M153 202 Q165 196 177 202 L179 228 L191 228 L191 248 L183 248 L183 236 L153 236Z" fill="#5A4C38"/><circle cx="450" cy="190" r="10" fill="#5A4C38"/><path d="M438 202 Q450 196 462 202 L464 228 L476 228 L476 248 L468 248 L468 236 L438 236Z" fill="#5A4C38"/><circle cx="500" cy="190" r="10" fill="#4A3F30"/><path d="M488 202 Q500 196 512 202 L514 228 L526 228 L526 248 L518 248 L518 236 L488 236Z" fill="#4A3F30"/><circle cx="320" cy="196" r="9" fill="#6F5A3F"/><path d="M308 208 Q320 202 332 208 L336 250 L304 250Z" fill="#6F5A3F"/><g><rect x="548" y="270" width="80" height="20" rx="10" fill="#FFFDF8" opacity=".85"/><text x="588" y="284" text-anchor="middle" font-size="11" fill="#8a7a5c" font-family="sans-serif">象徵示意</text></g></svg><figcaption>丈夫在城門口與長老同坐；她的工作也在城門口榮耀她。<button class="ref" data-r="Pr31:31">箴 31:31</button></figcaption></figure>
+  <div class="takeaway">這首詩不只稱讚她，也呼喚受惠的人起來承認她的工作。</div>
+</section>
+
+<!-- 神學 -->
+<section id="theology" class="fade">
+  <div class="sec-no">第三段・神學核心</div>
+  <h2>根基、指向與美</h2>
+  <div class="steps">
+    <div class="step"><b>敬畏耶和華是根基。</b>「敬畏耶和華是知識的開端」<button class="ref" data-r="Pr1:7">箴 1:7</button>、「是智慧的開端」<button class="ref" data-r="Pr9:10">箴 9:10</button>，全詩也落在這裡<button class="ref" data-r="Pr31:30">箴 31:30</button>。詩人讚賞的是她如何運用能力與所得；箴言同樣肯定「少有財寶，敬畏耶和華」的人<button class="ref" data-r="Pr15:16">箴 15:16</button>。富裕與否不是信心的量尺，得救也不靠完成清單<button class="ref" data-r="Eph2:8-10">弗 2:8–10</button>。</div>
+    <div class="step"><b>智慧的具體化，指向基督。</b>基督「總為神的能力，神的智慧」<button class="ref" data-r="1Co1:23-24">林前 1:23–24</button>，神使他成為我們的智慧<button class="ref" data-r="1Co1:30">林前 1:30</button>，一切智慧知識都在他裡面藏著<button class="ref" data-r="Col2:3">西 2:3</button>。箴言 31 章的婦人顯明敬畏神的生活樣貌，基督徒則從十字架認識捨己的智慧；保羅在這裡並沒有直接引用箴言 31 章。把她看作「基督的新婦」——教會<button class="ref" data-r="Eph5:25-27">弗 5:25–27</button><button class="ref" data-r="Rev19:7-8">啟 19:7–8</button>——屬於類比的應用，不等於這段經文的原意。</div>
+    <div class="step"><b>美與內在品格。</b>彼得與保羅的勸勉<button class="ref" data-r="1Pe3:3-4">彼前 3:3–4</button><button class="ref" data-r="1Ti2:9-10">提前 2:9–10</button>與箴言 31:30 同調：美不是罪，經文也沒有貶低外貌，只是美不能成為一個人價值的根基。</div>
+  </div>
+  <div class="takeaway">恩典在先，行為在後；她的才德，是敬畏神的果子，不是換取接納的條件。</div>
+</section>
+
+<!-- 基督 -->
+<section id="christ" class="fade">
+  <div class="sec-no">第四段・基督的教導與新約對照</div>
+  <h2>在主的話語裡，重讀這幅圖畫</h2>
+  <div class="tbl"><table>
+    <tr><th>主題</th><th>經文</th><th>與箴言 31 章的關聯</th></tr>
+    <tr><td>賙濟窮人</td><td><button class="ref" data-r="Mt25:35-40">太 25:35–40</button><button class="ref" data-r="Lk14:12-14">路 14:12–14</button></td><td>呼應第 20 節「張手賙濟」。</td></tr>
+    <tr><td>聽道與服事</td><td><button class="ref" data-r="Lk10:38-42">路 10:38–42</button></td><td>首要的是領受主的話；才德不等於忙碌。</td></tr>
+    <tr><td>女性參與供應</td><td><button class="ref" data-r="Lk8:1-3">路 8:1–3</button></td><td>婦女用自己的財物供給耶穌和門徒。</td></tr>
+    <tr><td>新約的才德婦女</td><td><button class="ref" data-r="Ac9:36">徒 9:36</button><button class="ref" data-r="Ac16:14">徒 16:14</button><button class="ref" data-r="Ro16:1-4">羅 16:1–4</button></td><td>多加、賣紫色布的呂底亞、非比、百基拉。</td></tr>
+    <tr><td>夫妻關係</td><td><button class="ref" data-r="Eph5:21">弗 5:21</button><button class="ref" data-r="Col3:18-19">西 3:18–19</button><button class="ref" data-r="1Pe3:7">彼前 3:7</button></td><td>夫妻都效法基督；丈夫是捨己，不是支配。</td></tr>
+    <tr><td>教導兒女</td><td><button class="ref" data-r="2Ti1:5">提後 1:5</button><button class="ref" data-r="Dt6:6-7">申 6:6–7</button></td><td>呼應第 26 節：智慧由家庭傳承。</td></tr>
+    <tr><td>真正的偉大</td><td><button class="ref" data-r="Mt20:26-28">太 20:26–28</button></td><td>以服事人為大。</td></tr>
+    <tr><td>不憂慮未來</td><td><button class="ref" data-r="Mt6:31-34">太 6:31–34</button></td><td>第 25 節的「喜笑」，源於信靠神。</td></tr>
+    <tr><td>單身與婚姻</td><td><button class="ref" data-r="1Co7:32-35">林前 7:32–35</button></td><td>這首詩不應成為單身或沒有子女的姊妹的重擔。</td></tr>
+  </table></div>
+
+  <h3>耶穌在馬大家中看見了什麼？</h3>
+  <p>路加記下馬大接待耶穌，馬利亞坐在主腳前聽道<button class="ref" data-r="Lk10:38-42">路 10:38–42</button>。馬大向耶穌訴說獨自伺候的委屈，盼望妹妹來幫忙。耶穌兩次叫她的名字，指出她為許多事思慮煩擾，也保全了馬利亞聆聽的選擇。如果拿這段話責怪所有忙於家務的人，馬大的孤單仍會被忽略。</p>
+  <div class="grid2">
+    <div class="card sky"><span class="tag">經文脈絡</span><h4>耶穌回應兩姊妹</h4><p style="margin:0">經文記載的是主對馬大的溫柔提醒，以及對馬利亞選擇的保護；不可少的只有一件。</p></div>
+    <div class="card olive"><span class="tag">靈修應用</span><h4>廚房與講道的座位</h4><p style="margin:0">誰總是在別人聽道時預備飯食？有沒有人願意輪替，好讓那位服事的人也能坐下來聽？</p></div>
+  </div>
+
+  <h3>一句稱讚，能否越過家族的界線？</h3>
+  <p>有人向耶穌高聲稱頌生養他的母親，耶穌卻把眾人的目光引到「聽神之道而遵守的人」<button class="ref" data-r="Lk11:27-28">路 11:27–28</button>。這給讀箴言 31:28 的家庭一個更開闊的眼光：兒女感謝母親十分寶貴，而領受神話語、回應神呼召的福分，也向未婚、未生育、失去家人或少有人道謝的人敞開。</p>
+  <p>路得在還沒有與波阿斯成婚時，就已經因她所行的得了「賢德」之名<button class="ref" data-r="Ru3:10-11">得 3:10–11</button>。她曾在別人的田裡拾穗<button class="ref" data-r="Ru2:2">得 2:2</button>；箴言裡的婦人則能買田。兩人並讀，同一個「才德」的稱呼，跨過了資產與身分的差距。</p>
+  <figure class="illus"><svg viewBox="0 0 640 300" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="麥田中拾穗的人"><defs><linearGradient id="es" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#FCE7C0"/><stop offset="1" stop-color="#FBF3E0"/></linearGradient></defs><rect width="640" height="300" fill="url(#es)"/><circle cx="520" cy="110" r="36" fill="#F2B45A"/><path d="M0 170 Q320 150 640 172 L640 300 L0 300Z" fill="#E6C97E"/><line x1="399" y1="268" x2="401" y2="239" stroke="#C9A04E" stroke-width="1.5"/><ellipse cx="401" cy="239" rx="2" ry="5" fill="#B8893B"/><line x1="603" y1="268" x2="605" y2="236" stroke="#C9A04E" stroke-width="1.5"/><ellipse cx="605" cy="236" rx="2" ry="5" fill="#B8893B"/><line x1="19" y1="234" x2="21" y2="207" stroke="#C9A04E" stroke-width="1.5"/><ellipse cx="21" cy="207" rx="2" ry="5" fill="#B8893B"/><line x1="415" y1="288" x2="417" y2="269" stroke="#C9A04E" stroke-width="1.5"/><ellipse cx="417" cy="269" rx="2" ry="5" fill="#B8893B"/><line x1="300" y1="207" x2="302" y2="189" stroke="#C9A04E" stroke-width="1.5"/><ellipse cx="302" cy="189" rx="2" ry="5" fill="#B8893B"/><line x1="367" y1="178" x2="369" y2="166" stroke="#C9A04E" stroke-width="1.5"/><ellipse cx="369" cy="166" rx="2" ry="5" fill="#B8893B"/><line x1="179" y1="290" x2="181" y2="258" stroke="#C9A04E" stroke-width="1.5"/><ellipse cx="181" cy="258" rx="2" ry="5" fill="#B8893B"/><line x1="102" y1="275" x2="104" y2="257" stroke="#C9A04E" stroke-width="1.5"/><ellipse cx="104" cy="257" rx="2" ry="5" fill="#B8893B"/><line x1="395" y1="192" x2="397" y2="182" stroke="#C9A04E" stroke-width="1.5"/><ellipse cx="397" cy="182" rx="2" ry="5" fill="#B8893B"/><line x1="558" y1="202" x2="560" y2="189" stroke="#C9A04E" stroke-width="1.5"/><ellipse cx="560" cy="189" rx="2" ry="5" fill="#B8893B"/><line x1="629" y1="284" x2="631" y2="262" stroke="#C9A04E" stroke-width="1.5"/><ellipse cx="631" cy="262" rx="2" ry="5" fill="#B8893B"/><line x1="615" y1="243" x2="617" y2="219" stroke="#C9A04E" stroke-width="1.5"/><ellipse cx="617" cy="219" rx="2" ry="5" fill="#B8893B"/><line x1="131" y1="293" x2="133" y2="262" stroke="#C9A04E" stroke-width="1.5"/><ellipse cx="133" cy="262" rx="2" ry="5" fill="#B8893B"/><line x1="619" y1="287" x2="621" y2="265" stroke="#C9A04E" stroke-width="1.5"/><ellipse cx="621" cy="265" rx="2" ry="5" fill="#B8893B"/><line x1="231" y1="197" x2="233" y2="185" stroke="#C9A04E" stroke-width="1.5"/><ellipse cx="233" cy="185" rx="2" ry="5" fill="#B8893B"/><line x1="42" y1="213" x2="44" y2="194" stroke="#C9A04E" stroke-width="1.5"/><ellipse cx="44" cy="194" rx="2" ry="5" fill="#B8893B"/><line x1="2" y1="260" x2="4" y2="240" stroke="#C9A04E" stroke-width="1.5"/><ellipse cx="4" cy="240" rx="2" ry="5" fill="#B8893B"/><line x1="198" y1="277" x2="200" y2="253" stroke="#C9A04E" stroke-width="1.5"/><ellipse cx="200" cy="253" rx="2" ry="5" fill="#B8893B"/><line x1="202" y1="236" x2="204" y2="212" stroke="#C9A04E" stroke-width="1.5"/><ellipse cx="204" cy="212" rx="2" ry="5" fill="#B8893B"/><line x1="36" y1="297" x2="38" y2="279" stroke="#C9A04E" stroke-width="1.5"/><ellipse cx="38" cy="279" rx="2" ry="5" fill="#B8893B"/><line x1="480" y1="281" x2="482" y2="264" stroke="#C9A04E" stroke-width="1.5"/><ellipse cx="482" cy="264" rx="2" ry="5" fill="#B8893B"/><line x1="504" y1="221" x2="506" y2="201" stroke="#C9A04E" stroke-width="1.5"/><ellipse cx="506" cy="201" rx="2" ry="5" fill="#B8893B"/><line x1="6" y1="182" x2="8" y2="171" stroke="#C9A04E" stroke-width="1.5"/><ellipse cx="8" cy="171" rx="2" ry="5" fill="#B8893B"/><line x1="611" y1="200" x2="613" y2="181" stroke="#C9A04E" stroke-width="1.5"/><ellipse cx="613" cy="181" rx="2" ry="5" fill="#B8893B"/><line x1="595" y1="293" x2="597" y2="269" stroke="#C9A04E" stroke-width="1.5"/><ellipse cx="597" cy="269" rx="2" ry="5" fill="#B8893B"/><line x1="227" y1="241" x2="229" y2="216" stroke="#C9A04E" stroke-width="1.5"/><ellipse cx="229" cy="216" rx="2" ry="5" fill="#B8893B"/><line x1="69" y1="269" x2="71" y2="240" stroke="#C9A04E" stroke-width="1.5"/><ellipse cx="71" cy="240" rx="2" ry="5" fill="#B8893B"/><line x1="550" y1="181" x2="552" y2="162" stroke="#C9A04E" stroke-width="1.5"/><ellipse cx="552" cy="162" rx="2" ry="5" fill="#B8893B"/><line x1="58" y1="218" x2="60" y2="198" stroke="#C9A04E" stroke-width="1.5"/><ellipse cx="60" cy="198" rx="2" ry="5" fill="#B8893B"/><line x1="588" y1="218" x2="590" y2="194" stroke="#C9A04E" stroke-width="1.5"/><ellipse cx="590" cy="194" rx="2" ry="5" fill="#B8893B"/><line x1="349" y1="215" x2="351" y2="199" stroke="#C9A04E" stroke-width="1.5"/><ellipse cx="351" cy="199" rx="2" ry="5" fill="#B8893B"/><line x1="114" y1="186" x2="116" y2="175" stroke="#C9A04E" stroke-width="1.5"/><ellipse cx="116" cy="175" rx="2" ry="5" fill="#B8893B"/><line x1="441" y1="300" x2="443" y2="279" stroke="#C9A04E" stroke-width="1.5"/><ellipse cx="443" cy="279" rx="2" ry="5" fill="#B8893B"/><line x1="31" y1="298" x2="33" y2="270" stroke="#C9A04E" stroke-width="1.5"/><ellipse cx="33" cy="270" rx="2" ry="5" fill="#B8893B"/><line x1="260" y1="205" x2="262" y2="187" stroke="#C9A04E" stroke-width="1.5"/><ellipse cx="262" cy="187" rx="2" ry="5" fill="#B8893B"/><line x1="529" y1="233" x2="531" y2="214" stroke="#C9A04E" stroke-width="1.5"/><ellipse cx="531" cy="214" rx="2" ry="5" fill="#B8893B"/><line x1="36" y1="290" x2="38" y2="272" stroke="#C9A04E" stroke-width="1.5"/><ellipse cx="38" cy="272" rx="2" ry="5" fill="#B8893B"/><line x1="316" y1="280" x2="318" y2="261" stroke="#C9A04E" stroke-width="1.5"/><ellipse cx="318" cy="261" rx="2" ry="5" fill="#B8893B"/><line x1="468" y1="294" x2="470" y2="264" stroke="#C9A04E" stroke-width="1.5"/><ellipse cx="470" cy="264" rx="2" ry="5" fill="#B8893B"/><line x1="504" y1="189" x2="506" y2="175" stroke="#C9A04E" stroke-width="1.5"/><ellipse cx="506" cy="175" rx="2" ry="5" fill="#B8893B"/><line x1="96" y1="281" x2="98" y2="259" stroke="#C9A04E" stroke-width="1.5"/><ellipse cx="98" cy="259" rx="2" ry="5" fill="#B8893B"/><line x1="290" y1="300" x2="292" y2="265" stroke="#C9A04E" stroke-width="1.5"/><ellipse cx="292" cy="265" rx="2" ry="5" fill="#B8893B"/><line x1="625" y1="232" x2="627" y2="212" stroke="#C9A04E" stroke-width="1.5"/><ellipse cx="627" cy="212" rx="2" ry="5" fill="#B8893B"/><line x1="467" y1="235" x2="469" y2="218" stroke="#C9A04E" stroke-width="1.5"/><ellipse cx="469" cy="218" rx="2" ry="5" fill="#B8893B"/><line x1="258" y1="194" x2="260" y2="180" stroke="#C9A04E" stroke-width="1.5"/><ellipse cx="260" cy="180" rx="2" ry="5" fill="#B8893B"/><line x1="633" y1="295" x2="635" y2="266" stroke="#C9A04E" stroke-width="1.5"/><ellipse cx="635" cy="266" rx="2" ry="5" fill="#B8893B"/><line x1="320" y1="218" x2="322" y2="205" stroke="#C9A04E" stroke-width="1.5"/><ellipse cx="322" cy="205" rx="2" ry="5" fill="#B8893B"/><line x1="174" y1="273" x2="176" y2="242" stroke="#C9A04E" stroke-width="1.5"/><ellipse cx="176" cy="242" rx="2" ry="5" fill="#B8893B"/><line x1="231" y1="273" x2="233" y2="244" stroke="#C9A04E" stroke-width="1.5"/><ellipse cx="233" cy="244" rx="2" ry="5" fill="#B8893B"/><line x1="445" y1="258" x2="447" y2="231" stroke="#C9A04E" stroke-width="1.5"/><ellipse cx="447" cy="231" rx="2" ry="5" fill="#B8893B"/><line x1="233" y1="263" x2="235" y2="244" stroke="#C9A04E" stroke-width="1.5"/><ellipse cx="235" cy="244" rx="2" ry="5" fill="#B8893B"/><line x1="311" y1="271" x2="313" y2="244" stroke="#C9A04E" stroke-width="1.5"/><ellipse cx="313" cy="244" rx="2" ry="5" fill="#B8893B"/><line x1="188" y1="293" x2="190" y2="264" stroke="#C9A04E" stroke-width="1.5"/><ellipse cx="190" cy="264" rx="2" ry="5" fill="#B8893B"/><line x1="372" y1="177" x2="374" y2="163" stroke="#C9A04E" stroke-width="1.5"/><ellipse cx="374" cy="163" rx="2" ry="5" fill="#B8893B"/><line x1="160" y1="259" x2="162" y2="237" stroke="#C9A04E" stroke-width="1.5"/><ellipse cx="162" cy="237" rx="2" ry="5" fill="#B8893B"/><line x1="523" y1="256" x2="525" y2="229" stroke="#C9A04E" stroke-width="1.5"/><ellipse cx="525" cy="229" rx="2" ry="5" fill="#B8893B"/><line x1="223" y1="256" x2="225" y2="229" stroke="#C9A04E" stroke-width="1.5"/><ellipse cx="225" cy="229" rx="2" ry="5" fill="#B8893B"/><line x1="530" y1="219" x2="532" y2="196" stroke="#C9A04E" stroke-width="1.5"/><ellipse cx="532" cy="196" rx="2" ry="5" fill="#B8893B"/><line x1="557" y1="261" x2="559" y2="230" stroke="#C9A04E" stroke-width="1.5"/><ellipse cx="559" cy="230" rx="2" ry="5" fill="#B8893B"/><line x1="612" y1="240" x2="614" y2="219" stroke="#C9A04E" stroke-width="1.5"/><ellipse cx="614" cy="219" rx="2" ry="5" fill="#B8893B"/><line x1="106" y1="280" x2="108" y2="246" stroke="#C9A04E" stroke-width="1.5"/><ellipse cx="108" cy="246" rx="2" ry="5" fill="#B8893B"/><line x1="305" y1="262" x2="307" y2="235" stroke="#C9A04E" stroke-width="1.5"/><ellipse cx="307" cy="235" rx="2" ry="5" fill="#B8893B"/><line x1="467" y1="197" x2="469" y2="178" stroke="#C9A04E" stroke-width="1.5"/><ellipse cx="469" cy="178" rx="2" ry="5" fill="#B8893B"/><line x1="372" y1="259" x2="374" y2="237" stroke="#C9A04E" stroke-width="1.5"/><ellipse cx="374" cy="237" rx="2" ry="5" fill="#B8893B"/><line x1="399" y1="272" x2="401" y2="245" stroke="#C9A04E" stroke-width="1.5"/><ellipse cx="401" cy="245" rx="2" ry="5" fill="#B8893B"/><line x1="461" y1="179" x2="463" y2="169" stroke="#C9A04E" stroke-width="1.5"/><ellipse cx="463" cy="169" rx="2" ry="5" fill="#B8893B"/><line x1="282" y1="257" x2="284" y2="239" stroke="#C9A04E" stroke-width="1.5"/><ellipse cx="284" cy="239" rx="2" ry="5" fill="#B8893B"/><line x1="439" y1="254" x2="441" y2="239" stroke="#C9A04E" stroke-width="1.5"/><ellipse cx="441" cy="239" rx="2" ry="5" fill="#B8893B"/><line x1="302" y1="204" x2="304" y2="193" stroke="#C9A04E" stroke-width="1.5"/><ellipse cx="304" cy="193" rx="2" ry="5" fill="#B8893B"/><line x1="85" y1="215" x2="87" y2="201" stroke="#C9A04E" stroke-width="1.5"/><ellipse cx="87" cy="201" rx="2" ry="5" fill="#B8893B"/><line x1="124" y1="180" x2="126" y2="166" stroke="#C9A04E" stroke-width="1.5"/><ellipse cx="126" cy="166" rx="2" ry="5" fill="#B8893B"/><line x1="243" y1="252" x2="245" y2="228" stroke="#C9A04E" stroke-width="1.5"/><ellipse cx="245" cy="228" rx="2" ry="5" fill="#B8893B"/><line x1="152" y1="288" x2="154" y2="271" stroke="#C9A04E" stroke-width="1.5"/><ellipse cx="154" cy="271" rx="2" ry="5" fill="#B8893B"/><line x1="259" y1="211" x2="261" y2="194" stroke="#C9A04E" stroke-width="1.5"/><ellipse cx="261" cy="194" rx="2" ry="5" fill="#B8893B"/><line x1="74" y1="279" x2="76" y2="256" stroke="#C9A04E" stroke-width="1.5"/><ellipse cx="76" cy="256" rx="2" ry="5" fill="#B8893B"/><line x1="23" y1="252" x2="25" y2="236" stroke="#C9A04E" stroke-width="1.5"/><ellipse cx="25" cy="236" rx="2" ry="5" fill="#B8893B"/><line x1="349" y1="218" x2="351" y2="199" stroke="#C9A04E" stroke-width="1.5"/><ellipse cx="351" cy="199" rx="2" ry="5" fill="#B8893B"/><line x1="613" y1="277" x2="615" y2="254" stroke="#C9A04E" stroke-width="1.5"/><ellipse cx="615" cy="254" rx="2" ry="5" fill="#B8893B"/><line x1="520" y1="256" x2="522" y2="235" stroke="#C9A04E" stroke-width="1.5"/><ellipse cx="522" cy="235" rx="2" ry="5" fill="#B8893B"/><line x1="91" y1="250" x2="93" y2="227" stroke="#C9A04E" stroke-width="1.5"/><ellipse cx="93" cy="227" rx="2" ry="5" fill="#B8893B"/><line x1="613" y1="296" x2="615" y2="267" stroke="#C9A04E" stroke-width="1.5"/><ellipse cx="615" cy="267" rx="2" ry="5" fill="#B8893B"/><line x1="225" y1="287" x2="227" y2="270" stroke="#C9A04E" stroke-width="1.5"/><ellipse cx="227" cy="270" rx="2" ry="5" fill="#B8893B"/><line x1="69" y1="246" x2="71" y2="223" stroke="#C9A04E" stroke-width="1.5"/><ellipse cx="71" cy="223" rx="2" ry="5" fill="#B8893B"/><line x1="90" y1="254" x2="92" y2="225" stroke="#C9A04E" stroke-width="1.5"/><ellipse cx="92" cy="225" rx="2" ry="5" fill="#B8893B"/><line x1="241" y1="230" x2="243" y2="214" stroke="#C9A04E" stroke-width="1.5"/><ellipse cx="243" cy="214" rx="2" ry="5" fill="#B8893B"/><line x1="187" y1="297" x2="189" y2="272" stroke="#C9A04E" stroke-width="1.5"/><ellipse cx="189" cy="272" rx="2" ry="5" fill="#B8893B"/><line x1="615" y1="289" x2="617" y2="261" stroke="#C9A04E" stroke-width="1.5"/><ellipse cx="617" cy="261" rx="2" ry="5" fill="#B8893B"/><line x1="166" y1="298" x2="168" y2="270" stroke="#C9A04E" stroke-width="1.5"/><ellipse cx="168" cy="270" rx="2" ry="5" fill="#B8893B"/><line x1="266" y1="216" x2="268" y2="191" stroke="#C9A04E" stroke-width="1.5"/><ellipse cx="268" cy="191" rx="2" ry="5" fill="#B8893B"/><line x1="315" y1="212" x2="317" y2="194" stroke="#C9A04E" stroke-width="1.5"/><ellipse cx="317" cy="194" rx="2" ry="5" fill="#B8893B"/><line x1="78" y1="253" x2="80" y2="232" stroke="#C9A04E" stroke-width="1.5"/><ellipse cx="80" cy="232" rx="2" ry="5" fill="#B8893B"/><line x1="188" y1="273" x2="190" y2="243" stroke="#C9A04E" stroke-width="1.5"/><ellipse cx="190" cy="243" rx="2" ry="5" fill="#B8893B"/><line x1="8" y1="242" x2="10" y2="224" stroke="#C9A04E" stroke-width="1.5"/><ellipse cx="10" cy="224" rx="2" ry="5" fill="#B8893B"/><line x1="599" y1="273" x2="601" y2="253" stroke="#C9A04E" stroke-width="1.5"/><ellipse cx="601" cy="253" rx="2" ry="5" fill="#B8893B"/><line x1="171" y1="195" x2="173" y2="174" stroke="#C9A04E" stroke-width="1.5"/><ellipse cx="173" cy="174" rx="2" ry="5" fill="#B8893B"/><line x1="188" y1="251" x2="190" y2="230" stroke="#C9A04E" stroke-width="1.5"/><ellipse cx="190" cy="230" rx="2" ry="5" fill="#B8893B"/><line x1="413" y1="251" x2="415" y2="225" stroke="#C9A04E" stroke-width="1.5"/><ellipse cx="415" cy="225" rx="2" ry="5" fill="#B8893B"/><line x1="76" y1="270" x2="78" y2="250" stroke="#C9A04E" stroke-width="1.5"/><ellipse cx="78" cy="250" rx="2" ry="5" fill="#B8893B"/><line x1="341" y1="218" x2="343" y2="202" stroke="#C9A04E" stroke-width="1.5"/><ellipse cx="343" cy="202" rx="2" ry="5" fill="#B8893B"/><line x1="339" y1="234" x2="341" y2="215" stroke="#C9A04E" stroke-width="1.5"/><ellipse cx="341" cy="215" rx="2" ry="5" fill="#B8893B"/><line x1="477" y1="249" x2="479" y2="235" stroke="#C9A04E" stroke-width="1.5"/><ellipse cx="479" cy="235" rx="2" ry="5" fill="#B8893B"/><line x1="162" y1="232" x2="164" y2="206" stroke="#C9A04E" stroke-width="1.5"/><ellipse cx="164" cy="206" rx="2" ry="5" fill="#B8893B"/><line x1="568" y1="244" x2="570" y2="230" stroke="#C9A04E" stroke-width="1.5"/><ellipse cx="570" cy="230" rx="2" ry="5" fill="#B8893B"/><line x1="498" y1="229" x2="500" y2="208" stroke="#C9A04E" stroke-width="1.5"/><ellipse cx="500" cy="208" rx="2" ry="5" fill="#B8893B"/><line x1="453" y1="254" x2="455" y2="232" stroke="#C9A04E" stroke-width="1.5"/><ellipse cx="455" cy="232" rx="2" ry="5" fill="#B8893B"/><line x1="583" y1="224" x2="585" y2="206" stroke="#C9A04E" stroke-width="1.5"/><ellipse cx="585" cy="206" rx="2" ry="5" fill="#B8893B"/><line x1="545" y1="200" x2="547" y2="186" stroke="#C9A04E" stroke-width="1.5"/><ellipse cx="547" cy="186" rx="2" ry="5" fill="#B8893B"/><line x1="531" y1="184" x2="533" y2="166" stroke="#C9A04E" stroke-width="1.5"/><ellipse cx="533" cy="166" rx="2" ry="5" fill="#B8893B"/><line x1="445" y1="230" x2="447" y2="213" stroke="#C9A04E" stroke-width="1.5"/><ellipse cx="447" cy="213" rx="2" ry="5" fill="#B8893B"/><line x1="500" y1="289" x2="502" y2="269" stroke="#C9A04E" stroke-width="1.5"/><ellipse cx="502" cy="269" rx="2" ry="5" fill="#B8893B"/><line x1="306" y1="244" x2="308" y2="223" stroke="#C9A04E" stroke-width="1.5"/><ellipse cx="308" cy="223" rx="2" ry="5" fill="#B8893B"/><line x1="212" y1="195" x2="214" y2="178" stroke="#C9A04E" stroke-width="1.5"/><ellipse cx="214" cy="178" rx="2" ry="5" fill="#B8893B"/><line x1="520" y1="184" x2="522" y2="173" stroke="#C9A04E" stroke-width="1.5"/><ellipse cx="522" cy="173" rx="2" ry="5" fill="#B8893B"/><line x1="525" y1="274" x2="527" y2="247" stroke="#C9A04E" stroke-width="1.5"/><ellipse cx="527" cy="247" rx="2" ry="5" fill="#B8893B"/><line x1="16" y1="266" x2="18" y2="234" stroke="#C9A04E" stroke-width="1.5"/><ellipse cx="18" cy="234" rx="2" ry="5" fill="#B8893B"/><line x1="639" y1="263" x2="641" y2="247" stroke="#C9A04E" stroke-width="1.5"/><ellipse cx="641" cy="247" rx="2" ry="5" fill="#B8893B"/><line x1="539" y1="203" x2="541" y2="185" stroke="#C9A04E" stroke-width="1.5"/><ellipse cx="541" cy="185" rx="2" ry="5" fill="#B8893B"/><line x1="609" y1="264" x2="611" y2="247" stroke="#C9A04E" stroke-width="1.5"/><ellipse cx="611" cy="247" rx="2" ry="5" fill="#B8893B"/><line x1="187" y1="290" x2="189" y2="270" stroke="#C9A04E" stroke-width="1.5"/><ellipse cx="189" cy="270" rx="2" ry="5" fill="#B8893B"/><line x1="391" y1="227" x2="393" y2="213" stroke="#C9A04E" stroke-width="1.5"/><ellipse cx="393" cy="213" rx="2" ry="5" fill="#B8893B"/><line x1="398" y1="181" x2="400" y2="171" stroke="#C9A04E" stroke-width="1.5"/><ellipse cx="400" cy="171" rx="2" ry="5" fill="#B8893B"/><line x1="243" y1="185" x2="245" y2="175" stroke="#C9A04E" stroke-width="1.5"/><ellipse cx="245" cy="175" rx="2" ry="5" fill="#B8893B"/><line x1="368" y1="268" x2="370" y2="237" stroke="#C9A04E" stroke-width="1.5"/><ellipse cx="370" cy="237" rx="2" ry="5" fill="#B8893B"/><line x1="86" y1="230" x2="88" y2="212" stroke="#C9A04E" stroke-width="1.5"/><ellipse cx="88" cy="212" rx="2" ry="5" fill="#B8893B"/><line x1="384" y1="237" x2="386" y2="210" stroke="#C9A04E" stroke-width="1.5"/><ellipse cx="386" cy="210" rx="2" ry="5" fill="#B8893B"/><line x1="239" y1="183" x2="241" y2="166" stroke="#C9A04E" stroke-width="1.5"/><ellipse cx="241" cy="166" rx="2" ry="5" fill="#B8893B"/><line x1="97" y1="254" x2="99" y2="232" stroke="#C9A04E" stroke-width="1.5"/><ellipse cx="99" cy="232" rx="2" ry="5" fill="#B8893B"/><line x1="583" y1="245" x2="585" y2="221" stroke="#C9A04E" stroke-width="1.5"/><ellipse cx="585" cy="221" rx="2" ry="5" fill="#B8893B"/><line x1="168" y1="244" x2="170" y2="227" stroke="#C9A04E" stroke-width="1.5"/><ellipse cx="170" cy="227" rx="2" ry="5" fill="#B8893B"/><line x1="480" y1="240" x2="482" y2="225" stroke="#C9A04E" stroke-width="1.5"/><ellipse cx="482" cy="225" rx="2" ry="5" fill="#B8893B"/><line x1="150" y1="222" x2="152" y2="200" stroke="#C9A04E" stroke-width="1.5"/><ellipse cx="152" cy="200" rx="2" ry="5" fill="#B8893B"/><line x1="115" y1="264" x2="117" y2="238" stroke="#C9A04E" stroke-width="1.5"/><ellipse cx="117" cy="238" rx="2" ry="5" fill="#B8893B"/><line x1="55" y1="259" x2="57" y2="243" stroke="#C9A04E" stroke-width="1.5"/><ellipse cx="57" cy="243" rx="2" ry="5" fill="#B8893B"/><line x1="80" y1="250" x2="82" y2="232" stroke="#C9A04E" stroke-width="1.5"/><ellipse cx="82" cy="232" rx="2" ry="5" fill="#B8893B"/><line x1="561" y1="236" x2="563" y2="218" stroke="#C9A04E" stroke-width="1.5"/><ellipse cx="563" cy="218" rx="2" ry="5" fill="#B8893B"/><line x1="510" y1="180" x2="512" y2="163" stroke="#C9A04E" stroke-width="1.5"/><ellipse cx="512" cy="163" rx="2" ry="5" fill="#B8893B"/><line x1="34" y1="195" x2="36" y2="174" stroke="#C9A04E" stroke-width="1.5"/><ellipse cx="36" cy="174" rx="2" ry="5" fill="#B8893B"/><line x1="436" y1="204" x2="438" y2="191" stroke="#C9A04E" stroke-width="1.5"/><ellipse cx="438" cy="191" rx="2" ry="5" fill="#B8893B"/><line x1="623" y1="258" x2="625" y2="230" stroke="#C9A04E" stroke-width="1.5"/><ellipse cx="625" cy="230" rx="2" ry="5" fill="#B8893B"/><line x1="89" y1="253" x2="91" y2="233" stroke="#C9A04E" stroke-width="1.5"/><ellipse cx="91" cy="233" rx="2" ry="5" fill="#B8893B"/><path d="M76 232 L90 186 L104 232Z" fill="#D7B260" stroke="#B8893B"/><rect x="81" y="210" width="18" height="5" fill="#9A7230"/><path d="M136 232 L150 186 L164 232Z" fill="#D7B260" stroke="#B8893B"/><rect x="141" y="210" width="18" height="5" fill="#9A7230"/><path d="M546 232 L560 186 L574 232Z" fill="#D7B260" stroke="#B8893B"/><rect x="551" y="210" width="18" height="5" fill="#9A7230"/><circle cx="356" cy="178" r="11" fill="#5A4C38"/><path d="M346 184 Q330 192 320 214 L318 262 L360 262 L352 220 Q358 200 364 188Z" fill="#5A4C38"/><path d="M348 196 Q368 214 378 236" stroke="#5A4C38" stroke-width="7" fill="none" stroke-linecap="round"/><path d="M330 204 Q314 214 312 232" stroke="#5A4C38" stroke-width="7" fill="none" stroke-linecap="round"/><g stroke="#B8893B" stroke-width="2"><line x1="306" y1="236" x2="300" y2="212"/><line x1="310" y1="236" x2="308" y2="210"/><line x1="314" y1="236" x2="316" y2="212"/></g><g fill="#B8893B"><ellipse cx="300" cy="210" rx="2.5" ry="6"/><ellipse cx="308" cy="208" rx="2.5" ry="6"/><ellipse cx="316" cy="210" rx="2.5" ry="6"/></g><line x1="374" y1="238" x2="384" y2="250" stroke="#B8893B" stroke-width="2"/><g><rect x="548" y="270" width="80" height="20" rx="10" fill="#FFFDF8" opacity=".85"/><text x="588" y="284" text-anchor="middle" font-size="11" fill="#8a7a5c" font-family="sans-serif">象徵示意</text></g></svg><figcaption>路得在田間拾取麥穗，城裡的人都知道她是賢德的女子。<button class="ref" data-r="Ru2:2">得 2:2</button></figcaption></figure>
+
+  <h3>在筵席旁與十字架前學習服事</h3>
+  <p>耶穌向設宴的人提出一個會改變賓客名單的問題：若是邀請無力回請的人，主人還願意開門嗎<button class="ref" data-r="Lk14:12-14">路 14:12–14</button>？這與箴言 31:20 彼此照亮：婦人能從交易獲利，也能把手伸向無法回報的人。馬可福音裡爭論地位的門徒，則聽見耶穌以自己服事人、為多人捨命為榜樣<button class="ref" data-r="Mk10:42-45">可 10:42–45</button>，把承擔的呼召交給想居首位的人。家中資源或發言權較多的人，尤其可以先問自己：我願意承擔什麼？</p>
+  <div class="takeaway">基督讓「才德」不再只是某一種女性的榮譽，而成為所有跟隨者的服事之路。</div>
+</section>
+
+<!-- 祖母的話 -->
+<section id="song" class="fade">
+  <div class="sec-no">第五段・對照台語歌</div>
+  <h2>當《祖母的話》遇見箴言 31 章</h2>
+  <h3>歌曲背景</h3>
+  <ul class="clean">
+    <li>文化部典藏的唱片實物紀錄顯示，華聲唱片於 1969 年 7 月 20 日發行 KHG-9037，收錄劉福助演唱的〈祖母的話〉。歌曲的唸謠源流與確切創作時間，目前仍無法單憑唱片確定。</li>
+  </ul>
+  <h3>歌曲在說什麼</h3>
+  <p>歌中的祖母叮嚀剛進門的新婦：要明白事理、晚睡早起、勤儉持家，從梳妝、擦桌椅，到洗碗、做針線，還要為家計、小姑的嫁妝、小叔的婚事操心。</p>
+
+  <div class="tbl"><table>
+    <tr><th>面向</th><th>《祖母的話》</th><th>箴言 31 章</th><th>聖經的眼光</th></tr>
+    <tr><td>敘述者</td><td>祖母教訓新婦</td><td>1–9 節王母教子；10–31 節是未署名的讚歌</td><td>都有代代相傳的教導<button class="ref" data-r="Dt6:6-7">申 6:6–7</button><button class="ref" data-r="2Ti1:5">提後 1:5</button>。</td></tr>
+    <tr><td>勤勞</td><td>晚睡早起，先做家事</td><td>天未亮起來；燈終夜不滅</td><td>都肯定殷勤；箴言出於智慧與甘心，並帶來投資與盈利。</td></tr>
+    <tr><td>範圍</td><td>以屋內家務為主</td><td>家務、貿易、買地、種葡萄園</td><td>箴言的視野更寬。</td></tr>
+    <tr><td>動機</td><td>守規矩、被家族接納</td><td>敬畏耶和華</td><td>根基是敬畏神，而非人的評價<button class="ref" data-r="Col3:23">西 3:23</button><button class="ref" data-r="Ga1:10">加 1:10</button>。</td></tr>
+    <tr><td>對待家人</td><td>為各樣家人的需要煩惱</td><td>開口有智慧，舌上有仁慈的法則</td><td>家庭關係是彼此的<button class="ref" data-r="Eph5:21">弗 5:21</button><button class="ref" data-r="Col3:19">西 3:19</button>。</td></tr>
+    <tr><td>稱讚</td><td>做得好才不被責備</td><td>兒女、丈夫起來稱讚</td><td>箴言記下家人的讚詞，沒有交代每位家人的心情。</td></tr>
+    <tr><td>丈夫的責任</td><td>歌詞聚焦在媳婦</td><td>丈夫信任、稱讚；第 31 節呼籲眾人讓她享受成果</td><td>丈夫要愛妻子，如基督愛教會<button class="ref" data-r="Eph5:25-27">弗 5:25</button>。</td></tr>
+  </table></div>
+
+  <div class="grid2">
+    <div class="card olive"><span class="tag">可以肯定</span>
+      <ul class="clean" style="margin:0">
+        <li>勤勞<button class="ref" data-r="Pr6:6-8">箴 6:6–8</button><button class="ref" data-r="2Th3:10-12">帖後 3:10–12</button></li>
+        <li>長輩傳承<button class="ref" data-r="Ps78:4-6">詩 78:4–6</button><button class="ref" data-r="Tit2:3-5">多 2:3–5</button></li>
+        <li>謙卑服事<button class="ref" data-r="Mk10:42-45">可 10:43–45</button></li>
+      </ul></div>
+    <div class="card clay"><span class="tag">需要補足</span>
+      <ul class="clean" style="margin:0">
+        <li>價值根基是敬畏神，恩典在先、行為在後<button class="ref" data-r="Eph2:8-10">弗 2:8–10</button></li>
+        <li>家務不應壓垮人，主邀請勞苦的人得安息<button class="ref" data-r="Mt11:28-30">太 11:28–30</button></li>
+        <li>責任是雙向的，也不可惹兒女的氣<button class="ref" data-r="Eph6:4">弗 6:4</button></li>
+        <li>女人同樣按神的形像受造<button class="ref" data-r="Ge1:27">創 1:27</button>，在基督裡都成為一<button class="ref" data-r="Ga3:28">加 3:28</button></li>
+        <li>俗諺不等於聖經，要用經文察驗<button class="ref" data-r="Ac17:11">徒 17:11</button><button class="ref" data-r="1Th5:21">帖前 5:21</button></li>
+      </ul></div>
+  </div>
+
+  <h3>路得與拿俄米：婆媳的另一種圖畫</h3>
+  <p>路得對拿俄米說「你往哪裡去，我也往那裡去」<button class="ref" data-r="Ru1:16-17">得 1:16–17</button>，後來被稱為「賢德的女子」<button class="ref" data-r="Ru3:10-11">得 3:11</button>，希伯來文正是 <i>eshet chayil</i>。這對婆媳彼此愛護，正好可以和台灣「媳婦」的處境對話。</p>
+
+  <h3>同一首歌，可以由兩代人一起聽</h3>
+  <p>聽到祖母交代新婦的日常工作，長輩可能想起從前怎樣在資源有限時照料一大家人，晚輩也可能聽見曾經落在媳婦身上的期待。歌曲中的人物、演唱者的態度、今天聽者的感受，值得分開理解。「怕被責備」是一種可能的聆聽經驗，但歌者的用意與每位媳婦的心境，無法單憑一張家務清單判定。</p>
+  <p>一起讀路得記時，也可以留意：拿俄米起初勸兩位媳婦回娘家<button class="ref" data-r="Ru1:8-9">得 1:8–9</button>，後來又關心路得的安身之處<button class="ref" data-r="Ru3:1">得 3:1</button>。愛表現在晚輩願意留下，也表現在長輩願意為晚輩的前途著想。</p>
+  <div class="aside"><b>旁白｜</b>家庭小練習：聽完歌、讀完詩，每人說一件從上一代學到的本領，再認領一件從今天起願意分擔的家事。洗碗的人，這次換人當。</div>
+  <div class="takeaway">歌曲肯定勤勞，聖經更問：你為誰勞碌？家人又如何彼此承擔？</div>
+</section>
+
+<!-- 誤讀 -->
+<section id="misread" class="fade">
+  <div class="sec-no">第六段・常見誤讀</div>
+  <h2>七個容易讀偏的地方</h2>
+  <div class="steps">
+    <div class="step">把它當作完美女性的標準清單。</div>
+    <div class="step">只強調外在成就，忽略第 30 節的屬靈重心。</div>
+    <div class="step">只強調「勇士」意象，忽略德行。</div>
+    <div class="step">讀成性別對立；其實經文是讚美，丈夫與兒女也有稱讚的責任。</div>
+    <div class="step">把第 23 節讀成「丈夫的成就是妻子的功勞」，或反過來；經文只說丈夫在城門口為眾人所認識。</div>
+    <div class="step">以為只適用於女性；智慧、勤勞、慷慨、敬畏神，是所有信徒的追求<button class="ref" data-r="Pr3:13-15">箴 3:13–15</button><button class="ref" data-r="Php4:8">腓 4:8</button>。</div>
+    <div class="step">把傳統家規（如《祖母的話》）等同於聖經的標準。</div>
+  </div>
+</section>
+
+<!-- 應用 -->
+<section id="apply" class="fade">
+  <div class="sec-no">第七段・當代應用</div>
+  <h2>個人、家庭與教會</h2>
+  <div class="grid2">
+    <div class="card"><h4>個人</h4><p style="margin:0">以敬畏神為先<button class="ref" data-r="Ps1:2-3">詩 1:2–3</button>；工作如同事奉主<button class="ref" data-r="Col3:23">西 3:23</button>；評估後再投資，並保留慷慨的空間<button class="ref" data-r="Pr31:16">箴 31:16</button><button class="ref" data-r="Pr31:20">20</button><button class="ref" data-r="2Co9:6-8">林後 9:6–8</button>。</p></div>
+    <div class="card"><h4>家庭</h4><p style="margin:0">夫妻彼此信任、敬重<button class="ref" data-r="1Pe3:7">彼前 3:7</button>；具體而公開地稱讚<button class="ref" data-r="Pr31:28-31">箴 31:28–31</button>；一起用智慧教導兒女；看見長期背負家務的人。</p></div>
+    <div class="card"><h4>教會</h4><p style="margin:0">肯定姊妹各樣的恩賜與服事<button class="ref" data-r="Ro16:1-4">羅 16:1–4</button><button class="ref" data-r="1Pe4:10">彼前 4:10</button>；照顧貧困與寡婦<button class="ref" data-r="Jas1:27">雅 1:27</button><button class="ref" data-r="1Ti5:3-4">提前 5:3–4</button>。</p></div>
+    <div class="card clay"><h4>一個提醒</h4><p style="margin:0">別把這首詩當成給姊妹的壓力工具。它是一首讚美詩，不是考核表。</p></div>
+  </div>
+  <div class="reflect">
+    <h4>省察</h4>
+    <ol>
+      <li>我生活中的「敬畏耶和華」，具體表現在哪裡？</li>
+      <li>我的勤勞是出於怕被責備，還是出於敬畏神、愛家人？</li>
+      <li>我從長輩身上學到哪些好的智慧？哪些需要用聖經重新檢視？</li>
+      <li>我是否常稱讚身邊勤勞、敬虔的人？這週可以向誰說出口？</li>
+    </ol>
+  </div>
+  <div class="prayer">
+    <h4>回應禱告</h4>
+    主啊，謝謝你在我們家中、教會裡，放了許多默默勞苦的手。<br>
+    求你使我們的勤勞從敬畏你而來，不從懼怕而來；<br>
+    使有餘力的人學會伸手，使疲乏的人在你裡面得著安息。<br>
+    教我們看見彼此的付出，也說得出口感謝。<br>
+    奉主耶穌基督的名，阿們。
+  </div>
+</section>
+
+<!-- 參考 -->
+<section id="refs" class="fade">
+  <div class="sec-no">參考資料</div>
+  <h2>經文與延伸閱讀</h2>
+  <h3>本篇引用經文（和合本）</h3>
+  <ol id="scripture-list"></ol>
+  <h3>研究文獻</h3>
+  <ol>
+    <li>Jacqueline Vayntrub (2020). “Beauty, Wisdom, and Handiwork in Proverbs 31:10–31.” <i>Harvard Theological Review</i> 113(1). <a href="https://doi.org/10.1017/S0017816019000348" target="_blank" rel="noopener">DOI</a></li>
+    <li>Jacqueline Vayntrub. “Who Is the Eshet Chayil?” TheTorah.com. <a href="https://thetorah.com/article/who-is-the-eshet-chayil" target="_blank" rel="noopener">原文</a></li>
+    <li>Lisa Allen-McLaurin (2023). “Overcoming the Violence of ‘Virtuous’ Womanhood: Liberating Women from the Proverbs 31 Paradigm.” <i>Religions</i> 14(8), 1028. <a href="https://doi.org/10.3390/rel14081028" target="_blank" rel="noopener">DOI</a></li>
+    <li>Paul Nyarko-Mensah &amp; Dirk J. Human (2025). “Obaasima: An Akan woman of valour or a victim? From the perspective of Proverbs 31:10–31.” <i>HTS Teologiese Studies</i> 81(1), a10946. <a href="https://doi.org/10.4102/hts.v81i1.10946" target="_blank" rel="noopener">DOI</a></li>
+    <li>Carol Meyers. <i>Rediscovering Eve: Ancient Israelite Women in Context</i>. Oxford University Press. <a href="https://academic.oup.com/book/8458" target="_blank" rel="noopener">出版社頁面</a></li>
+  </ol>
+  <h3>延伸註釋書</h3>
+  <ul class="clean">
+    <li>Bruce K. Waltke, <i>The Book of Proverbs</i> (NICOT)</li>
+    <li>Derek Kidner, <i>Proverbs</i> (TOTC)；中譯《丁道爾聖經注釋：箴言》</li>
+    <li>Tremper Longman III, <i>Proverbs</i></li>
+    <li>Michael V. Fox, <i>Proverbs 10–31</i> (Anchor Yale)</li>
+  </ul>
+  <h3>《祖母的話》相關資料</h3>
+  <ul class="clean">
+    <li><a href="https://collections.culture.tw/Object?RNO=MjAwMy4wMDkuMDYwMA%3D%3D&amp;SYSUID=11" target="_blank" rel="noopener">文化部典藏網：華聲唱片實物登錄</a></li>
+    <li><a href="https://pmdb.taipei/oralhistory/cont/0p120521535211681532" target="_blank" rel="noopener">臺灣流行音樂資料庫：劉福助口述歷史</a></li>
+    <li><a href="https://www.iteresateng.com/lyrics/l027.html" target="_blank" rel="noopener">鄧麗君唱片目錄：〈祖母的話〉版本紀錄</a></li>
+    <li>《台灣光華雜誌》〈阿媽的情人──安童哥劉福助〉（2001）</li>
+    <li>《人間福報》〈十億個掌聲〉：鄧麗君版本與〈爽歪歪〉說法</li>
+    <li>ARTOGO《鄉愁·流轉與禁聲噤語》展覽：劉福助唱片</li>
+  </ul>
+  <h3>和合本線上資源</h3>
+  <ul class="clean">
+    <li><a href="https://bible.fhl.net/new/read.php?chineses=箴&amp;chap=31" target="_blank" rel="noopener">信望愛站：箴言第 31 章（含原文對照）</a></li>
+    <li><a href="https://www.biblegateway.com/passage/?search=Proverbs%2031&amp;version=CUVMPT" target="_blank" rel="noopener">Bible Gateway：箴言 31（和合本修訂標點版）</a></li>
+  </ul>
+</section>
+</main>
+
+<footer>
+  <p>才德的婦人・箴言 31:10–31</p>
+  <p>經文引自《和合本》（公有領域）；插圖皆為象徵示意。<a href="../">回團契目錄</a></p>
+</footer>
+
+<dialog id="dlg" aria-labelledby="dlg-title">
+  <div class="dlg-h"><span id="dlg-title"></span><button type="button" aria-label="關閉" onclick="this.closest('dialog').close()">×</button></div>
+  <div class="dlg-b" id="dlg-body"></div>
+  <div class="dlg-f" id="dlg-links"></div>
+</dialog>
+
+<script>
+const BIBLE_VER = "CUVMPT";
+const bg = (en, ver) => `https://www.biblegateway.com/passage/?search=${encodeURIComponent(en)}&version=${ver}`;
+
+const P31 = [null,
+"利慕伊勒王的言語，是他母親教訓他的真言：",
+"我的兒啊，我腹中生的兒啊，我許願得的兒啊，我當怎樣教訓你呢？",
+"不要將你的精力給婦女，也不要有敗壞君王的行為。",
+"利慕伊勒啊，君王喝酒，君王喝酒不相宜；王子說濃酒在哪裡也不相宜；",
+"恐怕喝了就忘記律例，顛倒一切困苦人的是非。",
+"可以把濃酒給將亡的人喝，把清酒給苦心的人喝，",
+"讓他喝了，就忘記他的貧窮，不再記念他的苦楚。",
+"你當為啞巴（或譯：不能自辯的）開口，為一切孤獨的伸冤。",
+"你當開口按公義判斷，為困苦和窮乏的辨屈。",
+"才德的婦人誰能得著呢？她的價值遠勝過珍珠。",
+"她丈夫心裡倚靠她，必不缺少利益；",
+"她一生使丈夫有益無損。",
+"她尋找羊絨和麻，甘心用手做工。",
+"她好像商船從遠方運糧來，",
+"未到黎明她就起來，把食物分給家中的人，將當做的工分派婢女。",
+"她想得田地就買來，用手所得之利栽種葡萄園。",
+"她以能力束腰，使膀臂有力。",
+"她覺得所經營的有利；她的燈終夜不滅。",
+"她手拿撚線竿，手把紡線車。",
+"她張手賙濟困苦人，伸手幫補窮乏人。",
+"她不因下雪為家裡的人擔心，因為全家都是穿著朱紅衣服。",
+"她為自己製作繡花毯子；她的衣服是細麻和紫色布做的。",
+"她丈夫在城門口與本地的長老同坐，為眾人所認識。",
+"她做細麻布衣裳出賣，又將腰帶賣與商家。",
+"能力和威儀是她的衣服；她想到日後的景況就喜笑。",
+"她開口就發智慧；她舌上有仁慈的法則。",
+"她觀察家務，並不吃閒飯。",
+"她的兒女起來稱她有福；她的丈夫也稱讚她，",
+"說：才德的女子很多，惟獨你超過一切。",
+"艷麗是虛假的，美容是虛浮的；惟敬畏耶和華的婦女必得稱讚。",
+"願她享受操作所得的；願她的工作在城門口榮耀她。"
+];
+
+const V = {
+"Jg6:12":{zh:"士師記 6:12",en:"Judges 6:12",v:[[12,"耶和華的使者向基甸顯現，對他說：「大能的勇士啊，耶和華與你同在！」"]]},
+"Ru1:8-9":{zh:"路得記 1:8–9",en:"Ruth 1:8-9",v:[[8,"拿俄米對兩個兒婦說：「你們各人回娘家去吧！願耶和華恩待你們，像你們恩待已死的人與我一樣！"],[9,"願耶和華使你們各在新夫家中得平安！」於是拿俄米與她們親嘴，她們就放聲而哭，"]]},
+"Ru1:16-17":{zh:"路得記 1:16–17",en:"Ruth 1:16-17",v:[[16,"路得說：「不要催我回去不跟隨你。你往哪裡去，我也往那裡去；你在哪裡住宿，我也在那裡住宿；你的國就是我的國，你的神就是我的神。"],[17,"你在哪裡死，我也在那裡死，也葬在那裡。除非死能使你我相離！不然，願耶和華重重地降罰與我。」"]]},
+"Ru2:2":{zh:"路得記 2:2",en:"Ruth 2:2",v:[[2,"摩押女子路得對拿俄米說：「容我往田間去，我得在誰的眼前蒙恩，就在誰身後拾取麥穗。」拿俄米說：「女兒啊，你只管去。」"]]},
+"Ru3:1":{zh:"路得記 3:1",en:"Ruth 3:1",v:[[1,"路得的婆婆拿俄米對她說：「女兒啊，我不當為你找個安身之處，使你享福嗎？"]]},
+"Ru3:10-11":{zh:"路得記 3:10–11",en:"Ruth 3:10-11",v:[[10,"波阿斯說：「女兒啊，願你蒙耶和華賜福。你末後的恩比先前更大；因為少年人無論貧富，你都沒有跟從。"],[11,"女兒啊，現在不要懼怕。凡你所說的，我必照著行；我本城的人都知道你是個賢德的女子。"]]},
+"Pr1:7":{zh:"箴言 1:7",en:"Proverbs 1:7",v:[[7,"敬畏耶和華是知識的開端；愚妄人藐視智慧和訓誨。"]]},
+"Pr3:13-15":{zh:"箴言 3:13–15",en:"Proverbs 3:13-15",v:[[13,"得智慧，得聰明的，這人便為有福。"],[14,"因為得智慧勝過得銀子，其利益強如精金，"],[15,"比珍珠（或譯：紅寶石）寶貴；你一切所喜愛的，都不足與比較。"]]},
+"Pr6:6-8":{zh:"箴言 6:6–8",en:"Proverbs 6:6-8",v:[[6,"懶惰人哪，你去察看螞蟻的動作，就可得智慧。"],[7,"螞蟻沒有元帥，沒有官長，沒有君王，"],[8,"尚且在夏天預備食物，在收割時聚斂糧食。"]]},
+"Pr9:10":{zh:"箴言 9:10",en:"Proverbs 9:10",v:[[10,"敬畏耶和華是智慧的開端；認識至聖者便是聰明。"]]},
+"Pr12:4":{zh:"箴言 12:4",en:"Proverbs 12:4",v:[[4,"才德的婦人是丈夫的冠冕；貽羞的婦人如同朽爛在她丈夫的骨中。"]]},
+"Pr15:16":{zh:"箴言 15:16",en:"Proverbs 15:16",v:[[16,"少有財寶，敬畏耶和華，強如多有財寶，煩亂不安。"]]},
+"Dt6:6-7":{zh:"申命記 6:6–7",en:"Deuteronomy 6:6-7",v:[[6,"我今日所吩咐你的話都要記在心上，"],[7,"也要殷勤教訓你的兒女。無論你坐在家裡，行在路上，躺下，起來，都要談論。"]]},
+"Ge1:27":{zh:"創世記 1:27",en:"Genesis 1:27",v:[[27,"神就照著自己的形像造人，乃是照著他的形像造男造女。"]]},
+"Ps1:2-3":{zh:"詩篇 1:2–3",en:"Psalm 1:2-3",v:[[2,"惟喜愛耶和華的律法，晝夜思想，這人便為有福！"],[3,"他要像一棵樹栽在溪水旁，按時候結果子，葉子也不枯乾。凡他所做的盡都順利。"]]},
+"Ps78:4-6":{zh:"詩篇 78:4–6",en:"Psalm 78:4-6",v:[[4,"我們不將這些事向他們的子孫隱瞞，要將耶和華的美德和他的能力，並他奇妙的作為，述說給後代聽。"],[5,"因為，他在雅各中立法度，在以色列中設律法；是他吩咐我們祖宗要傳給子孫的，"],[6,"使將要生的後代子孫可以曉得；他們也要起來告訴他們的子孫，"]]},
+"Mt6:31-34":{zh:"馬太福音 6:31–34",en:"Matthew 6:31-34",v:[[31,"所以，不要憂慮說：吃甚麼？喝甚麼？穿甚麼？"],[32,"這都是外邦人所求的，你們需用的這一切東西，你們的天父是知道的。"],[33,"你們要先求他的國和他的義，這些東西都要加給你們了。"],[34,"所以，不要為明天憂慮，因為明天自有明天的憂慮；一天的難處一天當就夠了。」"]]},
+"Mt11:28-30":{zh:"馬太福音 11:28–30",en:"Matthew 11:28-30",v:[[28,"凡勞苦擔重擔的人可以到我這裡來，我就使你們得安息。"],[29,"我心裡柔和謙卑，你們當負我的軛，學我的樣式；這樣，你們心裡就必得享安息。"],[30,"因為我的軛是容易的，我的擔子是輕省的。」"]]},
+"Mt20:26-28":{zh:"馬太福音 20:26–28",en:"Matthew 20:26-28",v:[[26,"只是在你們中間，不可這樣。你們中間誰願為大，就必作你們的用人；"],[27,"誰願為首，就必作你們的僕人。"],[28,"正如人子來，不是要受人的服事，乃是要服事人，並且要捨命，作多人的贖價。」"]]},
+"Mt25:35-40":{zh:"馬太福音 25:35–40",en:"Matthew 25:35-40",v:[[35,"因為我餓了，你們給我吃，渴了，你們給我喝；我作客旅，你們留我住；"],[36,"我赤身露體，你們給我穿；我病了，你們看顧我；我在監裡，你們來看我。』"],[37,"義人就回答說：『主啊，我們甚麼時候見你餓了給你吃，渴了給你喝？"],[38,"甚麼時候見你作客旅留你住，或是赤身露體給你穿？"],[39,"又甚麼時候見你病了，或是在監裡，來看你呢？』"],[40,"王要回答說：『我實在告訴你們，這些事你們既做在我這弟兄中一個最小的身上，就是做在我身上了。』"]]},
+"Mk10:42-45":{zh:"馬可福音 10:42–45",en:"Mark 10:42-45",src:"https://bible.fhl.net/new/read.php?chineses=可&chap=10&sec=35",v:[[42,"耶穌叫他們來，對他們說：「你們知道，外邦人有尊為君王的，治理他們，有大臣操權管束他們。"],[43,"只是在你們中間，不是這樣。你們中間，誰願為大，就必作你們的用人；"],[44,"在你們中間，誰願為首，就必作眾人的僕人。"],[45,"因為人子來，並不是要受人的服事，乃是要服事人，並且要捨命，作多人的贖價。」"]]},
+"Lk8:1-3":{zh:"路加福音 8:1–3",en:"Luke 8:1-3",v:[[1,"過了不多日，耶穌周遊各城各鄉傳道，宣講神國的福音。和他同去的有十二個門徒，"],[2,"還有被惡鬼所附、被疾病所累、已經治好的幾個婦女，內中有稱為抹大拉的馬利亞，曾有七個鬼從她身上趕出來，"],[3,"又有希律的家宰苦撒的妻子約亞拿，並蘇撒拿，和好些別的婦女，都是用自己的財物供給耶穌和門徒。"]]},
+"Lk10:38-42":{zh:"路加福音 10:38–42",en:"Luke 10:38-42",src:"https://bible.fhl.net/new/read.php?chineses=路&chap=10&sec=38",v:[[38,"他們走路的時候，耶穌進了一個村莊。有一個女人，名叫馬大，接他到自己家裡。"],[39,"她有一個妹子，名叫馬利亞，在耶穌腳前坐著聽他的道。"],[40,"馬大伺候的事多，心裡忙亂，就進前來，說：「主啊，我的妹子留下我一個人伺候，你不在意嗎？請吩咐她來幫助我。」"],[41,"耶穌回答說：「馬大！馬大！你為許多的事思慮煩擾，"],[42,"但是不可少的只有一件；馬利亞已經選擇那上好的福分，是不能奪去的。」"]]},
+"Lk11:27-28":{zh:"路加福音 11:27–28",en:"Luke 11:27-28",src:"https://bible.fhl.net/new/read.php?chineses=路&chap=11&sec=27",v:[[27,"耶穌正說這話的時候，眾人中間有一個女人大聲說：「懷你胎的和乳養你的有福了！」"],[28,"耶穌說：「是，卻還不如聽神之道而遵守的人有福。」"]]},
+"Lk14:12-14":{zh:"路加福音 14:12–14",en:"Luke 14:12-14",src:"https://bible.fhl.net/new/read.php?chineses=路&chap=14&sec=12",v:[[12,"耶穌又對請他的人說：「你擺設午飯或晚飯，不要請你的朋友、弟兄、親屬，和富足的鄰舍，恐怕他們也請你，你就得了報答。"],[13,"你擺設筵席，倒要請那貧窮的、殘廢的、瘸腿的、瞎眼的，你就有福了！"],[14,"因為他們沒有甚麼可報答你。到義人復活的時候，你要得著報答。」"]]},
+"Ac9:36":{zh:"使徒行傳 9:36",en:"Acts 9:36",v:[[36,"在約帕有一個女徒，名叫大比大，翻希臘話就是多加（就是羚羊的意思）；她廣行善事，多施賙濟。"]]},
+"Ac16:14":{zh:"使徒行傳 16:14",en:"Acts 16:14",v:[[14,"有一個賣紫色布疋的婦人，名叫呂底亞，是推雅推喇城的人，素來敬拜神。她聽見了，主就開導她的心，叫她留心聽保羅所講的話。"]]},
+"Ac17:11":{zh:"使徒行傳 17:11",en:"Acts 17:11",v:[[11,"這地方的人賢於帖撒羅尼迦的人，甘心領受這道，天天考查聖經，要曉得這道是與不是。"]]},
+"Ro16:1-4":{zh:"羅馬書 16:1–4",en:"Romans 16:1-4",v:[[1,"我對你們舉薦我們的姊妹非比，她是堅革哩教會中的女執事。"],[2,"請你們為主接待她，合乎聖徒的體統。她在何事上要你們幫助，你們就幫助她；因她素來幫助許多人，也幫助了我。"],[3,"問百基拉和亞居拉安。他們在基督耶穌裡與我同工，"],[4,"也為我的命將自己的頸項置之度外。不但我感謝他們，就是外邦的眾教會也感謝他們。"]]},
+"1Co1:23-24":{zh:"哥林多前書 1:23–24",en:"1 Corinthians 1:23-24",v:[[23,"我們卻是傳釘十字架的基督，在猶太人為絆腳石，在外邦人為愚拙；"],[24,"但在那蒙召的，無論是猶太人、希利尼人，基督總為神的能力，神的智慧。"]]},
+"1Co1:30":{zh:"哥林多前書 1:30",en:"1 Corinthians 1:30",v:[[30,"但你們得在基督耶穌裡，是本乎神，神又使他成為我們的智慧、公義、聖潔、救贖。"]]},
+"1Co7:32-35":{zh:"哥林多前書 7:32–35",en:"1 Corinthians 7:32-35",v:[[32,"我願你們無所掛慮。沒有娶妻的，是為主的事掛慮，想怎樣叫主喜悅；"],[33,"娶了妻的，是為世上的事掛慮，想怎樣叫妻子喜悅。"],[34,"婦人和處女也有分別。沒有出嫁的，是為主的事掛慮，要身體、靈魂都聖潔；已經出嫁的，是為世上的事掛慮，想怎樣叫丈夫喜悅。"],[35,"我說這話是為你們的益處，不是要牢籠你們，乃是要叫你們行合宜的事，得以殷勤服事主，沒有分心的事。"]]},
+"2Co9:6-8":{zh:"哥林多後書 9:6–8",en:"2 Corinthians 9:6-8",v:[[6,"「少種的少收，多種的多收」，這話是真的。"],[7,"各人要隨本心所酌定的，不要作難，不要勉強，因為捐得樂意的人是神所喜愛的。"],[8,"神能將各樣的恩惠多多的加給你們，使你們凡事常常充足，能多行各樣善事。"]]},
+"Ga1:10":{zh:"加拉太書 1:10",en:"Galatians 1:10",v:[[10,"我現在是要得人的心呢？還是要得神的心呢？我豈是討人的喜歡嗎？若仍舊討人的喜歡，我就不是基督的僕人了。"]]},
+"Ga3:28":{zh:"加拉太書 3:28",en:"Galatians 3:28",v:[[28,"並不分猶太人、希利尼人，自主的、為奴的，或男或女，因為你們在基督耶穌裡都成為一了。"]]},
+"Eph2:8-10":{zh:"以弗所書 2:8–10",en:"Ephesians 2:8-10",v:[[8,"你們得救是本乎恩，也因著信；這並不是出於自己，乃是神所賜的；"],[9,"也不是出於行為，免得有人自誇。"],[10,"我們原是他的工作，在基督耶穌裡造成的，為要叫我們行善，就是神所預備叫我們行的。"]]},
+"Eph5:21":{zh:"以弗所書 5:21",en:"Ephesians 5:21",v:[[21,"又當存敬畏基督的心，彼此順服。"]]},
+"Eph5:25-27":{zh:"以弗所書 5:25–27",en:"Ephesians 5:25-27",v:[[25,"你們作丈夫的，要愛你們的妻子，正如基督愛教會，為教會捨己，"],[26,"要用水藉著道把教會洗淨，成為聖潔，"],[27,"可以獻給自己，作個榮耀的教會，毫無玷污、皺紋等類的病，乃是聖潔沒有瑕疵的。"]]},
+"Eph6:4":{zh:"以弗所書 6:4",en:"Ephesians 6:4",v:[[4,"你們作父親的，不要惹兒女的氣，只要照著主的教訓和警戒養育他們。"]]},
+"Php4:8":{zh:"腓立比書 4:8",en:"Philippians 4:8",v:[[8,"弟兄們，我還有未盡的話：凡是真實的、可敬的、公義的、清潔的、可愛的、有美名的，若有甚麼德行，若有甚麼稱讚，這些事你們都要思念。"]]},
+"Col2:3":{zh:"歌羅西書 2:3",en:"Colossians 2:3",v:[[3,"所積蓄的一切智慧知識，都在他裡面藏著。"]]},
+"Col3:18-19":{zh:"歌羅西書 3:18–19",en:"Colossians 3:18-19",v:[[18,"你們作妻子的，當順服自己的丈夫，這在主裡面是相宜的。"],[19,"你們作丈夫的，要愛你們的妻子，不可苦待她們。"]]},
+"Col3:19":{zh:"歌羅西書 3:19",en:"Colossians 3:19",v:[[19,"你們作丈夫的，要愛你們的妻子，不可苦待她們。"]]},
+"Col3:23":{zh:"歌羅西書 3:23",en:"Colossians 3:23",v:[[23,"無論做甚麼，都要從心裡做，像是給主做的，不是給人做的。"]]},
+"1Th5:21":{zh:"帖撒羅尼迦前書 5:21",en:"1 Thessalonians 5:21",v:[[21,"但要凡事察驗；善美的要持守，"]]},
+"2Th3:10-12":{zh:"帖撒羅尼迦後書 3:10–12",en:"2 Thessalonians 3:10-12",v:[[10,"我們在你們那裡的時候，曾吩咐你們說，若有人不肯做工，就不可吃飯。"],[11,"因我們聽說，在你們中間有人不按規矩而行，甚麼工都不做，反倒專管閒事。"],[12,"我們靠主耶穌基督，吩咐、勸戒這樣的人，要安靜做工，吃自己的飯。"]]},
+"1Ti2:9-10":{zh:"提摩太前書 2:9–10",en:"1 Timothy 2:9-10",v:[[9,"又願女人廉恥、自守，以正派衣裳為妝飾，不以編髮、黃金、珍珠，和貴價的衣裳為妝飾；"],[10,"只要有善行，這才與自稱是敬神的女人相宜。"]]},
+"1Ti5:3-4":{zh:"提摩太前書 5:3–4",en:"1 Timothy 5:3-4",v:[[3,"要尊敬那真為寡婦的。"],[4,"若寡婦有兒女，或有孫子孫女，便叫他們先在自己家中學著行孝，報答親恩，因為這在神面前是可悅納的。"]]},
+"2Ti1:5":{zh:"提摩太後書 1:5",en:"2 Timothy 1:5",v:[[5,"想到你心裡無偽之信，這信是先在你外祖母羅以和你母親友尼基心裡的，我深信也在你的心裡。"]]},
+"Tit2:3-5":{zh:"提多書 2:3–5",en:"Titus 2:3-5",v:[[3,"又勸老年婦人，舉止行動要恭敬，不說讒言，不給酒作奴僕，用善道教訓人，"],[4,"好指教少年婦人愛丈夫，愛兒女，"],[5,"謹守，貞潔，料理家務，待人有恩，順服自己的丈夫，免得神的道理被毀謗。"]]},
+"Jas1:27":{zh:"雅各書 1:27",en:"James 1:27",v:[[27,"在神我們的父面前，那清潔沒有玷污的虔誠，就是看顧在患難中的孤兒寡婦，並且保守自己不沾染世俗。"]]},
+"1Pe3:3-4":{zh:"彼得前書 3:3–4",en:"1 Peter 3:3-4",v:[[3,"你們不要以外面的辮頭髮，戴金飾，穿美衣為妝飾，"],[4,"只要以裡面存著長久溫柔、安靜的心為妝飾；這在神面前是極寶貴的。"]]},
+"1Pe3:7":{zh:"彼得前書 3:7",en:"1 Peter 3:7",v:[[7,"你們作丈夫的，也要按情理和妻子同住；因她比你軟弱，與你一同承受生命之恩的，所以要敬重她。這樣，便叫你們的禱告沒有阻礙。"]]},
+"1Pe4:10":{zh:"彼得前書 4:10",en:"1 Peter 4:10",v:[[10,"各人要照所得的恩賜彼此服事，作神百般恩賜的好管家。"]]},
+"Rev19:7-8":{zh:"啟示錄 19:7–8",en:"Revelation 19:7-8",v:[[7,"我們要歡喜快樂，將榮耀歸給他；因為羔羊婚娶的時候到了，新婦也自己預備好了，"],[8,"就蒙恩得穿光明潔白的細麻衣。（這細麻衣就是聖徒所行的義。）"]]}
+};
+
+/* 箴言 31 章：依頁面上用到的鍵值（Pr31:a 或 Pr31:a-b）自動建立 */
+document.querySelectorAll('[data-r^="Pr31:"]').forEach(b => {
+  const k = b.dataset.r; if (V[k]) return;
+  const [a, z] = k.slice(5).split('-').map(Number); const e = z || a;
+  const v = []; for (let i = a; i <= e; i++) v.push([i, P31[i]]);
+  const r = z ? `${a}–${z}` : `${a}`;
+  V[k] = {zh:`箴言 31:${r}`, en:`Proverbs 31:${z ? a + '-' + z : a}`, src:"https://bible.fhl.net/new/read.php?chineses=箴&chap=31", v};
+});
+
+const dlg = document.getElementById('dlg');
+function openRef(k){
+  const d = V[k]; if (!d) return;
+  document.getElementById('dlg-title').textContent = d.zh;
+  document.getElementById('dlg-body').innerHTML = d.v.map(([n,t]) => `<sup>${n}</sup>${t}`).join(' ') +
+    `<div class="ver">${d.ver || '和合本（新式標點）'}</div>`;
+  let links = `<a class="main" href="${bg(d.en, BIBLE_VER)}" target="_blank" rel="noopener">Bible Gateway 和合本</a>` +
+    `<a href="${bg(d.en,'CUV')}" target="_blank" rel="noopener">CUV</a>` +
+    `<a href="${bg(d.en,'KJV')}" target="_blank" rel="noopener">KJV</a>`;
+  if (d.src) links += `<a href="${d.src}" target="_blank" rel="noopener">信望愛站</a>`;
+  (d.links || []).forEach(([n,u]) => links += `<a href="${u}" target="_blank" rel="noopener">${n}</a>`);
+  document.getElementById('dlg-links').innerHTML = links;
+  dlg.showModal();
+}
+document.addEventListener('click', e => {
+  const b = e.target.closest('.ref'); if (b) { openRef(b.dataset.r); return; }
+  if (e.target === dlg) dlg.close();
+});
+
+/* 參考資料：依出現順序去重列出經文 */
+(() => {
+  const seen = new Set(), ol = document.getElementById('scripture-list');
+  document.querySelectorAll('main .ref').forEach(b => {
+    const k = b.dataset.r; if (seen.has(k) || !V[k]) return; seen.add(k);
+    const li = document.createElement('li');
+    li.innerHTML = `<a href="${bg(V[k].en, BIBLE_VER)}" target="_blank" rel="noopener">${V[k].zh}</a>`;
+    ol.appendChild(li);
+  });
+})();
+
+/* 閱讀進度、導覽高亮、淡入 */
+const bar = document.getElementById('progress');
+const navLinks = [...document.querySelectorAll('nav.toc a')];
+addEventListener('scroll', () => {
+  const h = document.documentElement;
+  bar.style.width = (h.scrollTop / (h.scrollHeight - h.clientHeight) * 100) + '%';
+  let cur = '';
+  document.querySelectorAll('main section[id]').forEach(s => { if (s.getBoundingClientRect().top < 120) cur = s.id; });
+  navLinks.forEach(a => a.classList.toggle('on', a.getAttribute('href') === '#' + cur));
+}, {passive:true});
+if ('IntersectionObserver' in window && !matchMedia('(prefers-reduced-motion: reduce)').matches) {
+  const io = new IntersectionObserver(es => es.forEach(e => { if (e.isIntersecting) { e.target.classList.add('in'); io.unobserve(e.target); } }), {threshold:.06});
+  document.querySelectorAll('.fade').forEach(el => io.observe(el));
+} else document.querySelectorAll('.fade').forEach(el => el.classList.add('in'));
+</script>
+</body>
+</html>
