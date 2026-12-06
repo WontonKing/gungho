@@ -21,6 +21,7 @@ window.SITE_CONFIG = {
   notesHeading: "讀經筆記",
 
   notes: [
+{  title: "從聖經真理閱讀《啟示錄》",  subtitle: "三個角度、神學意義與牧養應用",  url: "reading-revelation/",},
 {  title: "聖經中的字母詩",  subtitle: "從希伯來詩行讀到基督的教導",  url: "biblical-acrostics/",},    
 {  title: "神與人同住",  subtitle: "帳幕、承受與心的歸轉",  url: "god-dwells-with-us/",},    
 {  title: "寶石的聖經啟示",  subtitle: "從伊甸園到新耶路撒冷",  url: "bible-gemstones/",},    
