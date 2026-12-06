@@ -1,0 +1,537 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>從聖經真理閱讀《啟示錄》</title>
+<meta name="description" content="三個角度、神學意義與牧養應用：把《啟示錄》當作寫給教會的書信、耶穌基督的啟示與先知性的預言來讀，看見寶座上的神與得勝的羔羊。">
+<meta property="og:type" content="article">
+<meta property="og:title" content="從聖經真理閱讀《啟示錄》">
+<meta property="og:description" content="三個角度、神學意義與牧養應用">
+<meta property="og:url" content="https://www.gungho.idv.tw/fellowship/reading-revelation/">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;500;700&family=Noto+Serif+TC:wght@500;700;900&display=swap" rel="stylesheet">
+<style>
+:root{
+  --bg:#FBF8F1; --ink:#2F2A22; --muted:#6E6455; --line:#E6DCC8; --card:#FFFDF8;
+  --gold:#B8893B; --gold-soft:#F3E6C8; --sky:#5E8FBF; --sky-soft:#E3EDF7;
+  --clay:#B9562F; --clay-soft:#F6E1D6; --olive:#6F8A5A; --olive-soft:#E6EEDD;
+  --serif:"Noto Serif TC","Songti TC",serif; --sans:"Noto Sans TC","PingFang TC","Microsoft JhengHei",sans-serif;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:64px}
+body{margin:0;font-family:var(--sans);color:var(--ink);line-height:1.85;font-size:17px;
+  background:var(--bg);
+  background-image:radial-gradient(circle at 12% 0%,rgba(243,214,140,.28),transparent 42%),
+                   radial-gradient(circle at 92% 18%,rgba(158,196,228,.25),transparent 40%);
+  background-attachment:fixed;overflow-x:hidden}
+a{color:var(--sky)}
+#progress{position:fixed;top:0;left:0;height:3px;width:0;background:linear-gradient(90deg,var(--gold),var(--sky));z-index:50}
+header.top{position:sticky;top:0;z-index:40;background:rgba(251,248,241,.92);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+.top-in{max-width:1080px;margin:0 auto;display:flex;align-items:center;gap:14px;padding:8px 16px}
+.brand{font-family:var(--serif);font-weight:700;white-space:nowrap;color:var(--gold);text-decoration:none}
+nav.toc{display:flex;gap:4px;overflow-x:auto;scrollbar-width:none;flex:1}
+nav.toc::-webkit-scrollbar{display:none}
+nav.toc a{white-space:nowrap;text-decoration:none;color:var(--muted);font-size:14px;padding:4px 10px;border-radius:99px}
+nav.toc a.on{background:var(--gold-soft);color:#7a5a1f}
+main{max-width:860px;margin:0 auto;padding:0 18px 40px}
+.hero{text-align:center;padding:72px 10px 46px;position:relative}
+.hero::before{content:"";position:absolute;left:50%;top:40px;width:420px;height:420px;max-width:90vw;transform:translateX(-50%);
+  background:radial-gradient(circle,rgba(255,232,170,.55),rgba(255,232,170,0) 65%);z-index:-1}
+.eyebrow{letter-spacing:.18em;color:var(--gold);font-size:14px;font-weight:700}
+h1{font-family:var(--serif);font-weight:900;font-size:clamp(30px,6vw,48px);line-height:1.3;margin:.3em 0 .2em}
+.subtitle{font-family:var(--serif);font-size:clamp(18px,3.2vw,22px);color:var(--muted);margin:0}
+.lede{max-width:680px;margin:28px auto 0;text-align:left;background:var(--card);border:1px solid var(--line);border-radius:16px;padding:20px 24px}
+.pills{display:flex;flex-wrap:wrap;justify-content:center;gap:8px;margin-top:22px}
+.pill{border:1px solid var(--line);background:#fff;border-radius:99px;padding:4px 14px;font-size:14px}
+.pill.g{border-color:#E4CB93;background:var(--gold-soft)} .pill.s{border-color:#B9D0E6;background:var(--sky-soft)} .pill.c{border-color:#EBC0AA;background:var(--clay-soft)}
+section{padding:40px 0 18px;border-top:1px dashed var(--line)}
+.sec-no{font-family:var(--serif);color:var(--gold);font-weight:700;font-size:15px;letter-spacing:.12em}
+h2{font-family:var(--serif);font-size:clamp(24px,4.4vw,32px);margin:.15em 0 .5em;line-height:1.35}
+h3{font-family:var(--serif);font-size:21px;margin:1.6em 0 .5em}
+h4{margin:0 0 .3em;font-size:17px}
+p{margin:.6em 0}
+.ref{font:inherit;font-size:.82em;border:1px solid #CBDAEA;background:var(--sky-soft);color:#2f5f8e;border-radius:6px;
+  padding:0 6px;margin:0 2px;cursor:pointer;white-space:nowrap;line-height:1.6;vertical-align:baseline}
+.ref:hover,.ref:focus-visible{background:#d2e3f3;outline:2px solid var(--sky);outline-offset:1px}
+blockquote.verse{margin:16px 0;padding:14px 20px;background:linear-gradient(90deg,var(--gold-soft),rgba(243,230,200,.25));
+  border-left:4px solid var(--gold);border-radius:0 12px 12px 0;font-family:var(--serif);font-size:18px}
+blockquote.verse .ref{font-family:var(--sans)}
+.card{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:18px 20px;margin:14px 0;box-shadow:0 2px 10px rgba(120,90,40,.05)}
+.grid2{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+.grid2 .card{margin:0}
+.card.ctx{border-top:4px solid var(--sky)} .card.app{border-top:4px solid var(--olive)}
+.tag{display:inline-block;font-size:12px;font-weight:700;letter-spacing:.1em;padding:1px 8px;border-radius:6px;margin-bottom:6px}
+.tag.s{background:var(--sky-soft);color:#2f5f8e} .tag.o{background:var(--olive-soft);color:#4f673d} .tag.c{background:var(--clay-soft);color:#8e3c1d} .tag.g{background:var(--gold-soft);color:#7a5a1f}
+.takeaway{border-left:4px solid var(--gold);padding:6px 0 6px 16px;margin:22px 0 8px;font-family:var(--serif);font-weight:700;font-size:18px}
+.aside{border:1.5px dashed #D9C39A;border-radius:12px;padding:10px 16px;margin:16px 0;font-size:15px;color:#6b5a3b;background:rgba(255,253,246,.7)}
+.aside b{color:var(--gold)}
+.reflect{background:var(--olive-soft);border-radius:14px;padding:14px 20px;margin:18px 0}
+.reflect h4{color:#4f673d}
+.reflect ol{margin:.3em 0;padding-left:1.3em}
+.prayer{background:linear-gradient(135deg,#FFF9EA,#EEF4FB);border:1px solid #E6D6AE;border-radius:16px;padding:20px 24px;margin:20px 0;font-family:var(--serif)}
+.prayer h4{font-family:var(--sans);color:var(--gold);letter-spacing:.1em}
+.steps{counter-reset:s;display:grid;gap:12px;margin:14px 0}
+.step{position:relative;background:var(--card);border:1px solid var(--line);border-radius:14px;padding:14px 18px 14px 58px}
+.step::before{counter-increment:s;content:counter(s);position:absolute;left:16px;top:14px;width:30px;height:30px;border-radius:50%;
+  background:var(--gold);color:#fff;font-weight:700;display:grid;place-items:center;font-family:var(--serif)}
+.flow{display:flex;flex-wrap:wrap;align-items:center;gap:8px;margin:14px 0}
+.flow span.p{background:#fff;border:1px solid var(--line);border-radius:99px;padding:5px 14px;font-size:15px}
+.flow span.arr{color:var(--gold);font-weight:700}
+.tbl{overflow-x:auto;margin:14px 0;border:1px solid var(--line);border-radius:14px;background:var(--card)}
+table{border-collapse:collapse;width:100%;font-size:15px;line-height:1.7}
+th,td{padding:10px 12px;border-bottom:1px solid var(--line);vertical-align:top;text-align:left}
+th{background:var(--gold-soft);font-family:var(--serif);white-space:nowrap}
+tr:last-child td{border-bottom:0}
+td:first-child{font-weight:700;white-space:nowrap}
+.bubbles{display:grid;gap:10px;margin:16px 0}
+.bub{max-width:88%;padding:12px 16px;border-radius:16px;position:relative}
+.bub small{display:block;font-size:12px;letter-spacing:.1em;font-weight:700;margin-bottom:2px}
+.bub.l{background:var(--sky-soft);border-bottom-left-radius:4px}
+.bub.r{background:var(--gold-soft);margin-left:auto;border-bottom-right-radius:4px}
+.views{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin:14px 0}
+.views .card{margin:0}
+.views .card h4{font-family:var(--serif);font-size:19px}
+.plus{color:var(--olive)} .minus{color:var(--clay)}
+.do-dont{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+.do-dont .card{margin:0}
+.do-dont ul{padding-left:1.1em;margin:.3em 0}
+.do-dont li{margin:.45em 0}
+.card.do{border-top:4px solid var(--olive)} .card.dont{border-top:4px solid var(--clay)}
+.beat{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:10px;margin:14px 0}
+.beat .card{margin:0;padding:12px 14px;font-size:15px}
+.beat .n{font-family:var(--serif);color:var(--gold);font-weight:900;font-size:22px;line-height:1}
+figure.illus{margin:28px 0;background:var(--card);border:1px solid var(--line);border-radius:18px;overflow:hidden}
+figure.illus svg{display:block;width:100%;height:auto}
+figure.illus figcaption{padding:10px 16px;font-size:14.5px;color:var(--muted);border-top:1px solid var(--line)}
+.motto{text-align:center;font-family:var(--serif);font-weight:900;font-size:clamp(20px,3.6vw,26px);line-height:1.6;
+  padding:26px 18px;margin:22px 0;border-radius:18px;background:radial-gradient(circle at 50% 0,rgba(255,232,170,.6),transparent 70%),var(--card);border:1px solid #E6D6AE}
+.refs h3{font-size:18px}
+.refs ol,.refs ul{padding-left:1.3em;font-size:15px}
+.refs li{margin:.35em 0}
+.refs .lk a{font-size:13px;margin-left:6px}
+footer{text-align:center;color:var(--muted);font-size:14px;padding:30px 16px 50px;border-top:1px solid var(--line)}
+dialog{border:none;border-radius:18px;padding:0;max-width:min(620px,92vw);width:100%;box-shadow:0 20px 60px rgba(60,40,10,.25);background:var(--card);color:var(--ink)}
+dialog::backdrop{background:rgba(47,42,34,.35)}
+.dlg-h{display:flex;justify-content:space-between;align-items:center;padding:14px 20px;background:var(--gold-soft);font-family:var(--serif);font-weight:700;font-size:19px}
+.dlg-h button{border:0;background:none;font-size:24px;cursor:pointer;color:var(--muted);line-height:1}
+.dlg-b{padding:16px 22px;font-family:var(--serif);font-size:17px;max-height:56vh;overflow:auto}
+.dlg-b sup{color:var(--gold);font-family:var(--sans);font-weight:700;margin-right:3px}
+.dlg-f{padding:10px 22px 16px;font-size:14px;display:flex;flex-wrap:wrap;gap:8px 14px;border-top:1px solid var(--line)}
+.dlg-f small{width:100%;color:var(--muted)}
+.fade{opacity:0;transform:translateY(14px);transition:opacity .7s ease,transform .7s ease}
+.fade.in{opacity:1;transform:none}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}.fade{opacity:1;transform:none;transition:none}}
+@media (max-width:680px){
+  body{font-size:16px}
+  .grid2,.views,.do-dont{grid-template-columns:1fr}
+  .brand{font-size:15px}
+  .hero{padding-top:48px}
+  .step{padding-left:52px}
+}
+@media print{
+  header.top,#progress,dialog{display:none!important}
+  body{background:#fff;font-size:12pt}
+  .fade{opacity:1;transform:none}
+  section{break-inside:auto}
+  figure.illus,.card,.step{break-inside:avoid}
+  .ref{border:0;background:none;padding:0;color:#2f5f8e}
+}
+</style>
+</head>
+<body>
+<div id="progress"></div>
+<header class="top"><div class="top-in">
+  <a class="brand" href="#top">團契查經</a>
+  <nav class="toc" aria-label="章節導覽">
+    <a href="#bg">寫作背景</a><a href="#letter">書信</a><a href="#apoc">啟示</a><a href="#prophecy">預言</a>
+    <a href="#views">四種讀法</a><a href="#blessed">七福</a><a href="#themes">五大信息</a><a href="#pastoral">牧養</a>
+    <a href="#care">陪伴實務</a><a href="#end">結論</a><a href="#refs">參考資料</a>
+  </nav>
+</div></header>
+
+<main id="top">
+<div class="hero">
+  <div class="eyebrow">新約．啟示錄 1–22 章</div>
+  <h1>從聖經真理閱讀《啟示錄》</h1>
+  <p class="subtitle">三個角度、神學意義與牧養應用</p>
+  <div class="pills"><span class="pill g">寫給教會的書信</span><span class="pill s">耶穌基督的啟示</span><span class="pill c">先知性的預言</span></div>
+  <div class="lede">
+    <p>《啟示錄》常被當成預測世界末日的密碼書，甚至被拿來和新聞時事、政治人物、地緣衝突逐一對號入座。可是照這卷書自己的開場<button class="ref" data-r="Rev1:1-3">啟 1:1–3</button>，並放回從創世記到新天新地的整本聖經來讀，它同時有三種身分：寫給亞細亞眾教會的牧養書信<button class="ref" data-r="Rev1:4-5">啟 1:4–5</button>、父神賜下關於耶穌基督的啟示，以及帶著聖靈警戒與應許的先知性預言。</p>
+    <p>這三個角度指向同一個福音：在羅馬帝國的壓力、世局的動盪與屬靈爭戰中，神仍坐在寶座上<button class="ref" data-r="Rev4:1-3">啟 4:2</button>，曾被殺的羔羊已經得勝<button class="ref" data-r="Rev5:5-6">啟 5:5–6</button>，祂的國終必完全實現<button class="ref" data-r="Rev11:15">啟 11:15</button>。所以這卷書的重點不在滿足好奇或製造恐慌，而是呼召歷代信徒忠心跟隨基督、在患難中忍耐、持守敬拜與盼望。</p>
+  </div>
+</div>
+
+<!-- 一 -->
+<section id="bg" class="fade">
+  <div class="sec-no">壹．寫作背景</div>
+  <h2>誰寫的？寫給誰？在甚麼處境下寫？</h2>
+  <blockquote class="verse">我─約翰就是你們的弟兄，和你們在耶穌的患難、國度、忍耐裡一同有分，為神的道，並為給耶穌作的見證，曾在那名叫拔摩的海島上。<button class="ref" data-r="Rev1:9">啟 1:9</button></blockquote>
+
+  <h3>作者與年代</h3>
+  <p>作者在書中四次自稱「約翰」（1:1、1:4、1:9、22:8）。最穩妥的稱呼是「在拔摩島領受異象的約翰」：1:9 用「弟兄」把自己放在讀者身旁，22:8 表明他是親自聽見、看見這些事的見證人。</p>
+  <p>二世紀的游斯丁在《與特來弗對話》81 章把他認作使徒；優西比烏《教會史》卷七 25 章則保存了亞歷山大的狄奧尼修根據文風與自稱提出的不同看法。所以「作者是西庇太的兒子使徒約翰」有古老的根據，但仍屬教會傳統的判斷。愛任紐《反異端》卷五 30.3 提到異象出現在豆米仙統治末年，這是晚期說的重要外證；一般估計約在主後 95 年，也有學者主張較早的尼祿時期。書裡本身沒有公元紀年。</p>
+
+  <h3>七個城市，七種壓力</h3>
+  <p>亞細亞各城的處境並不一樣。別迦摩已經有具名的殉道者安提帕<button class="ref" data-r="Rev2:13-14">啟 2:13</button>；士每拿面對的是「你們中間幾個人」即將被下在監裡的威脅<button class="ref" data-r="Rev2:8-10">啟 2:10</button>；老底嘉卻是自認富足，聽不見勸戒<button class="ref" data-r="Rev3:17-21">啟 3:17</button>。威嚇與誘惑並存，才是七教會的真實光景。</p>
+  <p>當時亞細亞城市的祭祀、商業與公共生活交織在一起，基督徒單單尊耶穌為主<button class="ref" data-r="Phil2:11">腓 2:11</button>，在社交、行業與信仰上都要付代價。不過，現有史料不足以證明豆米仙向全帝國頒布人人獻香的命令，也不能說七城基督徒一概被逐出公會、沒收財產。啟 13:17 獸所控制的買賣是異象中的描述；約翰在拔摩的處境，傳統理解為流放，具體判決則無從確定。</p>
+  <div class="takeaway">這卷書不是書房裡的推想，而是一位與受苦群羊「一同有分」的弟兄，在壓力之中領受的信息。</div>
+
+  <figure class="illus"><svg viewBox="0 0 800 340" role="img" aria-labelledby="t-patmos" xmlns="http://www.w3.org/2000/svg"><title id="t-patmos">象徵示意插圖</title><defs><linearGradient id="pm-sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#EAF2FA"/><stop offset="1" stop-color="#FCF3E2"/></linearGradient><linearGradient id="pm-sea" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#9DBCD8"/><stop offset="1" stop-color="#5E8FBF"/></linearGradient><radialGradient id="pm-sun"><stop offset="0" stop-color="#FFF4D6"/><stop offset=".5" stop-color="#F3D48C" stop-opacity=".7"/><stop offset="1" stop-color="#F3D48C" stop-opacity="0"/></radialGradient></defs><rect width="800" height="340" fill="url(#pm-sky)"/><circle cx="590" cy="150" r="90" fill="url(#pm-sun)"/><circle cx="590" cy="150" r="28" fill="#F6DFA0"/><rect y="210" width="800" height="130" fill="url(#pm-sea)"/><path d="M140 212 C170 160 205 150 235 120 C255 104 275 110 292 130 C318 158 340 150 365 172 C392 190 420 196 452 212 Z" fill="#8C7A5B"/><path d="M235 120 C255 104 275 110 292 130 C280 128 262 124 246 136 Z" fill="#A8946E"/><g fill="#4B3F2E"><circle cx="300" cy="134" r="7"/><path d="M293 142 h14 l5 34 h-24 z"/></g><path d="M0 232 q25 -6 50 0 t50 0 t50 0 t50 0 t50 0 t50 0 t50 0 t50 0 t50 0 t50 0 t50 0 t50 0 t50 0 t50 0 t50 0 t50 0" fill="none" stroke="#fff" stroke-opacity=".35" stroke-width="2"/><path d="M0 249 q25 -6 50 0 t50 0 t50 0 t50 0 t50 0 t50 0 t50 0 t50 0 t50 0 t50 0 t50 0 t50 0 t50 0 t50 0 t50 0 t50 0" fill="none" stroke="#fff" stroke-opacity=".35" stroke-width="2"/><path d="M0 266 q25 -6 50 0 t50 0 t50 0 t50 0 t50 0 t50 0 t50 0 t50 0 t50 0 t50 0 t50 0 t50 0 t50 0 t50 0 t50 0 t50 0" fill="none" stroke="#fff" stroke-opacity=".35" stroke-width="2"/><path d="M0 283 q25 -6 50 0 t50 0 t50 0 t50 0 t50 0 t50 0 t50 0 t50 0 t50 0 t50 0 t50 0 t50 0 t50 0 t50 0 t50 0 t50 0" fill="none" stroke="#fff" stroke-opacity=".35" stroke-width="2"/><path d="M0 300 q25 -6 50 0 t50 0 t50 0 t50 0 t50 0 t50 0 t50 0 t50 0 t50 0 t50 0 t50 0 t50 0 t50 0 t50 0 t50 0 t50 0" fill="none" stroke="#fff" stroke-opacity=".35" stroke-width="2"/><path d="M0 317 q25 -6 50 0 t50 0 t50 0 t50 0 t50 0 t50 0 t50 0 t50 0 t50 0 t50 0 t50 0 t50 0 t50 0 t50 0 t50 0 t50 0" fill="none" stroke="#fff" stroke-opacity=".35" stroke-width="2"/><g fill="none" stroke="#6b7c8f" stroke-width="2" stroke-linecap="round"><path d="M430 70 q8 -7 16 0 q8 -7 16 0"/><path d="M475 92 q6 -5 12 0 q6 -5 12 0"/></g><text x="786" y="328" text-anchor="end" font-size="13" fill="#6e5f45" stroke="#FFFDF5" stroke-width="3" paint-order="stroke" opacity=".9">象徵示意</text></svg><figcaption>約翰「為神的道，並為給耶穌作的見證」，曾在拔摩海島上領受異象。<button class="ref" data-r="Rev1:9">啟 1:9</button></figcaption></figure>
+
+  <h3>為甚麼寫：不是為了推算日期</h3>
+  <p>主耶穌在橄欖山講論中說得清楚：「但那日子，那時辰，沒有人知道，連天上的使者也不知道，子也不知道，惟獨父知道。」<button class="ref" data-r="Matt24:36">太 24:36</button><button class="ref" data-r="Mark13:32">可 13:32</button>復活的主升天前又說：「父憑著自己的權柄所定的時候、日期，不是你們可以知道的。」<button class="ref" data-r="Acts1:7-8">徒 1:7</button></p>
+  <p>耶穌接著用「按時分糧」的忠心僕人說明甚麼是警醒<button class="ref" data-r="Matt24:42-46">太 24:42–46</button>，也把門徒引向領受聖靈、直到地極作見證<button class="ref" data-r="Acts1:7-8">徒 1:8</button>。等候主來的人，在等候中仍要照顧託付給自己的人。用 666、1260 日、一千年去推算主再來的日子，或把某位政治人物、某項科技、某場戰爭或疫情直接認定為某段預言的應驗，都違背了主耶穌的教導。</p>
+  <div class="aside"><b>旁白</b>　預言不是倒數計時器。主給的不是時刻表，而是一份「在等候中怎樣過日子」的工作說明。</div>
+
+  <h3>五個寫作目的</h3>
+  <div class="steps">
+    <div class="step"><h4>啟示耶穌基督的榮耀</h4>揭開地上的帷幕，看見復活升天的基督是祭司、君王與審判者<button class="ref" data-r="Rev1:12-18">啟 1:12–18</button><button class="ref" data-r="Rev5:9-10">5:9–10</button>。</div>
+    <div class="step"><h4>堅固受試煉的教會</h4>向面對外在逼迫與內在妥協的教會發出責備、安慰與應許（啟 2–3 章）。</div>
+    <div class="step"><h4>呼召忠心與聖潔</h4>在巴比倫的誘惑與威嚇中「從那城出來」，不與她的罪有分<button class="ref" data-r="Rev18:4">啟 18:4</button><button class="ref" data-r="Rev14:12">14:12</button>。</div>
+    <div class="step"><h4>宣告神公義的審判與得勝</h4>祭壇下的呼求必蒙垂聽，撒但、獸、假先知與死亡終被除滅<button class="ref" data-r="Rev6:9-11">啟 6:9–11</button><button class="ref" data-r="Rev20:11-12">20:11–12</button>。</div>
+    <div class="step"><h4>以永恆眼光看今天</h4>從天上的寶座（啟 4 章）與新天新地（啟 21–22 章）回頭看現在，得著忍耐的力量<button class="ref" data-r="Rom8:18">羅 8:18</button><button class="ref" data-r="2Cor4:17-18">林後 4:17–18</button>。</div>
+  </div>
+</section>
+
+<!-- 二 -->
+<section id="letter" class="fade">
+  <div class="sec-no">貳．角度一</div>
+  <h2>它是一封寫給教會的書信</h2>
+  <blockquote class="verse">你所看見的，當寫在書上，達與以弗所、士每拿、別迦摩、推雅推喇、撒狄、非拉鐵非、老底嘉那七個教會。<button class="ref" data-r="Rev1:11">啟 1:11</button></blockquote>
+  <p>1:4–5 有發信人、收信人與問安，22:21 以「願主耶穌的恩惠常與眾聖徒同在」作結<button class="ref" data-r="Rev22:20-21">啟 22:21</button>；中間則大量採用異象敘事。與其說它「完全符合一般書信格式」，不如說它是<strong>以書信寄送的天啟預言</strong>。1:3 說明這信要在會眾中公開宣讀；至於信差是誰、怎樣送達，經文沒有交代。結尾主說：「我─耶穌差遣我的使者為眾教會將這些事向你們證明。」<button class="ref" data-r="Rev22:16">啟 22:16</button></p>
+
+  <div class="grid2">
+    <div class="card ctx"><span class="tag s">經文脈絡</span><p>先問：這段話對一世紀亞細亞七教會有甚麼意義？他們聽見時，得到的是安慰、責備，還是呼召？</p></div>
+    <div class="card app"><span class="tag o">靈修應用</span><p>再問：同一位主今天向我們的群體說甚麼？若把全書都讀成兩千年後才發生的事，初代受苦的教會就聽不到安慰了。</p></div>
+  </div>
+  <div class="takeaway">先聽懂原來的讀者聽見了甚麼，才能聽清楚主今天對我們說甚麼。</div>
+
+  <h3>七封信，對眾教會說</h3>
+  <p>七封信結尾都重複同一句：「聖靈向眾教會所說的話，凡有耳的，就應當聽！」<button class="ref" data-r="Rev2:7">啟 2:7</button>普世應用的根據就在這裡。七城不必推定為教會歷史的七個連續時代；它們是真實的教會，而復活的主行走在燈臺中間<button class="ref" data-r="Rev1:20">啟 1:20</button>，對每個世代說話。</p>
+
+  <figure class="illus"><svg viewBox="0 0 800 340" role="img" aria-labelledby="t-lampstands" xmlns="http://www.w3.org/2000/svg"><title id="t-lampstands">象徵示意插圖</title><defs><radialGradient id="ls-glow"><stop offset="0" stop-color="#FFE9B0" stop-opacity=".95"/><stop offset="1" stop-color="#FFE9B0" stop-opacity="0"/></radialGradient><linearGradient id="ls-gold" x1="0" x2="0" y1="0" y2="1"><stop offset="0" stop-color="#E2BE72"/><stop offset="1" stop-color="#A97C2F"/></linearGradient><linearGradient id="ls-bg" x1="0" x2="0" y1="0" y2="1"><stop offset="0" stop-color="#F3F0FA"/><stop offset="1" stop-color="#FBF8F1"/></linearGradient></defs><rect width="800" height="340" fill="url(#ls-bg)"/><path d="M220 57 L223 63 L229 66 L223 69 L220 75 L217 69 L211 66 L217 63 Z" fill="#C9A464"/><path d="M280 51 L283 57 L289 60 L283 63 L280 69 L277 63 L271 60 L277 57 Z" fill="#C9A464"/><path d="M340 45 L343 51 L349 54 L343 57 L340 63 L337 57 L331 54 L337 51 Z" fill="#C9A464"/><path d="M400 39 L403 45 L409 48 L403 51 L400 57 L397 51 L391 48 L397 45 Z" fill="#C9A464"/><path d="M460 45 L463 51 L469 54 L463 57 L460 63 L457 57 L451 54 L457 51 Z" fill="#C9A464"/><path d="M520 51 L523 57 L529 60 L523 63 L520 69 L517 63 L511 60 L517 57 Z" fill="#C9A464"/><path d="M580 57 L583 63 L589 66 L583 69 L580 75 L577 69 L571 66 L577 63 Z" fill="#C9A464"/><circle cx="130" cy="106" r="34" fill="url(#ls-glow)"/><path d="M130 90 C139 102 137 114 130 116 C123 114 121 102 130 90 Z" fill="#F0A64A"/><path d="M130 100 C134 106 133 112 130 113 C127 112 126 106 130 100 Z" fill="#FFE39A"/><path d="M114 120 h32 l-6 10 h-20 z" fill="url(#ls-gold)"/><rect x="126" y="130" width="8" height="128" fill="url(#ls-gold)"/><ellipse cx="130" cy="174.8" rx="9" ry="4" fill="#C9A060"/><ellipse cx="130" cy="213.2" rx="9" ry="4" fill="#C9A060"/><path d="M106 270 q24 -18 48 0 z" fill="url(#ls-gold)"/><circle cx="220" cy="116" r="34" fill="url(#ls-glow)"/><path d="M220 100 C229 112 227 124 220 126 C213 124 211 112 220 100 Z" fill="#F0A64A"/><path d="M220 110 C224 116 223 122 220 123 C217 122 216 116 220 110 Z" fill="#FFE39A"/><path d="M204 130 h32 l-6 10 h-20 z" fill="url(#ls-gold)"/><rect x="216" y="140" width="8" height="128" fill="url(#ls-gold)"/><ellipse cx="220" cy="184.8" rx="9" ry="4" fill="#C9A060"/><ellipse cx="220" cy="223.2" rx="9" ry="4" fill="#C9A060"/><path d="M196 280 q24 -18 48 0 z" fill="url(#ls-gold)"/><circle cx="310" cy="126" r="34" fill="url(#ls-glow)"/><path d="M310 110 C319 122 317 134 310 136 C303 134 301 122 310 110 Z" fill="#F0A64A"/><path d="M310 120 C314 126 313 132 310 133 C307 132 306 126 310 120 Z" fill="#FFE39A"/><path d="M294 140 h32 l-6 10 h-20 z" fill="url(#ls-gold)"/><rect x="306" y="150" width="8" height="128" fill="url(#ls-gold)"/><ellipse cx="310" cy="194.8" rx="9" ry="4" fill="#C9A060"/><ellipse cx="310" cy="233.2" rx="9" ry="4" fill="#C9A060"/><path d="M286 290 q24 -18 48 0 z" fill="url(#ls-gold)"/><circle cx="400" cy="136" r="34" fill="url(#ls-glow)"/><path d="M400 120 C409 132 407 144 400 146 C393 144 391 132 400 120 Z" fill="#F0A64A"/><path d="M400 130 C404 136 403 142 400 143 C397 142 396 136 400 130 Z" fill="#FFE39A"/><path d="M384 150 h32 l-6 10 h-20 z" fill="url(#ls-gold)"/><rect x="396" y="160" width="8" height="128" fill="url(#ls-gold)"/><ellipse cx="400" cy="204.8" rx="9" ry="4" fill="#C9A060"/><ellipse cx="400" cy="243.2" rx="9" ry="4" fill="#C9A060"/><path d="M376 300 q24 -18 48 0 z" fill="url(#ls-gold)"/><circle cx="490" cy="126" r="34" fill="url(#ls-glow)"/><path d="M490 110 C499 122 497 134 490 136 C483 134 481 122 490 110 Z" fill="#F0A64A"/><path d="M490 120 C494 126 493 132 490 133 C487 132 486 126 490 120 Z" fill="#FFE39A"/><path d="M474 140 h32 l-6 10 h-20 z" fill="url(#ls-gold)"/><rect x="486" y="150" width="8" height="128" fill="url(#ls-gold)"/><ellipse cx="490" cy="194.8" rx="9" ry="4" fill="#C9A060"/><ellipse cx="490" cy="233.2" rx="9" ry="4" fill="#C9A060"/><path d="M466 290 q24 -18 48 0 z" fill="url(#ls-gold)"/><circle cx="580" cy="116" r="34" fill="url(#ls-glow)"/><path d="M580 100 C589 112 587 124 580 126 C573 124 571 112 580 100 Z" fill="#F0A64A"/><path d="M580 110 C584 116 583 122 580 123 C577 122 576 116 580 110 Z" fill="#FFE39A"/><path d="M564 130 h32 l-6 10 h-20 z" fill="url(#ls-gold)"/><rect x="576" y="140" width="8" height="128" fill="url(#ls-gold)"/><ellipse cx="580" cy="184.8" rx="9" ry="4" fill="#C9A060"/><ellipse cx="580" cy="223.2" rx="9" ry="4" fill="#C9A060"/><path d="M556 280 q24 -18 48 0 z" fill="url(#ls-gold)"/><circle cx="670" cy="106" r="34" fill="url(#ls-glow)"/><path d="M670 90 C679 102 677 114 670 116 C663 114 661 102 670 90 Z" fill="#F0A64A"/><path d="M670 100 C674 106 673 112 670 113 C667 112 666 106 670 100 Z" fill="#FFE39A"/><path d="M654 120 h32 l-6 10 h-20 z" fill="url(#ls-gold)"/><rect x="666" y="130" width="8" height="128" fill="url(#ls-gold)"/><ellipse cx="670" cy="174.8" rx="9" ry="4" fill="#C9A060"/><ellipse cx="670" cy="213.2" rx="9" ry="4" fill="#C9A060"/><path d="M646 270 q24 -18 48 0 z" fill="url(#ls-gold)"/><text x="786" y="328" text-anchor="end" font-size="13" fill="#6e5f45" stroke="#FFFDF5" stroke-width="3" paint-order="stroke" opacity=".9">象徵示意</text></svg><figcaption>「七燈臺就是七個教會」，七星是七個教會的使者。<button class="ref" data-r="Rev1:20">啟 1:20</button></figcaption></figure>
+
+  <div class="tbl"><table>
+    <thead><tr><th>教會</th><th>經文中的細節</th><th>給今日群體的提問</th></tr></thead>
+    <tbody>
+      <tr><td>以弗所<br><button class="ref" data-r="Rev2:4-5">2:4–5</button></td><td>能分辨假使徒、勞碌忍耐，卻離棄了起初的愛心；主吩咐他們回想、悔改，行起初所行的事。經文沒有說愛心冷淡一定源於忙碌。</td><td>我們曾經怎樣彼此照顧？今天可以恢復哪一件事？<button class="ref" data-r="John13:34-35">約 13:34–35</button></td></tr>
+      <tr><td>士每拿<br><button class="ref" data-r="Rev2:8-10">2:8–10</button></td><td>主以「死過又活的」身分說話。物質貧窮卻是富足；「十日」限定了試煉的長度，沒有留下換算公式。</td><td>群體如何實際照顧受排擠的人？2:9 是當地的衝突，不可泛指猶太民族。</td></tr>
+      <tr><td>別迦摩<br><button class="ref" data-r="Rev2:13-14">2:13–14</button></td><td>安提帕的忠心蒙主記念，容讓巴蘭教訓的妥協也受責備。「撒但座位」確指哪一處，經文沒有說明。</td><td>我們會不會因過去的忠心，看不見今天的妥協？</td></tr>
+      <tr><td>推雅推喇<br><button class="ref" data-r="Rev2:19-20">2:19–20</button></td><td>後來的善行比起初更多；主卻責備他們容讓「耶洗別」，同時區分出不從那教訓的其餘的人<button class="ref" data-r="Rev2:24">2:24</button>。</td><td>處理錯誤時，能否尊重事實，不把責任加在全體身上？</td></tr>
+      <tr><td>撒狄<br><button class="ref" data-r="Rev3:1-4">3:1–4</button></td><td>按名是活的，其實是死的；主仍提到「幾名未曾污穢自己衣服的」，為他們留下應許。</td><td>聲望之外，有哪些被忽略的人仍在忠心服事？</td></tr>
+      <tr><td>非拉鐵非<br><button class="ref" data-r="Rev3:7-8">3:7–8</button></td><td>略有一點力量，卻遵守主道。大衛的鑰匙呼應<button class="ref" data-r="Isa22:22">賽 22:22</button>；「敞開的門」首先繫於基督開關的權柄。3:10 是保守他們經過試煉或免去試煉，解經者理解不同<button class="ref" data-r="Rev3:10">3:10</button>。</td><td>群體力量微小時，主稱許他們已經持守了甚麼？</td></tr>
+      <tr><td>老底嘉<br><button class="ref" data-r="Rev3:17-21">3:17–21</button></td><td>自以為富足，其實困苦、可憐、貧窮、瞎眼、赤身。責備出於疼愛，悔改的應許是同席；3:20 首先是向教會說的。</td><td>群體的財力，是否使我們聽不見主的勸戒？</td></tr>
+    </tbody>
+  </table></div>
+  <div class="aside"><b>旁白</b>　七封信像同一位牧者留下的七份家訪紀錄。讀到別家的責備時，先別急著轉傳給隔壁教會，那句「凡有耳的」也包括我們自己。</div>
+  <div class="takeaway">《啟示錄》首先不是寫給遙遠世代的密碼，而是主在教會中間發出的、出於愛的責備與牧養。</div>
+</section>
+
+<!-- 三 -->
+<section id="apoc" class="fade">
+  <div class="sec-no">參．角度二</div>
+  <h2>它是耶穌基督的啟示</h2>
+  <blockquote class="verse">耶穌基督的啟示，就是神賜給他，叫他將必要快成的事指示他的眾僕人。他就差遣使者曉諭他的僕人約翰。<button class="ref" data-r="Rev1:1-3">啟 1:1</button></blockquote>
+  <p>希臘文 <i>apokalypsis</i>（英文 Apocalypse 的字源）意思不是「災難、毀滅」，而是<strong>揭開帕子、使隱藏的被看見</strong>。很多人讀這卷書最關心「敵基督是誰」「666 是甚麼晶片」「哈米吉多頓何時爆發」，卻忘了書的開頭已經定了主題：耶穌基督的啟示。</p>
+  <div class="flow"><span class="p">神</span><span class="arr">→</span><span class="p">耶穌基督</span><span class="arr">→</span><span class="p">使者</span><span class="arr">→</span><span class="p">約翰</span><span class="arr">→</span><span class="p">眾僕人</span></div>
+  <p>1:1 的傳遞次序說明這啟示「由基督而來」；而 1:17–18、5:9–14 又清楚表明它「以基督為中心」。天使也對約翰說：「預言中的靈意乃是為耶穌作見證。」<button class="ref" data-r="Rev19:9-10">啟 19:10</button></p>
+
+  <h3>這卷書所呈現的基督</h3>
+  <div class="card"><span class="tag g">第 1 章</span><h4>行走在燈臺中間的人子</h4><p>身穿長衣、胸束金帶，眼目如火焰，面貌如烈日放光，右手拿著七星，拿著死亡和陰間的鑰匙<button class="ref" data-r="Rev1:12-18">啟 1:12–18</button>。長衣與金帶常被理解為祭司的形象；與<button class="ref" data-r="Heb4:15-16">來 4:14–16</button>並讀，教會稱祂為我們的大祭司。</p></div>
+  <div class="card"><span class="tag c">第 5 章</span><h4>猶大支派的獅子，被殺過的羔羊</h4><p>在天上、地上、地底下，沒有能展開那書卷的<button class="ref" data-r="Rev5:3">啟 5:3</button>。約翰<strong>聽見</strong>的是獅子，<strong>看見</strong>的是羔羊：</p>
+    <div class="bubbles">
+      <div class="bub l"><small>長老對約翰說</small>「不要哭！看哪，猶大支派中的獅子，大衛的根，他已得勝，能以展開那書卷，揭開那七印。」</div>
+      <div class="bub r"><small>約翰看見</small>「寶座與四活物並長老之中，有羔羊站立，像是被殺過的。」<button class="ref" data-r="Rev5:5-6">啟 5:5–6</button></div>
+    </div>
+    <p>獅子的得勝，是以羔羊捨命的方式成就的：祂用自己的血，從各族、各方、各民、各國中買了人來歸於神<button class="ref" data-r="Rev5:9-10">啟 5:9</button>。</p></div>
+  <div class="card"><span class="tag s">第 19 章</span><h4>騎白馬的萬王之王</h4><p>稱為「誠信真實」，穿著濺了血的衣服，名稱為「神之道」，衣服和大腿上寫著「萬王之王，萬主之主」<button class="ref" data-r="Rev19:11-16">啟 19:11–16</button>。</p></div>
+  <div class="card"><span class="tag o">第 21–22 章</span><h4>城的殿、城的燈、阿拉法與俄梅戛</h4><p>全能者和羔羊為城的殿，羔羊為城的燈<button class="ref" data-r="Rev21:22-23">啟 21:22–23</button>；教會如新婦妝飾整齊。祂說：「我是阿拉法，我是俄梅戛；我是首先的，我是末後的；我是初，我是終。」<button class="ref" data-r="Rev22:12-14">啟 22:13</button></p></div>
+
+  <figure class="illus"><svg viewBox="0 0 800 340" role="img" aria-labelledby="t-scroll7" xmlns="http://www.w3.org/2000/svg"><title id="t-scroll7">象徵示意插圖</title><defs><linearGradient id="sc-bg" x1="0" x2="1"><stop offset="0" stop-color="#FBF5E8"/><stop offset="1" stop-color="#EEF4FA"/></linearGradient><linearGradient id="sc-roll" x1="0" x2="0" y1="0" y2="1"><stop offset="0" stop-color="#F7EBCF"/><stop offset=".5" stop-color="#FFF8E8"/><stop offset="1" stop-color="#E3CFA4"/></linearGradient><radialGradient id="sc-halo"><stop offset="0" stop-color="#FFF1C9"/><stop offset="1" stop-color="#FFF1C9" stop-opacity="0"/></radialGradient></defs><rect width="800" height="340" fill="url(#sc-bg)"/><ellipse cx="400" cy="170" rx="330" ry="140" fill="url(#sc-halo)"/><rect x="150" y="125" width="500" height="90" rx="45" fill="url(#sc-roll)" stroke="#B8893B" stroke-width="2"/><ellipse cx="150" cy="170" rx="22" ry="45" fill="#EAD8AE" stroke="#B8893B" stroke-width="2"/><ellipse cx="150" cy="170" rx="8" ry="16" fill="#C9A464"/><line x1="215" x2="215" y1="125" y2="215" stroke="#9E3B22" stroke-width="3" opacity=".55"/><circle cx="215" cy="215" r="15" fill="#B9562F"/><circle cx="215" cy="215" r="9" fill="none" stroke="#E7A07F" stroke-width="2"/><text x="215" y="220" text-anchor="middle" font-size="12" fill="#FBE3D6" font-family="serif">1</text><line x1="280" x2="280" y1="125" y2="215" stroke="#9E3B22" stroke-width="3" opacity=".55"/><circle cx="280" cy="215" r="15" fill="#B9562F"/><circle cx="280" cy="215" r="9" fill="none" stroke="#E7A07F" stroke-width="2"/><text x="280" y="220" text-anchor="middle" font-size="12" fill="#FBE3D6" font-family="serif">2</text><line x1="345" x2="345" y1="125" y2="215" stroke="#9E3B22" stroke-width="3" opacity=".55"/><circle cx="345" cy="215" r="15" fill="#B9562F"/><circle cx="345" cy="215" r="9" fill="none" stroke="#E7A07F" stroke-width="2"/><text x="345" y="220" text-anchor="middle" font-size="12" fill="#FBE3D6" font-family="serif">3</text><line x1="410" x2="410" y1="125" y2="215" stroke="#9E3B22" stroke-width="3" opacity=".55"/><circle cx="410" cy="215" r="15" fill="#B9562F"/><circle cx="410" cy="215" r="9" fill="none" stroke="#E7A07F" stroke-width="2"/><text x="410" y="220" text-anchor="middle" font-size="12" fill="#FBE3D6" font-family="serif">4</text><line x1="475" x2="475" y1="125" y2="215" stroke="#9E3B22" stroke-width="3" opacity=".55"/><circle cx="475" cy="215" r="15" fill="#B9562F"/><circle cx="475" cy="215" r="9" fill="none" stroke="#E7A07F" stroke-width="2"/><text x="475" y="220" text-anchor="middle" font-size="12" fill="#FBE3D6" font-family="serif">5</text><line x1="540" x2="540" y1="125" y2="215" stroke="#9E3B22" stroke-width="3" opacity=".55"/><circle cx="540" cy="215" r="15" fill="#B9562F"/><circle cx="540" cy="215" r="9" fill="none" stroke="#E7A07F" stroke-width="2"/><text x="540" y="220" text-anchor="middle" font-size="12" fill="#FBE3D6" font-family="serif">6</text><line x1="605" x2="605" y1="125" y2="215" stroke="#9E3B22" stroke-width="3" opacity=".55"/><circle cx="605" cy="215" r="15" fill="#B9562F"/><circle cx="605" cy="215" r="9" fill="none" stroke="#E7A07F" stroke-width="2"/><text x="605" y="220" text-anchor="middle" font-size="12" fill="#FBE3D6" font-family="serif">7</text><text x="786" y="328" text-anchor="end" font-size="13" fill="#6e5f45" stroke="#FFFDF5" stroke-width="3" paint-order="stroke" opacity=".9">象徵示意</text></svg><figcaption>寶座上那一位手中的書卷，用七印封嚴；唯有被殺的羔羊配揭開。<button class="ref" data-r="Rev5:1">啟 5:1</button></figcaption></figure>
+  <div class="takeaway">這卷書要回答的不是「敵基督是誰」，而是「基督是誰，祂怎樣藉著受死與復活勝過一切邪惡」。</div>
+
+  <h3>怎樣讀書中的表號</h3>
+  <p>《啟示錄》屬於天啟文學，充滿異象、數字與象徵。1:1 的「曉諭」可以帶有「用記號表明」的意味，也可以單純譯作「指示、使知道」；單憑字源，不能決定書中每個詞都要象徵化。比較安全的次序是：</p>
+  <div class="steps">
+    <div class="step"><h4>先找書內的解說</h4>七燈臺就是七個教會，七星是七個教會的使者<button class="ref" data-r="Rev1:20">啟 1:20</button>。</div>
+    <div class="step"><h4>再回到舊約</h4>羔羊與獅子<button class="ref" data-r="Gen49:9">創 49:9</button><button class="ref" data-r="Isa53:7">賽 53:7</button><button class="ref" data-r="John1:29">約 1:29</button>；七盞燈的燈臺<button class="ref" data-r="Zech4:2">亞 4:2</button>；高高的寶座<button class="ref" data-r="Isa6:1-3">賽 6:1–3</button>；從海中上來的獸與但以理書 7 章的帝國權勢相連<button class="ref" data-r="Rev13:1-2">啟 13:1–2</button>；巴比倫傾倒時客商哀哭<button class="ref" data-r="Rev18:11">啟 18:11</button>，與以西結書 27 章推羅的哀歌對讀，理由清楚。</div>
+    <div class="step"><h4>最後才問今天</h4>今天有哪些效忠，正在擠掉我們對神的敬拜？</div>
+  </div>
+  <p>也要留意經文自己的區分：13:16–18 分別提到印記、獸名和獸名的數目<button class="ref" data-r="Rev13:16-18">啟 13:16–18</button>，說「印記就是 666」便略過了這個區分。「敵基督」一詞出自約翰書信<button class="ref" data-r="1John2:18">約壹 2:18</button>，啟 13 章用的是「獸」，兩者的關聯屬跨卷的詮釋。《啟示錄》共 404 節，處處呼應但以理書、以西結書、以賽亞書、撒迦利亞書、出埃及記與詩篇；分辨直接引句、明顯呼應與可能相似，是讀這卷書的基本功。</p>
+  <div class="aside"><b>旁白</b>　666 不是哪一台條碼機的型號。拿新聞去解經，常常是拿明天就過期的報紙，去解一卷兩千年都還在說話的書。</div>
+  <div class="takeaway">以經解經：從聖經本身找表號的意義，而不是用新聞或陰謀論解釋聖經。</div>
+</section>
+
+<!-- 四 -->
+<section id="prophecy" class="fade">
+  <div class="sec-no">肆．角度三</div>
+  <h2>它是先知性的預言</h2>
+  <blockquote class="verse">他又對我說：「不可封了這書上的預言，因為日期近了。」<button class="ref" data-r="Rev22:10">啟 22:10</button></blockquote>
+  <p>《啟示錄》確實預告將來的事：基督榮耀再來、死人復活與白色大寶座的審判<button class="ref" data-r="Rev20:11-12">啟 20:11–12</button>、新天新地的降臨<button class="ref" data-r="Rev21:1-5">啟 21:1</button>。但以理曾被吩咐「封閉這書，直到末時」<button class="ref" data-r="Dan12:4">但 12:4</button>；約翰卻被吩咐「不可封了」，因為藉著基督的降生、受死與復活，末世已經開始<button class="ref" data-r="Heb1:1-2">來 1:2</button><button class="ref" data-r="1Cor10:11">林前 10:11</button>，這信息立刻就要對當時的教會說話。</p>
+
+  <div class="grid2">
+    <div class="card ctx"><span class="tag s">預告 Foretelling</span><p>說出將來必成的事，讓人知道歷史有終點，主必再來。</p></div>
+    <div class="card app"><span class="tag o">宣講 Forthtelling</span><p>奉神的名向當代百姓說出神的心意：警戒、呼召悔改、宣告公義、安慰受苦的人。以賽亞、耶利米、阿摩司都是如此。</p></div>
+  </div>
+  <p>預言揭示終局，是為了改變神兒女「現在」怎樣活：「這一切既然都要如此銷化，你們為人該當怎樣聖潔，怎樣敬虔。」<button class="ref" data-r="2Pet3:11-12">彼後 3:11</button></p>
+
+  <figure class="illus"><svg viewBox="0 0 800 340" role="img" aria-labelledby="t-lampscroll" xmlns="http://www.w3.org/2000/svg"><title id="t-lampscroll">象徵示意插圖</title><defs><radialGradient id="lp-glow" cx=".5" cy=".5" r=".5"><stop offset="0" stop-color="#FFE7A8"/><stop offset="1" stop-color="#FFE7A8" stop-opacity="0"/></radialGradient><linearGradient id="lp-bg" x1="0" x2="0" y1="0" y2="1"><stop offset="0" stop-color="#EDF3F9"/><stop offset="1" stop-color="#FBF6EA"/></linearGradient></defs><rect width="800" height="340" fill="url(#lp-bg)"/><rect x="60" y="270" width="680" height="12" rx="6" fill="#D9C7A0"/><path d="M190 268 L190 150 Q300 130 400 150 Q500 130 610 150 L610 268 Q500 248 400 268 Q300 248 190 268 Z" fill="#FFF8E6" stroke="#B8893B" stroke-width="2"/><line x1="400" y1="150" x2="400" y2="268" stroke="#C9A464" stroke-width="2"/><rect x="174" y="140" width="18" height="136" rx="9" fill="#C9A464"/><rect x="608" y="140" width="18" height="136" rx="9" fill="#C9A464"/><path d="M215 172 Q300 162 380 172" fill="none" stroke="#CDB98F" stroke-width="2"/><path d="M420 172 Q500 162 585 172" fill="none" stroke="#CDB98F" stroke-width="2"/><path d="M215 187 Q300 177 380 187" fill="none" stroke="#CDB98F" stroke-width="2"/><path d="M420 187 Q500 177 585 187" fill="none" stroke="#CDB98F" stroke-width="2"/><path d="M215 202 Q300 192 380 202" fill="none" stroke="#CDB98F" stroke-width="2"/><path d="M420 202 Q500 192 585 202" fill="none" stroke="#CDB98F" stroke-width="2"/><path d="M215 217 Q300 207 380 217" fill="none" stroke="#CDB98F" stroke-width="2"/><path d="M420 217 Q500 207 585 217" fill="none" stroke="#CDB98F" stroke-width="2"/><path d="M215 232 Q300 222 380 232" fill="none" stroke="#CDB98F" stroke-width="2"/><path d="M420 232 Q500 222 585 232" fill="none" stroke="#CDB98F" stroke-width="2"/><path d="M215 247 Q300 237 380 247" fill="none" stroke="#CDB98F" stroke-width="2"/><path d="M420 247 Q500 237 585 247" fill="none" stroke="#CDB98F" stroke-width="2"/><circle cx="400" cy="78" r="70" fill="url(#lp-glow)"/><path d="M352 116 Q400 136 448 116 Q440 98 400 96 Q360 98 352 116 Z" fill="#B9562F"/><path d="M444 108 q22 -6 26 -18 q-14 4 -28 10 z" fill="#B9562F"/><path d="M400 58 C411 74 408 90 400 92 C392 90 389 74 400 58 Z" fill="#F0A64A"/><path d="M400 72 C405 80 404 87 400 88 C396 87 395 80 400 72 Z" fill="#FFE39A"/><rect x="397" y="90" width="6" height="10" fill="#6F5A3A"/><text x="786" y="328" text-anchor="end" font-size="13" fill="#6e5f45" stroke="#FFFDF5" stroke-width="3" paint-order="stroke" opacity=".9">象徵示意</text></svg><figcaption>「不可封了這書上的預言，因為日期近了。」<button class="ref" data-r="Rev22:10">啟 22:10</button></figcaption></figure>
+
+  <h3>預言在這卷書裡的五種作用</h3>
+  <div class="beat">
+    <div class="card"><div class="n">1</div><b>警戒偶像</b><br>揭露巴比倫式的拜金、不道德與逼迫聖徒必然傾覆（啟 17–18 章）。</div>
+    <div class="card"><div class="n">2</div><b>呼召悔改</b><br>「凡我所疼愛的，我就責備管教他」<button class="ref" data-r="Rev3:17-21">3:19</button>。</div>
+    <div class="card"><div class="n">3</div><b>至死忠心</b><br>靠羔羊的血和所見證的道得勝<button class="ref" data-r="Rev12:11">12:11</button>。</div>
+    <div class="card"><div class="n">4</div><b>安慰受苦者</b><br>聖徒的祈禱如香升到神面前<button class="ref" data-r="Rev8:3-4">8:3–4</button>。</div>
+    <div class="card"><div class="n">5</div><b>指向得勝</b><br>世上的國成了我主和主基督的國<button class="ref" data-r="Rev11:15">11:15</button>。</div>
+  </div>
+
+  <h3>「日期近了」帶來的責任</h3>
+  <p>書的結尾把三件事放在一起：主來時要照各人所行的報應<button class="ref" data-r="Rev22:12-14">啟 22:12</button>；口渴的人可以白白取生命的水<button class="ref" data-r="Rev22:17">22:17</button>；不可在這書上的預言加添或刪去<button class="ref" data-r="Rev22:18-19">22:18–19</button>。警戒與恩典並列。22:18–19 所說的「這書」首先是約翰所傳的這卷預言，呼應申命記尊重神所賜之言的要求<button class="ref" data-r="Deut4:2">申 4:2</button>；把它延伸為對整本聖經的態度，是進一步的應用。</p>
+  <div class="takeaway">預言的目標不是讓人預測得更準，而是讓人今天活得更忠心。</div>
+</section>
+
+<!-- 五 -->
+<section id="views" class="fade">
+  <div class="sec-no">伍．教會歷史上的讀法</div>
+  <h2>四種主要的解經進路</h2>
+  <p>歷代學者對 4–20 章異象的「時間向度」，大致發展出四種讀法：</p>
+  <div class="views">
+    <div class="card"><span class="tag c">過去派 Preterist</span><h4>大多已在早期應驗</h4><p>認為 4–19 章大多已在主後 70 年耶路撒冷被毀，或早期羅馬帝國的歷史中應驗。</p><p class="plus">＋ 重視原始讀者，防止拿新聞套經文。</p><p class="minus">－ 若走到「完全過去派」，否認將來基督身體再來與身體復活，就越出了大公信經的界線；部分過去派仍期待將來的再來與審判。</p></div>
+    <div class="card"><span class="tag g">歷史派 Historicist</span><h4>預先寫好的教會史藍圖</h4><p>把七印、七號對應到從使徒時代到主再來之間的歷史事件；宗教改革時期許多更正教解經家採用這種讀法。</p><p class="plus">＋ 肯定神掌管整段教會歷史。</p><p class="minus">－ 各時代常以自己所在的時空為中心，對應事件必須不斷改寫。</p></div>
+    <div class="card"><span class="tag s">將來派 Futurist</span><h4>主要指向主再來前夕</h4><p>認為自 4:1 起大多尚未發生。常見的「七年大災難」是把但以理書 9:24–27 與其他經文組合起來的結果，啟 4:1 本身沒有寫「七年」；派內對教會與大患難的關係也看法不一。</p><p class="plus">＋ 認真看待再來的應許，激發警醒。</p><p class="minus">－ 容易與一世紀教會脫節，滑向繪製末日時間表。</p></div>
+    <div class="card"><span class="tag o">理想派 Idealist</span><h4>反覆出現的屬靈原則</h4><p>認為書中以象徵描繪從基督初臨到再來之間，神國與黑暗權勢不斷重演的爭戰，以及神必然得勝。</p><p class="plus">＋ 每個世代都能直接得著牧養。</p><p class="minus">－ 若忽略歷史性，會弱化對真實終局的預告。</p></div>
+  </div>
+  <div class="aside"><b>旁白</b>　四派像架在球場四個角落的攝影機，拍的是同一場比賽。只看一台的轉播，難免錯過另一邊的精彩。</div>
+
+  <h3>平衡的讀法</h3>
+  <p>不少福音派學者（如 G. K. Beale、Grant Osborne、Dennis Johnson、Vern Poythress）主張綜合各派所見：這卷書深深扎根於一世紀亞細亞教會的處境；它描繪了從五旬節到主再來，歷代教會共同面對的爭戰；它也真實指向尚未完全應驗的終末——基督再來、最終審判與新天新地。各家的具體結論仍要逐段查閱他們的註釋。</p>
+  <p>另要分清兩套分類：上面四派處理「異象與時間的關係」；前千禧年、後千禧年、無千禧年則集中討論啟 20:1–10 的一千年<button class="ref" data-r="Rev20:6">啟 20:6</button>，兩套不能直接互換。《尼西亞－君士坦丁堡信經》所認信的，是主必再來審判活人死人、死人復活與來世的生命，並沒有規定七印、七號或一千年的排列。</p>
+  <div class="takeaway">守住信經的界線，在界線內謙卑地彼此學習，一同高舉基督的得勝。</div>
+</section>
+
+<!-- 六 -->
+<section id="blessed" class="fade">
+  <div class="sec-no">陸．讀這書的有福了</div>
+  <h2>念、聽、遵守</h2>
+  <blockquote class="verse">念這書上預言的和那些聽見又遵守其中所記載的，都是有福的，因為日期近了。<button class="ref" data-r="Rev1:1-3">啟 1:3</button></blockquote>
+  <p>1:3 把一位宣讀的人和複數的聽眾並列，讓人看見初代教會聚會的樣子：一人站起來宣讀，眾人一同聆聽，再一同回到生活裡遵守。經文沒有指定宣讀者必須是領袖。</p>
+  <div class="flow"><span class="p">念：公開宣讀、教導</span><span class="arr">→</span><span class="p">聽：敬畏、虛心領受</span><span class="arr">→</span><span class="p">守：謹守、持守到底</span></div>
+  <p>「遵守」（<i>tērountes</i>）有謹守、護衛、持守到底的意思。主耶穌說：「凡聽見我這話就去行的，好比一個聰明人，把房子蓋在磐石上。」<button class="ref" data-r="Matt7:24">太 7:24</button>雅各也提醒：「要行道，不要單單聽道。」<button class="ref" data-r="Jas1:22">雅 1:22</button></p>
+  <div class="aside"><b>旁白</b>　現代人看到好文章的流程是「看、收藏、轉傳」。《啟示錄》要的流程是「念、聽、守」，最後那一步沒有快捷鍵。</div>
+
+  <h3>全書七福</h3>
+  <div class="beat">
+    <div class="card"><div class="n">1</div><button class="ref" data-r="Rev1:1-3">1:3</button><br>念、聽、遵守這書上預言的。</div>
+    <div class="card"><div class="n">2</div><button class="ref" data-r="Rev14:13">14:13</button><br>在主裡面而死的人，息了勞苦，作工的果效隨著他們。</div>
+    <div class="card"><div class="n">3</div><button class="ref" data-r="Rev16:15">16:15</button><br>在眾王聚集的敘事中，插入一句：警醒、看守衣服的。</div>
+    <div class="card"><div class="n">4</div><button class="ref" data-r="Rev19:9-10">19:9</button><br>被請赴羔羊之婚筵的。</div>
+    <div class="card"><div class="n">5</div><button class="ref" data-r="Rev20:6">20:6</button><br>在頭一次復活有分的，第二次的死不能轄制；時間如何安排，依千禧年觀點而異。</div>
+    <div class="card"><div class="n">6</div><button class="ref" data-r="Rev22:7">22:7</button><br>回到起點：遵守這書上預言的。</div>
+    <div class="card"><div class="n">7</div><button class="ref" data-r="Rev22:12-14">22:14</button><br>洗淨自己衣服的，能到生命樹那裡，也能從門進城。</div>
+  </div>
+  <p>從公開聽道到進城，七福讓人看見：等候、忠心、安息與相交，在信徒的路上各有位置。</p>
+  <div class="takeaway">人在這卷書裡蒙福，不是因為破解了多少奧祕，而是在試煉中憑信心順服、不拜偶像、忠心跟隨羔羊。</div>
+</section>
+
+<!-- 七 -->
+<section id="themes" class="fade">
+  <div class="sec-no">柒．神學信息</div>
+  <h2>五個重要的神學信息</h2>
+
+  <h3>一、神仍坐在寶座上</h3>
+  <p>2–3 章直面地上教會的軟弱之後，4 章把鏡頭拉開：「此後，我觀看，見天上有門開了」，映入眼簾的是一個寶座，和坐在寶座上的那一位<button class="ref" data-r="Rev4:1-3">啟 4:1–3</button>。</p>
+  <p>這卷書也用「座位」描寫敵對的勢力：別迦摩「有撒但座位之處」<button class="ref" data-r="Rev2:13-14">2:13</button>，龍把自己的座位給了獸<button class="ref" data-r="Rev13:1-2">13:2</button>。但故事走到最後，只剩下一個寶座：生命水的河「從神和羔羊的寶座流出來」，祂的僕人在那裡事奉祂<button class="ref" data-r="Rev22:1-5">22:1–3</button>。誰擁有最終的權柄，這條敘事線說得很清楚。</p>
+  <figure class="illus"><svg viewBox="0 0 800 340" role="img" aria-labelledby="t-throne" xmlns="http://www.w3.org/2000/svg"><title id="t-throne">象徵示意插圖</title><defs><radialGradient id="th-light"><stop offset="0" stop-color="#FFFDF5"/><stop offset=".45" stop-color="#FFF0C4"/><stop offset="1" stop-color="#FFF0C4" stop-opacity="0"/></radialGradient><linearGradient id="th-bg" x1="0" x2="0" y1="0" y2="1"><stop offset="0" stop-color="#EAF1F8"/><stop offset="1" stop-color="#FBF8F1"/></linearGradient></defs><rect width="800" height="340" fill="url(#th-bg)"/><path d="M190 290 A210 210 0 0 1 610 290" fill="none" stroke="#E6A3A3" stroke-width="12" opacity=".75"/><path d="M204 290 A196 196 0 0 1 596 290" fill="none" stroke="#EBC58E" stroke-width="12" opacity=".75"/><path d="M218 290 A182 182 0 0 1 582 290" fill="none" stroke="#E9DE97" stroke-width="12" opacity=".75"/><path d="M232 290 A168 168 0 0 1 568 290" fill="none" stroke="#A9CF9E" stroke-width="12" opacity=".75"/><path d="M246 290 A154 154 0 0 1 554 290" fill="none" stroke="#9BC3E0" stroke-width="12" opacity=".75"/><path d="M260 290 A140 140 0 0 1 540 290" fill="none" stroke="#B7A8DA" stroke-width="12" opacity=".75"/><circle cx="400" cy="200" r="130" fill="url(#th-light)"/><line x1="400" y1="205" x2="280.0" y2="205.0" stroke="#E8C77A" stroke-width="2" opacity=".45"/><line x1="400" y1="205" x2="282.6" y2="180.1" stroke="#E8C77A" stroke-width="2" opacity=".45"/><line x1="400" y1="205" x2="290.4" y2="156.2" stroke="#E8C77A" stroke-width="2" opacity=".45"/><line x1="400" y1="205" x2="302.9" y2="134.5" stroke="#E8C77A" stroke-width="2" opacity=".45"/><line x1="400" y1="205" x2="319.7" y2="115.8" stroke="#E8C77A" stroke-width="2" opacity=".45"/><line x1="400" y1="205" x2="340.0" y2="101.1" stroke="#E8C77A" stroke-width="2" opacity=".45"/><line x1="400" y1="205" x2="362.9" y2="90.9" stroke="#E8C77A" stroke-width="2" opacity=".45"/><line x1="400" y1="205" x2="387.5" y2="85.7" stroke="#E8C77A" stroke-width="2" opacity=".45"/><line x1="400" y1="205" x2="412.5" y2="85.7" stroke="#E8C77A" stroke-width="2" opacity=".45"/><line x1="400" y1="205" x2="437.1" y2="90.9" stroke="#E8C77A" stroke-width="2" opacity=".45"/><line x1="400" y1="205" x2="460.0" y2="101.1" stroke="#E8C77A" stroke-width="2" opacity=".45"/><line x1="400" y1="205" x2="480.3" y2="115.8" stroke="#E8C77A" stroke-width="2" opacity=".45"/><line x1="400" y1="205" x2="497.1" y2="134.5" stroke="#E8C77A" stroke-width="2" opacity=".45"/><line x1="400" y1="205" x2="509.6" y2="156.2" stroke="#E8C77A" stroke-width="2" opacity=".45"/><line x1="400" y1="205" x2="517.4" y2="180.1" stroke="#E8C77A" stroke-width="2" opacity=".45"/><line x1="400" y1="205" x2="520.0" y2="205.0" stroke="#E8C77A" stroke-width="2" opacity=".45"/><path d="M352 250 V170 Q352 150 372 150 H428 Q448 150 448 170 V250 Z" fill="#F7E7BE" stroke="#B8893B" stroke-width="3"/><rect x="336" y="232" width="128" height="20" rx="4" fill="#E2C27C" stroke="#B8893B" stroke-width="2"/><rect x="300" y="268" width="200" height="12" rx="3" fill="#D9C08A"/><rect x="270" y="282" width="260" height="12" rx="3" fill="#CDB37C"/><ellipse cx="400" cy="318" rx="330" ry="16" fill="#CFE2F0" opacity=".9"/><text x="786" y="328" text-anchor="end" font-size="13" fill="#6e5f45" stroke="#FFFDF5" stroke-width="3" paint-order="stroke" opacity=".9">象徵示意</text></svg><figcaption>天上有門開了，有寶座安置在天上，又有虹圍著寶座。畫中只以光與空的寶座象徵，不描繪坐寶座者。<button class="ref" data-r="Rev4:1-3">啟 4:1–3</button></figcaption></figure>
+
+  <h3>二、被殺的羔羊已經得勝</h3>
+  <p>基督得勝，不靠軍事武力或政治強權，而是順服父神、在十字架上甘心捨命，又從死裡復活。天上的新歌唱著：「你配拿書卷，配揭開七印；因為你曾被殺，用自己的血從各族、各方、各民、各國中買了人來，叫他們歸於神。」<button class="ref" data-r="Rev5:9-10">啟 5:9</button></p>
+
+  <h3>三、教會在患難中忠心忍耐</h3>
+  <p>「忍耐」（<i>hypomonē</i>）指在重壓下站穩不動，貫穿全書（1:9；2:2–3、19；3:10；13:10；14:12）。聖經從未應許信徒今生免於苦難<button class="ref" data-r="John16:33">約 16:33</button><button class="ref" data-r="2Tim3:12">提後 3:12</button>。聖徒的得勝不是逃避，而是「因羔羊的血和自己所見證的道」，「雖至於死，也不愛惜性命」<button class="ref" data-r="Rev12:11">啟 12:11</button>。「聖徒的忍耐就在此；他們是守神誡命和耶穌真道的。」<button class="ref" data-r="Rev14:12">14:12</button></p>
+
+  <h3>四、神必施行公義的審判</h3>
+  <p>揭開第五印時，祭壇底下的靈魂大聲喊著：「聖潔真實的主啊，你不審判住在地上的人給我們伸流血的冤，要等到幾時呢？」<button class="ref" data-r="Rev6:9-11">啟 6:10</button>神容許邪惡暫時存留，不是因為軟弱或麻木，而是寬容人、願人人悔改<button class="ref" data-r="2Pet3:9">彼後 3:9</button>。但歷史有道德的終點：白色大寶座前，死了的人都照他們所行的受審判<button class="ref" data-r="Rev20:11-12">啟 20:11–12</button>。</p>
+
+  <h3>五、神要更新萬有，與人同住</h3>
+  <blockquote class="verse">看哪，神的帳幕在人間。他要與人同住，他們要作他的子民。神要親自與他們同在，作他們的神。<button class="ref" data-r="Rev21:1-5">啟 21:3</button></blockquote>
+  <p>結局不是虛無的毀滅，也不是靈魂飄向雲端，而是神更新萬有。這條線從伊甸園開始：人失去通往生命樹的路，神卻仍呼喚人、為人做衣服<button class="ref" data-r="Gen3:21-24">創 3:21–24</button>；後來神在帳幕中住在百姓中間<button class="ref" data-r="Exod25:8">出 25:8</button>。所以 21:3 既承接伊甸，也承接出埃及。以西結看見從殿裡流出的水和治病的葉子<button class="ref" data-r="Ezek47:12">結 47:12</button>，到了啟示錄，城中以神和羔羊為殿，河從寶座流出，樹葉為醫治萬民<button class="ref" data-r="Rev22:1-5">啟 22:1–2</button>。</p>
+  <p>「海也不再有了」是 21:1 的異象用語；和 13:1 獸「從海中上來」對讀，可以看出威脅消退的意涵，至於新創造的自然地理，就不宜斷言了。</p>
+  <figure class="illus"><svg viewBox="0 0 800 340" role="img" aria-labelledby="t-river" xmlns="http://www.w3.org/2000/svg"><title id="t-river">象徵示意插圖</title><defs><linearGradient id="rv-bg" x1="0" x2="0" y1="0" y2="1"><stop offset="0" stop-color="#F6F1DF"/><stop offset="1" stop-color="#EEF5EA"/></linearGradient><linearGradient id="rv-w" x1="0" x2="0" y1="0" y2="1"><stop offset="0" stop-color="#D8ECF7"/><stop offset="1" stop-color="#8FBCDD"/></linearGradient><radialGradient id="rv-src"><stop offset="0" stop-color="#FFFBEA"/><stop offset="1" stop-color="#FFF3C8" stop-opacity="0"/></radialGradient></defs><rect width="800" height="340" fill="url(#rv-bg)"/><circle cx="400" cy="40" r="90" fill="url(#rv-src)"/><path d="M388 40 Q382 140 330 220 Q290 285 230 340 L570 340 Q510 285 470 220 Q418 140 412 40 Z" fill="url(#rv-w)"/><path d="M392 120 q10 -6 20 0" fill="none" stroke="#fff" stroke-width="2" opacity=".7"/><path d="M364 165 q16 -6 32 0" fill="none" stroke="#fff" stroke-width="2" opacity=".7"/><path d="M336 210 q22 -6 44 0" fill="none" stroke="#fff" stroke-width="2" opacity=".7"/><path d="M308 255 q28 -6 56 0" fill="none" stroke="#fff" stroke-width="2" opacity=".7"/><path d="M280 300 q34 -6 68 0" fill="none" stroke="#fff" stroke-width="2" opacity=".7"/><rect x="163.0" y="220.0" width="14.0" height="90.0" rx="5" fill="#8A6A44"/><ellipse cx="170" cy="180.0" rx="70.0" ry="58.0" fill="#7FA36A"/><ellipse cx="140.0" cy="195.0" rx="40.0" ry="34.0" fill="#6F8A5A"/><ellipse cx="202.0" cy="190.0" rx="40.0" ry="34.0" fill="#89AE73"/><circle cx="218.0" cy="180.0" r="5.0" fill="#E0A44A"/><circle cx="211.6" cy="198.0" r="5.0" fill="#E0A44A"/><circle cx="194.0" cy="211.2" r="5.0" fill="#E0A44A"/><circle cx="170.0" cy="216.0" r="5.0" fill="#E0A44A"/><circle cx="146.0" cy="211.2" r="5.0" fill="#E0A44A"/><circle cx="128.4" cy="198.0" r="5.0" fill="#E0A44A"/><circle cx="122.0" cy="180.0" r="5.0" fill="#E0A44A"/><circle cx="128.4" cy="162.0" r="5.0" fill="#E0A44A"/><circle cx="146.0" cy="148.8" r="5.0" fill="#E0A44A"/><circle cx="170.0" cy="144.0" r="5.0" fill="#E0A44A"/><circle cx="194.0" cy="148.8" r="5.0" fill="#E0A44A"/><circle cx="211.6" cy="162.0" r="5.0" fill="#E0A44A"/><rect x="623.0" y="220.0" width="14.0" height="90.0" rx="5" fill="#8A6A44"/><ellipse cx="630" cy="180.0" rx="70.0" ry="58.0" fill="#7FA36A"/><ellipse cx="600.0" cy="195.0" rx="40.0" ry="34.0" fill="#6F8A5A"/><ellipse cx="662.0" cy="190.0" rx="40.0" ry="34.0" fill="#89AE73"/><circle cx="678.0" cy="180.0" r="5.0" fill="#E0A44A"/><circle cx="671.6" cy="198.0" r="5.0" fill="#E0A44A"/><circle cx="654.0" cy="211.2" r="5.0" fill="#E0A44A"/><circle cx="630.0" cy="216.0" r="5.0" fill="#E0A44A"/><circle cx="606.0" cy="211.2" r="5.0" fill="#E0A44A"/><circle cx="588.4" cy="198.0" r="5.0" fill="#E0A44A"/><circle cx="582.0" cy="180.0" r="5.0" fill="#E0A44A"/><circle cx="588.4" cy="162.0" r="5.0" fill="#E0A44A"/><circle cx="606.0" cy="148.8" r="5.0" fill="#E0A44A"/><circle cx="630.0" cy="144.0" r="5.0" fill="#E0A44A"/><circle cx="654.0" cy="148.8" r="5.0" fill="#E0A44A"/><circle cx="671.6" cy="162.0" r="5.0" fill="#E0A44A"/><ellipse cx="250" cy="120" rx="8" ry="4" fill="#89AE73" transform="rotate(20 250 120)"/><ellipse cx="560" cy="140" rx="8" ry="4" fill="#89AE73" transform="rotate(-25 560 140)"/><ellipse cx="300" cy="80" rx="8" ry="4" fill="#89AE73" transform="rotate(40 300 80)"/><text x="786" y="328" text-anchor="end" font-size="13" fill="#6e5f45" stroke="#FFFDF5" stroke-width="3" paint-order="stroke" opacity=".9">象徵示意</text></svg><figcaption>生命水的河從神和羔羊的寶座流出，河兩邊有生命樹，葉子乃為醫治萬民。<button class="ref" data-r="Rev22:1-5">啟 22:1–2</button></figcaption></figure>
+  <div class="takeaway">福音的終點，是神與祂所救贖的子民永遠同住，面對面見祂的面。</div>
+</section>
+
+<!-- 八 -->
+<section id="pastoral" class="fade">
+  <div class="sec-no">捌．牧養應用</div>
+  <h2>把《啟示錄》帶進牧養</h2>
+
+  <h3>一、先陪伴，再解釋</h3>
+  <p>約伯的三個朋友急於解釋與定罪，結果成了「安慰人，反叫人愁煩」的人<button class="ref" data-r="Job16:2">伯 16:2</button>。人在苦難、喪親或絕望中，最需要的常常是同在：「與哀哭的人要同哭。」<button class="ref" data-r="Rom12:15">羅 12:15</button>約翰自己就是「在耶穌的患難、國度、忍耐裡一同有分」的弟兄<button class="ref" data-r="Rev1:9">啟 1:9</button>。</p>
+
+  <div class="grid2">
+    <div class="card ctx"><span class="tag s">二、抬頭看寶座（啟 4）</span><p>面對重病、失業、家庭破碎或不公，覺得一切失控時，啟 4 章把視線從地上的風暴，提升到天上不動搖的寶座。眼前的混亂不是歷史最終的真相。</p></div>
+    <div class="card app"><span class="tag o">三、定睛看羔羊（啟 5）</span><p>寶座中央站著「像是被殺過的」羔羊。我們的大祭司並非不能體恤我們的軟弱<button class="ref" data-r="Heb4:15-16">來 4:15</button>；受苦的人是與那位走過死蔭幽谷又勝過死亡的主同行<button class="ref" data-r="Ps23:4">詩 23:4</button>。</p></div>
+  </div>
+
+  <h3>四、看見超越今生的盼望（啟 7；21）</h3>
+  <p>「我們若靠基督只在今生有指望，就算比眾人更可憐。」<button class="ref" data-r="1Cor15:19">林前 15:19</button>啟示錄給的盼望是：「神要擦去他們一切的眼淚；不再有死亡，也不再有悲哀、哭號、疼痛。」<button class="ref" data-r="Rev21:1-5">啟 21:4</button>這不是否認眼前的眼淚，神是親自擦去每一滴眼淚的那一位；而是宣告苦難有盡頭，「死被得勝吞滅」<button class="ref" data-r="1Cor15:54">林前 15:54</button>。</p>
+  <p>引用羅馬書 8:28「萬事都互相效力」時，最好連同 8:29 和 8:35–39 一起讀<button class="ref" data-r="Rom8:28-29">羅 8:28–29</button><button class="ref" data-r="Rom8:35-39">8:35–39</button>：保羅指向的是效法神兒子的模樣，以及患難中仍不能隔絕的愛，並沒有承諾某一次疾病必然痊癒。</p>
+  <div class="takeaway">寶座使人站穩，羔羊使人得安慰，新天新地使人有盼望。</div>
+</section>
+
+<!-- 九 -->
+<section id="care" class="fade">
+  <div class="sec-no">玖．陪伴實務</div>
+  <h2>陪伴受苦者的具體建議</h2>
+  <div class="do-dont">
+    <div class="card do"><span class="tag o">可以這樣做</span><ul>
+      <li><b>一同溫柔誦讀</b>：例如啟 7:15–17、21:3–5<button class="ref" data-r="Rev7:15-17">啟 7:15–17</button>。</li>
+      <li><b>為對方禱告代求</b>：聖徒的祈禱在神面前如香<button class="ref" data-r="Rev5:8">啟 5:8</button>，可以坦然來到施恩的寶座前。</li>
+      <li><b>安靜陪伴、傾聽</b>：容許對方像詩篇的哀歌一樣說出哀傷與困惑。</li>
+      <li><b>給實際的幫助</b>：陪診、經濟、家務、飲食<button class="ref" data-r="1John3:18">約壹 3:18</button>。</li>
+      <li><b>連結群體</b>：讓對方知道自己屬於基督的身體，彼此擔當重擔<button class="ref" data-r="Gal6:2">加 6:2</button>。</li>
+    </ul></div>
+    <div class="card dont"><span class="tag c">請避免這樣做</span><ul>
+      <li><b>用末日或審判恐嚇人</b>：神賜的是剛強、仁愛、謹守的心<button class="ref" data-r="2Tim1:7">提後 1:7</button>。</li>
+      <li><b>自以為知道受苦的原因</b>：不要把疾病災難歸咎於對方的罪或信心不足<button class="ref" data-r="John9:1-3">約 9:1–3</button>。</li>
+      <li><b>把天災人禍都當作末世預兆</b>：戰爭、饑荒、地震「只是災難的起頭」<button class="ref" data-r="Matt24:6-8">太 24:6–8</button>。</li>
+      <li><b>用屬靈口號壓抑哀傷</b>：耶穌在拉撒路墓前也哭了；我們可以在盼望中憂傷<button class="ref" data-r="1Thess4:13">帖前 4:13</button>。</li>
+      <li><b>誇口掌握全部答案</b>：隱祕的事屬於神，明顯的事屬於我們<button class="ref" data-r="Deut29:29">申 29:29</button>。</li>
+    </ul></div>
+  </div>
+
+  <h3>探訪時可以怎樣用這些經文</h3>
+  <p>耶穌到伯大尼，先聽馬大與馬利亞各自說出失去兄弟的痛。兩人說了同一句「主啊，你若早在這裡，我兄弟必不死」<button class="ref" data-r="John11:21">約 11:21</button>，耶穌卻有不同的回應：對馬大談復活，對馬利亞是心裡悲歎、陪著哭<button class="ref" data-r="John11:32-35">約 11:32–35</button>。</p>
+  <div class="steps">
+    <div class="step"><h4>先問，再說</h4>「今天你最想讓我知道的是哪一件事？」</div>
+    <div class="step"><h4>經文少一點、慢一點</h4>對方若想禱告，可以只讀啟 7:17，讓「牧養」和「擦去」兩個動詞留在心裡。</div>
+    <div class="step"><h4>約好下一步</h4>對方若只想處理明天的生活，就一起約定接送、送餐或再來探望。</div>
+  </div>
+
+  <h3>面對不義時的陪伴</h3>
+  <p>啟 6:9–11 讓呼求伸冤的聲音留在敬拜之中；主耶穌也要門徒「為那逼迫你們的禱告」<button class="ref" data-r="Matt5:44">太 5:44</button>。教會可以同時聽取受害者的見證、保護受傷的人、要求問責，並把終極的審判交給神。那位好撒馬利亞人包紮傷處、付上費用、安排後續照應<button class="ref" data-r="Luke10:33-35">路 10:33–35</button>，為「忍耐」提供了具體的牧養尺度。</p>
+  <div class="reflect"><h4>小組省察</h4><ol>
+    <li>七教會中，哪一封信最像我們群體現在的光景？主稱許了甚麼、責備了甚麼？</li>
+    <li>我們談論《啟示錄》時，比較常談「獸」，還是「羔羊」？</li>
+    <li>這個月，我們可以怎樣具體陪伴一位正在受苦的肢體？</li>
+  </ol></div>
+</section>
+
+<!-- 十 -->
+<section id="end" class="fade">
+  <div class="sec-no">拾．結論</div>
+  <h2>基督已經得勝</h2>
+  <p>從整本聖經來看，《啟示錄》是充滿牧者關懷的<strong>教會書信</strong>，是揭開屬天真相的<strong>耶穌基督的啟示</strong>，也是呼召悔改與忠心的<strong>先知性預言</strong>。</p>
+  <p>這卷書的中心從來不是可怕的獸、毀滅性的災難或神祕的數字，而是那位行走在教會中間、曾為罪人被殺流血、如今坐在寶座上的主耶穌基督。身處患難與動盪的教會，最需要的不是預先知道所有時間表，而是看見：坐在寶座上的神、已經得勝的羔羊，以及必要來臨的新天新地。</p>
+  <figure class="illus"><svg viewBox="0 0 800 340" role="img" aria-labelledby="t-city" xmlns="http://www.w3.org/2000/svg"><title id="t-city">象徵示意插圖</title><defs><linearGradient id="ct-sky" x1="0" x2="0" y1="0" y2="1"><stop offset="0" stop-color="#E4ECF7"/><stop offset=".7" stop-color="#FCEFD8"/><stop offset="1" stop-color="#FBE6C2"/></linearGradient><radialGradient id="ct-star"><stop offset="0" stop-color="#FFFFFF"/><stop offset=".4" stop-color="#FFF2C6"/><stop offset="1" stop-color="#FFF2C6" stop-opacity="0"/></radialGradient><linearGradient id="ct-wall" x1="0" x2="0" y1="0" y2="1"><stop offset="0" stop-color="#F7E6BC"/><stop offset="1" stop-color="#E2C384"/></linearGradient></defs><rect width="800" height="340" fill="url(#ct-sky)"/><circle cx="620" cy="70" r="60" fill="url(#ct-star)"/><path d="M620 46 L626 64 L644 70 L626 76 L620 94 L614 76 L596 70 L614 64 Z" fill="#fff" stroke="#E9C76F" stroke-width="1.5"/><path d="M0 300 Q200 268 400 280 Q600 268 800 300 V340 H0 Z" fill="#CDB98F"/><rect x="180" y="170" width="440" height="118" fill="url(#ct-wall)" stroke="#B8893B" stroke-width="2"/><path d="M205 288 v-34 a10 10 0 0 1 20 0 v34 z" fill="#FFF6DD" stroke="#C9A464" stroke-width="1.5"/><path d="M235 288 v-34 a10 10 0 0 1 20 0 v34 z" fill="#FFF6DD" stroke="#C9A464" stroke-width="1.5"/><path d="M265 288 v-34 a10 10 0 0 1 20 0 v34 z" fill="#FFF6DD" stroke="#C9A464" stroke-width="1.5"/><path d="M295 288 v-34 a10 10 0 0 1 20 0 v34 z" fill="#FFF6DD" stroke="#C9A464" stroke-width="1.5"/><path d="M325 288 v-34 a10 10 0 0 1 20 0 v34 z" fill="#FFF6DD" stroke="#C9A464" stroke-width="1.5"/><path d="M355 288 v-34 a10 10 0 0 1 20 0 v34 z" fill="#FFF6DD" stroke="#C9A464" stroke-width="1.5"/><path d="M425 288 v-34 a10 10 0 0 1 20 0 v34 z" fill="#FFF6DD" stroke="#C9A464" stroke-width="1.5"/><path d="M455 288 v-34 a10 10 0 0 1 20 0 v34 z" fill="#FFF6DD" stroke="#C9A464" stroke-width="1.5"/><path d="M485 288 v-34 a10 10 0 0 1 20 0 v34 z" fill="#FFF6DD" stroke="#C9A464" stroke-width="1.5"/><path d="M515 288 v-34 a10 10 0 0 1 20 0 v34 z" fill="#FFF6DD" stroke="#C9A464" stroke-width="1.5"/><path d="M545 288 v-34 a10 10 0 0 1 20 0 v34 z" fill="#FFF6DD" stroke="#C9A464" stroke-width="1.5"/><path d="M575 288 v-34 a10 10 0 0 1 20 0 v34 z" fill="#FFF6DD" stroke="#C9A464" stroke-width="1.5"/><rect x="180.0" y="160" width="10" height="12" fill="#E2C384" stroke="#B8893B" stroke-width="1"/><rect x="199.1" y="160" width="10" height="12" fill="#E2C384" stroke="#B8893B" stroke-width="1"/><rect x="218.3" y="160" width="10" height="12" fill="#E2C384" stroke="#B8893B" stroke-width="1"/><rect x="237.4" y="160" width="10" height="12" fill="#E2C384" stroke="#B8893B" stroke-width="1"/><rect x="256.5" y="160" width="10" height="12" fill="#E2C384" stroke="#B8893B" stroke-width="1"/><rect x="275.6" y="160" width="10" height="12" fill="#E2C384" stroke="#B8893B" stroke-width="1"/><rect x="294.8" y="160" width="10" height="12" fill="#E2C384" stroke="#B8893B" stroke-width="1"/><rect x="313.9" y="160" width="10" height="12" fill="#E2C384" stroke="#B8893B" stroke-width="1"/><rect x="333.0" y="160" width="10" height="12" fill="#E2C384" stroke="#B8893B" stroke-width="1"/><rect x="352.2" y="160" width="10" height="12" fill="#E2C384" stroke="#B8893B" stroke-width="1"/><rect x="371.3" y="160" width="10" height="12" fill="#E2C384" stroke="#B8893B" stroke-width="1"/><rect x="390.4" y="160" width="10" height="12" fill="#E2C384" stroke="#B8893B" stroke-width="1"/><rect x="409.6" y="160" width="10" height="12" fill="#E2C384" stroke="#B8893B" stroke-width="1"/><rect x="428.7" y="160" width="10" height="12" fill="#E2C384" stroke="#B8893B" stroke-width="1"/><rect x="447.8" y="160" width="10" height="12" fill="#E2C384" stroke="#B8893B" stroke-width="1"/><rect x="466.9" y="160" width="10" height="12" fill="#E2C384" stroke="#B8893B" stroke-width="1"/><rect x="486.1" y="160" width="10" height="12" fill="#E2C384" stroke="#B8893B" stroke-width="1"/><rect x="505.2" y="160" width="10" height="12" fill="#E2C384" stroke="#B8893B" stroke-width="1"/><rect x="524.3" y="160" width="10" height="12" fill="#E2C384" stroke="#B8893B" stroke-width="1"/><rect x="543.5" y="160" width="10" height="12" fill="#E2C384" stroke="#B8893B" stroke-width="1"/><rect x="562.6" y="160" width="10" height="12" fill="#E2C384" stroke="#B8893B" stroke-width="1"/><rect x="581.7" y="160" width="10" height="12" fill="#E2C384" stroke="#B8893B" stroke-width="1"/><rect x="600.9" y="160" width="10" height="12" fill="#E2C384" stroke="#B8893B" stroke-width="1"/><rect x="164" y="130" width="32" height="158" fill="#EED39A" stroke="#B8893B" stroke-width="2"/><rect x="384" y="130" width="32" height="158" fill="#EED39A" stroke="#B8893B" stroke-width="2"/><rect x="604" y="130" width="32" height="158" fill="#EED39A" stroke="#B8893B" stroke-width="2"/><g opacity=".5" stroke="#F2D58E" stroke-width="2"><line x1="400" y1="150" x2="240" y2="40"/><line x1="400" y1="150" x2="320" y2="40"/><line x1="400" y1="150" x2="400" y2="40"/><line x1="400" y1="150" x2="480" y2="40"/><line x1="400" y1="150" x2="560" y2="40"/></g><text x="786" y="328" text-anchor="end" font-size="13" fill="#6e5f45" stroke="#FFFDF5" stroke-width="3" paint-order="stroke" opacity=".9">象徵示意</text></svg><figcaption>聖城新耶路撒冷，「我是明亮的晨星」。<button class="ref" data-r="Rev22:16">啟 22:16</button></figcaption></figure>
+  <div class="motto">基督已經得勝，神仍在寶座上掌權；<br>教會當在患難中忠心忍耐、持守真道，<br>直到主榮耀再來！<div style="font-size:15px;font-weight:500;margin-top:8px"><button class="ref" data-r="Rev5:5-6">啟 5:5</button><button class="ref" data-r="Rev14:12">14:12</button><button class="ref" data-r="Rev22:20-21">22:20</button></div></div>
+  <div class="prayer"><h4>回應禱告</h4>
+    <p>坐在寶座上的主，我們常被眼前的風浪吸走目光，也常想知道得比你所啟示的更多。求你開我們的眼睛，看見你仍然掌權，看見被殺的羔羊已經得勝。使我們念你的話、聽你的話，也遵守你的話；在試探中不妥協，在患難中不放棄，並且彼此看顧，陪伴流淚的人。主耶穌啊，我願你來。奉主耶穌基督的名求，阿們。</p>
+  </div>
+</section>
+
+<section id="refs" class="refs fade">
+  <div class="sec-no">參考資料</div>
+  <h2>經文與資料來源</h2>
+  <p style="font-size:15px;color:var(--muted)">本頁經文依《和合本》新式標點整理。點選經文可閱讀全文，並連到 Bible Gateway（新標點和合本、和合本、KJV）與信望愛站對照。</p>
+  <h3>本頁引用經文（依出現順序）</h3>
+  <ol id="ref-list"></ol>
+  <h3>教父文獻與歷史背景</h3>
+  <ul>
+    <li>游斯丁，《與特來弗對話》81 章：二世紀稱啟示錄的約翰為基督的使徒。<a href="https://www.newadvent.org/fathers/01286.htm" target="_blank" rel="noopener">英譯原典</a></li>
+    <li>優西比烏，《教會史》卷七 25 章：保存狄奧尼修對作者身分與文風的討論。<a href="https://www.newadvent.org/fathers/250107.htm" target="_blank" rel="noopener">英譯原典</a></li>
+    <li>愛任紐，《反異端》卷五 30.3：論獸的數目及豆米仙末年的傳統，並勸讀者慎於猜名。<a href="https://www.newadvent.org/fathers/0103530.htm" target="_blank" rel="noopener">英譯原典</a></li>
+    <li>美國天主教主教團，《啟示錄》書卷導論：作者、年代與全書結構。<a href="https://bible.usccb.org/bible/revelation/0" target="_blank" rel="noopener">網頁</a></li>
+    <li>〈On the Social Setting of the Revelation to John〉，<i>New Testament Studies</i>：亞細亞本地的宗教與社會壓力。<a href="https://www.cambridge.org/core/journals/new-testament-studies/article/abs/on-the-social-setting-of-the-revelation-to-john/B416D6BFF0F2CE934E4B3A4816DEEE62" target="_blank" rel="noopener">期刊摘要</a></li>
+  </ul>
+  <h3>釋經與神學參考</h3>
+  <ul>
+    <li>Richard Bauckham, <i>The Theology of the Book of Revelation</i>. Cambridge University Press, 1993.（文體、羔羊的得勝、新耶路撒冷）<a href="https://doi.org/10.1017/CBO9780511819858" target="_blank" rel="noopener">DOI</a></li>
+    <li>G. K. Beale, <i>The Book of Revelation</i> (NIGTC). Eerdmans, 1999.</li>
+    <li>Robert H. Mounce, <i>The Book of Revelation</i> (NICNT, rev. ed.). Eerdmans, 1997.</li>
+    <li>Grant R. Osborne, <i>Revelation</i> (BECNT). Baker Academic, 2002.</li>
+    <li>Dennis E. Johnson, <i>Triumph of the Lamb</i>. P&amp;R, 2001.</li>
+    <li>Vern S. Poythress, <i>The Returning King</i>. P&amp;R, 2000.</li>
+    <li>《尼西亞－君士坦丁堡信經》（主後 381 年）、《使徒信經》。</li>
+  </ul>
+  <h3>和合本線上資源</h3>
+  <ul>
+    <li><a href="https://bible.fhl.net/new/read.php?chineses=%E5%95%9F&amp;chap=1" target="_blank" rel="noopener">信望愛信仰與聖經資源中心：啟示錄</a></li>
+    <li><a href="https://www.biblegateway.com/passage/?search=Revelation%201&amp;version=CUVMPT" target="_blank" rel="noopener">Bible Gateway：新標點和合本</a></li>
+  </ul>
+</section>
+</main>
+
+<footer>從聖經真理閱讀《啟示錄》．團契查經<br>經文引自《和合本》（公有領域）．插圖為象徵示意</footer>
+
+<dialog id="dlg" aria-labelledby="dlg-t">
+  <div class="dlg-h"><span id="dlg-t"></span><button type="button" aria-label="關閉" id="dlg-x">×</button></div>
+  <div class="dlg-b" id="dlg-b"></div>
+  <div class="dlg-f" id="dlg-f"></div>
+</dialog>
+
+<script>
+const BIBLE_VER = "CUVMPT";
+const V = {"Rev1:1-3":{"zh":"啟示錄 1:1–3","en":"Revelation 1:1-3","bk":"啟","ch":1,"v":[[1,"耶穌基督的啟示，就是神賜給他，叫他將必要快成的事指示他的眾僕人。他就差遣使者曉諭他的僕人約翰。"],[2,"約翰便將神的道和耶穌基督的見證，凡自己所看見的都證明出來。"],[3,"念這書上預言的和那些聽見又遵守其中所記載的，都是有福的，因為日期近了。"]]},"Rev1:4-5":{"zh":"啟示錄 1:4–5","en":"Revelation 1:4-5","bk":"啟","ch":1,"v":[[4,"約翰寫信給亞細亞的七個教會。但願從那昔在、今在、以後永在的神，和他寶座前的七靈，"],[5,"並那誠實作見證的、從死裡首先復活、為世上君王元首的耶穌基督，有恩惠、平安歸與你們！他愛我們，用自己的血使我們脫離罪惡，"]]},"Rev1:9":{"zh":"啟示錄 1:9","en":"Revelation 1:9","bk":"啟","ch":1,"v":[[9,"我─約翰就是你們的弟兄，和你們在耶穌的患難、國度、忍耐裡一同有分，為神的道，並為給耶穌作的見證，曾在那名叫拔摩的海島上。"]]},"Rev1:11":{"zh":"啟示錄 1:11","en":"Revelation 1:11","bk":"啟","ch":1,"v":[[11,"說：「你所看見的，當寫在書上，達與以弗所、士每拿、別迦摩、推雅推喇、撒狄、非拉鐵非、老底嘉那七個教會。」"]]},"Rev1:12-18":{"zh":"啟示錄 1:12–18","en":"Revelation 1:12-18","bk":"啟","ch":1,"v":[[12,"我轉過身來，要看是誰發聲與我說話；既轉過來，就看見七個金燈臺。"],[13,"燈臺中間有一位好像人子，身穿長衣，直垂到腳，胸間束著金帶。"],[14,"他的頭與髮皆白，如白羊毛，如雪；眼目如同火焰；"],[15,"腳好像在爐中鍛煉光明的銅；聲音如同眾水的聲音。"],[16,"他右手拿著七星，從他口中出來一把兩刃的利劍，面貌如同烈日放光。"],[17,"我一看見，就仆倒在他腳前，像死了一樣。他用右手按著我說：「不要懼怕！我是首先的，我是末後的，"],[18,"又是那存活的；我曾死過，現在又活了，直活到永永遠遠，並且拿著死亡和陰間的鑰匙。"]]},"Rev1:20":{"zh":"啟示錄 1:20","en":"Revelation 1:20","bk":"啟","ch":1,"v":[[20,"論到你所看見、在我右手中的七星和七個金燈臺的奧祕，那七星就是七個教會的使者，七燈臺就是七個教會。"]]},"Rev2:4-5":{"zh":"啟示錄 2:4–5","en":"Revelation 2:4-5","bk":"啟","ch":2,"v":[[4,"然而有一件事我要責備你，就是你把起初的愛心離棄了。"],[5,"所以應當回想你是從哪裡墜落的，並要悔改，行起初所行的事。你若不悔改，我就臨到你那裡，把你的燈臺從原處挪去。"]]},"Rev2:7":{"zh":"啟示錄 2:7","en":"Revelation 2:7","bk":"啟","ch":2,"v":[[7,"聖靈向眾教會所說的話，凡有耳的，就應當聽！得勝的，我必將神樂園中生命樹的果子賜給他吃。"]]},"Rev2:8-10":{"zh":"啟示錄 2:8–10","en":"Revelation 2:8-10","bk":"啟","ch":2,"v":[[8,"你要寫信給士每拿教會的使者，說：那首先的、末後的、死過又活的，說："],[9,"我知道你的患難，你的貧窮（你卻是富足的），也知道那自稱是猶太人所說的毀謗話，其實他們不是猶太人，乃是撒但一會的人。"],[10,"你將要受的苦你不用怕。魔鬼要把你們中間幾個人下在監裡，叫你們被試煉，你們必受患難十日。你務要至死忠心，我就賜給你那生命的冠冕。"]]},"Rev2:13-14":{"zh":"啟示錄 2:13–14","en":"Revelation 2:13-14","bk":"啟","ch":2,"v":[[13,"我知道你的居所，就是有撒但座位之處。當我忠心的見證人安提帕在你們中間、撒但所住的地方被殺之時，你還堅守我的名，沒有棄絕我的道。"],[14,"然而有一點事我要責備你：因為在你那裡，有人服從了巴蘭的教訓；這巴蘭曾教導巴勒將絆腳石放在以色列人面前，叫他們吃祭偶像之物，行姦淫的事。"]]},"Rev2:19-20":{"zh":"啟示錄 2:19–20","en":"Revelation 2:19-20","bk":"啟","ch":2,"v":[[19,"我知道你的行為、愛心、信心、勤勞、忍耐，又知道你末後所行的善事，比起初所行的更多。"],[20,"然而有一件事我要責備你，就是你容讓那自稱是先知的婦人耶洗別教導我的僕人，引誘他們行姦淫，吃祭偶像之物。"]]},"Rev2:24":{"zh":"啟示錄 2:24","en":"Revelation 2:24","bk":"啟","ch":2,"v":[[24,"至於你們推雅推喇其餘的人，就是一切不從那教訓、不曉得他們素常所說撒但深奧之理的，我告訴你們，我不將別的擔子放在你們身上。"]]},"Rev3:1-4":{"zh":"啟示錄 3:1–4","en":"Revelation 3:1-4","bk":"啟","ch":3,"v":[[1,"你要寫信給撒狄教會的使者，說：那有神的七靈和七星的，說：我知道你的行為，按名你是活的，其實是死的。"],[2,"你要警醒，堅固那剩下將要衰微的；因我見你的行為，在我神面前，沒有一樣是完全的。"],[3,"所以要回想你是怎樣領受、怎樣聽見的，又要遵守，並要悔改。若不警醒，我必臨到你那裡如同賊一樣。我幾時臨到，你也決不能知道。"],[4,"然而在撒狄，你還有幾名是未曾污穢自己衣服的；他們要穿白衣與我同行，因為他們是配得過的。"]]},"Rev3:7-8":{"zh":"啟示錄 3:7–8","en":"Revelation 3:7-8","bk":"啟","ch":3,"v":[[7,"你要寫信給非拉鐵非教會的使者，說：那聖潔、真實、拿著大衛的鑰匙、開了就沒有人能關、關了就沒有人能開的，說："],[8,"我知道你的行為，你略有一點力量，也曾遵守我的道，沒有棄絕我的名。看哪，我在你面前給你一個敞開的門，是無人能關的。"]]},"Rev3:10":{"zh":"啟示錄 3:10","en":"Revelation 3:10","bk":"啟","ch":3,"v":[[10,"你既遵守我忍耐的道，我必在普天下人受試煉的時候，保守你免去你的試煉。"]]},"Rev3:17-21":{"zh":"啟示錄 3:17–21","en":"Revelation 3:17-21","bk":"啟","ch":3,"v":[[17,"你說：我是富足，已經發了財，一樣都不缺；卻不知道你是那困苦、可憐、貧窮、瞎眼、赤身的。"],[18,"我勸你向我買火煉的金子，叫你富足；又買白衣穿上，叫你赤身的羞恥不露出來；又買眼藥擦你的眼睛，使你能看見。"],[19,"凡我所疼愛的，我就責備管教他；所以你要發熱心，也要悔改。"],[20,"看哪，我站在門外叩門，若有聽見我聲音就開門的，我要進到他那裡去，我與他，他與我一同坐席。"],[21,"得勝的，我要賜他在我寶座上與我同坐，就如我得了勝，在我父的寶座上與他同坐一般。"]]},"Rev4:1-3":{"zh":"啟示錄 4:1–3","en":"Revelation 4:1-3","bk":"啟","ch":4,"v":[[1,"此後，我觀看，見天上有門開了。我初次聽見好像吹號的聲音，對我說：「你上到這裡來，我要將以後必成的事指示你。」"],[2,"我立刻被聖靈感動，見有一個寶座安置在天上，又有一位坐在寶座上。"],[3,"看那坐著的，好像碧玉和紅寶石；又有虹圍著寶座，好像綠寶石。"]]},"Rev5:1":{"zh":"啟示錄 5:1","en":"Revelation 5:1","bk":"啟","ch":5,"v":[[1,"我看見坐寶座的右手中有書卷，裡外都寫著字，用七印封嚴了。"]]},"Rev5:3":{"zh":"啟示錄 5:3","en":"Revelation 5:3","bk":"啟","ch":5,"v":[[3,"在天上、地上、地底下，沒有能展開、能觀看那書卷的。"]]},"Rev5:5-6":{"zh":"啟示錄 5:5–6","en":"Revelation 5:5-6","bk":"啟","ch":5,"v":[[5,"長老中有一位對我說：「不要哭！看哪，猶大支派中的獅子，大衛的根，他已得勝，能以展開那書卷，揭開那七印。」"],[6,"我又看見寶座與四活物並長老之中，有羔羊站立，像是被殺過的，有七角七眼，就是神的七靈，奉差遣往普天下去的。"]]},"Rev5:8":{"zh":"啟示錄 5:8","en":"Revelation 5:8","bk":"啟","ch":5,"v":[[8,"他既拿了書卷，四活物和二十四位長老就俯伏在羔羊面前，各拿著琴和盛滿了香的金爐；這香就是眾聖徒的祈禱。"]]},"Rev5:9-10":{"zh":"啟示錄 5:9–10","en":"Revelation 5:9-10","bk":"啟","ch":5,"v":[[9,"他們唱新歌，說：你配拿書卷，配揭開七印；因為你曾被殺，用自己的血從各族、各方、各民、各國中買了人來，叫他們歸於神，"],[10,"又叫他們成為國民，作祭司，歸於神，在地上執掌王權。"]]},"Rev6:9-11":{"zh":"啟示錄 6:9–11","en":"Revelation 6:9-11","bk":"啟","ch":6,"v":[[9,"揭開第五印的時候，我看見在祭壇底下，有為神的道並為作見證被殺之人的靈魂，"],[10,"大聲喊著說：「聖潔真實的主啊，你不審判住在地上的人給我們伸流血的冤，要等到幾時呢？」"],[11,"於是有白衣賜給他們各人，又有話對他們說，還要安息片時，等著一同作僕人的和他們的弟兄也像他們被殺，滿足了數目。"]]},"Rev7:15-17":{"zh":"啟示錄 7:15–17","en":"Revelation 7:15-17","bk":"啟","ch":7,"v":[[15,"所以，他們在神寶座前，晝夜在他殿中事奉他。坐寶座的要用帳幕覆庇他們。"],[16,"他們不再飢，不再渴；日頭和炎熱也必不傷害他們。"],[17,"因為寶座中的羔羊必牧養他們，領他們到生命水的泉源；神也必擦去他們一切的眼淚。"]]},"Rev8:3-4":{"zh":"啟示錄 8:3–4","en":"Revelation 8:3-4","bk":"啟","ch":8,"v":[[3,"另有一位天使拿著金香爐來，站在祭壇旁邊。有許多香賜給他，要和眾聖徒的祈禱一同獻在寶座前的金壇上。"],[4,"那香的煙和眾聖徒的祈禱從天使的手中一同升到神面前。"]]},"Rev11:15":{"zh":"啟示錄 11:15","en":"Revelation 11:15","bk":"啟","ch":11,"v":[[15,"第七位天使吹號，天上就有大聲音說：「世上的國成了我主和主基督的國；他要作王，直到永永遠遠。」"]]},"Rev12:11":{"zh":"啟示錄 12:11","en":"Revelation 12:11","bk":"啟","ch":12,"v":[[11,"弟兄勝過他，是因羔羊的血和自己所見證的道。他們雖至於死，也不愛惜性命。"]]},"Rev13:1-2":{"zh":"啟示錄 13:1–2","en":"Revelation 13:1-2","bk":"啟","ch":13,"v":[[1,"我又看見一個獸從海中上來，有十角七頭，在十角上戴著十個冠冕，七頭上有褻瀆的名號。"],[2,"我所看見的獸，形狀像豹，腳像熊的腳，口像獅子的口。那龍將自己的能力、座位，和大權柄都給了他。"]]},"Rev13:16-18":{"zh":"啟示錄 13:16–18","en":"Revelation 13:16-18","bk":"啟","ch":13,"v":[[16,"他又叫眾人，無論大小貧富，自主的為奴的，都在右手上或是在額上受一個印記。"],[17,"除了那受印記、有了獸名或有獸名數目的，都不得作買賣。"],[18,"在這裡有智慧：凡有聰明的，可以算計獸的數目，因為這是人的數目，他的數目是六百六十六。"]]},"Rev14:12":{"zh":"啟示錄 14:12","en":"Revelation 14:12","bk":"啟","ch":14,"v":[[12,"聖徒的忍耐就在此；他們是守神誡命和耶穌真道的。"]]},"Rev14:13":{"zh":"啟示錄 14:13","en":"Revelation 14:13","bk":"啟","ch":14,"v":[[13,"我聽見從天上有聲音說：「你要寫下：從今以後，在主裡面而死的人有福了！」聖靈說：「是的，他們息了自己的勞苦，作工的果效也隨著他們。」"]]},"Rev16:15":{"zh":"啟示錄 16:15","en":"Revelation 16:15","bk":"啟","ch":16,"v":[[15,"（看哪，我來像賊一樣。那警醒、看守衣服、免得赤身而行、叫人見他羞恥的有福了！）"]]},"Rev18:4":{"zh":"啟示錄 18:4","en":"Revelation 18:4","bk":"啟","ch":18,"v":[[4,"我又聽見從天上有聲音說：「我的民哪，你們要從那城出來，免得與她一同有罪，受她所受的災殃；"]]},"Rev18:11":{"zh":"啟示錄 18:11","en":"Revelation 18:11","bk":"啟","ch":18,"v":[[11,"地上的客商也都為她哭泣悲哀，因為沒有人再買他們的貨物了；"]]},"Rev19:9-10":{"zh":"啟示錄 19:9–10","en":"Revelation 19:9-10","bk":"啟","ch":19,"v":[[9,"天使吩咐我說：「你要寫上：凡被請赴羔羊之婚筵的有福了！」又對我說：「這是神真實的話。」"],[10,"我就俯伏在他腳前要拜他。他說：「千萬不可！我和你，並你那些為耶穌作見證的弟兄同是作僕人的，你要敬拜神。因為預言中的靈意乃是為耶穌作見證。」"]]},"Rev19:11-16":{"zh":"啟示錄 19:11–16","en":"Revelation 19:11-16","bk":"啟","ch":19,"v":[[11,"我觀看，見天開了。有一匹白馬；騎在馬上的，稱為誠信真實，他審判、爭戰都按著公義。"],[12,"他的眼睛如火焰，他頭上戴著許多冠冕；又有寫著的名字，除了他自己沒有人知道。"],[13,"他穿著濺了血的衣服；他的名稱為神之道。"],[14,"在天上的眾軍騎著白馬，穿著細麻衣，又白又潔，跟隨他。"],[15,"有利劍從他口中出來，可以擊殺列國。他必用鐵杖轄管他們，並要踹全能神烈怒的酒醡。"],[16,"在他衣服和大腿上有名寫著說：萬王之王，萬主之主。"]]},"Rev20:6":{"zh":"啟示錄 20:6","en":"Revelation 20:6","bk":"啟","ch":20,"v":[[6,"在頭一次復活有分的有福了，聖潔了！第二次的死在他們身上沒有權柄。他們必作神和基督的祭司，並要與基督一同作王一千年。"]]},"Rev20:11-12":{"zh":"啟示錄 20:11–12","en":"Revelation 20:11-12","bk":"啟","ch":20,"v":[[11,"我又看見一個白色的大寶座與坐在上面的；從他面前天地都逃避，再無可見之處了。"],[12,"我又看見死了的人，無論大小，都站在寶座前。案卷展開了，並且另有一卷展開，就是生命冊。死了的人都憑著這些案卷所記載的，照他們所行的受審判。"]]},"Rev21:1-5":{"zh":"啟示錄 21:1–5","en":"Revelation 21:1-5","bk":"啟","ch":21,"v":[[1,"我又看見一個新天新地；因為先前的天地已經過去了，海也不再有了。"],[2,"我又看見聖城新耶路撒冷由神那裡從天而降，預備好了，就如新婦妝飾整齊，等候丈夫。"],[3,"我聽見有大聲音從寶座出來說：「看哪，神的帳幕在人間。他要與人同住，他們要作他的子民。神要親自與他們同在，作他們的神。"],[4,"神要擦去他們一切的眼淚；不再有死亡，也不再有悲哀、哭號、疼痛，因為以前的事都過去了。」"],[5,"坐寶座的說：「看哪，我將一切都更新了！」又說：「你要寫上；因這些話是可信的，是真實的。」"]]},"Rev21:22-23":{"zh":"啟示錄 21:22–23","en":"Revelation 21:22-23","bk":"啟","ch":21,"v":[[22,"我未見城內有殿，因主─神─全能者和羔羊為城的殿。"],[23,"那城內又不用日月光照，因有神的榮耀光照，又有羔羊為城的燈。"]]},"Rev22:1-5":{"zh":"啟示錄 22:1–5","en":"Revelation 22:1-5","bk":"啟","ch":22,"v":[[1,"天使又指示我在城內街道當中一道生命水的河，明亮如水晶，從神和羔羊的寶座流出來。"],[2,"在河這邊與那邊有生命樹，結十二樣果子，每月都結果子；樹上的葉子乃為醫治萬民。"],[3,"以後再沒有咒詛；在城裡有神和羔羊的寶座；他的僕人都要事奉他，"],[4,"也要見他的面。他的名字必寫在他們的額上。"],[5,"不再有黑夜；他們也不用燈光、日光，因為主神要光照他們。他們要作王，直到永永遠遠。"]]},"Rev22:7":{"zh":"啟示錄 22:7","en":"Revelation 22:7","bk":"啟","ch":22,"v":[[7,"「看哪，我必快來！凡遵守這書上預言的有福了！」"]]},"Rev22:10":{"zh":"啟示錄 22:10","en":"Revelation 22:10","bk":"啟","ch":22,"v":[[10,"他又對我說：「不可封了這書上的預言，因為日期近了。"]]},"Rev22:12-14":{"zh":"啟示錄 22:12–14","en":"Revelation 22:12-14","bk":"啟","ch":22,"v":[[12,"「看哪，我必快來！賞罰在我，要照各人所行的報應他。"],[13,"我是阿拉法，我是俄梅戛；我是首先的，我是末後的；我是初，我是終。」"],[14,"那些洗淨自己衣服的有福了！可得權柄能到生命樹那裡，也能從門進城。"]]},"Rev22:16":{"zh":"啟示錄 22:16","en":"Revelation 22:16","bk":"啟","ch":22,"v":[[16,"「我─耶穌差遣我的使者為眾教會將這些事向你們證明。我是大衛的根，又是他的後裔。我是明亮的晨星。」"]]},"Rev22:17":{"zh":"啟示錄 22:17","en":"Revelation 22:17","bk":"啟","ch":22,"v":[[17,"聖靈和新婦都說：「來！」聽見的人也該說：「來！」口渴的人也當來；願意的，都可以白白取生命的水。"]]},"Rev22:18-19":{"zh":"啟示錄 22:18–19","en":"Revelation 22:18-19","bk":"啟","ch":22,"v":[[18,"我向一切聽見這書上預言的作見證，若有人在這預言上加添甚麼，神必將寫在這書上的災禍加在他身上；"],[19,"這書上的預言，若有人刪去甚麼，神必從這書上所寫的生命樹和聖城刪去他的分。"]]},"Rev22:20-21":{"zh":"啟示錄 22:20–21","en":"Revelation 22:20-21","bk":"啟","ch":22,"v":[[20,"證明這事的說：「是了，我必快來！」阿們！主耶穌啊，我願你來！"],[21,"願主耶穌的恩惠常與眾聖徒同在。阿們！"]]},"Gen3:21-24":{"zh":"創世記 3:21–24","en":"Genesis 3:21-24","bk":"創","ch":3,"v":[[21,"耶和華神為亞當和他妻子用皮子做衣服給他們穿。"],[22,"耶和華神說：「那人已經與我們相似，能知道善惡。現在恐怕他伸手又摘生命樹的果子吃，就永遠活著。」"],[23,"耶和華神便打發他出伊甸園去，耕種他所自出之土。"],[24,"於是把他趕出去了；又在伊甸園的東邊安設基路伯和四面轉動發火焰的劍，要把守生命樹的道路。"]]},"Gen49:9":{"zh":"創世記 49:9","en":"Genesis 49:9","bk":"創","ch":49,"v":[[9,"猶大是個小獅子；我兒啊，你抓了食便上去。你屈下身去，臥如公獅，蹲如母獅，誰敢惹你？"]]},"Exod25:8":{"zh":"出埃及記 25:8","en":"Exodus 25:8","bk":"出","ch":25,"v":[[8,"又當為我造聖所，使我可以住在他們中間。"]]},"Deut4:2":{"zh":"申命記 4:2","en":"Deuteronomy 4:2","bk":"申","ch":4,"v":[[2,"所吩咐你們的話，你們不可加添，也不可刪減，好叫你們遵守我所吩咐的，就是耶和華─你們神的命令。"]]},"Deut29:29":{"zh":"申命記 29:29","en":"Deuteronomy 29:29","bk":"申","ch":29,"v":[[29,"隱祕的事是屬耶和華─我們神的；惟有明顯的事是永遠屬我們和我們子孫的，好叫我們遵行這律法上的一切話。"]]},"Job16:2":{"zh":"約伯記 16:2","en":"Job 16:2","bk":"伯","ch":16,"v":[[2,"這樣的話我聽了許多；你們安慰人，反叫人愁煩。"]]},"Ps23:4":{"zh":"詩篇 23:4","en":"Psalm 23:4","bk":"詩","ch":23,"v":[[4,"我雖然行過死蔭的幽谷，也不怕遭害，因為你與我同在；你的杖，你的竿，都安慰我。"]]},"Isa6:1-3":{"zh":"以賽亞書 6:1–3","en":"Isaiah 6:1-3","bk":"賽","ch":6,"v":[[1,"當烏西雅王崩的那年，我見主坐在高高的寶座上。他的衣裳垂下，遮滿聖殿。"],[2,"其上有撒拉弗侍立，各有六個翅膀：用兩個翅膀遮臉，兩個翅膀遮腳，兩個翅膀飛翔；"],[3,"彼此呼喊說：聖哉！聖哉！聖哉！萬軍之耶和華，他的榮光充滿全地！"]]},"Isa22:22":{"zh":"以賽亞書 22:22","en":"Isaiah 22:22","bk":"賽","ch":22,"v":[[22,"我必將大衛家的鑰匙放在他肩頭上；他開，無人能關；他關，無人能開。"]]},"Isa53:7":{"zh":"以賽亞書 53:7","en":"Isaiah 53:7","bk":"賽","ch":53,"v":[[7,"他被欺壓，在受苦的時候卻不開口；他像羊羔被牽到宰殺之地，又像羊在剪毛的人手下無聲，他也是這樣不開口。"]]},"Ezek47:12":{"zh":"以西結書 47:12","en":"Ezekiel 47:12","bk":"結","ch":47,"v":[[12,"在河這邊與那邊的岸上必生長各類的樹木，其果可作食物，葉子不枯乾，果子不斷絕。每月必結新果子，因為這水是從聖所流出來的。樹上的果子必作食物，葉子乃為治病。"]]},"Dan12:4":{"zh":"但以理書 12:4","en":"Daniel 12:4","bk":"但","ch":12,"v":[[4,"但以理啊，你要隱藏這話，封閉這書，直到末時。必有多人來往奔跑，知識就必增長。"]]},"Zech4:2":{"zh":"撒迦利亞書 4:2","en":"Zechariah 4:2","bk":"亞","ch":4,"v":[[2,"他問我說：「你看見甚麼？」我說：「我看見一個純金的燈臺，頂上有燈盞，燈臺上有七盞燈，每盞有七個管子。"]]},"Matt5:44":{"zh":"馬太福音 5:44","en":"Matthew 5:44","bk":"太","ch":5,"v":[[44,"只是我告訴你們，要愛你們的仇敵，為那逼迫你們的禱告。"]]},"Matt7:24":{"zh":"馬太福音 7:24","en":"Matthew 7:24","bk":"太","ch":7,"v":[[24,"所以，凡聽見我這話就去行的，好比一個聰明人，把房子蓋在磐石上。"]]},"Matt24:6-8":{"zh":"馬太福音 24:6–8","en":"Matthew 24:6-8","bk":"太","ch":24,"v":[[6,"你們也要聽見打仗和打仗的風聲，總不要驚慌；因為這些事是必須有的，只是末期還沒有到。"],[7,"民要攻打民，國要攻打國；多處必有饑荒、地震。"],[8,"這都是災難的起頭。"]]},"Matt24:36":{"zh":"馬太福音 24:36","en":"Matthew 24:36","bk":"太","ch":24,"v":[[36,"「但那日子，那時辰，沒有人知道，連天上的使者也不知道，子也不知道，惟獨父知道。"]]},"Matt24:42-46":{"zh":"馬太福音 24:42–46","en":"Matthew 24:42-46","bk":"太","ch":24,"v":[[42,"所以，你們要警醒，因為不知道你們的主是哪一天來到。"],[43,"家主若知道幾更天有賊來，就必警醒，不容人挖透房屋；這是你們所知道的。"],[44,"所以，你們也要預備，因為你們想不到的時候，人子就來了。"],[45,"「誰是忠心有見識的僕人，為主人所派，管理家裡的人，按時分糧給他們呢？"],[46,"主人來到，看見他這樣行，那僕人就有福了。"]]},"Mark13:32":{"zh":"馬可福音 13:32","en":"Mark 13:32","bk":"可","ch":13,"v":[[32,"「但那日子，那時辰，沒有人知道，連天上的使者也不知道，子也不知道，惟有父知道。"]]},"Luke10:33-35":{"zh":"路加福音 10:33–35","en":"Luke 10:33-35","bk":"路","ch":10,"v":[[33,"惟有一個撒馬利亞人行路來到那裡，看見他就動了慈心，"],[34,"上前用油和酒倒在他的傷處，包裹好了，扶他騎上自己的牲口，帶到店裡去照應他。"],[35,"第二天拿出二錢銀子來，交給店主，說：『你且照應他；此外所費用的，我回來必還你。』"]]},"John1:29":{"zh":"約翰福音 1:29","en":"John 1:29","bk":"約","ch":1,"v":[[29,"次日，約翰看見耶穌來到他那裡，就說：「看哪，神的羔羊，除去世人罪孽的！"]]},"John9:1-3":{"zh":"約翰福音 9:1–3","en":"John 9:1-3","bk":"約","ch":9,"v":[[1,"耶穌過去的時候，看見一個人生來是瞎眼的。"],[2,"門徒問耶穌說：「拉比，這人生來是瞎眼的，是誰犯了罪？是這人呢？是他父母呢？」"],[3,"耶穌回答說：「也不是這人犯了罪，也不是他父母犯了罪，是要在他身上顯出神的作為來。"]]},"John11:21":{"zh":"約翰福音 11:21","en":"John 11:21","bk":"約","ch":11,"v":[[21,"馬大對耶穌說：「主啊，你若早在這裡，我兄弟必不死。"]]},"John11:32-35":{"zh":"約翰福音 11:32–35","en":"John 11:32-35","bk":"約","ch":11,"v":[[32,"馬利亞到了耶穌那裡，看見他，就俯伏在他腳前，說：「主啊，你若早在這裡，我兄弟必不死。」"],[33,"耶穌看見她哭，並看見與她同來的猶太人也哭，就心裡悲歎，又甚憂愁，"],[34,"便說：「你們把他安放在哪裡？」他們回答說：「請主來看。」"],[35,"耶穌哭了。"]]},"John13:34-35":{"zh":"約翰福音 13:34–35","en":"John 13:34-35","bk":"約","ch":13,"v":[[34,"我賜給你們一條新命令，乃是叫你們彼此相愛；我怎樣愛你們，你們也要怎樣相愛。"],[35,"你們若有彼此相愛的心，眾人因此就認出你們是我的門徒了。」"]]},"John16:33":{"zh":"約翰福音 16:33","en":"John 16:33","bk":"約","ch":16,"v":[[33,"我將這些事告訴你們，是要叫你們在我裡面有平安。在世上，你們有苦難；但你們可以放心，我已經勝了世界。」"]]},"Acts1:7-8":{"zh":"使徒行傳 1:7–8","en":"Acts 1:7-8","bk":"徒","ch":1,"v":[[7,"耶穌對他們說：「父憑著自己的權柄所定的時候、日期，不是你們可以知道的。"],[8,"但聖靈降臨在你們身上，你們就必得著能力，並要在耶路撒冷、猶太全地，和撒馬利亞，直到地極，作我的見證。」"]]},"Rom8:18":{"zh":"羅馬書 8:18","en":"Romans 8:18","bk":"羅","ch":8,"v":[[18,"我想，現在的苦楚若比起將來要顯於我們的榮耀就不足介意了。"]]},"Rom8:28-29":{"zh":"羅馬書 8:28–29","en":"Romans 8:28-29","bk":"羅","ch":8,"v":[[28,"我們曉得萬事都互相效力，叫愛神的人得益處，就是按他旨意被召的人。"],[29,"因為他預先所知道的人，就預先定下效法他兒子的模樣，使他兒子在許多弟兄中作長子。"]]},"Rom8:35-39":{"zh":"羅馬書 8:35–39","en":"Romans 8:35-39","bk":"羅","ch":8,"v":[[35,"誰能使我們與基督的愛隔絕呢？難道是患難嗎？是困苦嗎？是逼迫嗎？是飢餓嗎？是赤身露體嗎？是危險嗎？是刀劍嗎？"],[36,"如經上所記：「我們為你的緣故終日被殺；人看我們如將宰的羊。」"],[37,"然而，靠著愛我們的主，在這一切的事上已經得勝有餘了。"],[38,"因為我深信無論是死，是生，是天使，是掌權的，是有能的，是現在的事，是將來的事，"],[39,"是高處的，是低處的，是別的受造之物，都不能叫我們與神的愛隔絕；這愛是在我們的主基督耶穌裡的。"]]},"Rom12:15":{"zh":"羅馬書 12:15","en":"Romans 12:15","bk":"羅","ch":12,"v":[[15,"與喜樂的人要同樂；與哀哭的人要同哭。"]]},"1Cor10:11":{"zh":"哥林多前書 10:11","en":"1 Corinthians 10:11","bk":"林前","ch":10,"v":[[11,"他們遭遇這些事都要作為鑑戒，並且寫在經上，正是警戒我們這末世的人。"]]},"1Cor15:19":{"zh":"哥林多前書 15:19","en":"1 Corinthians 15:19","bk":"林前","ch":15,"v":[[19,"我們若靠基督只在今生有指望，就算比眾人更可憐。"]]},"1Cor15:54":{"zh":"哥林多前書 15:54","en":"1 Corinthians 15:54","bk":"林前","ch":15,"v":[[54,"這必朽壞的既變成不朽壞的，這必死的既變成不死的，那時經上所記「死被得勝吞滅」的話就應驗了。"]]},"2Cor4:17-18":{"zh":"哥林多後書 4:17–18","en":"2 Corinthians 4:17-18","bk":"林後","ch":4,"v":[[17,"我們這至暫至輕的苦楚，要為我們成就極重無比、永遠的榮耀。"],[18,"原來我們不是顧念所見的，乃是顧念所不見的；因為所見的是暫時的，所不見的是永遠的。"]]},"Gal6:2":{"zh":"加拉太書 6:2","en":"Galatians 6:2","bk":"加","ch":6,"v":[[2,"你們各人的重擔要互相擔當，如此，就完全了基督的律法。"]]},"Phil2:11":{"zh":"腓立比書 2:11","en":"Philippians 2:11","bk":"腓","ch":2,"v":[[11,"無不口稱耶穌基督為主，使榮耀歸與父神。"]]},"1Thess4:13":{"zh":"帖撒羅尼迦前書 4:13","en":"1 Thessalonians 4:13","bk":"帖前","ch":4,"v":[[13,"論到睡了的人，我們不願意弟兄們不知道，恐怕你們憂傷，像那些沒有指望的人一樣。"]]},"2Tim1:7":{"zh":"提摩太後書 1:7","en":"2 Timothy 1:7","bk":"提後","ch":1,"v":[[7,"因為神賜給我們，不是膽怯的心，乃是剛強、仁愛、謹守的心。"]]},"2Tim3:12":{"zh":"提摩太後書 3:12","en":"2 Timothy 3:12","bk":"提後","ch":3,"v":[[12,"不但如此，凡立志在基督耶穌裡敬虔度日的，也都要受逼迫。"]]},"Heb1:1-2":{"zh":"希伯來書 1:1–2","en":"Hebrews 1:1-2","bk":"來","ch":1,"v":[[1,"神既在古時藉著眾先知多次多方地曉諭列祖，"],[2,"就在這末世藉著他兒子曉諭我們；又早已立他為承受萬有的，也曾藉著他創造諸世界。"]]},"Heb4:15-16":{"zh":"希伯來書 4:15–16","en":"Hebrews 4:15-16","bk":"來","ch":4,"v":[[15,"因我們的大祭司並非不能體恤我們的軟弱。他也曾凡事受過試探，與我們一樣，只是他沒有犯罪。"],[16,"所以，我們只管坦然無懼地來到施恩的寶座前，為要得憐恤，蒙恩惠，作隨時的幫助。"]]},"Jas1:22":{"zh":"雅各書 1:22","en":"James 1:22","bk":"雅","ch":1,"v":[[22,"只是你們要行道，不要單單聽道，自己欺哄自己。"]]},"2Pet3:9":{"zh":"彼得後書 3:9","en":"2 Peter 3:9","bk":"彼後","ch":3,"v":[[9,"主所應許的尚未成就，有人以為他是耽延，其實不是耽延，乃是寬容你們，不願有一人沉淪，乃願人人都悔改。"]]},"2Pet3:11-12":{"zh":"彼得後書 3:11–12","en":"2 Peter 3:11-12","bk":"彼後","ch":3,"v":[[11,"這一切既然都要如此銷化，你們為人該當怎樣聖潔，怎樣敬虔，"],[12,"切切仰望神的日子來到。在那日，天被火燒就銷化了，有形質的都要被烈火鎔化。"]]},"1John2:18":{"zh":"約翰一書 2:18","en":"1 John 2:18","bk":"約壹","ch":2,"v":[[18,"小子們哪，如今是末時了。你們曾聽見說，那敵基督的要來，現在已經有好些敵基督的出來了；從此我們就知道如今是末時了。"]]},"1John3:18":{"zh":"約翰一書 3:18","en":"1 John 3:18","bk":"約壹","ch":3,"v":[[18,"小子們哪，我們相愛，不要只在言語和舌頭上，總要在行為和誠實上。"]]}};
+const bg = (en, ver) => `https://www.biblegateway.com/passage/?search=${encodeURIComponent(en)}&version=${ver}`;
+const fhl = v => `https://bible.fhl.net/new/read.php?chineses=${encodeURIComponent(v.bk)}&chap=${v.ch}`;
+const esc = s => s.replace(/[&<>"]/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
+const dlg = document.getElementById("dlg");
+function openRef(key){
+  const v = V[key]; if(!v) return;
+  document.getElementById("dlg-t").textContent = v.zh + "（和合本）";
+  document.getElementById("dlg-b").innerHTML = v.v.map(([n,t]) => `<sup>${n}</sup>${esc(t)}`).join(" ");
+  document.getElementById("dlg-f").innerHTML =
+    `<a href="${bg(v.en, BIBLE_VER)}" target="_blank" rel="noopener">Bible Gateway 新標點和合本</a>`+
+    `<a href="${bg(v.en, "CUV")}" target="_blank" rel="noopener">和合本 CUV</a>`+
+    `<a href="${bg(v.en, "KJV")}" target="_blank" rel="noopener">KJV</a>`+
+    `<a href="${fhl(v)}" target="_blank" rel="noopener">信望愛站本章</a>`+
+    `<small>${esc(v.en)}．經文依和合本整理，可點連結對照。</small>`;
+  if (dlg.showModal) dlg.showModal(); else dlg.setAttribute("open","");
+}
+document.addEventListener("click", e => {
+  const b = e.target.closest(".ref"); if (b) { openRef(b.dataset.r); return; }
+  if (e.target === dlg) dlg.close();
+});
+document.getElementById("dlg-x").addEventListener("click", () => dlg.close());
+
+// 參考資料：依出現順序去重
+(function(){
+  const seen = new Set(), ol = document.getElementById("ref-list");
+  document.querySelectorAll("main .ref").forEach(b => {
+    const k = b.dataset.r; if (seen.has(k) || !V[k]) return; seen.add(k);
+    const v = V[k], li = document.createElement("li");
+    li.innerHTML = `${esc(v.zh)} <span class="lk"><a href="${bg(v.en, BIBLE_VER)}" target="_blank" rel="noopener">Bible Gateway</a><a href="${fhl(v)}" target="_blank" rel="noopener">信望愛</a></span>`;
+    ol.appendChild(li);
+  });
+})();
+
+// 進度條與導覽
+const prog = document.getElementById("progress");
+const links = [...document.querySelectorAll("nav.toc a")];
+const secs = links.map(a => document.querySelector(a.getAttribute("href")));
+function onScroll(){
+  const h = document.documentElement;
+  prog.style.width = (h.scrollTop / Math.max(1, h.scrollHeight - h.clientHeight) * 100) + "%";
+  let cur = -1;
+  secs.forEach((s,i) => { if (s && s.getBoundingClientRect().top < 120) cur = i; });
+  links.forEach((a,i) => a.classList.toggle("on", i === cur));
+  if (cur >= 0) { const a = links[cur]; const n = a.parentElement; if (a.offsetLeft < n.scrollLeft || a.offsetLeft + a.offsetWidth > n.scrollLeft + n.clientWidth) n.scrollLeft = a.offsetLeft - 20; }
+}
+addEventListener("scroll", onScroll, {passive:true}); onScroll();
+
+// 捲動淡入
+const fades = document.querySelectorAll(".fade");
+if (matchMedia("(prefers-reduced-motion: reduce)").matches || !("IntersectionObserver" in window)) {
+  fades.forEach(el => el.classList.add("in"));
+} else {
+  const io = new IntersectionObserver(es => es.forEach(en => { if (en.isIntersecting) { en.target.classList.add("in"); io.unobserve(en.target); } }), {rootMargin:"0px 0px -8% 0px"});
+  fades.forEach(el => io.observe(el));
+}
+addEventListener("beforeprint", () => fades.forEach(el => el.classList.add("in")));
+</script>
+</body>
+</html>
