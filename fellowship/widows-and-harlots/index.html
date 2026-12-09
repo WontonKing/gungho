@@ -1,0 +1,514 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>聖經中的寡婦與妓女</title>
+<meta name="description" content="從律法對寡婦的眷顧，到喇合、她瑪與彌賽亞家譜中的恩典：分清經文直述與歷史推論，看見神的公義、聖潔與救贖。">
+<meta property="og:type" content="article">
+<meta property="og:title" content="聖經中的寡婦與妓女">
+<meta property="og:description" content="聖經真理、神學脈絡與歷史處境">
+<meta property="og:url" content="https://www.gungho.idv.tw/fellowship/widows-and-harlots/">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;500;700&family=Noto+Serif+TC:wght@500;700;900&display=swap" rel="stylesheet">
+<style>
+:root{
+  --bg:#FBF8F1; --ink:#2E2A24; --muted:#6B6358; --line:#E6DDCB; --card:#FFFDF8;
+  --gold:#B8893B; --gold-soft:#F3E6C8; --sky:#5E8FBF; --sky-soft:#E3EDF6;
+  --clay:#B9562F; --clay-soft:#F6E2D8; --olive:#6F8A5A; --olive-soft:#E7EEDD;
+  --serif:"Noto Serif TC","Noto Serif CJK TC","Songti TC",serif;
+  --sans:"Noto Sans TC","Noto Sans CJK TC","PingFang TC","Microsoft JhengHei",sans-serif;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:64px}
+body{margin:0;font-family:var(--sans);color:var(--ink);line-height:1.85;font-size:17px;
+  background:var(--bg);
+  background-image:radial-gradient(1200px 600px at 85% -10%,rgba(184,137,59,.13),transparent 60%),
+    radial-gradient(900px 500px at -10% 20%,rgba(94,143,191,.10),transparent 60%);
+  background-attachment:fixed;overflow-x:hidden}
+#progress{position:fixed;top:0;left:0;height:3px;width:0;background:linear-gradient(90deg,var(--gold),var(--sky));z-index:60}
+header.top{position:sticky;top:0;z-index:50;background:rgba(251,248,241,.92);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+.top .in{max-width:1080px;margin:auto;display:flex;align-items:center;gap:14px;padding:8px 18px}
+.brand{font-family:var(--serif);font-weight:700;color:var(--ink);text-decoration:none;white-space:nowrap;font-size:16px}
+.brand span{color:var(--gold)}
+nav.toc{display:flex;gap:4px;overflow-x:auto;scrollbar-width:none;flex:1}
+nav.toc::-webkit-scrollbar{display:none}
+nav.toc a{font-size:14px;color:var(--muted);text-decoration:none;padding:4px 10px;border-radius:999px;white-space:nowrap}
+nav.toc a:hover,nav.toc a.on{background:var(--gold-soft);color:var(--ink)}
+main{max-width:860px;margin:auto;padding:0 20px 40px}
+.hero{text-align:center;padding:88px 0 56px;position:relative}
+.hero:before{content:"";position:absolute;left:50%;top:40px;width:420px;height:420px;max-width:90vw;transform:translateX(-50%);
+  background:radial-gradient(circle,rgba(243,230,200,.95),rgba(243,230,200,0) 68%);z-index:-1}
+.eyebrow{display:inline-block;font-size:14px;letter-spacing:.2em;color:var(--gold);border:1px solid var(--gold);border-radius:999px;padding:2px 14px}
+.hero h1{font-family:var(--serif);font-weight:900;font-size:clamp(34px,7vw,56px);line-height:1.25;margin:22px 0 10px;letter-spacing:.04em}
+.hero .sub{font-family:var(--serif);font-size:clamp(17px,3vw,21px);color:var(--muted);margin:0}
+.hero .verse{max-width:560px;margin:34px auto 0;font-family:var(--serif);color:var(--ink);font-size:18px}
+.hero .verse small{display:block;margin-top:6px}
+section{padding:44px 0 18px;border-top:1px dashed var(--line)}
+section:first-of-type{border-top:0}
+.kicker{font-size:13px;letter-spacing:.18em;color:var(--sky);font-weight:700}
+h2{font-family:var(--serif);font-size:clamp(25px,4.6vw,33px);line-height:1.35;margin:6px 0 18px}
+h3{font-family:var(--serif);font-size:21px;margin:30px 0 10px;color:#3b3329}
+h4{font-family:var(--serif);font-size:18px;margin:18px 0 6px}
+p{margin:10px 0}
+blockquote{margin:14px 0;padding:12px 18px;background:var(--card);border-left:4px solid var(--sky);border-radius:0 12px 12px 0;font-family:var(--serif)}
+.card{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:16px 20px;margin:14px 0;box-shadow:0 1px 0 rgba(0,0,0,.02)}
+.card h4{margin-top:4px}
+.grid2{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+.grid2 .card{margin:0}
+.ctx{border-top:4px solid var(--sky)}
+.app{border-top:4px solid var(--olive)}
+.ctx .lab,.app .lab{font-size:13px;font-weight:700;letter-spacing:.12em}
+.ctx .lab{color:var(--sky)} .app .lab{color:var(--olive)}
+ul,ol{padding-left:1.3em;margin:8px 0}
+li{margin:5px 0}
+.steps{counter-reset:s;display:grid;gap:12px;margin:16px 0}
+.step{position:relative;background:var(--card);border:1px solid var(--line);border-radius:14px;padding:14px 18px 14px 62px}
+.step:before{counter-increment:s;content:counter(s);position:absolute;left:16px;top:14px;width:32px;height:32px;border-radius:50%;
+  background:var(--gold-soft);color:var(--gold);font-family:var(--serif);font-weight:900;display:grid;place-items:center}
+.step b{font-family:var(--serif)}
+.pills{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin:14px 0}
+.pill{background:var(--sky-soft);color:#2f5a84;border-radius:999px;padding:4px 14px;font-size:15px}
+.pill.g{background:var(--gold-soft);color:#7a5a20}.pill.o{background:var(--olive-soft);color:#4b6338}.pill.c{background:var(--clay-soft);color:#8a3d1f}
+.arrow{color:var(--muted)}
+.takeaway{margin:22px 0 8px;padding:6px 0 6px 18px;border-left:4px solid var(--gold);font-family:var(--serif);font-weight:700;font-size:18.5px}
+.aside{margin:16px 0;padding:10px 16px;border:1.5px dashed var(--gold);border-radius:12px;font-size:15px;color:var(--muted);background:rgba(243,230,200,.25)}
+.aside:before{content:"旁白　";color:var(--gold);font-weight:700}
+.note{font-size:15px;color:var(--muted)}
+.warn{background:var(--clay-soft);border:1px solid #ecc7b5;border-radius:14px;padding:12px 18px;margin:14px 0}
+.warn b{color:var(--clay)}
+.tbl{overflow-x:auto;margin:14px 0;border:1px solid var(--line);border-radius:14px;background:var(--card)}
+table{border-collapse:collapse;width:100%;font-size:15.5px}
+th,td{padding:10px 12px;border-bottom:1px solid var(--line);text-align:left;vertical-align:top}
+th{background:var(--gold-soft);font-family:var(--serif);white-space:nowrap}
+tr:last-child td{border-bottom:0}
+.ref{font:inherit;font-size:.86em;border:1px solid #c9d9ea;background:var(--sky-soft);color:#2f5a84;border-radius:6px;padding:0 6px;margin:0 2px;cursor:pointer;line-height:1.6;white-space:nowrap}
+.ref:hover,.ref:focus-visible{background:#cfe0f0;outline:2px solid var(--sky);outline-offset:1px}
+.he{font-family:"SBL Hebrew","Ezra SIL","Times New Roman",serif;font-size:1.1em}
+figure.illus{margin:26px 0;background:var(--card);border:1px solid var(--line);border-radius:18px;overflow:hidden;position:relative}
+figure.illus svg{display:block;width:100%;height:auto}
+figure.illus:after{content:"象徵示意";position:absolute;right:12px;top:10px;font-size:12px;color:var(--muted);background:rgba(255,253,248,.85);padding:1px 8px;border-radius:999px}
+figure.illus figcaption{padding:10px 16px 12px;font-size:15px;color:var(--muted);border-top:1px solid var(--line)}
+.reflect{background:var(--olive-soft);border-radius:16px;padding:16px 22px;margin:18px 0}
+.reflect h4{margin-top:2px;color:#4b6338}
+.prayer{background:linear-gradient(135deg,#fffaf0,#f3e6c8);border:1px solid #e8d4a8;border-radius:18px;padding:20px 24px;margin:20px 0;font-family:var(--serif)}
+.prayer h4{color:var(--gold);margin-top:0}
+.chips{display:flex;flex-wrap:wrap;gap:4px 2px;margin:6px 0 12px}
+dialog{border:0;border-radius:18px;padding:0;max-width:min(640px,92vw);width:100%;box-shadow:0 24px 60px rgba(46,42,36,.25);background:var(--card);color:var(--ink)}
+dialog::backdrop{background:rgba(46,42,36,.35)}
+.dlg-h{display:flex;justify-content:space-between;align-items:center;padding:14px 20px;border-bottom:1px solid var(--line);background:var(--gold-soft)}
+.dlg-h h3{margin:0;font-size:20px}
+.dlg-h small{color:var(--muted);font-family:var(--sans);font-weight:400;font-size:13px;margin-left:8px}
+.dlg-x{border:0;background:none;font-size:26px;cursor:pointer;color:var(--muted);line-height:1}
+.dlg-b{padding:14px 20px;max-height:58vh;overflow:auto;font-family:var(--serif);font-size:17px}
+.dlg-b sup{color:var(--gold);font-family:var(--sans);font-weight:700;margin-right:3px}
+.dlg-b .more{font-family:var(--sans);font-size:14px;color:var(--clay);margin-top:10px}
+.dlg-f{padding:10px 20px 16px;display:flex;flex-wrap:wrap;gap:8px;border-top:1px solid var(--line)}
+.dlg-f a{font-size:14px;text-decoration:none;color:#2f5a84;background:var(--sky-soft);padding:3px 12px;border-radius:999px}
+.dlg-f a.main{background:var(--sky);color:#fff}
+footer{max-width:860px;margin:auto;padding:30px 20px 60px;border-top:1px solid var(--line)}
+footer h2{font-size:24px}
+#scripture-list{columns:2;column-gap:28px;font-size:15px;padding-left:1.2em}
+#scripture-list li{break-inside:avoid}
+footer a{color:#2f5a84}
+.biblio li{font-size:15px}
+.fin{text-align:center;color:var(--muted);font-size:14px;margin-top:30px}
+.fade{opacity:0;transform:translateY(14px);transition:opacity .7s ease,transform .7s ease}
+.fade.in{opacity:1;transform:none}
+@media (max-width:680px){
+  body{font-size:16px}
+  .grid2{grid-template-columns:1fr}
+  #scripture-list{columns:1}
+  .brand{font-size:14px}
+  .hero{padding:60px 0 40px}
+}
+@media (prefers-reduced-motion:reduce){
+  html{scroll-behavior:auto}
+  .fade{opacity:1;transform:none;transition:none}
+}
+@media print{
+  header.top,#progress,dialog{display:none!important}
+  body{background:#fff;font-size:12pt}
+  .fade{opacity:1;transform:none}
+  section{break-inside:auto;border-top:0}
+  .card,figure.illus,.step{break-inside:avoid}
+  .ref{border:0;background:none;padding:0;color:#2f5a84}
+}
+</style>
+</head>
+<body>
+<div id="progress"></div>
+<header class="top"><div class="in">
+  <a class="brand" href="#top"><span>✦</span> 寡婦與妓女</a>
+  <nav class="toc" aria-label="章節導覽">
+    <a href="#intro">導言</a><a href="#widow">寡婦</a><a href="#ruth">路得</a><a href="#faith">信心典範</a>
+    <a href="#harlot">妓女</a><a href="#rahab">喇合</a><a href="#jesus">耶穌</a><a href="#cross">交集</a>
+    <a href="#tamar">她瑪</a><a href="#line">家譜</a><a href="#bounds">界線</a><a href="#church">實踐</a><a href="#end">結論</a><a href="#refs">參考</a>
+  </nav>
+</div></header>
+
+<main id="top">
+<div class="hero">
+  <span class="eyebrow">查經專題｜舊約・新約</span>
+  <h1>聖經中的寡婦與妓女</h1>
+  <p class="sub">聖經真理、神學脈絡與歷史處境</p>
+  <p class="verse">「神在他的聖所作孤兒的父，作寡婦的伸冤者。」<small><button class="ref" data-r="Ps 68:5">詩 68:5</button></small>
+  「只是罪在哪裏顯多，恩典就更顯多了。」<small><button class="ref" data-r="Rom 5:20">羅 5:20</button></small></p>
+</div>
+
+<section id="intro" class="fade">
+  <div class="kicker">導言</div>
+  <h2>讀這兩群邊緣女性之前，先記住五件事</h2>
+  <p>寡婦與妓女都是古代社會的邊緣女性，但聖經對她們的論述重點並不相同。研讀時要分清「聖經直接啟示的真理」與「現代社會學或歷史學者的背景推論」：既不把處境的悲情當成道德上的無罪，也不用律法主義遮蓋神的救贖恩典。</p>
+  <div class="steps">
+    <div class="step"><b>經文直述和背景推論要分開。</b>聖經並未記載或統計古代以色列的妓女「多數」出自寡婦或弱勢婦女。這是學者依古代父權社會中無依女性的經濟脆弱所作的合理推論，應標明為歷史文化背景，而非聖經定論。</div>
+    <div class="step"><b>寡婦：神的公義與盟約慈愛。</b>寡婦在律法中與孤兒、寄居者並列為弱勢群體；欺壓寡婦，就是直接觸犯神的公義 <button class="ref" data-r="Exod 22:22-24">出 22:22–24</button>。核心是神的聖潔公義、盟約的慈愛（<i>Chesed</i>）與群體的保護責任。</div>
+    <div class="step"><b>妓女：罪是真實的，恩典更大。</b>聖經嚴格定罪賣淫與淫亂，視之為破壞神聖盟約與身體聖潔的罪；但在救贖歷史中，神也藉喇合等人顯明「罪在哪裏顯多，恩典就更顯多」<button class="ref" data-r="Rom 5:20">羅 5:20</button>。她們蒙拯救，不是因為職業被合理化；喇合的信心有明文記載，她離開原職業的過程則沒有記載。</div>
+    <div class="step"><b>分清經文人物的身分。</b>《約翰福音》8章的婦人是「行淫時被拿」，犯的是姦淫（破壞婚姻盟約），不是職業妓女 <button class="ref" data-r="John 8:3-4">約 8:3–4</button>。《路加福音》7章「有罪的女人」，部分傳統推測她的背景涉及賣淫，但經文沒有證實 <button class="ref" data-r="Luke 7:37">路 7:37</button>。</div>
+    <div class="step"><b>她瑪與喇合在救恩史中的位置。</b>她瑪不是職業妓女，而是為了爭取叔嫂婚（Levirate Marriage）應有的公義而喬裝；喇合是迦南外邦的妓女，因敬畏耶和華成為信心的見證。兩人都被列入彌賽亞的家譜 <button class="ref" data-r="Matt 1:3">太 1:3</button> <button class="ref" data-r="Matt 1:5">太 1:5</button>，顯明神的恩典超越血統、性別與過往的罪污。</div>
+  </div>
+</section>
+
+<section id="widow" class="fade">
+  <div class="kicker">第一部　寡婦</div>
+  <h2>神公義與盟約慈愛的試金石</h2>
+  <h3>原文字義</h3>
+  <p>希伯來文「寡婦」是 <span class="he" lang="he" dir="rtl">אַלְמָנָה</span>（<i>Almanah</i>，H490），通常詞義就是「寡婦」。有人把它的字源連到「沉默」，但這個說法並不確定，不宜據此推導寡婦的法律地位。在古近東的父權農耕社會裡，女性的經濟保障、法律地位與安全高度依附父親或丈夫；丈夫離世而又沒有成年兒子奉養時，寡婦很容易陷入孤立與貧困。</p>
+  <p>新約希臘文用 <i>χήρα</i>（<i>Chēra</i>，G5503），通常指喪偶的婦女；並不是每位寡婦都獨居或貧窮。</p>
+  <h3>神親自作寡婦的伸冤者</h3>
+  <blockquote>「他為孤兒寡婦伸冤，又憐愛寄居的，賜給他衣食。」<button class="ref" data-r="Deut 10:18">申 10:18</button></blockquote>
+  <p>詩篇同樣稱神「作寡婦的伸冤者」<button class="ref" data-r="Ps 68:5">詩 68:5</button>，又說「耶和華保護寄居的，扶持孤兒和寡婦，卻使惡人的道路彎曲」<button class="ref" data-r="Ps 146:9">詩 146:9</button>。</p>
+  <h3>摩西律法中的保護網</h3>
+  <p>神不只在情感上憐憫寡婦，也在律法中設立具體的保障，禁止欺壓，並要百姓在收割與節期中主動供應她們：</p>
+  <div class="grid2">
+    <div class="card"><h4>禁止欺壓與典當</h4><p>不可苦待寡婦孤兒，否則神必聽他們的哀聲而發烈怒 <button class="ref" data-r="Exod 22:22-24">出 22:22–24</button>；也不可拿寡婦的衣裳作當頭 <button class="ref" data-r="Deut 24:17">申 24:17</button>。</p></div>
+    <div class="card"><h4>拾取遺穗</h4><p>收割莊稼、打橄欖、摘葡萄時，不可回頭拾取遺落的，要留給寄居的、孤兒和寡婦 <button class="ref" data-r="Deut 24:19-22">申 24:19–22</button>。</p></div>
+    <div class="card"><h4>第三年的十分之一</h4><p>每逢第三年，把土產的十分之一積存在城中，供利未人、寄居的、孤兒和寡婦吃得飽足 <button class="ref" data-r="Deut 14:28-29">申 14:28–29</button> <button class="ref" data-r="Deut 26:12-13">申 26:12–13</button>。</p></div>
+    <div class="card"><h4>叔嫂婚制</h4><p>兄弟同居，一人死了沒有兒子，他的兄弟要娶寡嫂，所生長子歸在死兄名下 <button class="ref" data-r="Deut 25:5-10">申 25:5–10</button>。經文明言的目的是延續死者的名；寡婦得供養與庇護，是可能的社會功能。</p></div>
+  </div>
+  <div class="aside">古代版的「食物銀行」不設在城裡，而是設在田邊：貨架就是收割後刻意留下的麥穗，連領取資格都寫在律法裡。</div>
+  <figure class="illus"><svg viewBox="0 0 800 340" xmlns="http://www.w3.org/2000/svg" role="img" aria-hidden="true"><defs><linearGradient id="gS" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#FBF1DA"/><stop offset="1" stop-color="#E8F0F6"/></linearGradient><radialGradient id="gSun"><stop offset="0" stop-color="#FFF3CF"/><stop offset=".55" stop-color="#F3D89A"/><stop offset="1" stop-color="#F3D89A" stop-opacity="0"/></radialGradient><linearGradient id="gF" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#EBD49A"/><stop offset="1" stop-color="#D9B86E"/></linearGradient></defs><rect width="800" height="340" fill="url(#gS)"/><circle cx="600" cy="92" r="90" fill="url(#gSun)"/><circle cx="600" cy="92" r="34" fill="#FBE7B0"/><path d="M0 190 Q140 150 300 178 T620 168 T800 180 V340 H0Z" fill="#E1EAD6"/><path d="M0 212 Q200 196 420 206 T800 200 V340 H0Z" fill="url(#gF)"/><path d="M0 226 Q400 220 800 226" stroke="#C9A55C" stroke-width="1.2" fill="none" opacity=".55"/><path d="M0 242 Q400 236 800 242" stroke="#C9A55C" stroke-width="1.2" fill="none" opacity=".55"/><path d="M0 258 Q400 252 800 258" stroke="#C9A55C" stroke-width="1.2" fill="none" opacity=".55"/><path d="M0 274 Q400 268 800 274" stroke="#C9A55C" stroke-width="1.2" fill="none" opacity=".55"/><path d="M0 290 Q400 284 800 290" stroke="#C9A55C" stroke-width="1.2" fill="none" opacity=".55"/><path d="M0 306 Q400 300 800 306" stroke="#C9A55C" stroke-width="1.2" fill="none" opacity=".55"/><path d="M0 322 Q400 316 800 322" stroke="#C9A55C" stroke-width="1.2" fill="none" opacity=".55"/><path d="M0 338 Q400 332 800 338" stroke="#C9A55C" stroke-width="1.2" fill="none" opacity=".55"/><line x1="628" y1="300" x2="631" y2="150" stroke="#B98F3E" stroke-width="2"/><ellipse cx="631" cy="142" rx="3.6" ry="11" fill="#D2A44E"/><line x1="637" y1="300" x2="640" y2="156" stroke="#B98F3E" stroke-width="2"/><ellipse cx="640" cy="148" rx="3.6" ry="11" fill="#D2A44E"/><line x1="646" y1="300" x2="649" y2="162" stroke="#B98F3E" stroke-width="2"/><ellipse cx="649" cy="154" rx="3.6" ry="11" fill="#D2A44E"/><line x1="655" y1="300" x2="658" y2="168" stroke="#B98F3E" stroke-width="2"/><ellipse cx="658" cy="160" rx="3.6" ry="11" fill="#D2A44E"/><line x1="664" y1="300" x2="667" y2="150" stroke="#B98F3E" stroke-width="2"/><ellipse cx="667" cy="142" rx="3.6" ry="11" fill="#D2A44E"/><line x1="673" y1="300" x2="676" y2="156" stroke="#B98F3E" stroke-width="2"/><ellipse cx="676" cy="148" rx="3.6" ry="11" fill="#D2A44E"/><line x1="682" y1="300" x2="685" y2="162" stroke="#B98F3E" stroke-width="2"/><ellipse cx="685" cy="154" rx="3.6" ry="11" fill="#D2A44E"/><line x1="691" y1="300" x2="694" y2="168" stroke="#B98F3E" stroke-width="2"/><ellipse cx="694" cy="160" rx="3.6" ry="11" fill="#D2A44E"/><line x1="700" y1="300" x2="703" y2="150" stroke="#B98F3E" stroke-width="2"/><ellipse cx="703" cy="142" rx="3.6" ry="11" fill="#D2A44E"/><line x1="709" y1="300" x2="712" y2="156" stroke="#B98F3E" stroke-width="2"/><ellipse cx="712" cy="148" rx="3.6" ry="11" fill="#D2A44E"/><line x1="718" y1="300" x2="721" y2="162" stroke="#B98F3E" stroke-width="2"/><ellipse cx="721" cy="154" rx="3.6" ry="11" fill="#D2A44E"/><line x1="727" y1="300" x2="730" y2="168" stroke="#B98F3E" stroke-width="2"/><ellipse cx="730" cy="160" rx="3.6" ry="11" fill="#D2A44E"/><line x1="736" y1="300" x2="739" y2="150" stroke="#B98F3E" stroke-width="2"/><ellipse cx="739" cy="142" rx="3.6" ry="11" fill="#D2A44E"/><line x1="745" y1="300" x2="748" y2="156" stroke="#B98F3E" stroke-width="2"/><ellipse cx="748" cy="148" rx="3.6" ry="11" fill="#D2A44E"/><line x1="754" y1="300" x2="757" y2="162" stroke="#B98F3E" stroke-width="2"/><ellipse cx="757" cy="154" rx="3.6" ry="11" fill="#D2A44E"/><line x1="763" y1="300" x2="766" y2="168" stroke="#B98F3E" stroke-width="2"/><ellipse cx="766" cy="160" rx="3.6" ry="11" fill="#D2A44E"/><line x1="772" y1="300" x2="775" y2="150" stroke="#B98F3E" stroke-width="2"/><ellipse cx="775" cy="142" rx="3.6" ry="11" fill="#D2A44E"/><line x1="781" y1="300" x2="784" y2="156" stroke="#B98F3E" stroke-width="2"/><ellipse cx="784" cy="148" rx="3.6" ry="11" fill="#D2A44E"/><line x1="790" y1="300" x2="793" y2="162" stroke="#B98F3E" stroke-width="2"/><ellipse cx="793" cy="154" rx="3.6" ry="11" fill="#D2A44E"/><line x1="799" y1="300" x2="802" y2="168" stroke="#B98F3E" stroke-width="2"/><ellipse cx="802" cy="160" rx="3.6" ry="11" fill="#D2A44E"/><line x1="323.0" y1="282" x2="316" y2="226" stroke="#B88A3A" stroke-width="2.4"/><ellipse cx="316" cy="220" rx="3.4" ry="9" fill="#CFA049"/><line x1="325.0" y1="282" x2="320" y2="226" stroke="#B88A3A" stroke-width="2.4"/><ellipse cx="320" cy="220" rx="3.4" ry="9" fill="#CFA049"/><line x1="327.0" y1="282" x2="324" y2="226" stroke="#B88A3A" stroke-width="2.4"/><ellipse cx="324" cy="220" rx="3.4" ry="9" fill="#CFA049"/><line x1="329.0" y1="282" x2="328" y2="226" stroke="#B88A3A" stroke-width="2.4"/><ellipse cx="328" cy="220" rx="3.4" ry="9" fill="#CFA049"/><line x1="331.0" y1="282" x2="332" y2="226" stroke="#B88A3A" stroke-width="2.4"/><ellipse cx="332" cy="220" rx="3.4" ry="9" fill="#CFA049"/><line x1="333.0" y1="282" x2="336" y2="226" stroke="#B88A3A" stroke-width="2.4"/><ellipse cx="336" cy="220" rx="3.4" ry="9" fill="#CFA049"/><line x1="335.0" y1="282" x2="340" y2="226" stroke="#B88A3A" stroke-width="2.4"/><ellipse cx="340" cy="220" rx="3.4" ry="9" fill="#CFA049"/><line x1="337.0" y1="282" x2="344" y2="226" stroke="#B88A3A" stroke-width="2.4"/><ellipse cx="344" cy="220" rx="3.4" ry="9" fill="#CFA049"/><rect x="318" y="252" width="24" height="7" rx="3" fill="#8F6A2C"/><line x1="423.0" y1="282" x2="416" y2="226" stroke="#B88A3A" stroke-width="2.4"/><ellipse cx="416" cy="220" rx="3.4" ry="9" fill="#CFA049"/><line x1="425.0" y1="282" x2="420" y2="226" stroke="#B88A3A" stroke-width="2.4"/><ellipse cx="420" cy="220" rx="3.4" ry="9" fill="#CFA049"/><line x1="427.0" y1="282" x2="424" y2="226" stroke="#B88A3A" stroke-width="2.4"/><ellipse cx="424" cy="220" rx="3.4" ry="9" fill="#CFA049"/><line x1="429.0" y1="282" x2="428" y2="226" stroke="#B88A3A" stroke-width="2.4"/><ellipse cx="428" cy="220" rx="3.4" ry="9" fill="#CFA049"/><line x1="431.0" y1="282" x2="432" y2="226" stroke="#B88A3A" stroke-width="2.4"/><ellipse cx="432" cy="220" rx="3.4" ry="9" fill="#CFA049"/><line x1="433.0" y1="282" x2="436" y2="226" stroke="#B88A3A" stroke-width="2.4"/><ellipse cx="436" cy="220" rx="3.4" ry="9" fill="#CFA049"/><line x1="435.0" y1="282" x2="440" y2="226" stroke="#B88A3A" stroke-width="2.4"/><ellipse cx="440" cy="220" rx="3.4" ry="9" fill="#CFA049"/><line x1="437.0" y1="282" x2="444" y2="226" stroke="#B88A3A" stroke-width="2.4"/><ellipse cx="444" cy="220" rx="3.4" ry="9" fill="#CFA049"/><rect x="418" y="252" width="24" height="7" rx="3" fill="#8F6A2C"/><line x1="523.0" y1="282" x2="516" y2="226" stroke="#B88A3A" stroke-width="2.4"/><ellipse cx="516" cy="220" rx="3.4" ry="9" fill="#CFA049"/><line x1="525.0" y1="282" x2="520" y2="226" stroke="#B88A3A" stroke-width="2.4"/><ellipse cx="520" cy="220" rx="3.4" ry="9" fill="#CFA049"/><line x1="527.0" y1="282" x2="524" y2="226" stroke="#B88A3A" stroke-width="2.4"/><ellipse cx="524" cy="220" rx="3.4" ry="9" fill="#CFA049"/><line x1="529.0" y1="282" x2="528" y2="226" stroke="#B88A3A" stroke-width="2.4"/><ellipse cx="528" cy="220" rx="3.4" ry="9" fill="#CFA049"/><line x1="531.0" y1="282" x2="532" y2="226" stroke="#B88A3A" stroke-width="2.4"/><ellipse cx="532" cy="220" rx="3.4" ry="9" fill="#CFA049"/><line x1="533.0" y1="282" x2="536" y2="226" stroke="#B88A3A" stroke-width="2.4"/><ellipse cx="536" cy="220" rx="3.4" ry="9" fill="#CFA049"/><line x1="535.0" y1="282" x2="540" y2="226" stroke="#B88A3A" stroke-width="2.4"/><ellipse cx="540" cy="220" rx="3.4" ry="9" fill="#CFA049"/><line x1="537.0" y1="282" x2="544" y2="226" stroke="#B88A3A" stroke-width="2.4"/><ellipse cx="544" cy="220" rx="3.4" ry="9" fill="#CFA049"/><rect x="518" y="252" width="24" height="7" rx="3" fill="#8F6A2C"/><g transform="translate(190 300) rotate(-20)"><line x1="-16" y1="0" x2="8" y2="0" stroke="#B88A3A" stroke-width="2"/><ellipse cx="13" cy="0" rx="9" ry="3.4" fill="#CFA049"/></g><g transform="translate(238 312) rotate(15)"><line x1="-16" y1="0" x2="8" y2="0" stroke="#B88A3A" stroke-width="2"/><ellipse cx="13" cy="0" rx="9" ry="3.4" fill="#CFA049"/></g><g transform="translate(262 292) rotate(-35)"><line x1="-16" y1="0" x2="8" y2="0" stroke="#B88A3A" stroke-width="2"/><ellipse cx="13" cy="0" rx="9" ry="3.4" fill="#CFA049"/></g><g transform="translate(120 318) rotate(25)"><line x1="-16" y1="0" x2="8" y2="0" stroke="#B88A3A" stroke-width="2"/><ellipse cx="13" cy="0" rx="9" ry="3.4" fill="#CFA049"/></g><g fill="#8A7A64"><circle cx="160" cy="236" r="10"/><path d="M150 244 Q132 252 128 274 L124 318 L146 318 L150 284 Q158 268 170 262 Q178 256 172 248 Z"/><path d="M168 252 Q190 262 196 290" stroke="#8A7A64" stroke-width="6" fill="none" stroke-linecap="round"/><path d="M94 296 h44 l-6 24 h-32z" fill="#A58D63"/></g></svg><figcaption>田角不割盡、遺落的不再拾取，是神為寄居的、孤兒和寡婦留下的供應。<button class="ref" data-r="Deut 24:19">申 24:19</button></figcaption></figure>
+  <h3>先知的衡量標準與新約教會的實踐</h3>
+  <p>先知屢次把「為孤兒伸冤，為寡婦辨屈」當作衡量以色列是否真正敬拜神的試金石 <button class="ref" data-r="Isa 1:17">賽 1:17</button> <button class="ref" data-r="Jer 7:6">耶 7:6</button>。雅各則總結：「在神我們的父面前，那清潔沒有玷污的虔誠，就是看顧在患難中的孤兒寡婦，並且保守自己不沾染世俗。」<button class="ref" data-r="Jas 1:27">雅 1:27</button></p>
+  <p>在初代教會，照顧寡婦是教會組織建立的重要起點：使徒選出七位負責供應的人（經文沒有正式稱他們為執事）<button class="ref" data-r="Acts 6:1-6">徒 6:1–6</button>。保羅更建立登記與供養的制度，區分無依無靠、專心仰賴神的「真為寡婦」，和有親屬可以奉養的寡婦 <button class="ref" data-r="1Tim 5:3-16">提前 5:3–16</button>，兼顧愛心與秩序。</p>
+  <p class="takeaway">怎樣對待寡婦，是一個群體是否真正認識公義之神的試金石。</p>
+</section>
+
+<section id="ruth" class="fade">
+  <div class="kicker">寡婦案例</div>
+  <h2>路得與拿俄米：破碎中的盟約慈愛</h2>
+  <p>《路得記》是聖經最深刻描繪寡婦處境與神救贖作為的書卷。拿俄米在摩押地先後失去丈夫以利米勒和兩個兒子；摩押女子路得既是寡婦，又是外邦寄居者，處在「雙重弱勢」之中。</p>
+  <div class="pills"><span class="pill c">空空回來 1:21</span><span class="arrow">→</span><span class="pill g">恰巧到波阿斯田裡 2:3</span><span class="arrow">→</span><span class="pill">城門口的贖回 4:1–10</span><span class="arrow">→</span><span class="pill o">生下俄備得 4:17</span></div>
+  <div class="grid2">
+    <div class="card ctx"><div class="lab">經文脈絡</div>
+      <p><b>經濟與社會的困境</b>：拿俄米回到伯利恆，要人稱她「瑪拉」（苦），說「我滿滿地出去，耶和華使我空空地回來」<button class="ref" data-r="Ruth 1:20-21">得 1:20–21</button>。她們缺乏生活資源（雖然 <button class="ref" data-r="Ruth 4:3">得 4:3</button> 仍提到拿俄米與家族地業的關係），只能靠拾取遺穗維生 <button class="ref" data-r="Ruth 2:2-3">得 2:2–3</button>，還可能在田間受欺凌 <button class="ref" data-r="Ruth 2:9">得 2:9</button> <button class="ref" data-r="Ruth 2:22">得 2:22</button>。</p></div>
+    <div class="card app"><div class="lab">信仰意義</div>
+      <p><b>盟約慈愛（<i>Chesed</i>）</b>：路得對婆婆的忠誠超越血緣 <button class="ref" data-r="Ruth 1:16-17">得 1:16–17</button>，她放棄回娘家改嫁，甘願承擔照顧年邁婆婆的重擔。</p>
+      <p><b>至近親屬的贖回（<i>Go'el</i>）</b>：神在看似偶然的「恰巧」中引導路得到波阿斯的田裡。</p></div>
+  </div>
+  <p>波阿斯遵行律法保護路得，並按至近親屬贖回的精神，在城門口長老面前公開贖回以利米勒的產業、娶路得為妻 <button class="ref" data-r="Ruth 4:1-10">得 4:1–10</button>。他的贖回行動可以幫助我們理解基督的救贖；但新約沒有直接稱波阿斯為基督的預表，兩者不可完全等同。</p>
+  <div class="aside">古代的城門口同時是法院、公證處與新聞台：十位長老坐下，眾人圍觀，鞋子一脫，交易就成立了 <button class="ref" data-r="Ruth 4:7">得 4:7</button>。</div>
+  <p class="takeaway">神常在「恰巧」裡作工，藉忠誠的人把空空的人生重新填滿。</p>
+</section>
+
+<section id="faith" class="fade">
+  <div class="kicker">寡婦案例</div>
+  <h2>寡婦的信心典範</h2>
+  <div class="card"><h4>撒勒法的寡婦</h4><p>大饑荒中只剩一把麵、一點油，準備與兒子吃完等死，仍憑信心先供應先知以利亞，經歷神的供應，後來兒子也從死裡復活 <button class="ref" data-r="1Kgs 17:8-24">王上 17:8–24</button>。</p></div>
+  <figure class="illus"><svg viewBox="0 0 800 340" xmlns="http://www.w3.org/2000/svg" role="img" aria-hidden="true"><defs><linearGradient id="fW" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#FBF5E8"/><stop offset="1" stop-color="#F1E4C8"/></linearGradient><radialGradient id="fG"><stop offset="0" stop-color="#FFE9A8" stop-opacity=".95"/><stop offset="1" stop-color="#FFE9A8" stop-opacity="0"/></radialGradient><linearGradient id="fJ" x1="0" x2="1"><stop offset="0" stop-color="#B9562F"/><stop offset=".55" stop-color="#D07C52"/><stop offset="1" stop-color="#A84B28"/></linearGradient></defs><rect width="800" height="340" fill="url(#fW)"/><path d="M330 0 L250 250 H550 L470 0Z" fill="#FFF6DC" opacity=".55"/><rect y="262" width="800" height="78" fill="#E2CFA6"/><line x1="0" y1="262" x2="800" y2="262" stroke="#C9AE7C" stroke-width="2"/><path d="M250 120 Q230 128 232 150 Q196 190 210 236 Q222 268 290 270 Q358 268 370 236 Q384 190 348 150 Q350 128 330 120 Z" fill="url(#fJ)"/><ellipse cx="290" cy="120" rx="42" ry="10" fill="#8F3C1E"/><path d="M252 120 Q290 92 328 120 Z" fill="#FBF7EE"/><path d="M222 200 Q290 214 358 200" stroke="#F3D7C3" stroke-width="3" fill="none" opacity=".7"/><circle cx="440" cy="214" r="80" fill="url(#fG)"/><path d="M404 246 Q440 262 478 246 Q472 230 440 230 Q412 230 404 246Z" fill="#C88B4A"/><path d="M472 240 q18 -4 24 -12" stroke="#C88B4A" stroke-width="7" fill="none" stroke-linecap="round"/><path d="M496 226 q-8 -18 2 -32 q10 16 -2 32z" fill="#F3B23C"/><path d="M497 224 q-3 -10 1 -18 q5 9 -1 18z" fill="#FFF0B8"/><path d="M560 130 h24 v22 Q620 172 618 220 Q616 268 572 270 Q528 268 526 220 Q524 172 560 152Z" fill="#6F8A5A"/><rect x="556" y="120" width="32" height="12" rx="4" fill="#4F6640"/><path d="M540 214 Q572 226 604 214" stroke="#A9BE94" stroke-width="3" fill="none"/><ellipse cx="680" cy="256" rx="42" ry="11" fill="#D9B77A"/><ellipse cx="680" cy="248" rx="40" ry="10" fill="#E8C98C"/><ellipse cx="150" cy="258" rx="34" ry="9" fill="#D9B77A"/></svg><figcaption>「罈內的麵果不減少，瓶裏的油也不缺短。」<button class="ref" data-r="1Kgs 17:16">王上 17:16</button></figcaption></figure>
+  <div class="card"><h4>投兩個小錢的窮寡婦</h4><p>她在聖殿庫裡投入僅有的兩個小錢（<i>lepta</i>，當時面額最小的銅幣）。馬可說兩個小錢就是一個大錢（quadrans）<button class="ref" data-r="Mark 12:42">可 12:42</button>；若按一得拿利等於六十四個 quadrans 換算，兩枚約為一得拿利的六十四分之一，但當時的工資與購買力並不固定。主耶穌說她比眾人投得更多，因為眾人是從有餘中拿出來，「但這寡婦是自己不足，把她一切養生的都投上了」<button class="ref" data-r="Mark 12:41-44">可 12:41–44</button> <button class="ref" data-r="Luke 21:1-4">路 21:1–4</button>。</p></div>
+  <div class="card"><h4>女先知亞拿</h4><p>婚後七年守寡；經文可以理解為她當時八十四歲，也可以理解為她已守寡八十四年。她不離開聖殿，禁食祈求，晝夜事奉神，終於在聖殿遇見嬰孩耶穌，並向盼望耶路撒冷得救贖的人講論他 <button class="ref" data-r="Luke 2:36-38">路 2:36–38</button>。</p></div>
+  <div class="aside">一個標點，兩種年紀：亞拿是「八十四歲」還是「守寡八十四年」，解經家至今各有支持者。能確定的是，她把漫長的歲月都用在聖殿裡。</div>
+  <p class="takeaway">困境沒有取消信心的可能；最貧窮的人，也能獻上最完整的心。</p>
+</section>
+
+<section id="harlot" class="fade">
+  <div class="kicker">第二部　妓女</div>
+  <h2>罪的真實與恩典的拯救</h2>
+  <h3>原文字義</h3>
+  <p>舊約希伯來文主要用 <span class="he" lang="he" dir="rtl">זוֹנָה</span>（<i>Zonah</i>），指一般從事性交易的妓女；另有 <span class="he" lang="he" dir="rtl">קְדֵשָׁה</span>（<i>Qedeshah</i>），原意為「分別出來者」，傳統譯作「廟妓」或與祭儀相關的女性，但是否必然涉及制度化的神廟性交易，學界有爭議。新約希臘文用 <i>πόρνη</i>（<i>Pornē</i>），英文 pornography 即由此衍生。</p>
+  <h3>聖經的定罪</h3>
+  <div class="grid2">
+    <div class="card"><h4>聖潔律法</h4><p>「不可辱沒你的女兒，使她為娼妓」<button class="ref" data-r="Lev 19:29">利 19:29</button>——禁令首先指向使女兒為娼的人。以色列中不可有妓女與孌童，娼妓所得的錢也不可帶進耶和華的殿 <button class="ref" data-r="Deut 23:17-18">申 23:17–18</button>。</p></div>
+    <div class="card"><h4>智慧文學的警戒</h4><p>《箴言》描繪淫婦的誘惑如何使人失去智慧、耗盡財富，以至走向死亡：「她的家是在陰間之路，下到死亡之宮」<button class="ref" data-r="Prov 7:27">箴 7:27</button>；另參 <button class="ref" data-r="Prov 5:1-23">箴 5:1–23</button> <button class="ref" data-r="Prov 6:20-35">箴 6:20–35</button>。</p></div>
+    <div class="card"><h4>先知的屬靈隱喻</h4><p>神把自己與以色列的盟約比作婚姻，以色列離棄耶和華、敬拜巴力，就被斥為「行淫」「作妓女」<button class="ref" data-r="Jer 3:1-3">耶 3:1–3</button> <button class="ref" data-r="Ezek 16:15-43">結 16:15–43</button>。何西阿奉命娶淫婦歌篾 <button class="ref" data-r="Hos 1:2-3">何 1:2–3</button>，親身演繹神對不忠子民不離不棄、痛心的愛與救贖的呼召 <button class="ref" data-r="Hos 3:1-5">何 3:1–5</button>。</p></div>
+    <div class="card"><h4>新約的身體聖潔</h4><p>保羅教導信徒不可與娼妓聯合，因為信徒的身子是基督的肢體、聖靈的殿，是重價買來的，要在身子上榮耀神 <button class="ref" data-r="1Cor 6:15-20">林前 6:15–20</button>。</p></div>
+  </div>
+  <p class="takeaway">聖經對罪毫不妥協，正因為它看重人的身體與神所立的盟約。</p>
+</section>
+
+<section id="rahab" class="fade">
+  <div class="kicker">妓女案例</div>
+  <h2>喇合：因信得救的見證</h2>
+  <p>耶利哥城的妓女喇合（<span class="he" lang="he" dir="rtl">רָחָב</span>，<i>Rachav</i>）同時帶著兩重被排斥的身分：她是迦南外邦人，又是道德上的罪人。</p>
+  <div class="grid2">
+    <div class="card ctx"><div class="lab">經文脈絡</div>
+      <p><b>敬畏耶和華的告白</b>：探子投宿她家時，她在王派人追捕的關頭冒死隱藏他們，並宣告「耶和華你們的神本是上天下地的神」<button class="ref" data-r="Josh 2:11">書 2:11</button>。經文與新約肯定她的信心，但不能窮盡她所有的心理動機。</p>
+      <p><b>朱紅線繩</b>：在約書亞記中，它是探子約定的識別記號 <button class="ref" data-r="Josh 2:18-21">書 2:18–21</button>；城陷落時，喇合全家得蒙保全，並住在以色列中 <button class="ref" data-r="Josh 6:22-25">書 6:22–25</button>。</p></div>
+    <div class="card app"><div class="lab">新約的雙重肯定</div>
+      <p><b>因著信</b>：「妓女喇合因着信，曾和和平平地接待探子，就不與那些不順從的人一同滅亡。」她與亞伯拉罕、摩西並列在信心名單中 <button class="ref" data-r="Heb 11:31">來 11:31</button>。</p>
+      <p><b>信心有行為</b>：「妓女喇合接待使者，又放他們從別的路上出去，不也是一樣因行為稱義嗎？」<button class="ref" data-r="Jas 2:25">雅 2:25</button> 她的信心不是空洞的口頭承認，而是付上生命代價的順服。</p></div>
+  </div>
+  <figure class="illus"><svg viewBox="0 0 800 340" xmlns="http://www.w3.org/2000/svg" role="img" aria-hidden="true"><defs><linearGradient id="cS" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#E6EFF7"/><stop offset="1" stop-color="#FBF2DF"/></linearGradient><pattern id="cB" width="60" height="30" patternUnits="userSpaceOnUse"><rect width="60" height="30" fill="#E3D3B1"/><path d="M0 0H60M0 15H60M0 30H60M20 0V15M50 15V30" stroke="#C7B28A" stroke-width="1.5"/></pattern></defs><rect width="800" height="340" fill="url(#cS)"/><path d="M0 150 Q160 110 330 140 T800 128 V340 H0Z" fill="#E7EEDD"/><rect x="120" y="96" width="560" height="244" fill="url(#cB)"/><rect x="120" y="96" width="560" height="8" fill="#C7B28A"/><rect x="330" y="40" width="170" height="60" fill="#EADBC0"/><rect x="322" y="34" width="186" height="10" fill="#C9AE7C"/><rect x="384" y="126" width="62" height="58" rx="4" fill="#5E5040"/><rect x="380" y="122" width="70" height="66" rx="5" fill="none" stroke="#9C8460" stroke-width="5"/><path d="M412 184 C 408 222, 424 252, 414 290 S 420 330, 416 340" stroke="#B3261E" stroke-width="5" fill="none" stroke-linecap="round"/><path d="M418 184 C 416 220, 430 252, 421 292 S 426 330, 423 340" stroke="#D2483C" stroke-width="2" fill="none" opacity=".8"/><circle cx="415" cy="186" r="5" fill="#B3261E"/></svg><figcaption>喇合的房子在城牆上，窗前繫著朱紅線繩，是探子約定的記號。<button class="ref" data-r="Josh 2:15">書 2:15</button> <button class="ref" data-r="Josh 2:18">書 2:18</button></figcaption></figure>
+  <p class="note">早期教會的《革利免一書》第12章把朱紅線連結到基督的血，這是預表式的解讀，不是約書亞記本身的宣告。新約肯定她的信心與接待使者的行動，卻沒有說她所用的每個手段都是道德榜樣，也沒有記載她如何離開賣淫。</p>
+  <p class="takeaway">恩典沒有把罪說成無罪，而是把罪人帶進神的百姓之中。</p>
+</section>
+
+<section id="jesus" class="fade">
+  <div class="kicker">福音書</div>
+  <h2>耶穌的教導：恩典與真理並行</h2>
+  <p>主耶穌常與稅吏和罪人同席，因此被譏為「貪食好酒的人，是稅吏和罪人的朋友」<button class="ref" data-r="Matt 11:19">太 11:19</button>。但他對待妓女與淫亂者，從不縱容罪惡，而是把完全的聖潔真理，和不靠人功德、呼召人信靠與悔改的赦免恩典結合在一起。</p>
+
+  <h3>稅吏和娼妓倒比你們先進神的國</h3>
+  <blockquote>「我實在告訴你們，稅吏和娼妓倒比你們先進神的國。因為約翰遵着義路到你們這裏來，你們卻不信他；稅吏和娼妓倒信他。」<button class="ref" data-r="Matt 21:31-32">太 21:31–32</button></blockquote>
+  <p>娼妓能進神的國，不是因為她們的職業沒有問題，而是因為她們相信施洗約翰所傳的義路。悔改是整本福音的教導，但這裡沒有逐一記錄她們的認罪過程；自義的宗教領袖因不肯相信而受到警告，經文卻沒有宣告每位領袖最終的命運。</p>
+
+  <h3>有罪的女人以眼淚洗耶穌的腳</h3>
+  <p>在法利賽人西門家中，城裡一個「有罪的女人」——原文只稱她為罪人，沒有交代職業或罪的種類——拿著盛香膏的玉瓶，站在耶穌背後挨著他的腳哭，用眼淚濕了他的腳，用頭髮擦乾，連連親他的腳，又抹上香膏。耶穌說：「她許多的罪都赦免了，因為她的愛多；但那赦免少的，他的愛就少。」又對她說：「你的信救了你；平平安安回去吧！」<button class="ref" data-r="Luke 7:36-50">路 7:36–50</button></p>
+  <figure class="illus"><svg viewBox="0 0 800 340" xmlns="http://www.w3.org/2000/svg" role="img" aria-hidden="true"><defs><radialGradient id="jB" cx=".5" cy=".4"><stop offset="0" stop-color="#FFFBF2"/><stop offset="1" stop-color="#F2E8D6"/></radialGradient><linearGradient id="jJ" x1="0" x2="1"><stop offset="0" stop-color="#E8DCC6"/><stop offset=".45" stop-color="#FFFDF7"/><stop offset="1" stop-color="#DCCDB2"/></linearGradient></defs><rect width="800" height="340" fill="url(#jB)"/><ellipse cx="400" cy="304" rx="110" ry="14" fill="#E3D5BB"/><path d="M384 96 h32 v20 Q416 128 440 150 Q478 190 470 244 Q462 296 400 300 Q338 296 330 244 Q322 190 360 150 Q384 128 384 116Z" fill="url(#jJ)" stroke="#CDBB98" stroke-width="2"/><ellipse cx="400" cy="96" rx="24" ry="7" fill="#EFE5D2" stroke="#CDBB98" stroke-width="2"/><path d="M352 200 q30 -14 46 10 t40 4" stroke="#D9C9AA" stroke-width="1.5" fill="none"/><path d="M346 250 q36 12 70 -6 t46 0" stroke="#D9C9AA" stroke-width="1.5" fill="none"/><path d="M392 86 c -22 -20, 24 -34, 0 -54 s -20 -30, 8 -50" stroke="#B8893B" stroke-width="2.6" fill="none" opacity="0.75" stroke-linecap="round"/><path d="M404 82 c 22 -20, -24 -34, 0 -54 s 20 -30, -8 -50" stroke="#B8893B" stroke-width="2.1" fill="none" opacity="0.6" stroke-linecap="round"/><path d="M398 78 c -22 -20, 24 -34, 0 -54 s -20 -30, 8 -50" stroke="#B8893B" stroke-width="1.6" fill="none" opacity="0.45" stroke-linecap="round"/><circle cx="470" cy="60" r="3" fill="#D8B46A"/><circle cx="330" cy="74" r="2.5" fill="#D8B46A"/><circle cx="500" cy="120" r="2" fill="#D8B46A"/><circle cx="300" cy="130" r="2.2" fill="#D8B46A"/><circle cx="452" cy="26" r="2" fill="#D8B46A"/></svg><figcaption>一瓶香膏，表達一個蒙赦免之人的愛。<button class="ref" data-r="Luke 7:37-38">路 7:37–38</button></figcaption></figure>
+
+  <h3>行淫時被拿的婦人</h3>
+  <div class="warn"><b>身分要分清：</b>這位婦人不是職業妓女，而是「行淫時被拿」，犯的是姦淫（已婚者與配偶以外的人發生性關係）。律法規定姦淫的雙方都要治死 <button class="ref" data-r="Lev 20:10">利 20:10</button> <button class="ref" data-r="Deut 22:22">申 22:22</button>，但被帶來的只有女方；男方為何缺席，經文沒有交代，卻顯出控告者藉此試探耶穌的用心 <button class="ref" data-r="John 8:3-6">約 8:3–6</button>。</div>
+  <p>耶穌彎腰用指頭在地上畫字，說：「你們中間誰是沒有罪的，誰就可以先拿石頭打她。」眾人從老到少一個個出去了。他沒有用石頭定她的罪——「我也不定你的罪」，這是恩典；同時要她徹底離開罪——「去吧，從此不要再犯罪了！」這是真理 <button class="ref" data-r="John 8:7-11">約 8:7–11</button>。這正是道成肉身的基督「充充滿滿地有恩典有真理」<button class="ref" data-r="John 1:14">約 1:14</button>。</p>
+  <p class="takeaway">恩典先於責備而來，卻總是帶人走上悔改與新生的路。</p>
+</section>
+
+<section id="cross" class="fade">
+  <div class="kicker">第三部　交集與界線</div>
+  <h2>寡婦常因貧困淪為妓女嗎？</h2>
+  <p>討論這個問題，需要誠實地把「歷史社會學推論」與「聖經直接啟示」分開。</p>
+  <div class="grid2">
+    <div class="card ctx"><div class="lab">聖經直接啟示的限制</div>
+      <p><b>沒有直接經文證據</b>：新舊約沒有任何經文記載或統計妓女「多數來自寡婦」。聖經中的妓女，如喇合、參孫在迦薩所見的妓女 <button class="ref" data-r="Judg 16:1">士 16:1</button>、在所羅門面前爭子的兩個妓女 <button class="ref" data-r="1Kgs 3:16-28">王上 3:16–28</button>，都沒有交代她們先前是否為寡婦。</p>
+      <p><b>聖經的焦點</b>：不是以經濟決定論分析她們為何成為妓女，而是人的道德責任、神的聖潔標準，以及人在絕境中是否信靠神。聖經也呈現了極度貧困卻持守信心的寡婦，顯示困境中仍可能有信心的回應；但不能據此推定被迫者有同等的選擇自由，更不能把受害歸咎於信心不足。</p></div>
+    <div class="card app"><div class="lab">古近東背景的合理推論</div>
+      <p><b>經濟脆弱的交集</b>：依《漢摩拉比法典》《中亞述法典》等文獻與聖經社會史研究，一名婦女若失去父親與丈夫，又缺乏家族或社群保護，確實容易落入人口販賣、債務奴役或被迫賣淫的處境。</p>
+      <p><b>間接佐證</b>：聖經斥責「強取寡婦的牛為當頭」<button class="ref" data-r="Job 24:3">伯 24:3</button>、「侵吞寡婦的家產」<button class="ref" data-r="Mark 12:40">可 12:40</button>，以及使女兒為娼妓 <button class="ref" data-r="Lev 19:29">利 19:29</button>，反映保護網崩壞時，弱勢女性會遭受嚴重剝削。</p></div>
+  </div>
+  <p class="takeaway">「寡婦可能因社會失序與經濟絕境而淪為妓女」，是符合古近東背景的合理推論，不是聖經直接的普遍定論。</p>
+</section>
+
+<section id="tamar" class="fade">
+  <div class="kicker">交集案例</div>
+  <h2>她瑪：寡婦與「妓女形象」的交會</h2>
+  <p>《創世記》38章猶大與兒媳她瑪的事件，是聖經中寡婦與妓女形象交會最明確的敘事之一，但它的內涵極為特殊，不可誤讀 <button class="ref" data-r="Gen 38">創 38</button>。</p>
+  <div class="steps">
+    <div class="step"><b>雙重寡婦的困境。</b>她瑪先嫁猶大的長子珥，珥因惡被耶和華治死；再按叔嫂婚制嫁次子俄南，俄南因不肯為兄長留後也被治死。猶大怕第三子示拉也遭不測，以「等示拉長大」為由打發她回娘家守寡 <button class="ref" data-r="Gen 38:11">創 38:11</button>。示拉長大後，猶大卻沒有履行承諾，使她陷入既無子嗣、又在等待中被擱置的處境（敘事顯示她仍在等示拉，但沒有明文規定她不能改嫁）。</div>
+    <div class="step"><b>喬裝。</b>她得知猶大要上亭拿剪羊毛，便脫下寡婦的衣裳，用帕子蒙臉，坐在伊拿印城門口 <button class="ref" data-r="Gen 38:14-15">創 38:14–15</button>。猶大以為她是妓女（<i>Zonah</i>）；猶大的朋友後來找她時，稱她為「廟妓」（<i>Qedeshah</i>）<button class="ref" data-r="Gen 38:21">創 38:21</button>。</div>
+    <div class="step"><b>信物。</b>她答應以山羊羔為酬，卻先要了猶大的印、帶子和杖——相當於古代的身分證與印章——作為當頭 <button class="ref" data-r="Gen 38:18">創 38:18</button>。</div>
+    <div class="step"><b>猶大的承認。</b>三個月後她懷孕的消息傳出，猶大竟要把她拉出來燒死；直到她出示信物，猶大才承認：「她比我更有義，因為我沒有將她給我的兒子示拉。」<button class="ref" data-r="Gen 38:24-26">創 38:24–26</button></div>
+  </div>
+  <p>她瑪並不是職業妓女。聖經沒有肯定她欺騙與不合常規的手段，卻記下猶大承認自己虧負了她；這句比較性的判語不等於全面認可她的做法。她內心的信心、她對彌賽亞應許認識多少，經文沒有明說；但在這段敘事裡，她遠比背信的猶大更有義。</p>
+  <p class="takeaway">這個故事的核心，是有權勢的一方承認自己的虧負。</p>
+</section>
+
+<section id="line" class="fade">
+  <div class="kicker">第四部　救恩歷史</div>
+  <h2>彌賽亞家譜中的女性</h2>
+  <p>猶太家譜通常只記男性祖先，馬太卻特意把四位舊約女性，連同耶穌的母親馬利亞，寫進彌賽亞的王室家譜 <button class="ref" data-r="Matt 1:3">太 1:3</button> <button class="ref" data-r="Matt 1:5">太 1:5</button> <button class="ref" data-r="Matt 1:6">太 1:6</button> <button class="ref" data-r="Matt 1:16">太 1:16</button>。</p>
+  <figure class="illus"><svg viewBox="0 0 800 340" xmlns="http://www.w3.org/2000/svg" role="img" aria-hidden="true"><defs><linearGradient id="tB" x1="0" x2="1"><stop offset="0" stop-color="#FBF8F1"/><stop offset="1" stop-color="#F6EBD2"/></linearGradient><radialGradient id="tStar"><stop offset="0" stop-color="#FFF6D6"/><stop offset=".5" stop-color="#F3D89A"/><stop offset="1" stop-color="#F3D89A" stop-opacity="0"/></radialGradient></defs><rect width="800" height="340" fill="url(#tB)"/><path d="M30 200 C 120 140, 170 250, 260 190 S 400 130, 470 190 S 600 250, 690 170" stroke="#8C7A57" stroke-width="7" fill="none" stroke-linecap="round"/><circle cx="716" cy="156" r="70" fill="url(#tStar)"/><path d="M716 128 l7 20 21 0 -17 12 7 20 -18 -12 -18 12 7 -20 -17 -12 21 0z" fill="#E2B354"/><text x="716" y="226" text-anchor="middle" font-family="'Noto Serif TC','Noto Serif CJK TC',serif" font-size="16" fill="#7A5A20">稱為基督的耶穌</text><text x="40" y="256" font-family="'Noto Serif TC','Noto Serif CJK TC',serif" font-size="15" fill="#6B6358">亞伯拉罕</text><text x="40" y="274" font-size="12" fill="#6B6358" font-family="sans-serif">太 1:1–16</text><line x1="130" y1="182" x2="130" y2="146" stroke="#A8936A" stroke-width="2"/><path d="M130 182 q -14 -10 -22 -2 q 10 12 22 2z" fill="#6F8A5A"/><circle cx="130" cy="182" r="6" fill="#B8893B"/><rect x="97.0" y="112" width="66" height="34" rx="17" fill="#FFFDF8" stroke="#B8893B" stroke-width="1.5"/><text x="130" y="134" text-anchor="middle" font-family="'Noto Serif TC','Noto Serif CJK TC',serif" font-size="16" fill="#2E2A24">她瑪</text><text x="130" y="104" text-anchor="middle" font-size="12" fill="#6B6358" font-family="sans-serif">太 1:3</text><line x1="250" y1="196" x2="250" y2="242" stroke="#A8936A" stroke-width="2"/><path d="M250 196 q -14 -10 -22 -2 q 10 12 22 2z" fill="#6F8A5A"/><circle cx="250" cy="196" r="6" fill="#B8893B"/><rect x="217.0" y="242" width="66" height="34" rx="17" fill="#FFFDF8" stroke="#B8893B" stroke-width="1.5"/><text x="250" y="264" text-anchor="middle" font-family="'Noto Serif TC','Noto Serif CJK TC',serif" font-size="16" fill="#2E2A24">喇合</text><text x="250" y="294" text-anchor="middle" font-size="12" fill="#6B6358" font-family="sans-serif">太 1:5</text><line x1="360" y1="164" x2="360" y2="128" stroke="#A8936A" stroke-width="2"/><path d="M360 164 q -14 -10 -22 -2 q 10 12 22 2z" fill="#6F8A5A"/><circle cx="360" cy="164" r="6" fill="#B8893B"/><rect x="327.0" y="94" width="66" height="34" rx="17" fill="#FFFDF8" stroke="#B8893B" stroke-width="1.5"/><text x="360" y="116" text-anchor="middle" font-family="'Noto Serif TC','Noto Serif CJK TC',serif" font-size="16" fill="#2E2A24">路得</text><text x="360" y="86" text-anchor="middle" font-size="12" fill="#6B6358" font-family="sans-serif">太 1:5</text><line x1="500" y1="202" x2="500" y2="248" stroke="#A8936A" stroke-width="2"/><path d="M500 202 q -14 -10 -22 -2 q 10 12 22 2z" fill="#6F8A5A"/><circle cx="500" cy="202" r="6" fill="#B8893B"/><rect x="431.0" y="248" width="138" height="34" rx="17" fill="#FFFDF8" stroke="#B8893B" stroke-width="1.5"/><text x="500" y="270" text-anchor="middle" font-family="'Noto Serif TC','Noto Serif CJK TC',serif" font-size="16" fill="#2E2A24">烏利亞的妻子</text><text x="500" y="300" text-anchor="middle" font-size="12" fill="#6B6358" font-family="sans-serif">太 1:6</text><line x1="628" y1="210" x2="628" y2="256" stroke="#A8936A" stroke-width="2"/><path d="M628 210 q -14 -10 -22 -2 q 10 12 22 2z" fill="#6F8A5A"/><circle cx="628" cy="210" r="6" fill="#B8893B"/><rect x="586.0" y="256" width="84" height="34" rx="17" fill="#FFFDF8" stroke="#B8893B" stroke-width="1.5"/><text x="628" y="278" text-anchor="middle" font-family="'Noto Serif TC','Noto Serif CJK TC',serif" font-size="16" fill="#2E2A24">馬利亞</text><text x="628" y="308" text-anchor="middle" font-size="12" fill="#6B6358" font-family="sans-serif">太 1:16</text><path d="M190 220 q 12 -14 24 -4 q -12 14 -24 4z" fill="#8FA878"/><path d="M310 160 q 12 -14 24 -4 q -12 14 -24 4z" fill="#8FA878"/><path d="M430 172 q 12 -14 24 -4 q -12 14 -24 4z" fill="#8FA878"/><path d="M560 222 q 12 -14 24 -4 q -12 14 -24 4z" fill="#8FA878"/><path d="M60 190 q 12 -14 24 -4 q -12 14 -24 4z" fill="#8FA878"/></svg><figcaption>家譜中的女性：恩典穿過破碎的歷史，指向基督。<button class="ref" data-r="Matt 1:1">太 1:1</button> <button class="ref" data-r="Matt 1:16">太 1:16</button></figcaption></figure>
+  <div class="grid2">
+    <div class="card"><h4>她瑪</h4><p>被猶大虧負的寡婦（經文沒有明言她的族裔），因執著於家族盟約與後裔，生下法勒斯——猶大支派與大衛王室的直系先祖。</p></div>
+    <div class="card"><h4>喇合</h4><p>耶利哥城的迦南妓女，因敬畏耶和華得蒙拯救，嫁給撒門，生下波阿斯。</p></div>
+    <div class="card"><h4>路得</h4><p>摩押的外邦寡婦（參 <button class="ref" data-r="Deut 23:3">申 23:3</button> 對摩押人入會的限制），因對婆婆與以色列的神的忠誠，蒙波阿斯贖回，生下大衛的祖父俄備得。</p></div>
+    <div class="card"><h4>烏利亞的妻子</h4><p>拔示巴是赫人烏利亞的妻子，大衛犯姦淫、借刀殺人而奪取了她 <button class="ref" data-r="2Sam 11:2-27">撒下 11:2–27</button>。她經歷喪夫與喪子（經文明記大衛認罪 <button class="ref" data-r="2Sam 12:13">撒下 12:13</button>，未記她的悔罪告白），神仍施恩，使她所生的所羅門承接大衛的王位。</p></div>
+  </div>
+  <h3>家譜宣告的三個福音真理</h3>
+  <div class="pills"><span class="pill">打破血統與種族的藩籬</span><span class="pill g">打破父權與社會階級的歧視</span><span class="pill o">彰顯主權恩典的得勝</span></div>
+  <ul>
+    <li><b>救恩臨到萬民。</b>喇合與路得有明確的外邦背景；她瑪的族裔未明，拔示巴嫁給赫人也不能證明她本人是外邦人。救主的使命與「使萬民作我的門徒」相連 <button class="ref" data-r="Matt 1:21">太 1:21</button> <button class="ref" data-r="Matt 28:19">太 28:19</button>。</li>
+    <li><b>被邊緣化的人成為器皿。</b>在人類歷史中被虧負、被視為羞恥的寡婦與罪人，在神的救恩計畫中卻不可或缺。</li>
+    <li><b>唯獨恩典（<i>Sola Gratia</i>）。</b>神沒有隱藏家譜中的破碎、罪惡與醜聞，而是親自進入最黑暗的處境，最終藉童貞女馬利亞生出救主耶穌 <button class="ref" data-r="Matt 1:16">太 1:16</button> <button class="ref" data-r="Matt 1:21">太 1:21</button>。</li>
+  </ul>
+  <p class="takeaway">基督的家譜不是一份完美的名單，而是一份恩典的名單。</p>
+</section>
+
+<section id="bounds" class="fade">
+  <div class="kicker">深入研讀</div>
+  <h2>經文、歷史與神學的界線</h2>
+
+  <h3>1　寡婦不是單一的經濟階級</h3>
+  <p>欠債的寡婦面臨兒子被債主取去作奴僕的危機，以利沙藉神的供應使她還債並維生 <button class="ref" data-r="2Kgs 4:1-7">王下 4:1–7</button>——這不只是個人信心的故事，也顯示債務足以威脅家庭的完整。另一方面，呂底亞是有經濟活動的女性 <button class="ref" data-r="Acts 16:14-15">徒 16:14–15</button>，但經文沒有說她是寡婦，不能用她證明寡婦普遍富裕。<button class="ref" data-r="Ruth 4:3">得 4:3</button> 與 <button class="ref" data-r="Num 27:1-11">民 27:1–11</button> 也提醒我們，古代財產權不能簡化成「女性一概無權」。叔嫂婚制明言是為延續死者的名 <button class="ref" data-r="Deut 25:5-10">申 25:5–10</button>；波阿斯並非亡夫的兄弟，《路得記》結合了贖地與延續家名的安排，不宜與申命記的制度完全等同。</p>
+
+  <h3>2　基督對寡婦的四重教導</h3>
+  <div class="grid2">
+    <div class="card"><h4>拿因城的寡婦</h4><p>耶穌主動憐憫失去獨生子的寡婦，使兒子復活；經文沒有要她先證明信心 <button class="ref" data-r="Luke 7:11-17">路 7:11–17</button>。</p></div>
+    <div class="card"><h4>切求伸冤的寡婦</h4><p>以反襯教導門徒常常禱告、不可灰心；不是說神像不義的官，要被反覆糾纏才肯施恩 <button class="ref" data-r="Luke 18:1-8">路 18:1–8</button>。</p></div>
+    <div class="card"><h4>撒勒法的寡婦</h4><p>耶穌用她說明神的恩典不受民族界線限制 <button class="ref" data-r="Luke 4:25-26">路 4:25–26</button>。</p></div>
+    <div class="card"><h4>文士與窮寡婦</h4><p>文士侵吞寡婦家產與窮寡婦奉獻緊鄰記載 <button class="ref" data-r="Mark 12:38-44">可 12:38–44</button>。她付出的比例勝過富人，但經文沒有命令貧困者交出全部生活費。</p></div>
+  </div>
+  <figure class="illus"><svg viewBox="0 0 800 340" xmlns="http://www.w3.org/2000/svg" role="img" aria-hidden="true"><defs><linearGradient id="kB" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#F8F1E2"/><stop offset="1" stop-color="#EFE2C7"/></linearGradient><radialGradient id="kG"><stop offset="0" stop-color="#FFF0C4"/><stop offset="1" stop-color="#FFF0C4" stop-opacity="0"/></radialGradient><radialGradient id="kC" cx=".35" cy=".35"><stop offset="0" stop-color="#E7A777"/><stop offset=".7" stop-color="#B26A3C"/><stop offset="1" stop-color="#8C4F2A"/></radialGradient></defs><rect width="800" height="340" fill="url(#kB)"/><rect x="90" y="150" width="190" height="150" rx="8" fill="#D9C29A"/><rect x="90" y="150" width="190" height="16" fill="#C4A776"/><path d="M170 150 L156 70 Q185 52 214 70 L200 150Z" fill="#C9A46A"/><ellipse cx="185" cy="66" rx="30" ry="9" fill="#8F7448"/><rect y="300" width="800" height="40" fill="#E2CFA6"/><circle cx="500" cy="230" r="150" fill="url(#kG)"/><ellipse cx="500" cy="276" rx="130" ry="20" fill="#E4D3B0"/><ellipse cx="465" cy="270" rx="30" ry="7" fill="#CDB68A"/><circle cx="462" cy="250" r="27" fill="url(#kC)"/><circle cx="462" cy="250" r="19" fill="none" stroke="#7E4524" stroke-width="1.5" opacity=".6"/><path d="M455 256 q7 -16 14 0" stroke="#7E4524" stroke-width="2" fill="none" opacity=".7"/><ellipse cx="543" cy="278" rx="30" ry="7" fill="#CDB68A"/><circle cx="540" cy="258" r="27" fill="url(#kC)"/><circle cx="540" cy="258" r="19" fill="none" stroke="#7E4524" stroke-width="1.5" opacity=".6"/><path d="M533 264 q7 -16 14 0" stroke="#7E4524" stroke-width="2" fill="none" opacity=".7"/><path d="M500 40 v40 M480 52 l40 16 M520 52 l-40 16" stroke="#E6C77E" stroke-width="2" opacity=".6"/></svg><figcaption>兩個小錢，是她一切養生的。<button class="ref" data-r="Mark 12:43-44">可 12:43–44</button></figcaption></figure>
+  <p>這段經文既讓人看見奉獻的真誠，也讓人正視宗教權力剝削寡婦的上下文；兩種讀法並不互相排斥。</p>
+
+  <h3>3　性倫理必須與保護受害者並行</h3>
+  <p>利未記的禁令首先針對使女兒為娼的人 <button class="ref" data-r="Lev 19:29">利 19:29</button>；申命記清楚區分遭強暴的女子與加害者 <button class="ref" data-r="Deut 22:25-27">申 22:25–27</button>；何西阿責備與娼妓同去的男人，不把責任單方面加在女性身上 <button class="ref" data-r="Hos 4:14">何 4:14</button>；保羅直接向與娼妓聯合的人提出身體聖潔的要求 <button class="ref" data-r="1Cor 6:15-20">林前 6:15–20</button>。</p>
+  <div class="warn"><b>因此：</b>聖經的性倫理不能用來責備遭販運、暴力或強迫的人；受害本身不是犯罪。教會應區分自願的行為、受限的選擇與強迫，並追究剝削者的責任。</div>
+
+  <h3>4　原文字義與古近東資料的限度</h3>
+  <div class="tbl"><table>
+    <thead><tr><th>詞彙</th><th>可確立的基本意義</th><th>不宜直接推論</th></tr></thead>
+    <tbody>
+      <tr><td><span class="he" lang="he" dir="rtl">אַלְמָנָה</span>（H490）</td><td>寡婦</td><td>字源必然等於失去發言權</td></tr>
+      <tr><td>χήρα（G5503）</td><td>寡婦</td><td>每位寡婦都貧窮</td></tr>
+      <tr><td><span class="he" lang="he" dir="rtl">זוֹנָה</span>（H2181 相關詞形）</td><td>妓女、行淫者；依語境也有隱喻用法</td><td>每個個案入行的原因</td></tr>
+      <tr><td><span class="he" lang="he" dir="rtl">קְדֵשָׁה</span>（H6948）</td><td>傳統譯作廟妓或祭儀相關女性</td><td>已證實存在普遍、制度化的神廟性交易</td></tr>
+      <tr><td>πόρνη（G4204）</td><td>妓女</td><td>所有被稱為罪人的女子都是妓女</td></tr>
+      <tr><td>πορνεία（G4202）</td><td>淫亂、性方面的不道德行為</td><td>每個語境都只指賣淫</td></tr>
+    </tbody>
+  </table></div>
+  <p>《漢摩拉比法典》第171–177條涉及寡婦的財產、再婚與子女利益，顯示寡婦的法律處境並不一致；但它是巴比倫的法律文獻，不是以色列的人口調查，也不能證明寡婦轉入賣淫的比例。Stephanie Budin 對古代「神聖賣淫」制度的傳統重建提出強烈質疑，提醒我們不可把 <i>qedeshah</i> 的字源直接當成歷史制度的證據。</p>
+
+  <h3>5　不可把推論當作經文</h3>
+  <p>《路加福音》7章的女人、抹大拉的馬利亞 <button class="ref" data-r="Luke 8:2">路 8:2</button> 與伯大尼的馬利亞 <button class="ref" data-r="John 12:1-8">約 12:1–8</button>，不可因為都與抹香膏或相鄰敘事有關就合併成同一人。所羅門面前的兩個妓女 <button class="ref" data-r="1Kgs 3:16-28">王上 3:16–28</button> 值得單獨研讀：她們能向王申訴，敘事重點在辨明真相、保護孩子與公正審判，而不是交代她們的過去。耶弗他的母親是妓女，他卻因出身遭弟兄排斥 <button class="ref" data-r="Judg 11:1-3">士 11:1–3</button>；這提醒我們不可把父母的身分當作子女的罪責 <button class="ref" data-r="Ezek 18:20">結 18:20</button>。</p>
+
+  <h3>6　約翰福音 7:53–8:11 的抄本問題</h3>
+  <p>行淫婦人的敘事不見於若干最早的重要希臘文抄本（包括 P66、P75、西奈抄本與梵蒂岡抄本），在部分抄本中的位置也不同，現代多種譯本以括號或註腳標示。教會長期傳承這段敘事，但不宜以它作為某項教義唯一的根據。它所表達的憐憫、悔改與反對自義，可由文本更穩定的經文印證：<button class="ref" data-r="Luke 7:36-50">路 7:36–50</button> <button class="ref" data-r="Luke 18:9-14">路 18:9–14</button> <button class="ref" data-r="Matt 7:1-5">太 7:1–5</button> <button class="ref" data-r="John 5:14">約 5:14</button>。耶穌的教導也不是取消司法責任，或要求受害者放棄申訴。</p>
+
+  <h3>7　恩典、信心、悔改與行為</h3>
+  <div class="pills"><span class="pill g">神的恩典</span><span class="arrow">→</span><span class="pill">信心</span><span class="arrow">→</span><span class="pill o">悔改與愛</span><span class="arrow">→</span><span class="pill c">善行</span></div>
+  <p>救恩的根基是神的恩典，善行是蒙恩之後的生命方向 <button class="ref" data-r="Eph 2:8-10">弗 2:8–10</button>；人人都犯了罪，稱義出於神藉基督所施的恩典 <button class="ref" data-r="Rom 3:23-26">羅 3:23–26</button>。雅各針對的是沒有行為的死信心，不是教人靠善行買救恩 <button class="ref" data-r="Jas 2:14-26">雅 2:14–26</button>。兩個欠債人的比喻說明，愛是蒙赦免的可見回應，不是赦罪的代價 <button class="ref" data-r="Luke 7:41-50">路 7:41–50</button>。各傳統對稱義與成聖的表述不盡相同，這裡以經文互證為主，不把宗派術語當成所有教會一致的定義。</p>
+
+  <h3>8　彌賽亞家譜的完整脈絡</h3>
+  <p>家譜中的四位舊約女性與馬利亞，並不共享同一種罪或身分。拔示巴的族裔，以及她是否同意大衛的行為，經文都沒有明載；拿單的責備直接指向大衛 <button class="ref" data-r="2Sam 12:7-13">撒下 12:7–13</button>。路得與摩押人入會限制 <button class="ref" data-r="Deut 23:3-6">申 23:3–6</button> 的關係有不同的解釋，牽涉會眾資格的性質與適用範圍，不宜簡化為「神取消了自己的律法」。舊約家譜中已有女性 <button class="ref" data-r="1Chr 2:4">代上 2:4</button> <button class="ref" data-r="1Chr 2:16-17">代上 2:16–17</button> <button class="ref" data-r="1Chr 2:21">代上 2:21</button>，馬太的選擇有敘事上的用意，但不是歷史上第一次。</p>
+  <p class="takeaway">分清經文說了什麼、沒說什麼，是尊重聖經，也是尊重經文裡的每一個人。</p>
+</section>
+
+<section id="church" class="fade">
+  <div class="kicker">第五部　今日教會</div>
+  <h2>教會與當代生活的實踐</h2>
+  <p>保羅要求家庭與教會共同承擔照顧責任，並說明登記寡婦的條件 <button class="ref" data-r="1Tim 5:3-16">提前 5:3–16</button>。六十歲的門檻屬於那份特定名冊，不能推論六十歲以下的困苦寡婦就不該得到救助。初代教會的供應曾在不同語言群體間出現不公，使徒聆聽申訴並改善分配，而不是只要求弱勢者忍耐 <button class="ref" data-r="Acts 6:1-6">徒 6:1–6</button>。多加的事奉也表明，照顧可以藉著日常勞動、物資與群體關係實現 <button class="ref" data-r="Acts 9:36-43">徒 9:36–43</button>。</p>
+  <div class="tbl"><table>
+    <thead><tr><th>實踐方向</th><th>經文依據</th><th>今日應用（牧養建議）</th></tr></thead>
+    <tbody>
+      <tr><td>保障生活</td><td><button class="ref" data-r="Deut 24:19-22">申 24:19–22</button> <button class="ref" data-r="Jas 2:15-16">雅 2:15–16</button></td><td>食物、居住、急難與就業支持</td></tr>
+      <tr><td>公平申訴</td><td><button class="ref" data-r="Isa 1:17">賽 1:17</button> <button class="ref" data-r="Acts 6:1-6">徒 6:1–6</button></td><td>透明的分配、可以安全反映問題的管道</td></tr>
+      <tr><td>防止剝削</td><td><button class="ref" data-r="Lev 19:29">利 19:29</button> <button class="ref" data-r="Mark 12:40">可 12:40</button></td><td>保護受暴者，必要時轉介社福與司法專業</td></tr>
+      <tr><td>接納與更新</td><td><button class="ref" data-r="Luke 7:36-50">路 7:36–50</button> <button class="ref" data-r="1Cor 6:11">林前 6:11</button></td><td>不以過去的身分定義人，提供持續的陪伴</td></tr>
+      <tr><td>家庭與群體責任</td><td><button class="ref" data-r="1Tim 5:4">提前 5:4</button> <button class="ref" data-r="1Tim 5:8">提前 5:8</button> <button class="ref" data-r="1Tim 5:16">提前 5:16</button></td><td>不把照顧責任全推給個人或教會的單一部門</td></tr>
+    </tbody>
+  </table></div>
+  <p class="takeaway">看顧寡婦不只是一筆預算，更是一個群體願意彼此負責的生活方式。</p>
+</section>
+
+<section id="end" class="fade">
+  <div class="kicker">結論</div>
+  <h2>公義與恩典在基督裡相遇</h2>
+  <p>聖經對寡婦的眷顧彰顯神的公義，對罪人的呼召彰顯神的聖潔與恩典；兩者在基督裡並不衝突。教會既不可用恩典掩蓋剝削，也不可用聖潔之名羞辱受害者。真正的悔改包括有權勢者停止虧負他人，而不是只要求弱勢者改變。</p>
+  <p>寡婦並不等於妓女，妓女也不等於不可蒙恩的人；經文沒有提供這兩個群體的歷史比例。基督徒應以人的尊嚴、公義的行動、真實的信心，以及對基督的盼望，回應這些敘事。</p>
+  <div class="reflect">
+    <h4>省察</h4>
+    <ol>
+      <li>在我身邊，誰是今天的「孤兒、寡婦和寄居的」？我的群體為他們留下了哪些「遺穗」？</li>
+      <li>面對別人的過去，我比較像西門，還是像那位被赦免、而愛得多的女人？</li>
+      <li>我是否曾不自覺地把受害者的處境，歸咎於他們的信心或選擇？</li>
+    </ol>
+  </div>
+  <div class="prayer">
+    <h4>回應禱告</h4>
+    <p>為孤兒作父、為寡婦伸冤的神，謝謝你看見被遺忘的人，也謝謝你的恩典比我們的罪更大。求你使我們不以恩典為藉口容忍剝削，也不以聖潔為名羞辱受傷的人。讓我們像波阿斯那樣守護弱者，像路得那樣忠誠，像喇合那樣信靠，也像那被赦免的女人那樣深深地愛你。奉主耶穌基督的名求，阿們。</p>
+  </div>
+</section>
+</main>
+
+<footer id="refs">
+  <h2>參考資料</h2>
+  <h3>本篇引用經文（依出現順序）</h3>
+  <p class="note">經文採用《和合本》新式標點。點選經文標籤可閱讀全文，並連到 Bible Gateway 對照其他譯本。</p>
+  <ol id="scripture-list"></ol>
+
+  <h3>延伸經文索引</h3>
+  <h4>寡婦：律法保護、神的屬性與案例</h4>
+  <div class="chips"><button class="ref" data-r="Deut 27:19">申 27:19</button> <button class="ref" data-r="Job 22:9">伯 22:9</button> <button class="ref" data-r="Job 29:13">伯 29:13</button> <button class="ref" data-r="Job 31:16">伯 31:16</button> <button class="ref" data-r="Ps 94:6">詩 94:6</button> <button class="ref" data-r="Prov 15:25">箴 15:25</button> <button class="ref" data-r="Isa 1:23">賽 1:23</button> <button class="ref" data-r="Isa 10:2">賽 10:2</button> <button class="ref" data-r="Jer 22:3">耶 22:3</button> <button class="ref" data-r="Jer 49:11">耶 49:11</button> <button class="ref" data-r="Ezek 22:7">結 22:7</button> <button class="ref" data-r="Zech 7:10">亞 7:10</button> <button class="ref" data-r="Mal 3:5">瑪 3:5</button> <button class="ref" data-r="2Sam 14:1-20">撒下 14:1–20</button> <button class="ref" data-r="1Cor 7:8-9">林前 7:8–9</button> <button class="ref" data-r="1Cor 7:39-40">林前 7:39–40</button></div>
+  <h4>妓女：律法、悔改與救贖恩典</h4>
+  <div class="chips"><button class="ref" data-r="Lev 21:7">利 21:7</button> <button class="ref" data-r="Lev 21:9">利 21:9</button> <button class="ref" data-r="Lev 21:14">利 21:14</button> <button class="ref" data-r="Prov 2:16-19">箴 2:16–19</button> <button class="ref" data-r="Prov 23:27-28">箴 23:27–28</button> <button class="ref" data-r="Prov 29:3">箴 29:3</button> <button class="ref" data-r="Isa 1:21">賽 1:21</button> <button class="ref" data-r="Jer 2:20">耶 2:20</button> <button class="ref" data-r="Ezek 23:1-49">結 23:1–49</button> <button class="ref" data-r="Hos 2:2-5">何 2:2–5</button> <button class="ref" data-r="Hos 4:12-14">何 4:12–14</button> <button class="ref" data-r="Gen 34:31">創 34:31</button> <button class="ref" data-r="Luke 15:30">路 15:30</button> <button class="ref" data-r="Rev 17:1-6">啟 17:1–6</button> <button class="ref" data-r="Rev 18:1-3">啟 18:1–3</button></div>
+
+  <h3>原文字典</h3>
+  <ul class="biblio">
+    <li>Bible Hub 原文索引：<a href="https://biblehub.com/hebrew/490.htm">H490</a>、<a href="https://biblehub.com/hebrew/2181.htm">H2181</a>、<a href="https://biblehub.com/hebrew/6948.htm">H6948</a>、<a href="https://biblehub.com/greek/5503.htm">G5503</a>、<a href="https://biblehub.com/greek/4204.htm">G4204</a>、<a href="https://biblehub.com/greek/4202.htm">G4202</a></li>
+    <li>Brown, Francis, S. R. Driver, and Charles A. Briggs. <i>The Brown-Driver-Briggs Hebrew and English Lexicon</i>. Hendrickson, 1996.</li>
+    <li>Danker, Frederick W., et al. <i>A Greek-English Lexicon of the New Testament and Other Early Christian Literature</i> (BDAG). 3rd ed. University of Chicago Press, 2000.</li>
+    <li>VanGemeren, Willem A., ed. <i>New International Dictionary of Old Testament Theology and Exegesis</i>. Zondervan, 1997.</li>
+  </ul>
+  <h3>古代文獻與抄本</h3>
+  <ul class="biblio">
+    <li><a href="https://avalon.law.yale.edu/ancient/hamframe.asp">Code of Hammurabi</a>（§§171–177，Yale Avalon Project）</li>
+    <li><a href="https://www.newadvent.org/fathers/1010.htm">First Clement</a>（第12章，喇合與朱紅線）</li>
+    <li><a href="https://netbible.org/bible/John+8">NET Bible, John 8</a>（約 7:53–8:11 文本註釋）</li>
+    <li>Metzger, Bruce M. <i>A Textual Commentary on the Greek New Testament</i>. 2nd ed. Deutsche Bibelgesellschaft, 1994.</li>
+  </ul>
+  <h3>註釋書與研究專著</h3>
+  <ul class="biblio">
+    <li>Block, Daniel I. <i>Judges, Ruth</i>. New American Commentary 6. Broadman &amp; Holman, 1999.</li>
+    <li>Bird, Phyllis A. <i>Missing Persons and Mistaken Identities: Women and Gender in Ancient Israel</i>. Fortress, 1997.</li>
+    <li>Budin, Stephanie Lynn. <i>The Myth of Sacred Prostitution in Antiquity</i>. Cambridge University Press, 2008.</li>
+    <li>Carson, D. A. <i>The Gospel According to John</i>. Pillar NTC. Eerdmans, 1991.</li>
+    <li>France, R. T. <i>The Gospel of Matthew</i>. NICNT. Eerdmans, 2007.</li>
+    <li>Hess, Richard S. <i>Joshua</i>. Tyndale OTC. InterVarsity, 1996.</li>
+    <li>Wenham, Gordon J. <i>Genesis 16–50</i>. Word Biblical Commentary 2. Thomas Nelson, 1994.</li>
+    <li>Matthews, Victor H., and Don C. Benjamin. <i>Social World of Ancient Israel 1250–587 BCE</i>. Hendrickson, 1993.</li>
+    <li>Walton, John H., Victor H. Matthews, and Mark W. Chavalas. <i>The IVP Bible Background Commentary: Old Testament</i>. InterVarsity, 2000.</li>
+  </ul>
+  <h3>和合本線上資源</h3>
+  <ul class="biblio">
+    <li><a href="https://bible.fhl.net/">信望愛站 聖經工具</a></li>
+    <li><a href="https://www.biblegateway.com/versions/Chinese-Union-Version-Modern-Punctuation-Bible/">Bible Gateway《和合本》新標點</a></li>
+  </ul>
+  <p class="fin">✦ 惟願公平如大水滾滾，使公義如江河滔滔。<button class="ref" data-r="Amos 5:24">摩 5:24</button></p>
+</footer>
+
+<dialog id="dlg" aria-labelledby="dlg-title">
+  <div class="dlg-h"><h3 id="dlg-title"></h3><button class="dlg-x" aria-label="關閉">×</button></div>
+  <div class="dlg-b" id="dlg-body"></div>
+  <div class="dlg-f" id="dlg-links"></div>
+</dialog>
+
+<script>
+const BIBLE_VER = "CUVMPT";
+const V = {"Ps 68:5":{"zh":"詩篇 68:5","en":"Psalm 68:5","v":[[5,"神在他的聖所作孤兒的父，作寡婦的伸冤者。"]]},"Rom 5:20":{"zh":"羅馬書 5:20","en":"Romans 5:20","v":[[20,"律法本是外添的，叫過犯顯多；只是罪在哪裏顯多，恩典就更顯多了。"]]},"Exod 22:22-24":{"zh":"出埃及記 22:22–24","en":"Exodus 22:22-24","v":[[22,"不可苦待寡婦和孤兒；"],[23,"若是苦待他們一點，他們向我一哀求，我總要聽他們的哀聲，"],[24,"並要發烈怒，用刀殺你們，使你們的妻子為寡婦，兒女為孤兒。"]]},"John 8:3-4":{"zh":"約翰福音 8:3–4","en":"John 8:3-4","v":[[3,"文士和法利賽人帶着一個行淫時被拿的婦人來，叫她站在當中，"],[4,"就對耶穌說：「夫子，這婦人是正行淫之時被拿的。"]]},"Luke 7:37":{"zh":"路加福音 7:37","en":"Luke 7:37","v":[[37,"那城裏有一個女人，是個罪人，知道耶穌在法利賽人家裏坐席，就拿着盛香膏的玉瓶，"]]},"Matt 1:3":{"zh":"馬太福音 1:3","en":"Matthew 1:3","v":[[3,"猶大從她瑪氏生法勒斯和謝拉；法勒斯生希斯崙；希斯崙生亞蘭；"]]},"Matt 1:5":{"zh":"馬太福音 1:5","en":"Matthew 1:5","v":[[5,"撒門從喇合氏生波阿斯；波阿斯從路得氏生俄備得；俄備得生耶西；"]]},"Deut 10:18":{"zh":"申命記 10:18","en":"Deuteronomy 10:18","v":[[18,"他為孤兒寡婦伸冤，又憐愛寄居的，賜給他衣食。"]]},"Ps 146:9":{"zh":"詩篇 146:9","en":"Psalm 146:9","v":[[9,"耶和華保護寄居的，扶持孤兒和寡婦，卻使惡人的道路彎曲。"]]},"Deut 24:17":{"zh":"申命記 24:17","en":"Deuteronomy 24:17","v":[[17,"「你不可向寄居的和孤兒屈枉正直，也不可拿寡婦的衣裳作當頭。"]]},"Deut 24:19-22":{"zh":"申命記 24:19–22","en":"Deuteronomy 24:19-22","v":[[19,"「你在田間收割莊稼，若忘下一捆，不可回去再取，要留給寄居的與孤兒寡婦。這樣，耶和華－你神必在你手裏所辦的一切事上賜福與你。"],[20,"你打橄欖樹，枝上剩下的，不可再打；要留給寄居的與孤兒寡婦。"],[21,"你摘葡萄園的葡萄，所剩下的，不可再摘；要留給寄居的與孤兒寡婦。"],[22,"你也要記念你在埃及地作過奴僕，所以我吩咐你這樣行。"]]},"Deut 14:28-29":{"zh":"申命記 14:28–29","en":"Deuteronomy 14:28-29","v":[[28,"每逢三年的末一年，你要將本年的土產十分之一都取出來，積存在你的城中。"],[29,"在你城裏無分無業的利未人，和你城裏寄居的，並孤兒寡婦，都可以來，吃得飽足。這樣，耶和華－你的神必在你手裏所辦的一切事上賜福與你。」"]]},"Deut 26:12-13":{"zh":"申命記 26:12–13","en":"Deuteronomy 26:12-13","v":[[12,"「每逢三年，就是十分取一之年，你取完了一切土產的十分之一，要分給利未人和寄居的，與孤兒寡婦，使他們在你城中可以吃得飽足。"],[13,"你又要在耶和華－你神面前說：『我已將聖物從我家裏拿出來，給了利未人和寄居的，與孤兒寡婦，是照你所吩咐我的一切命令。你的命令我都沒有違背，也沒有忘記。"]]},"Deut 25:5-10":{"zh":"申命記 25:5–10","en":"Deuteronomy 25:5-10","v":[[5,"「弟兄同居，若死了一個，沒有兒子，死人的妻不可出嫁外人，她丈夫的兄弟當盡弟兄的本分，娶她為妻，與她同房。"],[6,"婦人生的長子必歸死兄的名下，免得他的名在以色列中塗抹了。"],[7,"那人若不願意娶他哥哥的妻，他哥哥的妻就要到城門長老那裏，說：『我丈夫的兄弟不肯在以色列中興起他哥哥的名字，不給我盡弟兄的本分。』"],[8,"本城的長老就要召那人來問他，他若執意說：『我不願意娶她』，"],[9,"他哥哥的妻就要當着長老到那人的跟前，脫了他的鞋，吐唾沫在他臉上，說：『凡不為哥哥建立家室的都要這樣待他。』"],[10,"在以色列中，他的名必稱為脫鞋之家。」"]]},"Deut 24:19":{"zh":"申命記 24:19","en":"Deuteronomy 24:19","v":[[19,"「你在田間收割莊稼，若忘下一捆，不可回去再取，要留給寄居的與孤兒寡婦。這樣，耶和華－你神必在你手裏所辦的一切事上賜福與你。"]]},"Isa 1:17":{"zh":"以賽亞書 1:17","en":"Isaiah 1:17","v":[[17,"學習行善，尋求公平，解救受欺壓的；給孤兒伸冤，為寡婦辨屈。"]]},"Jer 7:6":{"zh":"耶利米書 7:6","en":"Jeremiah 7:6","v":[[6,"不欺壓寄居的和孤兒寡婦，在這地方不流無辜人的血，也不隨從別神陷害自己，"]]},"Jas 1:27":{"zh":"雅各書 1:27","en":"James 1:27","v":[[27,"在神我們的父面前，那清潔沒有玷污的虔誠，就是看顧在患難中的孤兒寡婦，並且保守自己不沾染世俗。"]]},"Acts 6:1-6":{"zh":"使徒行傳 6:1–6","en":"Acts 6:1-6","v":[[1,"那時，門徒增多，有說希臘話的猶太人向希伯來人發怨言，因為在天天的供給上忽略了他們的寡婦。"],[2,"十二使徒叫眾門徒來，對他們說：「我們撇下神的道去管理飯食，原是不合宜的。"],[3,"所以弟兄們，當從你們中間選出七個有好名聲、被聖靈充滿、智慧充足的人，我們就派他們管理這事。"],[4,"但我們要專心以祈禱、傳道為事。」"],[5,"大眾都喜悅這話，就揀選了司提反，乃是大有信心、聖靈充滿的人，又揀選腓利、伯羅哥羅、尼迦挪、提門、巴米拿，並進猶太教的安提阿人尼哥拉，"],[6,"叫他們站在使徒面前。使徒禱告了，就按手在他們頭上。"]]},"1Tim 5:3-16":{"zh":"提摩太前書 5:3–16","en":"1 Timothy 5:3-16","v":[[3,"要尊敬那真為寡婦的。"],[4,"若寡婦有兒女，或有孫子孫女，便叫他們先在自己家中學着行孝，報答親恩，因為這在神面前是可悅納的。"],[5,"那獨居無靠、真為寡婦的，是仰賴神，晝夜不住地祈求禱告。"],[6,"但那好宴樂的寡婦正活着的時候也是死的。"],[7,"這些事你要囑咐她們，叫她們無可指責。"],[8,"人若不看顧親屬，就是背了真道，比不信的人還不好，不看顧自己家裏的人，更是如此。"],[9,"寡婦記在冊子上，必須年紀到六十歲，從來只作一個丈夫的妻子，"],[10,"又有行善的名聲，就如養育兒女，接待遠人，洗聖徒的腳，救濟遭難的人，竭力行各樣善事。"],[11,"至於年輕的寡婦，就可以辭她；因為她們的情慾發動，違背基督的時候就想要嫁人。"],[12,"她們被定罪，是因廢棄了當初所許的願；"],[13,"並且她們又習慣懶惰，挨家閒遊；不但是懶惰，又說長道短，好管閒事，說些不當說的話。"],[14,"所以我願意年輕的寡婦嫁人，生養兒女，治理家務，不給敵人辱罵的把柄。"],[15,"因為已經有轉去隨從撒但的。"],[16,"信主的婦女，若家中有寡婦，自己就當救濟她們，不可累着教會，好使教會能救濟那真無倚靠的寡婦。"]]},"Ruth 1:20-21":{"zh":"路得記 1:20–21","en":"Ruth 1:20-21","v":[[20,"拿俄米對她們說：「不要叫我拿俄米，要叫我瑪拉，因為全能者使我受了大苦。"],[21,"我滿滿地出去，耶和華使我空空地回來。耶和華降禍與我；全能者使我受苦。既是這樣，你們為何還叫我拿俄米呢？」"]]},"Ruth 4:3":{"zh":"路得記 4:3","en":"Ruth 4:3","v":[[3,"波阿斯對那至近的親屬說：「從摩押地回來的拿俄米，現在要賣我們族兄以利米勒的那塊地；"]]},"Ruth 2:2-3":{"zh":"路得記 2:2–3","en":"Ruth 2:2-3","v":[[2,"摩押女子路得對拿俄米說：「容我往田間去，我蒙誰的恩，就在誰的身後拾取麥穗。」拿俄米說：「女兒啊，你只管去。」"],[3,"路得就去了，來到田間，在收割的人身後拾取麥穗。她恰巧到了以利米勒本族的人波阿斯那塊田裏。"]]},"Ruth 2:9":{"zh":"路得記 2:9","en":"Ruth 2:9","v":[[9,"我的僕人在那塊田收割，你就跟着他們去。我已經吩咐僕人不可欺負你；你若渴了，就可以到器皿那裏喝僕人打來的水。」"]]},"Ruth 2:22":{"zh":"路得記 2:22","en":"Ruth 2:22","v":[[22,"拿俄米對兒婦路得說：「女兒啊，你跟着他的使女出去，不叫人遇見你在別人田間，這才為好。」"]]},"Ruth 1:16-17":{"zh":"路得記 1:16–17","en":"Ruth 1:16-17","v":[[16,"路得說：「不要催我回去不跟隨你。你往哪裏去，我也往那裏去；你在哪裏住宿，我也在那裏住宿；你的國就是我的國，你的神就是我的神。"],[17,"你在哪裏死，我也在那裏死，也葬在那裏。除非死能使你我相離！不然，願耶和華重重地降罰與我。」"]]},"Ruth 4:1-10":{"zh":"路得記 4:1–10","en":"Ruth 4:1-10","v":[[1,"波阿斯到了城門，坐在那裏，恰巧波阿斯所說的那至近的親屬經過。波阿斯說：「某人哪，你來坐在這裏。」他就來坐下。"],[2,"波阿斯又從本城的長老中揀選了十人，對他們說：「請你們坐在這裏。」他們就都坐下。"],[3,"波阿斯對那至近的親屬說：「從摩押地回來的拿俄米，現在要賣我們族兄以利米勒的那塊地；"],[4,"我想當贖那塊地的是你，其次是我，以外再沒有別人了。你可以在這裏的人面前和我本國的長老面前說明，你若肯贖就贖，若不肯贖就告訴我。」那人回答說：「我肯贖。」"],[5,"波阿斯說：「你從拿俄米手中買這地的時候，也當娶死人的妻摩押女子路得，使死人在產業上存留他的名。」"],[6,"那人說：「這樣我就不能贖了，恐怕於我的產業有礙。你可以贖我所當贖的，我不能贖了。」"],[7,"從前，在以色列中要定奪甚麼事，或贖回，或交易，這人就脫鞋給那人。以色列人都以此為證據。"],[8,"那人對波阿斯說：「你自己買吧！」於是將鞋脫下來了。"],[9,"波阿斯對長老和眾民說：「你們今日作見證，凡屬以利米勒和基連、瑪倫的，我都從拿俄米手中置買了；"],[10,"又娶了瑪倫的妻摩押女子路得為妻，好在死人的產業上存留他的名，免得他的名在本族本鄉滅沒。你們今日可以作見證。」"]]},"Ruth 4:7":{"zh":"路得記 4:7","en":"Ruth 4:7","v":[[7,"從前，在以色列中要定奪甚麼事，或贖回，或交易，這人就脫鞋給那人。以色列人都以此為證據。"]]},"1Kgs 17:8-24":{"zh":"列王紀上 17:8–24","en":"1 Kings 17:8-24","v":[[8,"耶和華的話臨到他說："],[9,"「你起身往西頓的撒勒法去，住在那裏；我已吩咐那裏的一個寡婦供養你。」"],[10,"以利亞就起身往撒勒法去。到了城門，見有一個寡婦在那裏撿柴，以利亞呼叫她說：「求你用器皿取點水來給我喝。」"],[11,"她去取水的時候，以利亞又呼叫她說：「也求你拿點餅來給我！」"],[12,"她說：「我指着永生耶和華－你的神起誓，我沒有餅，罈內只有一把麵，瓶裏只有一點油；我現在找兩根柴，回家要為我和我兒子做餅；我們吃了，死就死吧！」"],[13,"以利亞對她說：「不要懼怕！可以照你所說的去做吧！只要先為我做一個小餅拿來給我，然後為你和你的兒子做餅。"],[14,"因為耶和華－以色列的神如此說：罈內的麵必不減少，瓶裏的油必不缺短，直到耶和華使雨降在地上的日子。」"],[15,"婦人就照以利亞的話去行。她和她家中的人，並以利亞，吃了許多日子。"],[16,"罈內的麵果不減少，瓶裏的油也不缺短，正如耶和華藉以利亞所說的話。"],[17,"這事以後，作那家主母的婦人，她兒子病了；病得甚重，以致身無氣息。"],[18,"婦人對以利亞說：「神人哪，我與你何干？你竟到我這裏來，使神想念我的罪，以致我的兒子死呢？」"],[19,"以利亞對她說：「把你兒子交給我。」以利亞就從婦人懷中將孩子接過來，抱到他所住的樓中，放在自己的床上，"],[20,"就求告耶和華說：「耶和華－我的神啊，我寄居在這寡婦的家裏，你就降禍與她，使她的兒子死了嗎？」"],[21,"以利亞三次伏在孩子的身上，求告耶和華說：「耶和華－我的神啊，求你使這孩子的靈魂仍入他的身體！」"],[22,"耶和華應允以利亞的話，孩子的靈魂仍入他的身體，他就活了。"],[23,"以利亞將孩子從樓上抱下來，進屋子交給他母親，說：「看哪，你的兒子活了！」"],[24,"婦人對以利亞說：「現在我知道你是神人，耶和華藉你口所說的話是真的。」"]]},"1Kgs 17:16":{"zh":"列王紀上 17:16","en":"1 Kings 17:16","v":[[16,"罈內的麵果不減少，瓶裏的油也不缺短，正如耶和華藉以利亞所說的話。"]]},"Mark 12:42":{"zh":"馬可福音 12:42","en":"Mark 12:42","v":[[42,"有一個窮寡婦來，往裏投了兩個小錢，就是一個大錢。"]]},"Mark 12:41-44":{"zh":"馬可福音 12:41–44","en":"Mark 12:41-44","v":[[41,"耶穌對銀庫坐着，看眾人怎樣投錢入庫。有好些財主往裏投了若干的錢。"],[42,"有一個窮寡婦來，往裏投了兩個小錢，就是一個大錢。"],[43,"耶穌叫門徒來，說：「我實在告訴你們，這窮寡婦投入庫裏的，比眾人所投的更多。"],[44,"因為，他們都是自己有餘，拿出來投在裏頭；但這寡婦是自己不足，把她一切養生的都投上了。」"]]},"Luke 21:1-4":{"zh":"路加福音 21:1–4","en":"Luke 21:1-4","v":[[1,"耶穌抬頭觀看，見財主把捐項投在庫裏，"],[2,"又見一個窮寡婦投了兩個小錢，"],[3,"就說：「我實在告訴你們，這窮寡婦所投的比眾人還多；"],[4,"因為眾人都是自己有餘，拿出來投在捐項裏，但這寡婦是自己不足，把她一切養生的都投上了。」"]]},"Luke 2:36-38":{"zh":"路加福音 2:36–38","en":"Luke 2:36-38","v":[[36,"又有女先知，名叫亞拿，是亞設支派法內力的女兒，年紀已經老邁，從作童女出嫁的時候，同丈夫住了七年就寡居了，"],[37,"現在已經八十四歲，並不離開聖殿，禁食祈求，晝夜事奉神。"],[38,"正當那時，她進前來稱謝神，將孩子的事對一切盼望耶路撒冷得救贖的人講說。"]]},"Lev 19:29":{"zh":"利未記 19:29","en":"Leviticus 19:29","v":[[29,"「不可辱沒你的女兒，使她為娼妓，恐怕地上的人專向淫亂，地就滿了大惡。"]]},"Deut 23:17-18":{"zh":"申命記 23:17–18","en":"Deuteronomy 23:17-18","v":[[17,"「以色列的女子中不可有妓女；以色列的男子中不可有孌童。"],[18,"娼妓所得的錢，或孌童所得的價，你不可帶入耶和華－你神的殿還願，因為這兩樣都是耶和華－你神所憎惡的。"]]},"Prov 7:27":{"zh":"箴言 7:27","en":"Proverbs 7:27","v":[[27,"她的家是在陰間之路，下到死亡之宮。"]]},"Prov 5:1-23":{"zh":"箴言 5:1–23","en":"Proverbs 5:1-23","v":[[1,"我兒，要留心我智慧的話語，側耳聽我聰明的言詞，"],[2,"為要使你謹守謀略，嘴唇保存知識。"],[3,"因為淫婦的嘴滴下蜂蜜；她的口比油更滑，"],[4,"至終卻苦似茵蔯，快如兩刃的刀。"],[5,"她的腳下入死地；她腳步踏住陰間，"],[6,"以致她找不着生命平坦的道。她的路變遷不定，自己還不知道。"],[7,"眾子啊，現在要聽從我；不可離棄我口中的話。"],[8,"你所行的道要離她遠，不可就近她的房門，"],[9,"恐怕將你的尊榮給別人，將你的歲月給殘忍的人；"],[10,"恐怕外人滿得你的力量，你勞碌得來的，歸入外人的家；"],[11,"終久，你皮肉和身體消毀，你就悲歎，"],[12,"說：我怎麼恨惡訓誨，心中藐視責備，"],[13,"也不聽從我師傅的話，又不側耳聽那教訓我的人？"],[14,"我在聖會裏，幾乎落在諸般惡中。"],[15,"你要喝自己池中的水，飲自己井裏的活水。"],[16,"你的泉源豈可漲溢在外？你的河水豈可流在街上？"],[17,"惟獨歸你一人，不可與外人同用。"],[18,"要使你的泉源蒙福；要喜悅你幼年所娶的妻。"],[19,"她如可愛的麀鹿，可喜的母鹿；願她的胸懷使你時時知足，她的愛情使你常常戀慕。"],[20,"我兒，你為何戀慕淫婦？為何抱外女的胸懷？"],[21,"因為，人所行的道都在耶和華眼前；他也修平人一切的路。"],[22,"惡人必被自己的罪孽捉住；他必被自己的罪惡如繩索纏繞。"],[23,"他因不受訓誨就必死亡；又因愚昧過甚，必走差了路。"]]},"Prov 6:20-35":{"zh":"箴言 6:20–35","en":"Proverbs 6:20-35","v":[[20,"我兒，要謹守你父親的誡命；不可離棄你母親的法則，"],[21,"要常繫在你心上，掛在你項上。"],[22,"你行走，它必引導你；你躺臥，它必保守你；你睡醒，它必與你談論。"],[23,"因為誡命是燈，法則是光，訓誨的責備是生命的道，"],[24,"能保你遠離惡婦，遠離外女諂媚的舌頭。"],[25,"你心中不要戀慕她的美色，也不要被她眼皮勾引。"],[26,"因為，妓女能使人只剩一塊餅；淫婦獵取人寶貴的生命。"],[27,"人若懷裏搋火，衣服豈能不燒呢？"],[28,"人若在火炭上走，腳豈能不燙呢？"],[29,"親近鄰舍之妻的，也是如此；凡挨近她的，不免受罰。"],[30,"賊因飢餓偷竊充飢，人不藐視他，"],[31,"若被找着，他必賠還七倍，必將家中所有的盡都償還。"],[32,"與婦人行淫的，便是無知；行這事的，必喪掉生命。"],[33,"他必受傷損，必被凌辱；他的羞恥不得塗抹。"],[34,"因為人的嫉恨成了烈怒，報仇的時候決不留情。"],[35,"甚麼贖價，他都不顧；你雖送許多禮物，他也不肯干休。"]]},"Jer 3:1-3":{"zh":"耶利米書 3:1–3","en":"Jeremiah 3:1-3","v":[[1,"有話說：人若休妻，妻離他而去，作了別人的妻，前夫豈能再收回她來？若收回她來，那地豈不是大大玷污了嗎？但你和許多親愛的行邪淫，還可以歸向我。這是耶和華說的。"],[2,"你向淨光的高處舉目觀看，你在何處沒有淫行呢？你坐在道旁等候，好像阿拉伯人在曠野埋伏一樣，並且你的淫行邪惡玷污了全地。"],[3,"因此甘霖停止，春雨不降。你還是有娼妓之臉，不顧羞恥。"]]},"Ezek 16:15-43":{"zh":"以西結書 16:15–43","en":"Ezekiel 16:15-43","v":[[15,"「只是你仗着自己的美貌，又因你的名聲就行邪淫。你縱情淫亂，使過路的任意而行。"],[16,"你用衣服為自己在高處結彩，在其上行邪淫。這樣的事將來必沒有，也必不再行了。"],[17,"你又將我所給你那華美的金銀、寶器為自己製造人像，與他行邪淫；"],[18,"又用你的繡花衣服給他披上，並將我的膏油和香料擺在他跟前；"],[19,"又將我賜給你的食物，就是我賜給你吃的細麵、油，和蜂蜜，都擺在他跟前為馨香的供物。這是主耶和華說的。"],[20,"並且你將給我所生的兒女焚獻給他。"],[21,"你行淫亂豈是小事，竟將我的兒女殺了，使他們經火歸與他嗎？"],[22,"你行這一切可憎和淫亂的事，並未追念你幼年赤身露體滾在血中的日子。」"],[23,"「你行這一切惡事之後（主耶和華說：你有禍了！有禍了！）"],[24,"又為自己建造圓頂花樓，在各街上做了高臺。"],[25,"你在一切市口上建造高臺，使你的美貌變為可憎的，又與一切過路的多行淫亂。"],[26,"你也和你鄰邦放縱情慾的埃及人行淫，加增你的淫亂，惹我發怒。"],[27,"因此我伸手攻擊你，減少你應用的糧食，又將你交給恨你的非利士眾女，使她們任意待你。她們見你的淫行，為你羞恥。"],[28,"你因貪色無厭，又與亞述人行淫，與他們行淫之後，仍不滿意，"],[29,"並且多行淫亂，直到那貿易之地，就是迦勒底，你仍不滿意。"],[30,"「主耶和華說：你行這一切事，都是不知羞恥妓女所行的，可見你的心是何等懦弱！"],[31,"因你在一切市口上建造圓頂花樓，在各街上做了高臺，你卻藐視賞賜，不像妓女。"],[32,"哎！你這行淫的妻啊，寧肯接外人，不接丈夫。"],[33,"凡妓女是得人贈送，你反倒贈送你所愛的人，賄賂他們從四圍來與你行淫。"],[34,"你行淫與別的婦女相反，因為不是人從你行淫；你既贈送人，人並不贈送你；所以你與別的婦女相反。」"],[35,"「你這妓女啊，要聽耶和華的話。"],[36,"主耶和華如此說：因你的污穢傾洩了，你與你所愛的行淫露出下體，又因你拜一切可憎的偶像，流兒女的血獻給他，"],[37,"我就要將你一切相歡相愛的和你一切所恨的都聚集來，從四圍攻擊你；又將你的下體露出，使他們看盡了。"],[38,"我也要審判你，好像官長審判淫婦和流人血的婦女一樣。我因忿怒忌恨，使流血的罪歸到你身上。"],[39,"我又要將你交在他們手中；他們必拆毀你的圓頂花樓，毀壞你的高臺，剝去你的衣服，奪取你的華美寶器，留下你赤身露體。"],[40,"他們也必帶多人來攻擊你，用石頭打死你，用刀劍刺透你，"],[41,"用火焚燒你的房屋，在許多婦人眼前向你施行審判。我必使你不再行淫，也不再贈送與人。"],[42,"這樣，我就止息向你發的忿怒，我的忌恨也要離開你，我要安靜不再惱怒。"],[43,"因你不追念你幼年的日子，在這一切的事上向我發烈怒，所以我必照你所行的報應在你頭上，你就不再貪淫，行那一切可憎的事。這是主耶和華說的。」"]]},"Hos 1:2-3":{"zh":"何西阿書 1:2–3","en":"Hosea 1:2-3","v":[[2,"耶和華初次與何西阿說話，對他說：「你去娶淫婦為妻，也收那從淫亂所生的兒女；因為這地大行淫亂，離棄耶和華。」"],[3,"於是，何西阿去娶了滴拉音的女兒歌篾。這婦人懷孕，給他生了一個兒子。"]]},"Hos 3:1-5":{"zh":"何西阿書 3:1–5","en":"Hosea 3:1-5","v":[[1,"耶和華對我說：「你再去愛一個淫婦，就是她情人所愛的；好像以色列人，雖然偏向別神，喜愛葡萄餅，耶和華還是愛他們。」"],[2,"我便用銀子十五舍客勒，大麥一賀梅珥半，買她歸我。"],[3,"我對她說：「你當多日為我獨居，不可行淫，不可歸別人為妻，我向你也必這樣。」"],[4,"以色列人也必多日獨居，無君王，無首領，無祭祀，無柱像，無以弗得，無家中的神像。"],[5,"後來以色列人必歸回，尋求他們的神－耶和華和他們的王大衛。在末後的日子，必以敬畏的心歸向耶和華，領受他的恩惠。"]]},"1Cor 6:15-20":{"zh":"哥林多前書 6:15–20","en":"1 Corinthians 6:15-20","v":[[15,"豈不知你們的身子是基督的肢體嗎？我可以將基督的肢體作為娼妓的肢體嗎？斷乎不可！"],[16,"豈不知與娼妓聯合的，便是與她成為一體嗎？因為主說：「二人要成為一體。」"],[17,"但與主聯合的，便是與主成為一靈。"],[18,"你們要逃避淫行。人所犯的，無論甚麼罪，都在身子以外，惟有行淫的，是得罪自己的身子。"],[19,"豈不知你們的身子就是聖靈的殿嗎？這聖靈是從神而來，住在你們裏頭的；並且你們不是自己的人，"],[20,"因為你們是重價買來的。所以，要在你們的身子上榮耀神。"]]},"Josh 2:11":{"zh":"約書亞記 2:11","en":"Joshua 2:11","v":[[11,"我們一聽見這些事，心就消化了。因你們的緣故，並無一人有膽氣。耶和華－你們的神本是上天下地的神。"]]},"Josh 2:18-21":{"zh":"約書亞記 2:18–21","en":"Joshua 2:18-21","v":[[18,"我們來到這地的時候，你要把這條朱紅線繩繫在縋我們下去的窗戶上，並要使你的父母、弟兄，和你父的全家都聚集在你家中。"],[19,"凡出了你家門往街上去的，他的罪 必歸到自己的頭上，與我們無干了。凡在你家裏的，若有人下手害他，流他血的罪就歸到我們的頭上。"],[20,"你若洩漏我們這件事，你叫我們所起的誓就與我們無干了。」"],[21,"女人說：「照你們的話行吧！」於是打發他們去了，又把朱紅線繩繫在窗戶上。"]]},"Josh 6:22-25":{"zh":"約書亞記 6:22–25","en":"Joshua 6:22-25","v":[[22,"約書亞吩咐窺探地的兩個人說：「你們進那妓女的家，照着你們向她所起的誓，將那女人和她所有的都從那裏帶出來。」"],[23,"當探子的兩個少年人就進去，將喇合與她的父母、弟兄，和她所有的，並她一切的親眷，都帶出來，安置在以色列的營外。"],[24,"眾人就用火將城和其中所有的焚燒了；惟有金子、銀子，和銅鐵的器皿都放在耶和華殿的庫中。"],[25,"約書亞卻把妓女喇合與她父家，並她所有的，都救活了；因為她隱藏了約書亞所打發窺探耶利哥的使者，她就住在以色列中，直到今日。"]]},"Heb 11:31":{"zh":"希伯來書 11:31","en":"Hebrews 11:31","v":[[31,"妓女喇合因着信，曾和和平平地接待探子，就不與那些不順從的人一同滅亡。"]]},"Jas 2:25":{"zh":"雅各書 2:25","en":"James 2:25","v":[[25,"妓女喇合接待使者，又放他們從別的路上出去，不也是一樣因行為稱義嗎？"]]},"Josh 2:15":{"zh":"約書亞記 2:15","en":"Joshua 2:15","v":[[15,"於是女人用繩子將二人從窗戶裏縋下去；因她的房子是在城牆邊上，她也住在城牆上。"]]},"Josh 2:18":{"zh":"約書亞記 2:18","en":"Joshua 2:18","v":[[18,"我們來到這地的時候，你要把這條朱紅線繩繫在縋我們下去的窗戶上，並要使你的父母、弟兄，和你父的全家都聚集在你家中。"]]},"Matt 11:19":{"zh":"馬太福音 11:19","en":"Matthew 11:19","v":[[19,"人子來了，也吃也喝，人又說他是貪食好酒的人，是稅吏和罪人的朋友。但智慧之子總以智慧為是。」"]]},"Matt 21:31-32":{"zh":"馬太福音 21:31–32","en":"Matthew 21:31-32","v":[[31,"你們想，這兩個兒子是哪一個遵行父命呢？」他們說：「大兒子。」耶穌說：「我實在告訴你們，稅吏和娼妓倒比你們先進神的國。"],[32,"因為約翰遵着義路到你們這裏來，你們卻不信他；稅吏和娼妓倒信他。你們看見了，後來還是不懊悔去信他。」"]]},"Luke 7:36-50":{"zh":"路加福音 7:36–50","en":"Luke 7:36-50","v":[[36,"有一個法利賽人請耶穌和他吃飯；耶穌就到法利賽人家裏去坐席。"],[37,"那城裏有一個女人，是個罪人，知道耶穌在法利賽人家裏坐席，就拿着盛香膏的玉瓶，"],[38,"站在耶穌背後，挨着他的腳哭，眼淚濕了耶穌的腳，就用自己的頭髮擦乾，又用嘴連連親他的腳，把香膏抹上。"],[39,"請耶穌的法利賽人看見這事，心裏說：「這人若是先知，必知道摸他的是誰，是個怎樣的女人；乃是個罪人。」"],[40,"耶穌對他說：「西門！我有句話要對你說。」西門說：「夫子，請說。」"],[41,"耶穌說：「一個債主有兩個人欠他的債；一個欠五十兩銀子，一個欠五兩銀子；"],[42,"因為他們無力償還，債主就開恩免了他們兩個人的債。這兩個人哪一個更愛他呢？」"],[43,"西門回答說：「我想是那多得恩免的人。」耶穌說：「你斷的不錯。」"],[44,"於是轉過來向着那女人，便對西門說：「你看見這女人嗎？我進了你的家，你沒有給我水洗腳；但這女人用眼淚濕了我的腳，用頭髮擦乾。"],[45,"你沒有與我親嘴；但這女人從我進來的時候就不住地用嘴親我的腳。"],[46,"你沒有用油抹我的頭；但這女人用香膏抹我的腳。"],[47,"所以我告訴你，她許多的罪都赦免了，因為她的愛多；但那赦免少的，他的愛就少。」"],[48,"於是對那女人說：「你的罪赦免了。」"],[49,"同席的人心裏說：「這是甚麼人，竟赦免人的罪呢？」"],[50,"耶穌對那女人說：「你的信救了你；平平安安回去吧！」"]]},"Luke 7:37-38":{"zh":"路加福音 7:37–38","en":"Luke 7:37-38","v":[[37,"那城裏有一個女人，是個罪人，知道耶穌在法利賽人家裏坐席，就拿着盛香膏的玉瓶，"],[38,"站在耶穌背後，挨着他的腳哭，眼淚濕了耶穌的腳，就用自己的頭髮擦乾，又用嘴連連親他的腳，把香膏抹上。"]]},"Lev 20:10":{"zh":"利未記 20:10","en":"Leviticus 20:10","v":[[10,"「與鄰舍之妻行淫的，姦夫淫婦都必治死。"]]},"Deut 22:22":{"zh":"申命記 22:22","en":"Deuteronomy 22:22","v":[[22,"「若遇見人與有丈夫的婦人行淫，就要將姦夫淫婦一併治死。這樣，就把那惡從以色列中除掉。"]]},"John 8:3-6":{"zh":"約翰福音 8:3–6","en":"John 8:3-6","v":[[3,"文士和法利賽人帶着一個行淫時被拿的婦人來，叫她站在當中，"],[4,"就對耶穌說：「夫子，這婦人是正行淫之時被拿的。"],[5,"摩西在律法上吩咐我們把這樣的婦人用石頭打死。你說該把她怎麼樣呢？」"],[6,"他們說這話，乃試探耶穌，要得着告他的把柄。耶穌卻彎着腰，用指頭在地上畫字。"]]},"John 8:7-11":{"zh":"約翰福音 8:7–11","en":"John 8:7-11","v":[[7,"他們還是不住地問他，耶穌就直起腰來，對他們說：「你們中間誰是沒有罪的，誰就可以先拿石頭打她。」"],[8,"於是又彎着腰，用指頭在地上畫字。"],[9,"他們聽見這話，就從老到少，一個一個地都出去了，只剩下耶穌一人，還有那婦人仍然站在當中。"],[10,"耶穌就直起腰來，對她說：「婦人，那些人在哪裏呢？沒有人定你的罪嗎？」"],[11,"她說：「主啊，沒有。」耶穌說：「我也不定你的罪。去吧，從此不要再犯罪了！」"]]},"John 1:14":{"zh":"約翰福音 1:14","en":"John 1:14","v":[[14,"道成了肉身，住在我們中間，充充滿滿地有恩典有真理。我們也見過他的榮光，正是父獨生子的榮光。"]]},"Judg 16:1":{"zh":"士師記 16:1","en":"Judges 16:1","v":[[1,"參孫到了迦薩，在那裏看見一個妓女，就與她親近。"]]},"1Kgs 3:16-28":{"zh":"列王紀上 3:16–28","en":"1 Kings 3:16-28","v":[[16,"一日，有兩個妓女來，站在王面前。"],[17,"一個說：「我主啊，我和這婦人同住一房；她在房中的時候，我生了一個男孩。"],[18,"我生孩子後第三日，這婦人也生了孩子。我們是同住的，除了我們二人之外，房中再沒有別人。"],[19,"夜間，這婦人睡着的時候，壓死了她的孩子。"],[20,"她半夜起來，趁我睡着，從我旁邊把我的孩子抱去，放在她懷裏，將她的死孩子放在我懷裏。"],[21,"天要亮的時候，我起來要給我的孩子吃奶，不料，孩子死了；及至天亮，我細細地察看，不是我所生的孩子。」"],[22,"那婦人說：「不然，活孩子是我的，死孩子是你的。」這婦人說：「不然，死孩子是你的，活孩子是我的。」她們在王面前如此爭論。"],[23,"王說：「這婦人說『活孩子是我的，死孩子是你的』，那婦人說『不然，死孩子是你的，活孩子是我的』」，"],[24,"就吩咐說：「拿刀來！」人就拿刀來。"],[25,"王說：「將活孩子劈成兩半，一半給那婦人，一半給這婦人。」"],[26,"活孩子的母親為自己的孩子心裏急痛，就說：「求我主將活孩子給那婦人吧，萬不可殺他！」那婦人說：「這孩子也不歸我，也不歸你，把他劈了吧！」"],[27,"王說：「將活孩子給這婦人，萬不可殺他；這婦人實在是他的母親。」"],[28,"以色列眾人聽見王這樣判斷，就都敬畏他；因為見他心裏有神的智慧，能以斷案。"]]},"Job 24:3":{"zh":"約伯記 24:3","en":"Job 24:3","v":[[3,"他們拉去孤兒的驢，強取寡婦的牛為當頭。"]]},"Mark 12:40":{"zh":"馬可福音 12:40","en":"Mark 12:40","v":[[40,"他們侵吞寡婦的家產，假意作很長的禱告。這些人要受更重的刑罰！」"]]},"Gen 38":{"zh":"創世記 38 章","en":"Genesis 38","v":[[1,"那時，猶大離開他弟兄下去，到一個亞杜蘭人名叫希拉的家裏去。"],[2,"猶大在那裏看見一個迦南人名叫書亞的女兒，就娶她為妻，與她同房，"],[3,"她就懷孕生了兒子，猶大給他起名叫珥。"],[4,"她又懷孕生了兒子，母親給他起名叫俄南。"],[5,"她復又生了兒子，給他起名叫示拉。她生示拉的時候，猶大正在基悉。"],[6,"猶大為長子珥娶妻，名叫她瑪。"],[7,"猶大的長子珥在耶和華眼中看為惡，耶和華就叫他死了。"],[8,"猶大對俄南說：「你當與你哥哥的妻子同房，向她盡你為弟的本分，為你哥哥生子立後。」"],[9,"俄南知道生子不歸自己，所以同房的時候便遺在地，免得給他哥哥留後。"],[10,"俄南所做的在耶和華眼中看為惡，耶和華也就叫他死了。"],[11,"猶大心裏說：「恐怕示拉也死，像他兩個哥哥一樣」，就對他兒婦她瑪說：「你去，在你父親家裏守寡，等我兒子示拉長大。」她瑪就回去，住在她父親家裏。"],[12,"過了許久，猶大的妻子書亞的女兒死了。猶大得了安慰，就和他朋友亞杜蘭人希拉上亭拿去，到他剪羊毛的人那裏。"],[13,"有人告訴她瑪說：「你的公公上亭拿剪羊毛去了。」"],[14,"她瑪見示拉已經長大，還沒有娶她為妻，就脫了她作寡婦的衣裳，用帕子蒙着臉，又遮住身體，坐在亭拿路上的伊拿印城門口。"],[15,"猶大看見她，以為是妓女，因為她蒙着臉。"],[16,"猶大就轉到她那裏去，說：「來吧！讓我與你同寢。」他原不知道是他的兒婦。她瑪說：「你要與我同寢，把甚麼給我呢？」"],[17,"猶大說：「我從羊群裏取一隻山羊羔，打發人送來給你。」她瑪說：「在未送以先，你願意給我一個當頭嗎？」"],[18,"他說：「我給你甚麼當頭呢？」她瑪說：「你的印、你的帶子，和你手裏的杖。」猶大就給了她，與她同寢，她就從猶大懷了孕。"],[19,"她瑪起來走了，除去帕子，仍舊穿上作寡婦的衣裳。"],[20,"猶大託他朋友亞杜蘭人送一隻山羊羔去，要從那女人手裏取回當頭來，卻找不着她，"],[21,"就問那地方的人說：「伊拿印路旁的妓女在哪裏？」他們說：「這裏並沒有妓女。」"],[22,"他回去見猶大說：「我沒有找着她，並且那地方的人說：『這裏沒有妓女。』」"],[23,"猶大說：「我把這山羊羔送去了，你竟找不着她。任憑她拿去吧，免得我們被羞辱。」"],[24,"約過了三個月，有人告訴猶大說：「你的兒婦她瑪作了妓女，且因行淫有了身孕。」猶大說：「拉出她來，把她燒了！」"],[25,"她瑪被拉出來的時候便打發人去見她公公，對他說：「這些東西是誰的，我就是從誰懷的孕。請你認一認，這印和帶子並杖都是誰的？」"],[26,"猶大承認說：「她比我更有義，因為我沒有將她給我的兒子示拉。」從此猶大不再與她同寢了。"],[27,"她瑪將要生產，不料她腹裏是一對雙生。"],[28,"到生產的時候，一個孩子伸出一隻手來；收生婆拿紅線拴在他手上，說：「這是頭生的。」"],[29,"隨後這孩子把手收回去，他哥哥生出來了；收生婆說：「你為甚麼搶着來呢？」因此給他起名叫法勒斯。"],[30,"後來，他兄弟那手上有紅線的也生出來，就給他起名叫謝拉。"]]},"Gen 38:11":{"zh":"創世記 38:11","en":"Genesis 38:11","v":[[11,"猶大心裏說：「恐怕示拉也死，像他兩個哥哥一樣」，就對他兒婦她瑪說：「你去，在你父親家裏守寡，等我兒子示拉長大。」她瑪就回去，住在她父親家裏。"]]},"Gen 38:14-15":{"zh":"創世記 38:14–15","en":"Genesis 38:14-15","v":[[14,"她瑪見示拉已經長大，還沒有娶她為妻，就脫了她作寡婦的衣裳，用帕子蒙着臉，又遮住身體，坐在亭拿路上的伊拿印城門口。"],[15,"猶大看見她，以為是妓女，因為她蒙着臉。"]]},"Gen 38:21":{"zh":"創世記 38:21","en":"Genesis 38:21","v":[[21,"就問那地方的人說：「伊拿印路旁的妓女在哪裏？」他們說：「這裏並沒有妓女。」"]]},"Gen 38:18":{"zh":"創世記 38:18","en":"Genesis 38:18","v":[[18,"他說：「我給你甚麼當頭呢？」她瑪說：「你的印、你的帶子，和你手裏的杖。」猶大就給了她，與她同寢，她就從猶大懷了孕。"]]},"Gen 38:24-26":{"zh":"創世記 38:24–26","en":"Genesis 38:24-26","v":[[24,"約過了三個月，有人告訴猶大說：「你的兒婦她瑪作了妓女，且因行淫有了身孕。」猶大說：「拉出她來，把她燒了！」"],[25,"她瑪被拉出來的時候便打發人去見她公公，對他說：「這些東西是誰的，我就是從誰懷的孕。請你認一認，這印和帶子並杖都是誰的？」"],[26,"猶大承認說：「她比我更有義，因為我沒有將她給我的兒子示拉。」從此猶大不再與她同寢了。"]]},"Matt 1:6":{"zh":"馬太福音 1:6","en":"Matthew 1:6","v":[[6,"耶西生大衛王。大衛從烏利亞的妻子生所羅門；"]]},"Matt 1:16":{"zh":"馬太福音 1:16","en":"Matthew 1:16","v":[[16,"雅各生約瑟，就是馬利亞的丈夫。那稱為基督的耶穌是從馬利亞生的。"]]},"Matt 1:1":{"zh":"馬太福音 1:1","en":"Matthew 1:1","v":[[1,"亞伯拉罕的後裔，大衛的子孫，耶穌基督的家譜："]]},"Deut 23:3":{"zh":"申命記 23:3","en":"Deuteronomy 23:3","v":[[3,"「亞捫人或是摩押人不可入耶和華的會；他們的子孫，雖過十代，也永不可入耶和華的會。"]]},"2Sam 11:2-27":{"zh":"撒母耳記下 11:2–27","en":"2 Samuel 11:2-27","v":[[2,"一日，太陽平西，大衛從床上起來，在王宮的平頂上遊行，看見一個婦人沐浴，容貌甚美，"],[3,"大衛就差人打聽那婦人是誰。有人說：「她是以連的女兒，赫人烏利亞的妻拔示巴。」"],[4,"大衛差人去，將婦人接來；那時她的月經才得潔淨。她來了，大衛與她同房，她就回家去了。"],[5,"於是她懷了孕，打發人去告訴大衛說：「我懷了孕。」"],[6,"大衛差人到約押那裏，說：「你打發赫人烏利亞到我這裏來。」約押就打發烏利亞去見大衛。"],[7,"烏利亞來了，大衛問約押好，也問兵好，又問爭戰的事怎樣。"],[8,"大衛對烏利亞說：「你回家去，洗洗腳吧！」烏利亞出了王宮，隨後王送他一分食物。"],[9,"烏利亞卻和他主人的僕人一同睡在宮門外，沒有回家去。"],[10,"有人告訴大衛說：「烏利亞沒有回家去。」大衛就問烏利亞說：「你從遠路上來，為甚麼不回家去呢？」"],[11,"烏利亞對大衛說：「約櫃和以色列與猶大兵都住在棚裏，我主約押和我主的僕人都在田野安營，我豈可回家吃喝、與妻子同寢呢？我敢在王面前起誓：我決不行這事！」"],[12,"大衛吩咐烏利亞說：「你今日仍住在這裏，明日我打發你去。」於是烏利亞那日和次日住在耶路撒冷。"],[13,"大衛召了烏利亞來，叫他在自己面前吃喝，使他喝醉。到了晚上，烏利亞出去與他主的僕人一同住宿，還沒有回到家裏去。"],[14,"次日早晨，大衛寫信與約押，交烏利亞隨手帶去。"],[15,"信內寫着說：「要派烏利亞前進，到陣勢極險之處，你們便退後，使他被殺。」"],[16,"約押圍城的時候，知道敵人那裏有勇士，便將烏利亞派在那裏。"],[17,"城裏的人出來和約押打仗；大衛的僕人中有幾個被殺的，赫人烏利亞也死了。"],[18,"於是，約押差人去將爭戰的一切事告訴大衛，"],[19,"又囑咐使者說：「你把爭戰的一切事對王說完了，"],[20,"王若發怒，問你說：『你們打仗為甚麼挨近城牆呢？豈不知敵人必從城上射箭嗎？"],[21,"從前打死耶路‧比設兒子亞比米勒的是誰呢？豈不是一個婦人從城上拋下一塊上磨石來，打在他身上，他就死在提備斯嗎？你們為甚麼挨近城牆呢？』你就說：『王的僕人－赫人烏利亞也死了。』」"],[22,"使者起身，來見大衛，照着約押所吩咐他的話奏告大衛。"],[23,"使者對大衛說：「敵人強過我們，出到郊野與我們打仗，我們追殺他們，直到城門口。"],[24,"射箭的從城上射王的僕人，射死幾個，赫人烏利亞也死了。」"],[25,"王向使者說：「你告訴約押說：『不要因這事愁悶，刀劍或吞滅這人或吞滅那人，沒有一定的；你只管竭力攻城，將城傾覆。』可以用這話勉勵約押。」"],[26,"烏利亞的妻聽見丈夫烏利亞死了，就為他哀哭。"],[27,"哀哭的日子過了，大衛差人將她接到宮裏，她就作了大衛的妻，給大衛生了一個兒子。但大衛所行的這事，耶和華甚不喜悅。"]]},"2Sam 12:13":{"zh":"撒母耳記下 12:13","en":"2 Samuel 12:13","v":[[13,"大衛對拿單說：「我得罪耶和華了！」拿單說：「耶和華已經除掉你的罪，你必不至於死。"]]},"Matt 1:21":{"zh":"馬太福音 1:21","en":"Matthew 1:21","v":[[21,"她將要生一個兒子，你要給他起名叫耶穌，因他要將自己的百姓從罪惡裏救出來。」"]]},"Matt 28:19":{"zh":"馬太福音 28:19","en":"Matthew 28:19","v":[[19,"所以，你們要去，使萬民作我的門徒，奉父、子、聖靈的名給他們施洗。"]]},"2Kgs 4:1-7":{"zh":"列王紀下 4:1–7","en":"2 Kings 4:1-7","v":[[1,"有一個先知門徒的妻哀求以利沙說：「你僕人－我丈夫死了，他敬畏耶和華是你所知道的。現在有債主來，要取我兩個兒子作奴僕。」"],[2,"以利沙問她說：「我可以為你做甚麼呢？你告訴我，你家裏有甚麼？」她說：「婢女家中除了一瓶油之外，沒有甚麼。」"],[3,"以利沙說：「你去，向你眾鄰舍借空器皿，不要少借；"],[4,"回到家裏，關上門，你和你兒子在裏面將油倒在所有的器皿裏，倒滿了的放在一邊。」"],[5,"於是，婦人離開以利沙去了，關上門，自己和兒子在裏面；兒子把器皿拿來，她就倒油。"],[6,"器皿都滿了，她對兒子說：「再給我拿器皿來。」兒子說：「再沒有器皿了。」油就止住了。"],[7,"婦人去告訴神人，神人說：「你去賣油還債，所剩的你和你兒子可以靠着度日。」"]]},"Acts 16:14-15":{"zh":"使徒行傳 16:14–15","en":"Acts 16:14-15","v":[[14,"有一個賣紫色布疋的婦人，名叫呂底亞，是推雅推喇城的人，素來敬拜神。她聽見了，主就開導她的心，叫她留心聽保羅所講的話。"],[15,"她和她一家既領了洗，便求我們說：「你們若以為我是真信主的，請到我家裏來住」；於是強留我們。"]]},"Num 27:1-11":{"zh":"民數記 27:1–11","en":"Numbers 27:1-11","v":[[1,"屬約瑟的兒子瑪拿西的各族，有瑪拿西的玄孫，瑪吉的曾孫，基列的孫子，希弗的兒子西羅非哈的女兒，名叫瑪拉、挪阿、曷拉、密迦、得撒。她們前來，"],[2,"站在會幕門口，在摩西和祭司以利亞撒，並眾首領與全會眾面前，說："],[3,"「我們的父親死在曠野。他不與可拉同黨聚集攻擊耶和華，是在自己罪中死的；他也沒有兒子。"],[4,"為甚麼因我們的父親沒有兒子就把他的名從他族中除掉呢？求你們在我們父親的弟兄中分給我們產業。」"],[5,"於是，摩西將她們的案件呈到耶和華面前。"],[6,"耶和華曉諭摩西說："],[7,"「西羅非哈的女兒說得有理。你定要在她們父親的弟兄中，把地分給她們為業；要將她們父親的產業歸給她們。"],[8,"你也要曉諭以色列人說：『人若死了沒有兒子，就要把他的產業歸給他的女兒。"],[9,"他若沒有女兒，就要把他的產業給他的弟兄。"],[10,"他若沒有弟兄，就要把他的產業給他父親的弟兄。"],[11,"他父親若沒有弟兄，就要把他的產業給他族中最近的親屬，他便要得為業。』這要作以色列人的律例典章，是照耶和華吩咐摩西的。」"]]},"Luke 7:11-17":{"zh":"路加福音 7:11–17","en":"Luke 7:11-17","v":[[11,"過了不多時，耶穌往一座城去，這城名叫拿因，他的門徒和極多的人與他同行。"],[12,"將近城門，有一個死人被抬出來。這人是他母親獨生的兒子；他母親又是寡婦。有城裏的許多人同着寡婦送殯。"],[13,"主看見那寡婦，就憐憫她，對她說：「不要哭！」"],[14,"於是進前按着槓，抬的人就站住了。耶穌說：「少年人，我吩咐你，起來！」"],[15,"那死人就坐起，並且說話。耶穌便把他交給他母親。"],[16,"眾人都驚奇，歸榮耀與神，說：「有大先知在我們中間興起來了！」又說：「神眷顧了他的百姓！」"],[17,"他這事的風聲就傳遍了猶太和周圍地方。"]]},"Luke 18:1-8":{"zh":"路加福音 18:1–8","en":"Luke 18:1-8","v":[[1,"耶穌設一個比喻，是要人常常禱告，不可灰心。"],[2,"說：「某城裏有一個官，不懼怕神，也不尊重世人。"],[3,"那城裏有個寡婦，常到他那裏，說：『我有一個對頭，求你給我伸冤。』"],[4,"他多日不准，後來心裏說：『我雖不懼怕神，也不尊重世人，"],[5,"只因這寡婦煩擾我，我就給她伸冤吧，免得她常來纏磨我！』」"],[6,"主說：「你們聽這不義之官所說的話。"],[7,"神的選民晝夜呼籲他，他縱然為他們忍了多時，豈不終久給他們伸冤嗎？"],[8,"我告訴你們，要快快地給他們伸冤了。然而，人子來的時候，遇得見世上有信德嗎？」"]]},"Luke 4:25-26":{"zh":"路加福音 4:25–26","en":"Luke 4:25-26","v":[[25,"我對你們說實話，當以利亞的時候，天閉塞了三年零六個月，遍地有大饑荒，那時，以色列中有許多寡婦，"],[26,"以利亞並沒有奉差往她們一個人那裏去，只奉差往西頓的撒勒法一個寡婦那裏去。"]]},"Mark 12:38-44":{"zh":"馬可福音 12:38–44","en":"Mark 12:38-44","v":[[38,"耶穌在教訓之間，說：「你們要防備文士；他們好穿長衣遊行，喜愛人在街市上問他們的安，"],[39,"又喜愛會堂裏的高位，筵席上的首座。"],[40,"他們侵吞寡婦的家產，假意作很長的禱告。這些人要受更重的刑罰！」"],[41,"耶穌對銀庫坐着，看眾人怎樣投錢入庫。有好些財主往裏投了若干的錢。"],[42,"有一個窮寡婦來，往裏投了兩個小錢，就是一個大錢。"],[43,"耶穌叫門徒來，說：「我實在告訴你們，這窮寡婦投入庫裏的，比眾人所投的更多。"],[44,"因為，他們都是自己有餘，拿出來投在裏頭；但這寡婦是自己不足，把她一切養生的都投上了。」"]]},"Mark 12:43-44":{"zh":"馬可福音 12:43–44","en":"Mark 12:43-44","v":[[43,"耶穌叫門徒來，說：「我實在告訴你們，這窮寡婦投入庫裏的，比眾人所投的更多。"],[44,"因為，他們都是自己有餘，拿出來投在裏頭；但這寡婦是自己不足，把她一切養生的都投上了。」"]]},"Deut 22:25-27":{"zh":"申命記 22:25–27","en":"Deuteronomy 22:25-27","v":[[25,"「若有男子在田野遇見已經許配人的女子，強與她行淫，只要將那男子治死。"],[26,"但不可辦女子；她本沒有該死的罪，這事就類乎人起來攻擊鄰舍，將他殺了一樣。"],[27,"因為男子是在田野遇見那已經許配人的女子，女子喊叫，並無人救她。"]]},"Hos 4:14":{"zh":"何西阿書 4:14","en":"Hosea 4:14","v":[[14,"你們的女兒淫亂，你們的新婦行淫，我卻不懲罰她們；因為你們自己離群與娼妓同居，與妓女一同獻祭。這無知的民必致傾倒。"]]},"Luke 8:2":{"zh":"路加福音 8:2","en":"Luke 8:2","v":[[2,"還有被惡鬼所附、被疾病所累、已經治好的幾個婦女，內中有稱為抹大拉的馬利亞（曾有七個鬼從她身上趕出來），"]]},"John 12:1-8":{"zh":"約翰福音 12:1–8","en":"John 12:1-8","v":[[1,"逾越節前六日，耶穌來到伯大尼，就是他叫拉撒路從死裏復活之處。"],[2,"有人在那裏給耶穌預備筵席；馬大伺候，拉撒路也在那同耶穌坐席的人中。"],[3,"馬利亞就拿着一斤極貴的真哪噠香膏，抹耶穌的腳，又用自己頭髮去擦，屋裏就滿了膏的香氣。"],[4,"有一個門徒，就是那將要賣耶穌的加略人猶大，"],[5,"說：「這香膏為甚麼不賣三十兩銀子賙濟窮人呢？」"],[6,"他說這話，並不是掛念窮人，乃因他是個賊，又帶着錢囊，常取其中所存的。"],[7,"耶穌說：「由她吧！她是為我安葬之日存留的。"],[8,"因為常有窮人和你們同在，只是你們不常有我。」"]]},"Judg 11:1-3":{"zh":"士師記 11:1–3","en":"Judges 11:1-3","v":[[1,"基列人耶弗他是個大能的勇士，是妓女的兒子。耶弗他是基列所生的。"],[2,"基列的妻也生了幾個兒子：他妻所生的兒子長大了，就趕逐耶弗他，說：「你不可在我們父家承受產業，因為你是妓女的兒子。」"],[3,"耶弗他就逃避他的弟兄，去住在陀伯地，有些匪徒到他那裏聚集，與他一同出入。"]]},"Ezek 18:20":{"zh":"以西結書 18:20","en":"Ezekiel 18:20","v":[[20,"惟有犯罪的，他必死亡。兒子必不擔當父親的罪孽，父親也不擔當兒子的罪孽。義人的善果必歸自己，惡人的惡報也必歸自己。"]]},"Luke 18:9-14":{"zh":"路加福音 18:9–14","en":"Luke 18:9-14","v":[[9,"耶穌向那些仗着自己是義人，藐視別人的，設一個比喻，"],[10,"說：「有兩個人上殿裏去禱告：一個是法利賽人，一個是稅吏。"],[11,"法利賽人站着，自言自語地禱告說：『神啊，我感謝你，我不像別人勒索、不義、姦淫，也不像這個稅吏。"],[12,"我一個禮拜禁食兩次，凡我所得的都捐上十分之一。』"],[13,"那稅吏遠遠地站着，連舉目望天也不敢，只捶着胸說：『神啊，開恩可憐我這個罪人！』"],[14,"我告訴你們，這人回家去比那人倒算為義了；因為，凡自高的，必降為卑；自卑的，必升為高。」"]]},"Matt 7:1-5":{"zh":"馬太福音 7:1–5","en":"Matthew 7:1-5","v":[[1,"「你們不要論斷人，免得你們被論斷。"],[2,"因為你們怎樣論斷人，也必怎樣被論斷；你們用甚麼量器量給人，也必用甚麼量器量給你們。"],[3,"為甚麼看見你弟兄眼中有刺，卻不想自己眼中有樑木呢？"],[4,"你自己眼中有樑木，怎能對你弟兄說：『容我去掉你眼中的刺』呢？"],[5,"你這假冒為善的人！先去掉自己眼中的樑木，然後才能看得清楚，去掉你弟兄眼中的刺。"]]},"John 5:14":{"zh":"約翰福音 5:14","en":"John 5:14","v":[[14,"後來耶穌在殿裏遇見他，對他說：「你已經痊癒了，不要再犯罪，恐怕你遭遇的更加利害。」"]]},"Eph 2:8-10":{"zh":"以弗所書 2:8–10","en":"Ephesians 2:8-10","v":[[8,"你們得救是本乎恩，也因着信；這並不是出於自己，乃是神所賜的；"],[9,"也不是出於行為，免得有人自誇。"],[10,"我們原是他的工作，在基督耶穌裏造成的，為要叫我們行善，就是神所預備叫我們行的。"]]},"Rom 3:23-26":{"zh":"羅馬書 3:23–26","en":"Romans 3:23-26","v":[[23,"因為世人都犯了罪，虧缺了神的榮耀；"],[24,"如今卻蒙神的恩典，因基督耶穌的救贖，就白白地稱義。"],[25,"神設立耶穌作挽回祭，是憑着耶穌的血，藉着人的信，要顯明神的義；因為他用忍耐的心寬容人先時所犯的罪，"],[26,"好在今時顯明他的義，使人知道他自己為義，也稱信耶穌的人為義。"]]},"Jas 2:14-26":{"zh":"雅各書 2:14–26","en":"James 2:14-26","v":[[14,"我的弟兄們，若有人說自己有信心，卻沒有行為，有甚麼益處呢？這信心能救他嗎？"],[15,"若是弟兄或是姊妹，赤身露體，又缺了日用的飲食；"],[16,"你們中間有人對他們說：「平平安安地去吧！願你們穿得暖，吃得飽」，卻不給他們身體所需用的，這有甚麼益處呢？"],[17,"這樣，信心若沒有行為就是死的。"],[18,"必有人說：「你有信心，我有行為；你將你沒有行為的信心指給我看，我便藉着我的行為，將我的信心指給你看。」"],[19,"你信神只有一位，你信的不錯；鬼魔也信，卻是戰驚。"],[20,"虛浮的人哪，你願意知道沒有行為的信心是死的嗎？"],[21,"我們的祖宗亞伯拉罕把他兒子以撒獻在壇上，豈不是因行為稱義嗎？"],[22,"可見，信心是與他的行為並行，而且信心因着行為才得成全。"],[23,"這就應驗經上所說：「亞伯拉罕信神，這就算為他的義。」他又得稱為神的朋友。"],[24,"這樣看來，人稱義是因着行為，不是單因着信。"],[25,"妓女喇合接待使者，又放他們從別的路上出去，不也是一樣因行為稱義嗎？"],[26,"身體沒有靈魂是死的，信心沒有行為也是死的。"]]},"Luke 7:41-50":{"zh":"路加福音 7:41–50","en":"Luke 7:41-50","v":[[41,"耶穌說：「一個債主有兩個人欠他的債；一個欠五十兩銀子，一個欠五兩銀子；"],[42,"因為他們無力償還，債主就開恩免了他們兩個人的債。這兩個人哪一個更愛他呢？」"],[43,"西門回答說：「我想是那多得恩免的人。」耶穌說：「你斷的不錯。」"],[44,"於是轉過來向着那女人，便對西門說：「你看見這女人嗎？我進了你的家，你沒有給我水洗腳；但這女人用眼淚濕了我的腳，用頭髮擦乾。"],[45,"你沒有與我親嘴；但這女人從我進來的時候就不住地用嘴親我的腳。"],[46,"你沒有用油抹我的頭；但這女人用香膏抹我的腳。"],[47,"所以我告訴你，她許多的罪都赦免了，因為她的愛多；但那赦免少的，他的愛就少。」"],[48,"於是對那女人說：「你的罪赦免了。」"],[49,"同席的人心裏說：「這是甚麼人，竟赦免人的罪呢？」"],[50,"耶穌對那女人說：「你的信救了你；平平安安回去吧！」"]]},"2Sam 12:7-13":{"zh":"撒母耳記下 12:7–13","en":"2 Samuel 12:7-13","v":[[7,"拿單對大衛說：「你就是那人！耶和華－以色列的神如此說：『我膏你作以色列的王，救你脫離掃羅的手。"],[8,"我將你主人的家業賜給你，將你主人的妻交在你懷裏，又將以色列和猶大家賜給你；你若還以為不足，我早就加倍地賜給你。"],[9,"你為甚麼藐視耶和華的命令，行他眼中看為惡的事呢？你借亞捫人的刀殺害赫人烏利亞，又娶了他的妻為妻。"],[10,"你既藐視我，娶了赫人烏利亞的妻為妻，所以刀劍必永不離開你的家。』"],[11,"耶和華如此說：『我必從你家中興起禍患攻擊你；我必在你眼前把你的妃嬪賜給別人，他在日光之下就與她們同寢。"],[12,"你在暗中行這事，我卻要在以色列眾人面前，日光之下，報應你。』」"],[13,"大衛對拿單說：「我得罪耶和華了！」拿單說：「耶和華已經除掉你的罪，你必不至於死。"]]},"Deut 23:3-6":{"zh":"申命記 23:3–6","en":"Deuteronomy 23:3-6","v":[[3,"「亞捫人或是摩押人不可入耶和華的會；他們的子孫，雖過十代，也永不可入耶和華的會。"],[4,"因為你們出埃及的時候，他們沒有拿食物和水在路上迎接你們，又因他們雇了美索不達米亞的毗奪人比珥的兒子巴蘭來咒詛你們。"],[5,"然而耶和華－你的神不肯聽從巴蘭，卻使那咒詛的言語變為祝福的話，因為耶和華－你的神愛你。"],[6,"你一生一世永不可求他們的平安和他們的利益。"]]},"1Chr 2:4":{"zh":"歷代志上 2:4","en":"1 Chronicles 2:4","v":[[4,"猶大的兒婦她瑪給猶大生法勒斯和謝拉。猶大共有五個兒子。"]]},"1Chr 2:16-17":{"zh":"歷代志上 2:16–17","en":"1 Chronicles 2:16-17","v":[[16,"他們的姊妹是洗魯雅和亞比該。洗魯雅的兒子是亞比篩、約押、亞撒黑，共三人。"],[17,"亞比該生亞瑪撒；亞瑪撒的父親是以實瑪利人益帖。"]]},"1Chr 2:21":{"zh":"歷代志上 2:21","en":"1 Chronicles 2:21","v":[[21,"希斯崙正六十歲娶了基列父親瑪吉的女兒，與她同房；瑪吉的女兒生了西割；"]]},"Acts 9:36-43":{"zh":"使徒行傳 9:36–43","en":"Acts 9:36-43","v":[[36,"在約帕有一個女徒，名叫大比大，翻希臘話就是多加；她廣行善事，多施賙濟。"],[37,"當時，她患病而死，有人把她洗了，停在樓上。"],[38,"呂大原與約帕相近；門徒聽見彼得在那裏，就打發兩個人去見他，央求他說：「快到我們那裏去，不要耽延。」"],[39,"彼得就起身和他們同去；到了，便有人領他上樓。眾寡婦都站在彼得旁邊哭，拿多加與她們同在時所做的裏衣外衣給他看。"],[40,"彼得叫她們都出去，就跪下禱告，轉身對着死人說：「大比大，起來！」她就睜開眼睛，見了彼得，便坐起來。"],[41,"彼得伸手扶她起來，叫眾聖徒和寡婦進去，把多加活活地交給他們。"],[42,"這事傳遍了約帕，就有許多人信了主。"],[43,"此後，彼得在約帕一個硝皮匠西門的家裏住了多日。"]]},"Jas 2:15-16":{"zh":"雅各書 2:15–16","en":"James 2:15-16","v":[[15,"若是弟兄或是姊妹，赤身露體，又缺了日用的飲食；"],[16,"你們中間有人對他們說：「平平安安地去吧！願你們穿得暖，吃得飽」，卻不給他們身體所需用的，這有甚麼益處呢？"]]},"1Cor 6:11":{"zh":"哥林多前書 6:11","en":"1 Corinthians 6:11","v":[[11,"你們中間也有人從前是這樣；但如今你們奉主耶穌基督的名，並藉着我們神的靈，已經洗淨，成聖，稱義了。"]]},"1Tim 5:4":{"zh":"提摩太前書 5:4","en":"1 Timothy 5:4","v":[[4,"若寡婦有兒女，或有孫子孫女，便叫他們先在自己家中學着行孝，報答親恩，因為這在神面前是可悅納的。"]]},"1Tim 5:8":{"zh":"提摩太前書 5:8","en":"1 Timothy 5:8","v":[[8,"人若不看顧親屬，就是背了真道，比不信的人還不好，不看顧自己家裏的人，更是如此。"]]},"1Tim 5:16":{"zh":"提摩太前書 5:16","en":"1 Timothy 5:16","v":[[16,"信主的婦女，若家中有寡婦，自己就當救濟她們，不可累着教會，好使教會能救濟那真無倚靠的寡婦。"]]},"Deut 27:19":{"zh":"申命記 27:19","en":"Deuteronomy 27:19","v":[[19,"「『向寄居的和孤兒寡婦屈枉正直的，必受咒詛！』百姓都要說：『阿們！』"]]},"Job 22:9":{"zh":"約伯記 22:9","en":"Job 22:9","v":[[9,"你打發寡婦空手回去，折斷孤兒的膀臂。"]]},"Job 29:13":{"zh":"約伯記 29:13","en":"Job 29:13","v":[[13,"將要滅亡的為我祝福；我也使寡婦心中歡樂。"]]},"Job 31:16":{"zh":"約伯記 31:16","en":"Job 31:16","v":[[16,"我若不容貧寒人得其所願，或叫寡婦眼中失望，"]]},"Ps 94:6":{"zh":"詩篇 94:6","en":"Psalm 94:6","v":[[6,"他們殺死寡婦和寄居的，又殺害孤兒。"]]},"Prov 15:25":{"zh":"箴言 15:25","en":"Proverbs 15:25","v":[[25,"耶和華必拆毀驕傲人的家，卻要立定寡婦的地界。"]]},"Isa 1:23":{"zh":"以賽亞書 1:23","en":"Isaiah 1:23","v":[[23,"你的官長居心悖逆，與盜賊作伴，各都喜愛賄賂，追求贓私。他們不為孤兒伸冤；寡婦的案件也不得呈到他們面前。"]]},"Isa 10:2":{"zh":"以賽亞書 10:2","en":"Isaiah 10:2","v":[[2,"為要屈枉窮乏人，奪去我民中困苦人的理，以寡婦當作擄物，以孤兒當作掠物。"]]},"Jer 22:3":{"zh":"耶利米書 22:3","en":"Jeremiah 22:3","v":[[3,"耶和華如此說：你們要施行公平和公義，拯救被搶奪的脫離欺壓人的手，不可虧負寄居的和孤兒寡婦，不可以強暴待他們，在這地方也不可流無辜人的血。"]]},"Jer 49:11":{"zh":"耶利米書 49:11","en":"Jeremiah 49:11","v":[[11,"你撇下孤兒，我必保全他們的命；你的寡婦可以倚靠我。"]]},"Ezek 22:7":{"zh":"以西結書 22:7","en":"Ezekiel 22:7","v":[[7,"在你中間有輕慢父母的，有欺壓寄居的，有虧負孤兒寡婦的。"]]},"Zech 7:10":{"zh":"撒迦利亞書 7:10","en":"Zechariah 7:10","v":[[10,"不可欺壓寡婦、孤兒、寄居的，和貧窮人。誰都不可心裏謀害弟兄。』」"]]},"Mal 3:5":{"zh":"瑪拉基書 3:5","en":"Malachi 3:5","v":[[5,"萬軍之耶和華說：「我必臨近你們，施行審判。我必速速作見證，警戒行邪術的、犯姦淫的、起假誓的、虧負人之工價的、欺壓寡婦孤兒的、屈枉寄居的，和不敬畏我的。」"]]},"2Sam 14:1-20":{"zh":"撒母耳記下 14:1–20","en":"2 Samuel 14:1-20","v":[[1,"洗魯雅的兒子約押，知道王心裏想念押沙龍，"],[2,"就打發人往提哥亞去，從那裏叫了一個聰明的婦人來，對她說：「請你假裝居喪的，穿上孝衣，不要用膏抹身，要裝作為死者許久悲哀的婦人；"],[3,"進去見王，對王如此如此說。」於是約押將當說的話教導了婦人。"],[4,"提哥亞婦人到王面前，伏地叩拜，說：「王啊，求你拯救！」"],[5,"王問她說：「你有甚麼事呢？」回答說：「婢女實在是寡婦，我丈夫死了。"],[6,"我有兩個兒子，一日在田間爭鬥，沒有人解勸，這個就打死那個。"],[7,"現在全家的人都起來攻擊婢女，說：『你將那打死兄弟的交出來，我們好治死他，償他打死兄弟的命，滅絕那承受家業的。』這樣，他們要將我剩下的炭火滅盡，不與我丈夫留名留後在世上。」"],[8,"王對婦人說：「你回家去吧！我必為你下令。」"],[9,"提哥亞婦人又對王說：「我主我王，願這罪歸我和我父家，與王和王的位無干。」"],[10,"王說：「凡難為你的，你就帶他到我這裏來，他必不再攪擾你。」"],[11,"婦人說：「願王記念耶和華－你的神，不許報血仇的人施行滅絕，恐怕他們滅絕我的兒子。」王說：「我指着永生的耶和華起誓：你的兒子連一根頭髮也不致落在地上。」"],[12,"婦人說：「求我主我王容婢女再說一句話。」王說：「你說吧！」"],[13,"婦人說：「王為何也起意要害神的民呢？王不使那逃亡的人回來，王的這話就是自證己錯了！"],[14,"我們都是必死的，如同水潑在地上，不能收回。神並不奪取人的性命，乃設法使逃亡的人不致成為趕出、回不來的。"],[15,"我來將這話告訴我主我王，是因百姓使我懼怕。婢女想，不如將這話告訴王，或者王成就婢女所求的。"],[16,"人要將我和我兒子從神的地業上一同除滅，王必應允救我脫離他的手。"],[17,"婢女又想，我主我王的話必安慰我；因為我主我王能辨別是非，如同神的使者一樣。惟願耶和華－你的神與你同在！」"],[18,"王對婦人說：「我要問你一句話，你一點不要瞞我。」婦人說：「願我主我王說。」"],[19,"王說：「你這些話莫非是約押的主意嗎？」婦人說：「我敢在我主我王面前起誓：王的話正對，不偏左右，是王的僕人約押吩咐我的，這些話是他教導我的。"],[20,"王的僕人約押如此行，為要挽回這事。我主的智慧卻如神使者的智慧，能知世上一切事。」"]]},"1Cor 7:8-9":{"zh":"哥林多前書 7:8–9","en":"1 Corinthians 7:8-9","v":[[8,"我對着沒有嫁娶的和寡婦說，若他們常像我就好。"],[9,"倘若自己禁止不住，就可以嫁娶。與其慾火攻心，倒不如嫁娶為妙。"]]},"1Cor 7:39-40":{"zh":"哥林多前書 7:39–40","en":"1 Corinthians 7:39-40","v":[[39,"丈夫活着的時候，妻子是被約束的；丈夫若死了，妻子就可以自由，隨意再嫁，只是要嫁這在主裏面的人。"],[40,"然而按我的意見，若常守節更有福氣。我也想自己是被神的靈感動了。"]]},"Lev 21:7":{"zh":"利未記 21:7","en":"Leviticus 21:7","v":[[7,"不可娶妓女或被污的女人為妻，也不可娶被休的婦人為妻，因為祭司是歸神為聖。"]]},"Lev 21:9":{"zh":"利未記 21:9","en":"Leviticus 21:9","v":[[9,"祭司的女兒若行淫辱沒自己，就辱沒了父親，必用火將她焚燒。"]]},"Lev 21:14":{"zh":"利未記 21:14","en":"Leviticus 21:14","v":[[14,"寡婦或是被休的婦人，或是被污為妓的女人，都不可娶；只可娶本民中的處女為妻。"]]},"Prov 2:16-19":{"zh":"箴言 2:16–19","en":"Proverbs 2:16-19","v":[[16,"智慧要救你脫離淫婦，就是那油嘴滑舌的外女。"],[17,"她離棄幼年的配偶，忘了神的盟約。"],[18,"她的家陷入死地；她的路偏向陰間。"],[19,"凡到她那裏去的，不得轉回，也得不着生命的路。"]]},"Prov 23:27-28":{"zh":"箴言 23:27–28","en":"Proverbs 23:27-28","v":[[27,"妓女是深坑；外女是窄阱。"],[28,"她埋伏好像強盜；她使人中多有奸詐的。"]]},"Prov 29:3":{"zh":"箴言 29:3","en":"Proverbs 29:3","v":[[3,"愛慕智慧的，使父親喜樂；與妓女結交的，卻浪費錢財。"]]},"Isa 1:21":{"zh":"以賽亞書 1:21","en":"Isaiah 1:21","v":[[21,"可歎，忠信的城變為妓女！從前充滿了公平，公義居在其中，現今卻有兇手居住。"]]},"Jer 2:20":{"zh":"耶利米書 2:20","en":"Jeremiah 2:20","v":[[20,"我在古時折斷你的軛，解開你的繩索。你說：我必不事奉耶和華；因為你在各高岡上、各青翠樹下屈身行淫。"]]},"Ezek 23:1-49":{"zh":"以西結書 23:1–49","en":"Ezekiel 23:1-49","v":[[1,"耶和華的話又臨到我說："],[2,"「人子啊，有兩個女子，是一母所生，"],[3,"她們在埃及行邪淫，在幼年時行邪淫。她們在那裏作處女的時候，有人擁抱她們的懷，撫摸她們的乳。"],[4,"她們的名字，姊姊名叫阿荷拉，妹妹名叫阿荷利巴。她們都歸於我，生了兒女。論到她們的名字，阿荷拉就是撒馬利亞，阿荷利巴就是耶路撒冷。"],[5,"「阿荷拉歸我之後行邪淫，貪戀所愛的人，就是她的鄰邦亞述人。"],[6,"這些人都穿藍衣，作省長、副省長，都騎着馬，是可愛的少年人。"],[7,"阿荷拉就與亞述人中最美的男子放縱淫行，她因所戀愛之人的一切偶像，玷污自己。"],[8,"自從在埃及的時候，她就沒有離開淫亂，因為她年幼作處女的時候，埃及人與她行淫，撫摸她的乳，縱慾與她行淫。"],[9,"因此，我將她交在她所愛的人手中，就是她所戀愛的亞述人手中。"],[10,"他們就露了她的下體，擄掠她的兒女，用刀殺了她，使她在婦女中留下臭名，因他們向她施行審判。"],[11,"「她妹妹阿荷利巴雖然看見了，卻還貪戀，比她姊姊更醜；行淫亂比她姊姊更多。"],[12,"她貪戀鄰邦的亞述人，就是穿極華美的衣服，騎着馬的省長、副省長，都是可愛的少年人。"]],"more":true,"total":49},"Hos 2:2-5":{"zh":"何西阿書 2:2–5","en":"Hosea 2:2-5","v":[[2,"你們要與你們的母親大大爭辯；因為她不是我的妻子，我也不是她的丈夫。叫她除掉臉上的淫像 和胸間的淫態，"],[3,"免得我剝她的衣服，使她赤體，與才生的時候一樣，使她如曠野，如乾旱之地，因渴而死。"],[4,"我必不憐憫她的兒女，因為他們是從淫亂而生的。"],[5,"他們的母親行了淫亂，懷他們的母做了可羞恥的事，因為她說：我要隨從所愛的；我的餅、水、羊毛、麻、油、酒 都是他們給的。"]]},"Hos 4:12-14":{"zh":"何西阿書 4:12–14","en":"Hosea 4:12-14","v":[[12,"我的民求問木偶，以為木杖能指示他們；因為他們的淫心使他們失迷，他們就行淫離棄神，不守約束，"],[13,"在各山頂，各高岡的橡樹、楊樹、栗樹之下，獻祭燒香，因為樹影美好。所以，你們的女兒淫亂，你們的新婦行淫。"],[14,"你們的女兒淫亂，你們的新婦行淫，我卻不懲罰她們；因為你們自己離群與娼妓同居，與妓女一同獻祭。這無知的民必致傾倒。"]]},"Gen 34:31":{"zh":"創世記 34:31","en":"Genesis 34:31","v":[[31,"他們說：「他豈可待我們的妹子如同妓女嗎？」"]]},"Luke 15:30":{"zh":"路加福音 15:30","en":"Luke 15:30","v":[[30,"但你這個兒子和娼妓吞盡了你的產業，他一來了，你倒為他宰了肥牛犢。』"]]},"Rev 17:1-6":{"zh":"啟示錄 17:1–6","en":"Revelation 17:1-6","v":[[1,"拿着七碗的七位天使中，有一位前來對我說：「你到這裏來，我將坐在眾水上的大淫婦所要受的刑罰指給你看。"],[2,"地上的君王與她行淫，住在地上的人喝醉了她淫亂的酒。」"],[3,"我被聖靈感動，天使帶我到曠野去，我就看見一個女人騎在朱紅色的獸上；那獸有七頭十角，遍體有褻瀆的名號。"],[4,"那女人穿着紫色和朱紅色的衣服，用金子、寶石、珍珠為妝飾；手拿金杯，杯中盛滿了可憎之物，就是她淫亂的污穢。"],[5,"在她額上有名寫着說：「奧祕哉！大巴比倫，作世上的淫婦和一切可憎之物的母。」"],[6,"我又看見那女人喝醉了聖徒的血和為耶穌作見證之人的血。我看見她，就大大地希奇。"]]},"Rev 18:1-3":{"zh":"啟示錄 18:1–3","en":"Revelation 18:1-3","v":[[1,"此後，我看見另有一位有大權柄的天使從天降下，地就因他的榮耀發光。"],[2,"他大聲喊着說：巴比倫大城傾倒了！傾倒了！成了鬼魔的住處 和各樣污穢之靈的巢穴，並各樣污穢可憎之雀鳥的巢穴。"],[3,"因為列國都被她邪淫大怒的酒傾倒了。地上的君王與她行淫；地上的客商因她奢華太過就發了財。"]]},"Amos 5:24":{"zh":"阿摩司書 5:24","en":"Amos 5:24","v":[[24,"惟願公平如大水滾滾，使公義如江河滔滔。"]]}};
+const bg = (en, ver) => `https://www.biblegateway.com/passage/?search=${encodeURIComponent(en)}&version=${ver}`;
+const dlg = document.getElementById("dlg");
+function openRef(key){
+  const v = V[key]; if(!v) return;
+  document.getElementById("dlg-title").innerHTML = `${v.zh}<small>和合本</small>`;
+  let html = v.v.map(([n,t]) => `<sup>${n}</sup>${t}`).join(" ");
+  if(v.more) html += `<p class="more">本段共 ${v.total} 節，此處節錄前 ${v.v.length} 節；全文請點下方連結閱讀。</p>`;
+  document.getElementById("dlg-body").innerHTML = html;
+  document.getElementById("dlg-links").innerHTML =
+    `<a class="main" href="${bg(v.en,BIBLE_VER)}" target="_blank" rel="noopener">Bible Gateway 和合本新標點</a>`+
+    `<a href="${bg(v.en,"CUV")}" target="_blank" rel="noopener">和合本 CUV</a>`+
+    `<a href="${bg(v.en,"KJV")}" target="_blank" rel="noopener">KJV</a>`;
+  dlg.showModal();
+}
+document.addEventListener("click", e => {
+  const b = e.target.closest(".ref"); if(b){ openRef(b.dataset.r); return; }
+  if(e.target === dlg || e.target.closest(".dlg-x")) dlg.close();
+});
+// 參考資料：依出現順序去重
+(function(){
+  const seen = new Set(), ol = document.getElementById("scripture-list");
+  document.querySelectorAll("main .ref").forEach(b => {
+    const k = b.dataset.r; if(seen.has(k) || !V[k]) return; seen.add(k);
+    const li = document.createElement("li");
+    li.innerHTML = `<a href="${bg(V[k].en,BIBLE_VER)}" target="_blank" rel="noopener">${V[k].zh}</a>`;
+    ol.appendChild(li);
+  });
+})();
+// 進度條、導覽高亮、淡入
+const bar = document.getElementById("progress");
+const links = [...document.querySelectorAll("nav.toc a")];
+function onScroll(){
+  const h = document.documentElement;
+  bar.style.width = (h.scrollTop / (h.scrollHeight - h.clientHeight) * 100) + "%";
+  let cur = "";
+  document.querySelectorAll("main section, footer").forEach(s => { if(s.getBoundingClientRect().top < 120) cur = s.id; });
+  links.forEach(a => a.classList.toggle("on", a.getAttribute("href") === "#" + cur));
+}
+addEventListener("scroll", onScroll, {passive:true}); onScroll();
+if("IntersectionObserver" in window){
+  const io = new IntersectionObserver(es => es.forEach(e => { if(e.isIntersecting){ e.target.classList.add("in"); io.unobserve(e.target); } }), {threshold:.08});
+  document.querySelectorAll(".fade").forEach(el => io.observe(el));
+} else document.querySelectorAll(".fade").forEach(el => el.classList.add("in"));
+</script>
+</body>
+</html>
