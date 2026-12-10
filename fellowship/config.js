@@ -21,6 +21,7 @@ window.SITE_CONFIG = {
   notesHeading: "讀經筆記",
 
   notes: [
+{  title: "聖經中的鳥類",  subtitle: "從空中的飛鳥，認識創造、看顧與救贖的神",  url: "birds-of-the-bible/",},    
 {  title: "聖經中的寡婦與妓女",  subtitle: "聖經真理、神學脈絡與歷史處境",  url: "widows-and-harlots/",},    
 {  title: "從聖經真理閱讀《啟示錄》",  subtitle: "三個角度、神學意義與牧養應用",  url: "reading-revelation/",},
 {  title: "聖經中的字母詩",  subtitle: "從希伯來詩行讀到基督的教導",  url: "biblical-acrostics/",},    
