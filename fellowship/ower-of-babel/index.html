@@ -1,0 +1,454 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>巴別塔事件研究報告</title>
+<meta name="description" content="從創世記 11:1–9 出發，對讀創世記 9–12 章、福音書中耶穌的教導、使徒行傳 2 章與啟示錄，看巴別的求名與自保、神的審判與保全，以及五旬節和萬民同敬拜的盼望。">
+<meta property="og:type" content="article">
+<meta property="og:title" content="巴別塔事件研究報告">
+<meta property="og:description" content="從為自己求名，到萬民在羔羊面前同敬拜">
+<meta property="og:url" content="https://www.gungho.idv.tw/fellowship/tower-of-babel/">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;500;700&family=Noto+Serif+TC:wght@500;700;900&display=swap" rel="stylesheet">
+<style>
+:root{
+  --bg:#FBF8F1; --ink:#2E2A24; --muted:#6B6358; --line:#E6DDCB; --card:#FFFDF8;
+  --gold:#B8893B; --gold-soft:#F3E7CC; --sky:#5E8FBF; --sky-soft:#E3EEF7;
+  --clay:#B9562F; --clay-soft:#F6E3DA; --olive:#6F8A5A; --olive-soft:#E8EFE0;
+  --serif:"Noto Serif TC","Songti TC","PMingLiU",serif; --sans:"Noto Sans TC","PingFang TC","Microsoft JhengHei",sans-serif;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:64px}
+body{margin:0;font-family:var(--sans);color:var(--ink);line-height:1.9;font-size:17px;
+  background:var(--bg);
+  background-image:radial-gradient(1100px 600px at 85% -10%,rgba(184,137,59,.13),transparent 60%),
+                   radial-gradient(900px 600px at -10% 20%,rgba(94,143,191,.10),transparent 60%);
+  background-attachment:fixed;overflow-x:hidden}
+a{color:var(--sky)}
+#progress{position:fixed;top:0;left:0;height:3px;width:0;background:linear-gradient(90deg,var(--gold),var(--sky));z-index:60}
+header.top{position:sticky;top:0;z-index:50;background:rgba(251,248,241,.92);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+.top-inner{max-width:1100px;margin:0 auto;display:flex;align-items:center;gap:16px;padding:8px 18px}
+.brand{font-family:var(--serif);font-weight:700;white-space:nowrap;color:var(--ink);text-decoration:none}
+.brand span{color:var(--gold)}
+nav.toc{display:flex;gap:4px;overflow-x:auto;scrollbar-width:none;flex:1}
+nav.toc::-webkit-scrollbar{display:none}
+nav.toc a{white-space:nowrap;text-decoration:none;color:var(--muted);font-size:14px;padding:4px 10px;border-radius:99px}
+nav.toc a.on,nav.toc a:hover{background:var(--gold-soft);color:var(--ink)}
+
+.hero{position:relative;text-align:center;padding:84px 20px 56px;overflow:hidden}
+.hero:before{content:"";position:absolute;left:50%;top:40px;width:520px;height:520px;transform:translateX(-50%);
+  background:radial-gradient(circle,rgba(243,231,204,.95),rgba(227,238,247,.45) 55%,transparent 70%);z-index:-1}
+.eyebrow{display:inline-block;font-size:14px;letter-spacing:.15em;color:var(--gold);border:1px solid var(--gold);border-radius:99px;padding:2px 14px;background:rgba(255,253,248,.7)}
+h1{font-family:var(--serif);font-weight:900;font-size:clamp(34px,6vw,58px);line-height:1.25;margin:18px 0 10px;letter-spacing:.04em}
+.subtitle{font-family:var(--serif);font-size:clamp(18px,2.6vw,23px);color:var(--muted);margin:0}
+.hero .meta{margin-top:22px;font-size:14px;color:var(--muted)}
+
+main{max-width:860px;margin:0 auto;padding:0 20px 40px}
+section.ch{padding:44px 0 18px;border-top:1px solid var(--line)}
+.ch-no{font-family:var(--serif);color:var(--gold);font-weight:700;letter-spacing:.2em;font-size:14px}
+h2{font-family:var(--serif);font-size:clamp(25px,3.6vw,33px);line-height:1.35;margin:4px 0 18px}
+h3{font-family:var(--serif);font-size:21px;margin:34px 0 10px;color:#3a3329}
+h3 small{font-family:var(--sans);font-size:13px;color:var(--gold);font-weight:500;margin-right:8px}
+p{margin:0 0 1em}
+.lead{font-size:18.5px}
+.ref{font:inherit;font-size:.86em;color:var(--sky);background:var(--sky-soft);border:1px solid #cddcec;border-radius:6px;padding:0 6px;margin:0 2px;cursor:pointer;white-space:nowrap;line-height:1.6}
+.ref:hover,.ref:focus-visible{background:#d3e3f2;outline:none}
+sup.cite{font-size:.68em;margin-left:2px;white-space:nowrap}
+sup.cite a{text-decoration:none;color:var(--gold);padding:0 1px}
+.takeaway{border-left:4px solid var(--gold);background:linear-gradient(90deg,var(--gold-soft),transparent);padding:12px 18px;margin:22px 0;font-family:var(--serif);font-weight:700;font-size:18px;border-radius:0 8px 8px 0}
+.card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:18px 20px;margin:18px 0;box-shadow:0 2px 10px rgba(120,95,50,.05)}
+.grid2{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin:18px 0}
+.grid2 .card{margin:0}
+.card h4{margin:0 0 6px;font-family:var(--serif);font-size:17px}
+.tag{display:inline-block;font-size:12px;border-radius:99px;padding:1px 10px;margin-bottom:6px}
+.tag.text{background:var(--sky-soft);color:#2f5f8c}.tag.theo{background:var(--gold-soft);color:#7d5b1f}.tag.app{background:var(--olive-soft);color:#4b6338}
+.aside{border:1.5px dashed #d8c7a3;border-radius:12px;padding:10px 16px;margin:20px 0;font-size:15px;color:#5d5444;background:rgba(255,253,248,.6)}
+.aside b{color:var(--clay);font-weight:700;margin-right:6px}
+.flow{display:flex;flex-wrap:wrap;align-items:center;gap:8px;margin:20px 0}
+.pill{background:var(--card);border:1px solid var(--line);border-radius:99px;padding:6px 14px;font-size:15px}
+.pill em{font-style:normal;color:var(--gold);font-size:13px;margin-left:4px}
+.arrow{color:var(--gold);font-weight:700}
+.steps{counter-reset:s;display:grid;gap:12px;margin:18px 0}
+.step{position:relative;background:var(--card);border:1px solid var(--line);border-radius:12px;padding:14px 16px 14px 58px}
+.step:before{counter-increment:s;content:counter(s);position:absolute;left:16px;top:14px;width:30px;height:30px;border-radius:50%;background:var(--gold);color:#fff;font-weight:700;display:grid;place-items:center;font-size:15px}
+.step b{font-family:var(--serif)}
+.tbl{overflow-x:auto;margin:18px 0;border:1px solid var(--line);border-radius:12px;background:var(--card)}
+table{border-collapse:collapse;width:100%;font-size:15px;line-height:1.7}
+th,td{padding:10px 12px;border-bottom:1px solid var(--line);text-align:left;vertical-align:top}
+th{background:#F6EFDF;font-family:var(--serif);white-space:nowrap}
+tr:last-child td{border-bottom:none}
+table.cmp th:nth-child(2){background:var(--clay-soft)} table.cmp th:nth-child(3){background:var(--sky-soft)}
+.reflect{background:var(--olive-soft);border-radius:14px;padding:18px 22px;margin:22px 0}
+.reflect h4{margin:0 0 8px;font-family:var(--serif);color:#4b6338}
+.reflect ol{margin:0;padding-left:1.4em}.reflect li{margin:6px 0}
+.prayer{background:linear-gradient(135deg,#FFF8E9,#EEF4FA);border:1px solid var(--line);border-radius:16px;padding:22px 26px;margin:28px 0;font-family:var(--serif);font-size:17.5px}
+.prayer h4{margin:0 0 8px;color:var(--gold)}
+figure.illus{margin:28px 0;position:relative}
+figure.illus svg{width:100%;height:auto;display:block;border-radius:16px;border:1px solid var(--line)}
+figure.illus .mark{position:absolute;right:10px;top:10px;font-size:12px;color:#7d715f;background:rgba(255,253,248,.85);border-radius:99px;padding:0 9px}
+figure.illus figcaption{font-size:14.5px;color:var(--muted);text-align:center;margin-top:8px}
+.fade{opacity:0;transform:translateY(14px);transition:opacity .7s ease,transform .7s ease}
+.fade.in{opacity:1;transform:none}
+footer{max-width:860px;margin:0 auto;padding:20px 20px 60px;font-size:14.5px}
+footer h2{font-size:24px}
+footer ol{padding-left:1.4em}
+#scriptureList{columns:2;column-gap:28px}
+#scriptureList li{break-inside:avoid;margin:2px 0}
+.small{font-size:13.5px;color:var(--muted)}
+dialog{border:none;border-radius:16px;padding:0;max-width:min(620px,92vw);width:100%;box-shadow:0 20px 60px rgba(60,45,20,.28);background:var(--card);color:var(--ink)}
+dialog::backdrop{background:rgba(46,42,36,.4)}
+.dlg-head{display:flex;justify-content:space-between;align-items:center;padding:14px 20px;border-bottom:1px solid var(--line);background:#F8F1E2}
+.dlg-head h3{margin:0;font-size:19px}
+.dlg-x{border:none;background:none;font-size:26px;line-height:1;cursor:pointer;color:var(--muted)}
+.dlg-body{padding:14px 22px;max-height:58vh;overflow:auto;font-family:var(--serif);font-size:17px;line-height:2}
+.dlg-body sup{color:var(--gold);font-family:var(--sans);font-size:.7em;margin-right:3px}
+.dlg-foot{padding:10px 20px 16px;border-top:1px solid var(--line);font-size:14px;display:flex;flex-wrap:wrap;gap:8px 14px;align-items:center}
+.dlg-foot a{text-decoration:none;border:1px solid #cddcec;border-radius:99px;padding:2px 12px;background:var(--sky-soft)}
+@media (max-width:680px){
+  body{font-size:16px}.grid2{grid-template-columns:1fr}#scriptureList{columns:1}
+  .brand{font-size:15px}.hero{padding-top:56px}
+  th{white-space:normal}
+}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}.fade{opacity:1;transform:none;transition:none}}
+@media print{
+  header.top,#progress,dialog{display:none!important}
+  body{background:#fff;font-size:12pt}.fade{opacity:1;transform:none}
+  section.ch{break-inside:auto}figure.illus{break-inside:avoid}
+  .ref{border:none;background:none;color:#333;padding:0}
+}
+</style>
+</head>
+<body>
+<div id="progress"></div>
+<header class="top"><div class="top-inner">
+  <a class="brand" href="#top"><span>✦</span> 巴別塔事件研究報告</a>
+  <nav class="toc" aria-label="章節導覽">
+    <a href="#intro">前言</a><a href="#c1">經文背景</a><a href="#c2">兩個家譜之間</a><a href="#c3">真正的罪</a><a href="#c4">科技倫理</a><a href="#c5">審判中的憐憫</a><a href="#c6">五旬節</a><a href="#c7">今日反思</a><a href="#end">結論</a><a href="#refs">參考資料</a>
+  </nav>
+</div></header>
+
+<div class="hero" id="top">
+  <span class="eyebrow">創世記 11:1–9 · 舊約與新約對讀</span>
+  <h1>巴別塔事件研究報告</h1>
+  <p class="subtitle">從為自己求名，到萬民在羔羊面前同敬拜</p>
+  <p class="meta">主要對讀：創世記 9–12 章 · 馬太福音 · 約翰福音 17 章 · 使徒行傳 2 章 · 加拉太書 3 章 · 以弗所書 · 啟示錄<br>點選藍色經文標籤可展開和合本全文</p>
+</div>
+
+<main>
+<section class="ch fade" id="intro">
+  <div class="ch-no">PROLOGUE</div>
+  <h2>前言：兩個名字的故事</h2>
+  <p class="lead">巴別的建造者彼此商議，要建造一座城和一座塔，為自己傳揚名聲，並避免分散。耶和華下來察看，變亂他們的語言，使他們分散，建城計畫因而停止。理解這件事，起點是 <button class="ref" data-r="Gen11_4">創 11:4</button> 交代的兩個目的，以及 <button class="ref" data-r="Gen11_8">創 11:8–9</button> 記載的實際結果。</p>
+  <p>緊接著，神呼召亞伯蘭離開本地，應許使他的名為大，也應許地上萬族因他得福 <button class="ref" data-r="Gen12_1">創 12:1–3</button>。這個安排把讀者的眼光，從人為自己取得的名聲，帶向神主動賜下、並且臨到萬族的福。<sup class="cite"><a href="#src-1" title="參考資料 1">1</a>,<a href="#src-2" title="參考資料 2">2</a>,<a href="#src-3" title="參考資料 3">3</a></sup></p>
+  <p>本文以整本聖經為信仰與釋經的準繩，經文以和合本為主，必要時對照《和合本修訂版》與 NET Bible 譯註。行文時會區分三個層次：</p>
+  <div class="flow"><span class="pill"><span class="tag text">經文明說</span></span><span class="arrow">→</span><span class="pill"><span class="tag theo">上下文支持的神學解讀</span></span><span class="arrow">→</span><span class="pill"><span class="tag app">當代應用</span></span></div>
+  <div class="tbl"><table>
+    <tr><th>關注的問題</th><th>閱讀重點</th></tr>
+    <tr><td>巴別首先涉及人與神的關係</td><td>從建造者自己說出的求名與避免分散入手，再與 <button class="ref" data-r="Gen9_1">創 9:1、7</button> 和 <button class="ref" data-r="Gen12_1">創 12:1–3</button> 對讀。</td></tr>
+    <tr><td>人有發展技術的能力</td><td>創世記在敘事中交代燒磚和建材；整本聖經另有管家職分、技能與敬拜的正面例子。</td></tr>
+    <tr><td>分散具有審判和限制的作用</td><td>人群分散、建城停止是經文明載的結果；從中看見神阻止惡行擴大、保全人類，是神學推論。</td></tr>
+    <tr><td>五旬節使人聽懂福音</td><td>各地聽眾聽見家鄉語言，彼得宣講被釘而復活的耶穌。與巴別對讀有解經傳統，彼得明引的先知是約珥。</td></tr>
+    <tr><td>基督徒如何看待榮耀、權力與合一</td><td>耶穌把尊父之名為聖、愛鄰舍、以服事行使權柄，以及在真理和愛中的合一，放在門徒生活的中心。</td></tr>
+  </table></div>
+</section>
+
+<section class="ch fade" id="c1">
+  <div class="ch-no">CHAPTER 1</div>
+  <h2>巴別塔事件的經文背景</h2>
+  <h3><small>1.1</small>經文位置與段落結構</h3>
+  <p><button class="ref" data-r="Gen10_5">創 10 章</button>列出挪亞三個兒子的後裔，以宗族、方言、地土與邦國描寫洪水以後的世界。<button class="ref" data-r="Gen11">11:1–9</button> 聚焦示拿平原上的一次建造與分散。<button class="ref" data-r="Gen11_10">11:10–26</button> 記閃的後代，<button class="ref" data-r="Gen11_27">11:27–32</button> 接著記他拉的家族離開吾珥、住在哈蘭。<button class="ref" data-r="Gen12_1_9">12:1–9</button> 轉入耶和華對亞伯蘭的呼召與應許。「亞伯拉罕」是 <button class="ref" data-r="Gen17_5">創 17:5</button> 才改的名，所以談第 12 章時，本文用「亞伯蘭」。<sup class="cite"><a href="#src-2" title="參考資料 2">2</a>,<a href="#src-3" title="參考資料 3">3</a>,<a href="#src-4" title="參考資料 4">4</a></sup></p>
+  <div class="tbl"><table>
+    <tr><th>經文</th><th>敘事發展</th><th>讀經時留意</th></tr>
+    <tr><td><button class="ref" data-r="Gen11_1">11:1–2</button></td><td>全地有共同的語言，人群遷移並在示拿平原定居</td><td>敘事交代溝通條件與聚集地點。遷徙方向各譯本譯法不同。</td></tr>
+    <tr><td><button class="ref" data-r="Gen11_34">11:3–4</button></td><td>人群燒磚，以磚代石、以石漆當灰泥，打算建城與塔</td><td>「傳揚我們的名」和「免得我們分散」最直接交代建造目的。</td></tr>
+    <tr><td><button class="ref" data-r="Gen11_5">11:5–7</button></td><td>耶和華降臨察看，指出人群的共同語言與集體行動能力，決定變亂語言</td><td>人的倡議與神的宣告在敘事上互相呼應，權柄和結果由神決定。</td></tr>
+    <tr><td><button class="ref" data-r="Gen11_8">11:8–9</button></td><td>耶和華使人分散，他們停工不造那城；敘事交代巴別之名</td><td>第 8 節明指停止建城，第 9 節重述語言變亂與分散。塔的後續命運經文沒有交代。</td></tr>
+  </table></div>
+  <div class="flow">
+    <span class="pill">定居示拿平原<em>11:1–2</em></span><span class="arrow">→</span>
+    <span class="pill">製磚並籌建城塔<em>11:3–4</em></span><span class="arrow">→</span>
+    <span class="pill">傳揚己名、避免分散<em>11:4</em></span><span class="arrow">→</span>
+    <span class="pill">耶和華察看並變亂語言<em>11:5–7</em></span><span class="arrow">→</span>
+    <span class="pill">人群分散、建城停止<em>11:8–9</em></span>
+  </div>
+
+  <h3><small>1.2</small>洪水後的使命與巴別的選擇</h3>
+  <p><button class="ref" data-r="Gen1_26">創 1:26–28</button> 把按神形像受造，與生養、遍滿、治理受造世界相連。洪水後，神向挪亞和他的兒子重申生養、遍滿全地的祝福和吩咐 <button class="ref" data-r="Gen9_1">創 9:1、7</button>。建造者卻說要「免得我們分散」<button class="ref" data-r="Gen11_4">11:4</button>。放在這個脈絡裡，張力就出來了：神把遍滿全地的使命交給人，人群卻把「所有人留在一處」當成工程要達成的目標。</p>
+  <div class="grid2">
+    <div class="card"><span class="tag text">經文明說</span><h4>求名與不願分散</h4>建造者公開說出的兩個目的，寫在 11:4。</div>
+    <div class="card"><span class="tag theo">神學判斷</span><h4>集體悖逆</h4>第 11 章沒有讓建造者直接宣稱拒絕挪亞所受的命令；「集體悖逆」是依敘事意向與前文所作的判斷。聚居、家庭與城市治理本身，仍須按具體情境判斷。<sup class="cite"><a href="#src-2" title="參考資料 2">2</a>,<a href="#src-4" title="參考資料 4">4</a>,<a href="#src-6" title="參考資料 6">6</a></sup></div>
+  </div>
+
+  <h3><small>1.3</small>示拿、巴別與塔的考古背景</h3>
+  <p><button class="ref" data-r="Gen10_8">創 10:10</button> 把巴別放在示拿地，同列的還有以力、亞甲、甲尼。<button class="ref" data-r="Gen11_1">11:2</button> 的遷移方向，和合本與《和合本修訂版》的主要譯文都讀為向東；NET 註釋另列「從東方而來」或「在東方」兩種解法，所以不宜從這節復原精確的遷徙路線。<button class="ref" data-r="Gen11_3">11:3</button> 的燒磚和石漆，提供了古代美索不達米亞建築的背景。</p>
+  <p>聯合國教科文組織記載巴比倫的埃特曼安基（Etemenanki）階梯式廟塔遺址，法國文化部的巴比倫資料也提供當地考古脈絡，可用來比較古代廟塔與創世記的敘述。不過，把埃特曼安基認定為創世記 11 章所指的那座塔，仍欠缺直接證據；經文也沒有給出可獨立核對的尺寸、工程年份或祭儀。<sup class="cite"><a href="#src-1" title="參考資料 1">1</a>,<a href="#src-2" title="參考資料 2">2</a>,<a href="#src-3" title="參考資料 3">3</a>,<a href="#src-13" title="參考資料 13">13</a>,<a href="#src-14" title="參考資料 14">14</a></sup></p>
+  <div class="aside"><b>旁白</b>美索不達米亞平原石頭少、泥土多，於是「拿磚當石頭，拿石漆當灰泥」——光看建材清單，就知道這是一支很會就地取材的工程隊。</div>
+  <p>在希伯來文中，城名 <b>Bāvel</b>（巴別，也就是巴比倫）與 <b>bālal</b>（攪混、變亂）音近，形成文字遊戲；<button class="ref" data-r="Gen11_8">創 11:9</button> 用它說明這個名稱在敘事中的意義。古巴比倫傳統則把城名解作「神之門」。兩者屬於不同語境的名稱解讀，本文談的是經文的文字遊戲，不藉這節裁定城名的原始歷史語源。<sup class="cite"><a href="#src-2" title="參考資料 2">2</a>,<a href="#src-3" title="參考資料 3">3</a></sup></p>
+  <figure class="illus"><svg viewBox="0 0 800 360" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="示拿平原上未完成的城與塔，人群向兩邊離去"><defs><linearGradient id="t-sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#E3EEF7"/><stop offset="1" stop-color="#FBF1DE"/></linearGradient><pattern id="t-brick" width="20" height="10" patternUnits="userSpaceOnUse"><rect width="20" height="10" fill="#D9B98A"/><path d="M0,0H20M0,5H20M5,0V5M15,5V10" stroke="#BF9A65" stroke-width="1"/></pattern></defs><rect width="800" height="360" fill="url(#t-sky)"/><circle cx="660" cy="78" r="30" fill="#F6DFA8" opacity=".9"/><circle cx="660" cy="78" r="52" fill="#F6DFA8" opacity=".25"/><path d="M0,282 Q200,268 400,278 T800,276 V360 H0Z" fill="#E7D7B5"/><rect x="250" y="236" width="300" height="44" fill="url(#t-brick)" stroke="#A9834F"/><rect x="285" y="198" width="230" height="38" fill="url(#t-brick)" stroke="#A9834F"/><rect x="320" y="164" width="160" height="34" fill="url(#t-brick)" stroke="#A9834F"/><rect x="352" y="144" width="16" height="20" fill="url(#t-brick)" stroke="#A9834F"/><rect x="368" y="144" width="16" height="20" fill="url(#t-brick)" stroke="#A9834F"/><rect x="384" y="154" width="16" height="10" fill="url(#t-brick)" stroke="#A9834F"/><rect x="400" y="134" width="16" height="30" fill="url(#t-brick)" stroke="#A9834F"/><rect x="416" y="134" width="16" height="30" fill="url(#t-brick)" stroke="#A9834F"/><rect x="432" y="144" width="16" height="20" fill="url(#t-brick)" stroke="#A9834F"/><rect x="390" y="164" width="20" height="116" fill="#E9CFA4" stroke="#A9834F"/><line x1="390" y1="172" x2="410" y2="172" stroke="#BF9A65"/><line x1="390" y1="180" x2="410" y2="180" stroke="#BF9A65"/><line x1="390" y1="188" x2="410" y2="188" stroke="#BF9A65"/><line x1="390" y1="196" x2="410" y2="196" stroke="#BF9A65"/><line x1="390" y1="204" x2="410" y2="204" stroke="#BF9A65"/><line x1="390" y1="212" x2="410" y2="212" stroke="#BF9A65"/><line x1="390" y1="220" x2="410" y2="220" stroke="#BF9A65"/><line x1="390" y1="228" x2="410" y2="228" stroke="#BF9A65"/><line x1="390" y1="236" x2="410" y2="236" stroke="#BF9A65"/><line x1="390" y1="244" x2="410" y2="244" stroke="#BF9A65"/><line x1="390" y1="252" x2="410" y2="252" stroke="#BF9A65"/><line x1="390" y1="260" x2="410" y2="260" stroke="#BF9A65"/><line x1="390" y1="268" x2="410" y2="268" stroke="#BF9A65"/><line x1="390" y1="276" x2="410" y2="276" stroke="#BF9A65"/><g stroke="#8a6a3e" stroke-width="2.5" stroke-linecap="round"><line x1="345" y1="164" x2="345" y2="110"/><line x1="455" y1="164" x2="455" y2="104"/><line x1="340" y1="128" x2="460" y2="122"/><line x1="345" y1="150" x2="455" y2="110"/></g><path d="M95,282 Q95,236 140,236 Q185,236 185,282Z" fill="#C98E5E"/><path d="M128,282 Q128,262 140,262 Q152,262 152,282Z" fill="#7a3f22"/><path d="M140,236 C130,210 156,200 144,176 C134,156 158,146 150,124" fill="none" stroke="#bfb3a1" stroke-width="7" stroke-linecap="round" opacity=".6"/><rect x="196" y="272" width="15" height="7" fill="#D9A06A" stroke="#A9834F"/><rect x="212" y="272" width="15" height="7" fill="#D9A06A" stroke="#A9834F"/><rect x="228" y="272" width="15" height="7" fill="#D9A06A" stroke="#A9834F"/><rect x="204" y="265" width="15" height="7" fill="#D9A06A" stroke="#A9834F"/><rect x="220" y="265" width="15" height="7" fill="#D9A06A" stroke="#A9834F"/><rect x="236" y="265" width="15" height="7" fill="#D9A06A" stroke="#A9834F"/><rect x="196" y="258" width="15" height="7" fill="#D9A06A" stroke="#A9834F"/><rect x="212" y="258" width="15" height="7" fill="#D9A06A" stroke="#A9834F"/><rect x="204" y="251" width="15" height="7" fill="#D9A06A" stroke="#A9834F"/><rect x="220" y="251" width="15" height="7" fill="#D9A06A" stroke="#A9834F"/><g transform="translate(80,300) scale(-1.1,1.1)" fill="#5a4e3e" opacity="1"><circle cx="0" cy="-37" r="5.5"/><path d="M-5,-30 Q0,-32 5,-30 Q8,-20 10,0 L3,0 L1,-8 L-2,0 L-9,0 Q-8,-18 -5,-30Z"/><path d="M4,-27 L10,-17" stroke="#5a4e3e" stroke-width="3" stroke-linecap="round"/></g><g transform="translate(52,306) scale(-1.0,1.0)" fill="#5a4e3e" opacity="0.8"><circle cx="0" cy="-37" r="5.5"/><path d="M-5,-30 Q0,-32 5,-30 Q8,-20 10,0 L3,0 L1,-8 L-2,0 L-9,0 Q-8,-18 -5,-30Z"/><path d="M4,-27 L10,-17" stroke="#5a4e3e" stroke-width="3" stroke-linecap="round"/></g><g transform="translate(640,300) scale(1.1,1.1)" fill="#5a4e3e" opacity="1"><circle cx="0" cy="-37" r="5.5"/><path d="M-5,-30 Q0,-32 5,-30 Q8,-20 10,0 L3,0 L1,-8 L-2,0 L-9,0 Q-8,-18 -5,-30Z"/><path d="M4,-27 L10,-17" stroke="#5a4e3e" stroke-width="3" stroke-linecap="round"/><line x1="9" y1="-40" x2="13" y2="0" stroke="#5a4e3e" stroke-width="2.2" stroke-linecap="round"/></g><g transform="translate(682,306) scale(1.0,1.0)" fill="#5a4e3e" opacity="0.8"><circle cx="0" cy="-37" r="5.5"/><path d="M-5,-30 Q0,-32 5,-30 Q8,-20 10,0 L3,0 L1,-8 L-2,0 L-9,0 Q-8,-18 -5,-30Z"/><path d="M4,-27 L10,-17" stroke="#5a4e3e" stroke-width="3" stroke-linecap="round"/></g><g transform="translate(716,296) scale(0.9,0.9)" fill="#5a4e3e" opacity="0.7"><circle cx="0" cy="-37" r="5.5"/><path d="M-5,-30 Q0,-32 5,-30 Q8,-20 10,0 L3,0 L1,-8 L-2,0 L-9,0 Q-8,-18 -5,-30Z"/><path d="M4,-27 L10,-17" stroke="#5a4e3e" stroke-width="3" stroke-linecap="round"/></g></svg><span class="mark">象徵示意</span><figcaption>「於是耶和華使他們從那裡分散在全地上；他們就停工，不造那城了。」 <button class="ref" data-r="Gen11_8">創 11:8–9</button></figcaption></figure>
+  <div class="takeaway">巴別的故事從人的兩句話開始：要傳揚我們的名，免得我們分散。</div>
+</section>
+
+<section class="ch fade" id="c2">
+  <div class="ch-no">CHAPTER 2</div>
+  <h2>為何巴別塔被放在兩個家譜之間</h2>
+  <h3><small>2.1</small>列國總覽與巴別的敘事焦點</h3>
+  <p><button class="ref" data-r="Gen10_5">創 10:5、20、31–32</button> 已描寫各群體的方言、宗族、地土和邦國，並以洪水後列國在地上分開收束。第 11 章前九節則從共同的言語，講到言語不通與分散。把兩段讀成「先交代列國分布，再用一段敘事聚焦分散與語言變亂」，就能說明現有的編排，不必把章次硬套成逐年排列的年表。<button class="ref" data-r="Gen10_25">10:25</button> 的法勒與「地就分了」可能引人聯想，但經文沒有說法勒出生那年就是巴別事件之年。<sup class="cite"><a href="#src-2" title="參考資料 2">2</a>,<a href="#src-3" title="參考資料 3">3</a>,<a href="#src-4" title="參考資料 4">4</a></sup></p>
+  <div class="aside"><b>旁白</b>創世記 10 章的列國表，有點像一份很長的家族群組名單：名字多到讀不完，卻也在提醒讀者，地上每一族都在神的記錄裡。</div>
+  <p><button class="ref" data-r="Gen10_8">10:8–10</button> 提到寧錄的國起頭有巴別，但 <button class="ref" data-r="Gen11">11:1–9</button> 的說話與行動主體是「人群」。奧古斯丁在《上帝之城》卷十六談過寧錄與這座城的連結，代表歷史解經的一種讀法；若直接稱寧錄為經文指名的巴別塔總指揮，就超出第 11 章的記載。同樣，這段敘事交代語言變亂與人群分散，並沒有列出語系數量、分支年代或原初語言是哪一種。<sup class="cite"><a href="#src-2" title="參考資料 2">2</a>,<a href="#src-4" title="參考資料 4">4</a>,<a href="#src-8" title="參考資料 8">8</a></sup></p>
+
+  <h3><small>2.2</small>從列國到亞伯蘭，萬族仍在神的應許之中</h3>
+  <p>創世記 1–11 章以人類共同的起源、罪和洪水後的世界為背景。從第 12 章起，敘事聚焦在亞伯蘭的家族，神工作的視野卻仍及於萬族 <button class="ref" data-r="Gen12_1">12:3</button>。讀者此前已看見神在洪水中保全挪亞一家 <button class="ref" data-r="Gen6_8">6:8、18</button>，並與挪亞、他的後裔和活物立約 <button class="ref" data-r="Gen9_8">9:8–17</button>。因此，亞伯蘭蒙召可說是應許在救贖歷史中的新階段；巴別則收束了洪水到列祖之間的普世敘事，也是人以共同力量求名的集中表現。<sup class="cite"><a href="#src-3" title="參考資料 3">3</a>,<a href="#src-4" title="參考資料 4">4</a></sup></p>
+  <div class="steps">
+    <div class="step"><b>人的共同計畫</b>：在示拿平原建城建塔，為自己求名。</div>
+    <div class="step"><b>神的審判性介入</b>：變亂語言，使人分散，工程停止。</div>
+    <div class="step"><b>神主動呼召</b>：亞伯蘭離開本地、本族、父家。</div>
+    <div class="step"><b>應許及於萬族</b>：地上的萬族都要因他得福。</div>
+  </div>
+
+  <h3><small>2.3</small>人為自己求名，神叫亞伯蘭的名為大</h3>
+  <div class="grid2">
+    <div class="card" style="border-top:4px solid var(--clay)"><h4><button class="ref" data-r="Gen11_4">創 11:4</button></h4>「為要傳揚我們的名，免得我們分散在全地上。」<br><span class="small">建造者要留在一起。</span></div>
+    <div class="card" style="border-top:4px solid var(--sky)"><h4><button class="ref" data-r="Gen12_1">創 12:2</button></h4>「我必叫你的名為大；你也要叫別人得福。」<br><span class="small">亞伯蘭聽見呼召便離去 <button class="ref" data-r="Gen12_4">12:4</button>。</span></div>
+  </div>
+  <p><button class="ref" data-r="Gen12_8">創 12:8</button> 記亞伯蘭築壇，求告耶和華的名，把焦點帶到敬拜。他的順服發生在神的呼召與應許之後，所以這裡講的是信心回應恩典，名聲也回到「使別人得福」的目的。若用這段經文保證每一位忠心信徒今生都會有聲名、資源或成就，就超出了神給亞伯蘭的具體應許。<sup class="cite"><a href="#src-4" title="參考資料 4">4</a>,<a href="#src-5" title="參考資料 5">5</a>,<a href="#src-6" title="參考資料 6">6</a></sup></p>
+  <p>新約對此有明確的接續：<button class="ref" data-r="Gal3_6">加 3:6–9</button> 以亞伯拉罕的信心解釋萬國得福的應許；<button class="ref" data-r="Gal3_13">3:13–14</button> 把這福與基督的救贖、因信領受聖靈相連；<button class="ref" data-r="Gal3_16">3:16</button> 與 <button class="ref" data-r="Gal3_26">3:26–29</button> 再把應許連於基督和屬基督的人。</p>
+  <figure class="illus"><svg viewBox="0 0 800 360" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="清晨，一人持杖帶著家人與羊群向東方的晨光上路"><defs><linearGradient id="a-sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#DCE8F3"/><stop offset=".6" stop-color="#FBEFD8"/><stop offset="1" stop-color="#F8E2BC"/></linearGradient><radialGradient id="a-sun"><stop offset="0" stop-color="#FFF4D6"/><stop offset=".45" stop-color="#F6D58E" stop-opacity=".7"/><stop offset="1" stop-color="#F6D58E" stop-opacity="0"/></radialGradient></defs><rect width="800" height="360" fill="url(#a-sky)"/><circle cx="90" cy="40" r="1.8" fill="#fff" opacity=".8"/><circle cx="180" cy="70" r="1.8" fill="#fff" opacity=".8"/><circle cx="300" cy="30" r="1.8" fill="#fff" opacity=".8"/><circle cx="420" cy="60" r="1.8" fill="#fff" opacity=".8"/><circle cx="520" cy="26" r="1.8" fill="#fff" opacity=".8"/><circle cx="740" cy="50" r="1.8" fill="#fff" opacity=".8"/><circle cx="610" cy="214" r="90" fill="url(#a-sun)"/><circle cx="610" cy="214" r="30" fill="#FBE3A6"/><path d="M0,262 Q150,236 320,254 T640,246 T800,250 V360 H0Z" fill="#E6D3A8"/><path d="M0,292 Q220,270 420,288 T800,282 V360 H0Z" fill="#D8C08F"/><path d="M240,360 C330,320 420,300 520,276 S600,252 640,246" fill="none" stroke="#F4E6C6" stroke-width="16" stroke-linecap="round" opacity=".9"/><g transform="translate(110,296) scale(1.2)"><path d="M-30,0 L0,-34 L30,0Z" fill="#BC9A62"/><path d="M-4,0 L0,-18 L4,0Z" fill="#7a5c2e"/><line x1="0" y1="-34" x2="0" y2="-42" stroke="#7a5c2e" stroke-width="2"/></g><g transform="translate(160,300) scale(0.8)"><path d="M-30,0 L0,-34 L30,0Z" fill="#C9A46A"/><path d="M-4,0 L0,-18 L4,0Z" fill="#7a5c2e"/><line x1="0" y1="-34" x2="0" y2="-42" stroke="#7a5c2e" stroke-width="2"/></g><g transform="translate(250,322) scale(1.1)"><ellipse cx="0" cy="-8" rx="13" ry="8" fill="#FFFDF8" stroke="#cbbd9f"/><ellipse cx="12" cy="-11" rx="5" ry="4" fill="#8a7d68"/><line x1="-6" y1="-2" x2="-6" y2="3" stroke="#8a7d68" stroke-width="2"/><line x1="6" y1="-2" x2="6" y2="3" stroke="#8a7d68" stroke-width="2"/></g><g transform="translate(285,330) scale(1)"><ellipse cx="0" cy="-8" rx="13" ry="8" fill="#FFFDF8" stroke="#cbbd9f"/><ellipse cx="12" cy="-11" rx="5" ry="4" fill="#8a7d68"/><line x1="-6" y1="-2" x2="-6" y2="3" stroke="#8a7d68" stroke-width="2"/><line x1="6" y1="-2" x2="6" y2="3" stroke="#8a7d68" stroke-width="2"/></g><g transform="translate(225,336) scale(0.9)"><ellipse cx="0" cy="-8" rx="13" ry="8" fill="#FFFDF8" stroke="#cbbd9f"/><ellipse cx="12" cy="-11" rx="5" ry="4" fill="#8a7d68"/><line x1="-6" y1="-2" x2="-6" y2="3" stroke="#8a7d68" stroke-width="2"/><line x1="6" y1="-2" x2="6" y2="3" stroke="#8a7d68" stroke-width="2"/></g><g transform="translate(372,318) scale(1.7,1.7)" fill="#5a4e3e" opacity="1"><circle cx="0" cy="-37" r="5.5"/><path d="M-5,-30 Q0,-32 5,-30 Q8,-20 10,0 L3,0 L1,-8 L-2,0 L-9,0 Q-8,-18 -5,-30Z"/><path d="M4,-27 L10,-17" stroke="#5a4e3e" stroke-width="3" stroke-linecap="round"/><line x1="9" y1="-40" x2="13" y2="0" stroke="#5a4e3e" stroke-width="2.2" stroke-linecap="round"/></g><g transform="translate(330,324) scale(1.4,1.4)" fill="#5a4e3e" opacity="0.85"><circle cx="0" cy="-37" r="5.5"/><path d="M-5,-30 Q0,-32 5,-30 Q8,-20 10,0 L3,0 L1,-8 L-2,0 L-9,0 Q-8,-18 -5,-30Z"/><path d="M4,-27 L10,-17" stroke="#5a4e3e" stroke-width="3" stroke-linecap="round"/></g></svg><span class="mark">象徵示意</span><figcaption>神呼召亞伯蘭離開本地、本族、父家，往祂所要指示的地去。 <button class="ref" data-r="Gen12_1">創 12:1–3</button></figcaption></figure>
+  <div class="takeaway">人想替自己立名；神卻主動賜名，而且要藉著這名使萬族得福。</div>
+</section>
+
+<section class="ch fade" id="c3">
+  <div class="ch-no">CHAPTER 3</div>
+  <h2>巴別塔真正的罪是什麼</h2>
+  <h3><small>3.1</small>為自己求名與集體的驕傲</h3>
+  <p>建造者把自己的名聲當作工程目的之一。聖經把驕傲與敗壞相連 <button class="ref" data-r="Pro16_18">箴 16:18</button>；耶穌在責備做給人看的宗教行為、喜愛尊位的脈絡中，也教導「凡自高的，必降為卑；自卑的，必升為高」<button class="ref" data-r="Mat23_5">太 23:5–12</button>。「塔頂通天」可以描寫極高的建築，<button class="ref" data-r="Deu1_28">申 1:28</button> 也用「高得頂天」形容城牆。把重點放在工程的尺度、求名的目的和神的回應，比猜測建造者打算爬上塔去到神那裡，更有文本依據。<sup class="cite"><a href="#src-2" title="參考資料 2">2</a>,<a href="#src-3" title="參考資料 3">3</a>,<a href="#src-5" title="參考資料 5">5</a>,<a href="#src-6" title="參考資料 6">6</a>,<a href="#src-7" title="參考資料 7">7</a></sup></p>
+  <p>敘事裡有一層反諷：建造者盼望塔頂通天，耶和華卻要「降臨」才看得見這城這塔 <button class="ref" data-r="Gen11_5">11:5</button>。「降臨察看」是故事呈現神察看與介入的方式；<button class="ref" data-r="Psa139">詩 139:1–12</button> 所描寫的神，早已知道人的道路、心思和言語，所以「察看」不必解作神原先欠缺資訊。<sup class="cite"><a href="#src-2" title="參考資料 2">2</a>,<a href="#src-4" title="參考資料 4">4</a>,<a href="#src-7" title="參考資料 7">7</a></sup></p>
+
+  <h3><small>3.2</small>自主取代神，與伊甸園的呼應</h3>
+  <p><button class="ref" data-r="Gen3_1">創 3:1–7</button> 描寫蛇引誘人越過神所設的界線，<button class="ref" data-r="Rev12_9">啟 12:9</button> 以「古蛇」稱魔鬼和撒但，這是基督教傳統把兩者對讀的依據。巴別顯出人以自己的目的統率共同的能力，可以與伊甸的悖逆並讀。不過，創世記 11 章並沒有把蛇、魔鬼、祭壇或特定偶像放進事件經過。<button class="ref" data-r="Rom1">羅 1:21–25</button> 說明人會把應歸給創造主的敬拜轉給受造之物，為討論巴別和當代偶像提供更廣的神學根據。<sup class="cite"><a href="#src-6" title="參考資料 6">6</a>,<a href="#src-7" title="參考資料 7">7</a></sup></p>
+
+  <h3><small>3.3</small>對分散的顧慮、不信與安全感</h3>
+  <p>「免得我們分散」表明人群想避免某種結果。把這份顧慮和 <button class="ref" data-r="Gen9_1">創 9:1、7</button> 的呼召並讀，可以反省：人是否把維持可控制的安全，放在對神的信靠之上？當焦慮推動人自保，並把自保當成絕對優先時，「不信與恐懼」這個角度就有牧養上的價值。只是故事沒有描寫每位建造者的內心，解經應以群體公開表達的意向為據。</p>
+  <p>耶穌在 <button class="ref" data-r="Mat6_25">太 6:25–34</button> 教導門徒信靠那知道他們一切所需的天父，並要「先求他的國和他的義」，讓安全感有了清楚的福音書脈絡。</p>
+
+  <h3><small>3.4</small>集體悖逆及其制度面向</h3>
+  <p>城塔需要共同決策、技術和協調。<button class="ref" data-r="Gen11_34">11:3–4</button> 的複數說話，以及 <button class="ref" data-r="Gen11_6">11:6</button> 對群體能力的描述，顯出共同意向如何放大行動成果。「結構性罪惡」可作現代倫理的觀察語彙：當求名、排除他人或支配成為制度的獎勵機制，個人選擇就會被一再強化。創世記 11 章提供的證據，是群體計畫、共同能力與神的介入；勞動剝削、帝國行政或監控等議題，則應在有具體證據的案例中另行查證。耶穌在 <button class="ref" data-r="Mat20_25">太 20:25–28</button> 對權力的教導，正是評估這類現象的規範。<sup class="cite"><a href="#src-2" title="參考資料 2">2</a>,<a href="#src-11" title="參考資料 11">11</a></sup></p>
+  <div class="takeaway">巴別的罪不在塔有多高，而在人要用共同的力量為自己立名、替自己保安全。</div>
+</section>
+
+<section class="ch fade" id="c4">
+  <div class="ch-no">CHAPTER 4</div>
+  <h2>巴別塔與科技倫理</h2>
+  <h3><small>4.1</small>創造使命、管家職分與普遍恩典</h3>
+  <p>受造的人承擔治理與看守的責任 <button class="ref" data-r="Gen1_26">創 1:26–28</button>、<button class="ref" data-r="Gen2_15">2:15</button>。<button class="ref" data-r="Exo31">出 31:1–11</button>、<button class="ref" data-r="Exo35">35:30–35</button> 記神賜比撒列等人智慧與工藝，完成會幕的工作——經過設計、學習和協作的技術，可以用於敬拜與服事。<button class="ref" data-r="Gen4_17">創 4:17–24</button> 也把建城、畜牧、樂器與金屬工藝放在罪仍然存在的世界裡：人的技藝與人的道德責任，同時存在。</p>
+  <figure class="illus"><svg viewBox="0 0 800 360" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="七盞燈的金燈臺與工匠的工具，象徵會幕的工藝"><defs><linearGradient id="l-bg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#FBF3E2"/><stop offset="1" stop-color="#F1E2C3"/></linearGradient><radialGradient id="l-glow"><stop offset="0" stop-color="#FFE8A8" stop-opacity=".9"/><stop offset="1" stop-color="#FFE8A8" stop-opacity="0"/></radialGradient><linearGradient id="l-gold" x1="0" x2="1"><stop offset="0" stop-color="#C99A45"/><stop offset=".5" stop-color="#E8C77A"/><stop offset="1" stop-color="#B8893B"/></linearGradient></defs><rect width="800" height="360" fill="url(#l-bg)"/><rect x="0" y="316" width="800" height="44" fill="#E2CDA2"/><circle cx="265" cy="102" r="34" fill="url(#l-glow)"/><circle cx="310" cy="102" r="34" fill="url(#l-glow)"/><circle cx="355" cy="102" r="34" fill="url(#l-glow)"/><circle cx="400" cy="102" r="34" fill="url(#l-glow)"/><circle cx="445" cy="102" r="34" fill="url(#l-glow)"/><circle cx="490" cy="102" r="34" fill="url(#l-glow)"/><circle cx="535" cy="102" r="34" fill="url(#l-glow)"/><path d="M355,118 A45,42.75 0 0 0 445,118" fill="none" stroke="url(#l-gold)" stroke-width="7"/><path d="M310,118 A90,85.5 0 0 0 490,118" fill="none" stroke="url(#l-gold)" stroke-width="7"/><path d="M265,118 A135,128.25 0 0 0 535,118" fill="none" stroke="url(#l-gold)" stroke-width="7"/><rect x="396" y="118" width="8" height="186" fill="url(#l-gold)"/><path d="M352,316 L382,296 H418 L448,316Z" fill="url(#l-gold)"/><path d="M255,118 Q265,126 275,118 Z" fill="#C99A45"/><path d="M265,88 C272,100 271,112 265,115 C259,112 258,100 265,88Z" fill="#F3B64B"/><path d="M265,98 C268,105 268,111 265,113 C262,111 262,105 265,98Z" fill="#FFF1C2"/><path d="M300,118 Q310,126 320,118 Z" fill="#C99A45"/><path d="M310,88 C317,100 316,112 310,115 C304,112 303,100 310,88Z" fill="#F3B64B"/><path d="M310,98 C313,105 313,111 310,113 C307,111 307,105 310,98Z" fill="#FFF1C2"/><path d="M345,118 Q355,126 365,118 Z" fill="#C99A45"/><path d="M355,88 C362,100 361,112 355,115 C349,112 348,100 355,88Z" fill="#F3B64B"/><path d="M355,98 C358,105 358,111 355,113 C352,111 352,105 355,98Z" fill="#FFF1C2"/><path d="M390,118 Q400,126 410,118 Z" fill="#C99A45"/><path d="M400,88 C407,100 406,112 400,115 C394,112 393,100 400,88Z" fill="#F3B64B"/><path d="M400,98 C403,105 403,111 400,113 C397,111 397,105 400,98Z" fill="#FFF1C2"/><path d="M435,118 Q445,126 455,118 Z" fill="#C99A45"/><path d="M445,88 C452,100 451,112 445,115 C439,112 438,100 445,88Z" fill="#F3B64B"/><path d="M445,98 C448,105 448,111 445,113 C442,111 442,105 445,98Z" fill="#FFF1C2"/><path d="M480,118 Q490,126 500,118 Z" fill="#C99A45"/><path d="M490,88 C497,100 496,112 490,115 C484,112 483,100 490,88Z" fill="#F3B64B"/><path d="M490,98 C493,105 493,111 490,113 C487,111 487,105 490,98Z" fill="#FFF1C2"/><path d="M525,118 Q535,126 545,118 Z" fill="#C99A45"/><path d="M535,88 C542,100 541,112 535,115 C529,112 528,100 535,88Z" fill="#F3B64B"/><path d="M535,98 C538,105 538,111 535,113 C532,111 532,105 535,98Z" fill="#FFF1C2"/><rect x="580" y="286" width="170" height="14" rx="3" fill="#A97B4A"/><rect x="595" y="300" width="10" height="16" fill="#8a6038"/><rect x="725" y="300" width="10" height="16" fill="#8a6038"/><g transform="translate(610,284) rotate(-12)"><rect x="0" y="-4" width="58" height="7" rx="3" fill="#8a6038"/><rect x="52" y="-12" width="14" height="22" rx="2" fill="#6b6358"/></g><g transform="translate(690,282) rotate(8)"><rect x="0" y="-3" width="26" height="7" rx="2" fill="#8a6038"/><path d="M26,-3 L50,-1 L50,2 L26,4Z" fill="#9aa1a8"/></g><path d="M70,316 V250 Q70,232 92,232 H150 Q172,232 172,250 V316" fill="#EAD6AE" stroke="#C9A46A"/><g stroke="#B8893B" stroke-width="2" fill="none"><path d="M88,262 H154 M88,276 H154 M88,290 H140"/></g></svg><span class="mark">象徵示意</span><figcaption>「我也以我的靈充滿了他，使他有智慧，有聰明，有知識，能做各樣的工。」 <button class="ref" data-r="Exo31">出 31:1–11</button></figcaption></figure>
+  <p>改革宗神學以「普遍恩典」說明神如何保全受造世界、抑制某些罪的後果，使文化生活仍可能帶來實際益處。<button class="ref" data-r="Mat5_44">太 5:44–45</button> 說天父叫日頭照好人也照歹人，降雨給義人也給不義的人，可以與這個主題並讀。普遍恩典是系統神學的表述，應與人因基督蒙救贖的恩典區分；具體的技術及其應用，仍須檢視目的、手段和實際後果。<sup class="cite"><a href="#src-12" title="參考資料 12">12</a>,<a href="#src-15" title="參考資料 15">15</a>,<a href="#src-16" title="參考資料 16">16</a></sup></p>
+
+  <h3><small>4.2</small>燒磚技術與工程目的</h3>
+  <p><button class="ref" data-r="Gen11_3">創 11:3</button> 提到把磚燒透、以磚代石、以石漆當灰泥。神的介入落在已經展開的集體計畫上，敘事特別交代的是共同語言、建造目的與分散的結果。因此從這段評估技術，要看的是能力怎樣被使用、群體要達成什麼目的，以及帶來的關係與制度後果。會幕工藝的例子也顯示，高度組織的工程可以有忠於神的目的。<sup class="cite"><a href="#src-2" title="參考資料 2">2</a></sup></p>
+  <div class="aside"><b>旁白</b>「把磚燒透了」在當時大概算得上新材料。新材料本身不犯罪，要問的永遠是：拿它來蓋什麼？為了誰的名？</div>
+
+  <h3><small>4.3</small>科技何時被偶像化</h3>
+  <p><button class="ref" data-r="Rom1">羅 1:21–25</button> 把偶像問題繫於人如何轉移應歸給造物主的榮耀、感謝與敬拜。科技倫理上相應的問題是：人是否把某個系統當成得救、身分或前途的終極依據，並容許它凌駕真理、公義與愛鄰舍？判斷科技是否被偶像化，應有具體依據，例如在重大決策中把效能等同於善，或以擴張控制為由取消必要的問責。</p>
+
+  <h3><small>4.4</small>當代應用與判斷問題</h3>
+  <div class="tbl"><table>
+    <tr><th>可能呈現巴別精神的現象</th><th>當代情境中的判斷問題</th><th>經文原則</th></tr>
+    <tr><td>科技至上主義</td><td>把技術視為解決一切倫理和人性問題的最高權威時，誰還能追問工程目的與實際代價？</td><td><button class="ref" data-r="Mat6_24">太 6:24</button> <button class="ref" data-r="Mat6_33">6:33</button><br><button class="ref" data-r="Rom1">羅 1:21–25</button></td></tr>
+    <tr><td>極權監控與權力集中</td><td>使用資料者是否說明目的、限制範圍、承擔責任並提供異議管道？對人的支配是否正在增加？</td><td><button class="ref" data-r="Mat20_25">太 20:25–28</button><br><button class="ref" data-r="Mrk12_29">可 12:31</button></td></tr>
+    <tr><td>無限制的人類增強</td><td>所選目的與方法如何影響人的尊嚴、同意，以及取得資源的公平？以治療或恢復功能為目標的應用，可依具體用途與證據評估。</td><td><button class="ref" data-r="Gen1_26">創 1:26–28</button><br><button class="ref" data-r="Mrk12_29">可 12:29–31</button></td></tr>
+    <tr><td>否定神創造秩序的思想</td><td>指出受挑戰的是哪一項經文所表達的受造限制、責任或人的尊嚴，並具體說明某做法如何牴觸。</td><td><button class="ref" data-r="Gen1_26">創 1:26–28</button> <button class="ref" data-r="Gen2_15">2:15</button><br><button class="ref" data-r="Rom1">羅 1:21–25</button></td></tr>
+    <tr><td>人工智慧、基因醫療、生物科技與資訊科技</td><td>誰確認結果、處理錯誤、對受影響者負責？受益者、風險承擔者與權力如何分配？</td><td><button class="ref" data-r="Mat20_25">太 20:25–28</button> <button class="ref" data-r="Mrk12_29">可 12:31</button><br><button class="ref" data-r="Co10_31">林前 10:31</button></td></tr>
+  </table></div>
+  <p class="small">表中各例屬基督教倫理的應用。經文提供衡量方向，實際的產品、研究或制度，仍須依其真實目的、證據與治理方式評估。人工智慧、生物科技、基因醫療或資訊科技本身不等於巴別塔；是否走向巴別，取決於目的、治理與道德方向。</p>
+  <div class="takeaway">技術是神託付的能力；它被拿來榮耀誰、服事誰，才是巴別留給我們的問題。</div>
+</section>
+
+<section class="ch fade" id="c5">
+  <div class="ch-no">CHAPTER 5</div>
+  <h2>審判中的憐憫</h2>
+  <h3><small>5.1</small>神指出共同能力，並阻止計畫繼續</h3>
+  <p><button class="ref" data-r="Gen11_6">創 11:6</button> 把「成為一樣的人民，都是一樣的言語」與接下來「所要做的事就沒有不成就的了」相連，說明協同行動的力量。耶和華主動介入、使工程停止，表明結局仍在祂手中。若從第 6 節推論人已變得無所不能，或神因感到威脅才降臨，整段敘事都無法支持。從共同能力受到限制這點，可以推論神的干預遏止了這項集體行動；至於它預防了何種更大的傷害，經文沒有列舉。<sup class="cite"><a href="#src-2" title="參考資料 2">2</a>,<a href="#src-4" title="參考資料 4">4</a>,<a href="#src-5" title="參考資料 5">5</a>,<a href="#src-6" title="參考資料 6">6</a>,<a href="#src-7" title="參考資料 7">7</a></sup></p>
+  <p><button class="ref" data-r="Gen11_7">11:7</button> 的「我們」也值得留意。NET 的註解把它理解為耶和華對天上議會說話；基督徒也曾把這類複數表述放在整本聖經中反思。<button class="ref" data-r="Gen11_8">11:8</button> 則明確把分散歸於耶和華。認信三一上帝，可以根據 <button class="ref" data-r="Mat28_18">太 28:19</button> 等更直接的經文來說明，不必讓 11:7 一節承擔完整教義的證明。<sup class="cite"><a href="#src-2" title="參考資料 2">2</a>,<a href="#src-7" title="參考資料 7">7</a></sup></p>
+
+  <h3><small>5.2</small>分散的結果與保全的可能</h3>
+  <p><button class="ref" data-r="Gen11_8">創 11:8–9</button> 把分散呈現為神審判性的干預：人所要避免的結果，反而發生了。這結果也與 <button class="ref" data-r="Gen9_1">創 9:1、7</button> 遍滿全地的方向相合。所以我們可以說：<b>在真實的審判中，也可看見神限制集體悖逆、保全未來的作用。</b>經文本身用的是變亂、分散和停工的敘事語言；「保全」是由結果、前後文與整本聖經所作的神學推論。<sup class="cite"><a href="#src-2" title="參考資料 2">2</a>,<a href="#src-4" title="參考資料 4">4</a>,<a href="#src-6" title="參考資料 6">6</a>,<a href="#src-7" title="參考資料 7">7</a>,<a href="#src-8" title="參考資料 8">8</a></sup></p>
+  <figure class="illus"><svg viewBox="0 0 800 360" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="從示拿的城塔向四方散開的路徑與帳棚"><defs><radialGradient id="s-bg" cx=".5" cy=".5" r=".7"><stop offset="0" stop-color="#FBF3E2"/><stop offset="1" stop-color="#EEDDBA"/></radialGradient></defs><rect width="800" height="360" fill="url(#s-bg)"/><path d="M400,196 Q205.0,108.0 90,70" fill="none" stroke="#B8893B" stroke-width="2.5" stroke-dasharray="2 8" stroke-linecap="round"/><g transform="translate(90,76) scale(0.55)"><path d="M-30,0 L0,-34 L30,0Z" fill="#C9A46A"/><path d="M-4,0 L0,-18 L4,0Z" fill="#7a5c2e"/><line x1="0" y1="-34" x2="0" y2="-42" stroke="#7a5c2e" stroke-width="2"/></g><g transform="translate(110,78) scale(-0.55,0.55)" fill="#5a4e3e" opacity="0.8"><circle cx="0" cy="-37" r="5.5"/><path d="M-5,-30 Q0,-32 5,-30 Q8,-20 10,0 L3,0 L1,-8 L-2,0 L-9,0 Q-8,-18 -5,-30Z"/><path d="M4,-27 L10,-17" stroke="#5a4e3e" stroke-width="3" stroke-linecap="round"/></g><path d="M400,196 Q275.0,248.0 70,250" fill="none" stroke="#B8893B" stroke-width="2.5" stroke-dasharray="2 8" stroke-linecap="round"/><g transform="translate(70,256) scale(0.55)"><path d="M-30,0 L0,-34 L30,0Z" fill="#B9562F"/><path d="M-4,0 L0,-18 L4,0Z" fill="#7a5c2e"/><line x1="0" y1="-34" x2="0" y2="-42" stroke="#7a5c2e" stroke-width="2"/></g><g transform="translate(90,258) scale(-0.55,0.55)" fill="#5a4e3e" opacity="0.8"><circle cx="0" cy="-37" r="5.5"/><path d="M-5,-30 Q0,-32 5,-30 Q8,-20 10,0 L3,0 L1,-8 L-2,0 L-9,0 Q-8,-18 -5,-30Z"/><path d="M4,-27 L10,-17" stroke="#5a4e3e" stroke-width="3" stroke-linecap="round"/></g><path d="M400,196 Q265.0,238.0 210,330" fill="none" stroke="#B8893B" stroke-width="2.5" stroke-dasharray="2 8" stroke-linecap="round"/><g transform="translate(210,336) scale(0.55)"><path d="M-30,0 L0,-34 L30,0Z" fill="#6F8A5A"/><path d="M-4,0 L0,-18 L4,0Z" fill="#7a5c2e"/><line x1="0" y1="-34" x2="0" y2="-42" stroke="#7a5c2e" stroke-width="2"/></g><g transform="translate(230,338) scale(-0.55,0.55)" fill="#5a4e3e" opacity="0.8"><circle cx="0" cy="-37" r="5.5"/><path d="M-5,-30 Q0,-32 5,-30 Q8,-20 10,0 L3,0 L1,-8 L-2,0 L-9,0 Q-8,-18 -5,-30Z"/><path d="M4,-27 L10,-17" stroke="#5a4e3e" stroke-width="3" stroke-linecap="round"/></g><path d="M400,196 Q520.0,288.0 560,330" fill="none" stroke="#B8893B" stroke-width="2.5" stroke-dasharray="2 8" stroke-linecap="round"/><g transform="translate(560,336) scale(0.55)"><path d="M-30,0 L0,-34 L30,0Z" fill="#5E8FBF"/><path d="M-4,0 L0,-18 L4,0Z" fill="#7a5c2e"/><line x1="0" y1="-34" x2="0" y2="-42" stroke="#7a5c2e" stroke-width="2"/></g><g transform="translate(580,338) scale(0.55,0.55)" fill="#5a4e3e" opacity="0.8"><circle cx="0" cy="-37" r="5.5"/><path d="M-5,-30 Q0,-32 5,-30 Q8,-20 10,0 L3,0 L1,-8 L-2,0 L-9,0 Q-8,-18 -5,-30Z"/><path d="M4,-27 L10,-17" stroke="#5a4e3e" stroke-width="3" stroke-linecap="round"/></g><path d="M400,196 Q525.0,203.0 730,260" fill="none" stroke="#B8893B" stroke-width="2.5" stroke-dasharray="2 8" stroke-linecap="round"/><g transform="translate(730,266) scale(0.55)"><path d="M-30,0 L0,-34 L30,0Z" fill="#C9A46A"/><path d="M-4,0 L0,-18 L4,0Z" fill="#7a5c2e"/><line x1="0" y1="-34" x2="0" y2="-42" stroke="#7a5c2e" stroke-width="2"/></g><g transform="translate(750,268) scale(0.55,0.55)" fill="#5a4e3e" opacity="0.8"><circle cx="0" cy="-37" r="5.5"/><path d="M-5,-30 Q0,-32 5,-30 Q8,-20 10,0 L3,0 L1,-8 L-2,0 L-9,0 Q-8,-18 -5,-30Z"/><path d="M4,-27 L10,-17" stroke="#5a4e3e" stroke-width="3" stroke-linecap="round"/></g><path d="M400,196 Q600.0,163.0 720,80" fill="none" stroke="#B8893B" stroke-width="2.5" stroke-dasharray="2 8" stroke-linecap="round"/><g transform="translate(720,86) scale(0.55)"><path d="M-30,0 L0,-34 L30,0Z" fill="#B9562F"/><path d="M-4,0 L0,-18 L4,0Z" fill="#7a5c2e"/><line x1="0" y1="-34" x2="0" y2="-42" stroke="#7a5c2e" stroke-width="2"/></g><g transform="translate(740,88) scale(0.55,0.55)" fill="#5a4e3e" opacity="0.8"><circle cx="0" cy="-37" r="5.5"/><path d="M-5,-30 Q0,-32 5,-30 Q8,-20 10,0 L3,0 L1,-8 L-2,0 L-9,0 Q-8,-18 -5,-30Z"/><path d="M4,-27 L10,-17" stroke="#5a4e3e" stroke-width="3" stroke-linecap="round"/></g><path d="M400,196 Q370.0,93.0 420,40" fill="none" stroke="#B8893B" stroke-width="2.5" stroke-dasharray="2 8" stroke-linecap="round"/><g transform="translate(420,46) scale(0.55)"><path d="M-30,0 L0,-34 L30,0Z" fill="#6F8A5A"/><path d="M-4,0 L0,-18 L4,0Z" fill="#7a5c2e"/><line x1="0" y1="-34" x2="0" y2="-42" stroke="#7a5c2e" stroke-width="2"/></g><g transform="translate(440,48) scale(0.55,0.55)" fill="#5a4e3e" opacity="0.8"><circle cx="0" cy="-37" r="5.5"/><path d="M-5,-30 Q0,-32 5,-30 Q8,-20 10,0 L3,0 L1,-8 L-2,0 L-9,0 Q-8,-18 -5,-30Z"/><path d="M4,-27 L10,-17" stroke="#5a4e3e" stroke-width="3" stroke-linecap="round"/></g><circle cx="400" cy="196" r="46" fill="#F3E7CC"/><rect x="372.0" y="200" width="56" height="14" fill="#D9B98A" stroke="#A9834F"/><rect x="379.0" y="187" width="42" height="13" fill="#D9B98A" stroke="#A9834F"/><rect x="386.0" y="175" width="28" height="12" fill="#D9B98A" stroke="#A9834F"/><text x="400" y="236" text-anchor="middle" font-size="13" fill="#7d715f" font-family="Noto Sans TC,sans-serif">示拿</text><g stroke="#cbbd9f" fill="none"><circle cx="740" cy="320" r="18"/><path d="M740,298 V342 M718,320 H762"/></g><text x="740" y="296" text-anchor="middle" font-size="10" fill="#9a8c73">N</text></svg><span class="mark">象徵示意</span><figcaption>人所要避免的分散，反而成了遍滿全地的開始（示意圖，路徑與方位非實際地理）。 <button class="ref" data-r="Gen11_8">創 11:8</button></figcaption></figure>
+  <div class="card">
+    <h4>不要拿巴別去宣判別人</h4>
+    現代讀者應避免用巴別事件宣判某個民族、口音或移民群體受了神特別的咒詛。創世記 10 章如實記下眾族與他們的方言，<button class="ref" data-r="Rev7">啟 7:9–10</button> 則看見各國、各族、各民、各方的人一同敬拜神和羔羊。遇到具體災禍時，耶穌談西羅亞樓倒塌，引導聽者省察自己、悔改，而不是把死者當成罪更重的人 <button class="ref" data-r="Luk13">路 13:1–5</button>。那座樓是另一件事，這裡引用的是耶穌教人如何回應災禍的原則。
+  </div>
+  <div class="takeaway">分散是真實的審判；在審判裡，神也限制了惡的擴大，為萬族保留了未來。</div>
+</section>
+
+<section class="ch fade" id="c6">
+  <div class="ch-no">CHAPTER 6</div>
+  <h2>五旬節如何回應巴別塔</h2>
+  <h3><small>6.1</small>巴別與五旬節的對照</h3>
+  <p><button class="ref" data-r="Act2_1">徒 2:1–4</button> 記門徒被聖靈充滿，按著聖靈所賜的口才說起別國的話。<button class="ref" data-r="Act2_5">2:5–13</button> 記從各地來的猶太人和進猶太教的人聚集，各人聽見門徒用自己的鄉談講說神的大作為；有人驚訝，也有人譏誚。彼得接著引約珥書解釋聖靈的澆灌 <button class="ref" data-r="Act2_16">2:16–21</button>（參 <button class="ref" data-r="Joel2">珥 2:28–32</button>），以耶穌的死、復活、升高與所賜下的聖靈為講道中心 <button class="ref" data-r="Act2_22">2:22–36</button>，並呼召聽眾悔改、受洗 <button class="ref" data-r="Act2_37">2:37–41</button>。這些經文讓我們看見當日合一、見證與群體形成的次序。<sup class="cite"><a href="#src-9" title="參考資料 9">9</a>,<a href="#src-10" title="參考資料 10">10</a>,<a href="#src-11" title="參考資料 11">11</a></sup></p>
+  <figure class="illus"><svg viewBox="0 0 800 360" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="眾人坐在屋中，頭上有如火焰的舌頭，光從上方照下"><defs><linearGradient id="p-wall" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#FBF3E2"/><stop offset="1" stop-color="#F3E5C8"/></linearGradient><linearGradient id="p-ray" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#FFF6DA" stop-opacity=".85"/><stop offset="1" stop-color="#FFF6DA" stop-opacity="0"/></linearGradient><radialGradient id="p-glow"><stop offset="0" stop-color="#FFD98A" stop-opacity=".8"/><stop offset="1" stop-color="#FFD98A" stop-opacity="0"/></radialGradient></defs><rect width="800" height="360" fill="url(#p-wall)"/><path d="M150,150 V80 Q180,42 210,80 V150Z" fill="#DCE8F3" stroke="#C9A46A" stroke-width="3"/><path d="M590,150 V80 Q620,42 650,80 V150Z" fill="#DCE8F3" stroke="#C9A46A" stroke-width="3"/><path d="M300,0 L380,0 L460,300 L230,300Z" fill="url(#p-ray)"/><path d="M430,0 L470,0 L610,300 L470,300Z" fill="url(#p-ray)" opacity=".7"/><rect x="0" y="300" width="800" height="60" fill="#E2CDA2"/><g stroke="#C9A46A" stroke-width="2" fill="none" opacity=".6"><path d="M60,60 q30,-14 60,0 t60,0"/><path d="M640,40 q30,-14 60,0 t60,0"/></g><g fill="#5a4e3e" opacity="0.85"><circle cx="100" cy="236.0" r="11.0"/><path d="M74.0,300 Q76.0,252.0 100,250.0 Q124.0,252.0 126.0,300Z"/></g><circle cx="100" cy="210.0" r="20" fill="url(#p-glow)"/><path d="M100,196.0 C107,206.0 106,216.0 100,218.0 C94,216.0 93,206.0 100,196.0Z" fill="#E9873F"/><path d="M100,205.0 C103,210.0 103,215.0 100,216.0 C97,215.0 97,210.0 100,205.0Z" fill="#FFE7A6"/><g fill="#5a4e3e" opacity="0.95"><circle cx="175" cy="229.6" r="12.100000000000001"/><path d="M146.4,300 Q148.6,247.2 175,245.0 Q201.4,247.2 203.6,300Z"/></g><circle cx="175" cy="201.0" r="20" fill="url(#p-glow)"/><path d="M175,187.0 C182,197.0 181,207.0 175,209.0 C169,207.0 168,197.0 175,187.0Z" fill="#E9873F"/><path d="M175,196.0 C178,201.0 178,206.0 175,207.0 C172,206.0 172,201.0 175,196.0Z" fill="#FFE7A6"/><g fill="#5a4e3e" opacity="0.85"><circle cx="250" cy="236.0" r="11.0"/><path d="M224.0,300 Q226.0,252.0 250,250.0 Q274.0,252.0 276.0,300Z"/></g><circle cx="250" cy="210.0" r="20" fill="url(#p-glow)"/><path d="M250,196.0 C257,206.0 256,216.0 250,218.0 C244,216.0 243,206.0 250,196.0Z" fill="#E9873F"/><path d="M250,205.0 C253,210.0 253,215.0 250,216.0 C247,215.0 247,210.0 250,205.0Z" fill="#FFE7A6"/><g fill="#5a4e3e" opacity="0.95"><circle cx="325" cy="229.6" r="12.100000000000001"/><path d="M296.4,300 Q298.6,247.2 325,245.0 Q351.4,247.2 353.6,300Z"/></g><circle cx="325" cy="201.0" r="20" fill="url(#p-glow)"/><path d="M325,187.0 C332,197.0 331,207.0 325,209.0 C319,207.0 318,197.0 325,187.0Z" fill="#E9873F"/><path d="M325,196.0 C328,201.0 328,206.0 325,207.0 C322,206.0 322,201.0 325,196.0Z" fill="#FFE7A6"/><g fill="#5a4e3e" opacity="0.85"><circle cx="400" cy="236.0" r="11.0"/><path d="M374.0,300 Q376.0,252.0 400,250.0 Q424.0,252.0 426.0,300Z"/></g><circle cx="400" cy="210.0" r="20" fill="url(#p-glow)"/><path d="M400,196.0 C407,206.0 406,216.0 400,218.0 C394,216.0 393,206.0 400,196.0Z" fill="#E9873F"/><path d="M400,205.0 C403,210.0 403,215.0 400,216.0 C397,215.0 397,210.0 400,205.0Z" fill="#FFE7A6"/><g fill="#5a4e3e" opacity="0.95"><circle cx="475" cy="229.6" r="12.100000000000001"/><path d="M446.4,300 Q448.6,247.2 475,245.0 Q501.4,247.2 503.6,300Z"/></g><circle cx="475" cy="201.0" r="20" fill="url(#p-glow)"/><path d="M475,187.0 C482,197.0 481,207.0 475,209.0 C469,207.0 468,197.0 475,187.0Z" fill="#E9873F"/><path d="M475,196.0 C478,201.0 478,206.0 475,207.0 C472,206.0 472,201.0 475,196.0Z" fill="#FFE7A6"/><g fill="#5a4e3e" opacity="0.85"><circle cx="550" cy="236.0" r="11.0"/><path d="M524.0,300 Q526.0,252.0 550,250.0 Q574.0,252.0 576.0,300Z"/></g><circle cx="550" cy="210.0" r="20" fill="url(#p-glow)"/><path d="M550,196.0 C557,206.0 556,216.0 550,218.0 C544,216.0 543,206.0 550,196.0Z" fill="#E9873F"/><path d="M550,205.0 C553,210.0 553,215.0 550,216.0 C547,215.0 547,210.0 550,205.0Z" fill="#FFE7A6"/><g fill="#5a4e3e" opacity="0.95"><circle cx="625" cy="229.6" r="12.100000000000001"/><path d="M596.4,300 Q598.6,247.2 625,245.0 Q651.4,247.2 653.6,300Z"/></g><circle cx="625" cy="201.0" r="20" fill="url(#p-glow)"/><path d="M625,187.0 C632,197.0 631,207.0 625,209.0 C619,207.0 618,197.0 625,187.0Z" fill="#E9873F"/><path d="M625,196.0 C628,201.0 628,206.0 625,207.0 C622,206.0 622,201.0 625,196.0Z" fill="#FFE7A6"/><g fill="#5a4e3e" opacity="0.85"><circle cx="700" cy="236.0" r="11.0"/><path d="M674.0,300 Q676.0,252.0 700,250.0 Q724.0,252.0 726.0,300Z"/></g><circle cx="700" cy="210.0" r="20" fill="url(#p-glow)"/><path d="M700,196.0 C707,206.0 706,216.0 700,218.0 C694,216.0 693,206.0 700,196.0Z" fill="#E9873F"/><path d="M700,205.0 C703,210.0 703,215.0 700,216.0 C697,215.0 697,210.0 700,205.0Z" fill="#FFE7A6"/></svg><span class="mark">象徵示意</span><figcaption>「又有舌頭如火焰顯現出來，分開落在他們各人頭上。」 <button class="ref" data-r="Act2_1">徒 2:1–4</button></figcaption></figure>
+  <div class="tbl"><table class="cmp">
+    <tr><th>對讀面向</th><th>示拿的巴別（<button class="ref" data-r="Gen11">創 11:1–9</button>）</th><th>耶路撒冷的五旬節（徒 2 章）</th></tr>
+    <tr><td>開端</td><td>人群以共同語言提出工程</td><td>門徒聚集，聖靈主動臨到</td></tr>
+    <tr><td>言語的作用</td><td>起初能共同協商，後來彼此聽不懂</td><td>各地聽眾用自己熟悉的語言聽見神的作為</td></tr>
+    <tr><td>敘事焦點</td><td>人要傳揚自己的名，避免分散</td><td>彼得宣告耶穌是主、是基督，呼召人悔改</td></tr>
+    <tr><td>群體結果</td><td>耶和華使人分散，建城停止</td><td>有人領受信息、受洗，群體恆心遵守使徒的教訓，彼此交接、擘餅、祈禱 <button class="ref" data-r="Act2_42">2:42–47</button></td></tr>
+    <tr><td>跨經卷的關係</td><td>共同言語可以用來達成共同的自我目的</td><td>聖靈能跨越語言隔閡，使人同聽神的作為</td></tr>
+  </table></div>
+
+  <h3><small>6.2</small>多種語言中的福音，以及對讀的證據</h3>
+  <p>「五旬節回應巴別」是一種有歷史傳統的正典對讀。四世紀教父拿先斯的貴格利在《講道》第 41 篇第 16 段，把巴別打破共同的惡行，與五旬節一位聖靈使多人和諧相連；現代研究也延伸討論兩段經文中的言語、群體與權力。另一種看法則提醒：從路加和最初聽眾的處境看，仍難確證彼得或敘事者有意影射巴別。比較穩妥的做法，是先以使徒行傳明引的約珥經文和彼得所宣講的耶穌為第一層理解，再把兩卷書並讀。<sup class="cite"><a href="#src-9" title="參考資料 9">9</a>,<a href="#src-10" title="參考資料 10">10</a>,<a href="#src-11" title="參考資料 11">11</a></sup></p>
+  <p><button class="ref" data-r="Act2_5">徒 2:6、8、11</button> 明寫門徒說、眾人聽，語言仍有可辨認的差異——五旬節不是恢復單一語言，而是在差異中讓人同聽神的作為。當天的聽眾來自各地，這是萬民使命的重要開端；其後福音向撒馬利亞人和外邦人擴展，另有使徒行傳 8 章、10–11 章的敘事。彼得當天呼召的重點，是悔改、受洗和領受聖靈。教會從此看見：同一福音藉多種語言傳開，並在不同語言的人之間形成真實的相交。</p>
+
+  <h3><small>6.3</small>指向新天新地與萬民的敬拜</h3>
+  <p><button class="ref" data-r="Rev7">啟 7:9–17</button> 描寫各國、各族、各民、各方的人站在寶座與羔羊面前，得救與敬拜是異象的中心。<button class="ref" data-r="Rev21_2">21:2–3</button> 描寫新耶路撒冷從神那裡由天而降，神與人同住；<button class="ref" data-r="Rev21_22">21:22–27</button> 說列國要在城的光裡行走。<button class="ref" data-r="Rev22">22:1–5</button> 又把生命水的河、神和羔羊的寶座，以及神僕人的事奉連在一起。這些異象給萬民合一一個正面的方向，也讓「人在巴別建城」與「新耶路撒冷從神而來」形成可供默想的對照。至於新創造中語言如何運作，異象沒有逐項交代。</p>
+  <p>啟示錄 17–18 章的「巴比倫」帶有先知性的象徵，涉及奢華、利益、暴力和帶人偏離神的權勢。可以把它與巴別的求名和自保並讀，特別留意 <button class="ref" data-r="Rev18_11">啟 18:11–13</button> 把「人口」也列入買賣清單，並用 <button class="ref" data-r="Rev18_4">18:4</button> 思想信徒如何從她的罪中出來。解釋時，仍須由啟示錄本身的異象與語境決定寓意。</p>
+  <div class="takeaway">巴別是人要一個名、一種語言、一座城；五旬節是一位聖靈，讓許多語言同說神的大作為。</div>
+</section>
+
+<section class="ch fade" id="c7">
+  <div class="ch-no">CHAPTER 7</div>
+  <h2>基督徒今日的反思</h2>
+  <h3><small>7.1</small>耶穌的直接教導</h3>
+  <div class="tbl"><table>
+    <tr><th>主題</th><th>耶穌的話語與處境</th><th>對巴別與今日生活的照明</th></tr>
+    <tr><td>尊父的名為聖</td><td>主禱文先求父的名被尊為聖、父的國與旨意臨到 <button class="ref" data-r="Mat6_9">太 6:9–10</button>。耶穌也質問人彼此受榮耀，卻不求從獨一之神來的榮耀 <button class="ref" data-r="Jhn5">約 5:41–44</button>。</td><td>從「自己要被看見」，轉向問一件工作如何尊榮神、讓人真實得益。</td></tr>
+    <tr><td>人的尊榮與謙卑</td><td>針對喜愛首位與公開尊稱的宗教行為，耶穌教導為大的要作眾人的用人 <button class="ref" data-r="Mat23_5">太 23:5–12</button>。</td><td>教會、企業或科技團隊可以檢視：領導者得了什麼榮耀，又實際承擔了哪些服事與責任。</td></tr>
+    <tr><td>權柄、服事與捨己</td><td>門徒爭尊位時，耶穌指出外邦人的君王轄管人，並以自己來服事人、捨命作多人的贖價為門徒的榜樣 <button class="ref" data-r="Mat20_20">太 20:20–28</button>。</td><td>權柄要以服事與問責來實踐；人子的捨命更有救贖的意義。</td></tr>
+    <tr><td>愛神與愛鄰舍</td><td>耶穌把盡心愛神與愛人如己列為最大的誡命 <button class="ref" data-r="Mrk12_28">可 12:28–34</button>。</td><td>衡量效率、影響力或規模時，也要問最容易被忽視的人，是否得到照顧、能否提出異議。</td></tr>
+    <tr><td>合一、真理與差遣</td><td>耶穌求父用真理使門徒成聖，也為後來信的人祈求合一，叫世人信父差了祂來 <button class="ref" data-r="Jhn17">約 17:17–23</button>。復活的主差遣門徒使萬民作門徒 <button class="ref" data-r="Mat28_18">太 28:18–20</button>。</td><td>合一包含對基督共同的信仰、愛與見證，也需要能向不同語言和群體傳達的教導。</td></tr>
+    <tr><td>省察、悔改與計算代價</td><td>耶穌用西羅亞樓的災禍呼召人悔改 <button class="ref" data-r="Luk13">路 13:1–5</button>，又用蓋樓先算花費說明跟從祂要思量代價 <button class="ref" data-r="Luk14">路 14:25–33</button>。</td><td>兩處各有教導重心，也幫助讀者不從建築外觀直接判定人的道德，並在承擔責任前審慎思量。</td></tr>
+  </table></div>
+  <figure class="illus"><svg viewBox="0 0 800 360" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="一人坐在桌前計算花費，旁邊是剛立好的地基與虛線描出的樓形"><defs><linearGradient id="c-sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#E3EEF7"/><stop offset="1" stop-color="#FBF3E2"/></linearGradient></defs><rect width="800" height="360" fill="url(#c-sky)"/><path d="M0,290 Q400,276 800,290 V360 H0Z" fill="#E2CDA2"/><rect x="470" y="272" width="34" height="18" fill="#CDBB98" stroke="#A9967A"/><rect x="506" y="272" width="34" height="18" fill="#CDBB98" stroke="#A9967A"/><rect x="542" y="272" width="34" height="18" fill="#CDBB98" stroke="#A9967A"/><rect x="578" y="272" width="34" height="18" fill="#CDBB98" stroke="#A9967A"/><rect x="614" y="272" width="34" height="18" fill="#CDBB98" stroke="#A9967A"/><rect x="650" y="272" width="34" height="18" fill="#CDBB98" stroke="#A9967A"/><rect x="686" y="272" width="34" height="18" fill="#CDBB98" stroke="#A9967A"/><path d="M478,272 V120 H612 V60 H672 V120 H710 V272" fill="none" stroke="#B8893B" stroke-width="2" stroke-dasharray="6 6"/><text x="595" y="208" text-anchor="middle" font-size="14" fill="#B8893B" font-family="Noto Sans TC,sans-serif">？</text><rect x="180" y="250" width="170" height="10" rx="3" fill="#A97B4A"/><rect x="195" y="260" width="9" height="34" fill="#8a6038"/><rect x="326" y="260" width="9" height="34" fill="#8a6038"/><rect x="220" y="236" width="90" height="14" rx="3" fill="#FFFDF8" stroke="#C9A46A"/><path d="M230,243 H296" stroke="#B8893B"/><ellipse cx="335" cy="247" rx="9" ry="3" fill="#E1B95C" stroke="#B8893B"/><ellipse cx="335" cy="243" rx="9" ry="3" fill="#E1B95C" stroke="#B8893B"/><ellipse cx="335" cy="239" rx="9" ry="3" fill="#E1B95C" stroke="#B8893B"/><ellipse cx="335" cy="235" rx="9" ry="3" fill="#E1B95C" stroke="#B8893B"/><g fill="#5a4e3e"><circle cx="140" cy="206" r="11"/><path d="M126,220 Q140,214 154,220 L160,258 L178,262 L176,292 L166,292 L164,272 L124,270 Z"/><path d="M150,228 L214,240" stroke="#5a4e3e" stroke-width="6" stroke-linecap="round"/></g></svg><span class="mark">象徵示意</span><figcaption>「你們哪一個要蓋一座樓，不先坐下算計花費，能蓋成不能呢？」 <button class="ref" data-r="Luk14">路 14:28</button></figcaption></figure>
+  <div class="aside"><b>旁白</b>耶穌說蓋樓前要先坐下算花費——裝修過房子的人大概都同意，預算表比設計圖更考驗人。只是門徒要算的，是跟從主的代價。</div>
+
+  <h3><small>7.2</small>十字架如何重塑權力與合一</h3>
+  <p>耶穌說祂從天上降下來，不是要按自己的意思行，乃是要按差祂來者的意思行 <button class="ref" data-r="Jhn6_38">約 6:38</button>。<button class="ref" data-r="Php2">腓 2:3–11</button> 呼籲信徒以基督的心為心：祂取了奴僕的形像，存心順服以至於死，且死在十字架上；所以神將祂升為至高，叫萬口承認耶穌基督為主，使榮耀歸與父。與巴別追求自己的名並讀，基督的道路以順服、服事和捨己顯出真正的榮耀。這段經文同時宣認基督的身分與主權，不只是一般的謙卑修養。</p>
+  <p><button class="ref" data-r="Eph2">弗 2:11–22</button> 說，基督藉十字架使猶太人和外邦人與神和好，在一位聖靈裡得以進到父面前，同被建造成為神藉著聖靈居住的所在。<button class="ref" data-r="Eph4">4:1–6</button> 把合一連於謙虛、溫柔、忍耐，以及一主、一信、一洗。教會領受這合一，也有責任用合宜的方式竭力保守它；語言翻譯、不同群體能否參與、彼此能否聆聽，都可以作為落實這些經文的檢視。</p>
+
+  <h3><small>7.3</small>五項實踐原則</h3>
+  <div class="steps">
+    <div class="step"><b>敬畏神，高於追求技術能力。</b>在有能力擴張之前，先問工作的目標是否合乎神的義，成功的定義是否可以在神面前交代（<button class="ref" data-r="Mat6_9">太 6:9–10</button>、<button class="ref" data-r="Mat6_33">33</button>）。</div>
+    <div class="step"><b>愛鄰舍，高於把效率推到最大。</b>讓受制度或技術影響的人能理解它、表達需要，並受到公平的對待（<button class="ref" data-r="Mrk12_29">可 12:29–31</button>）。</div>
+    <div class="step"><b>真理，高於權力擴張。</b>如實表達證據與限制，尊重別人提出異議，讓行使權力者能受問責（<button class="ref" data-r="Mat20_25">太 20:25–28</button>、<button class="ref" data-r="Jhn17">約 17:17</button>）。</div>
+    <div class="step"><b>以管家的責任管理技術。</b>確認權限、資源與後果的責任歸屬，善用神所託付的能力服務人（<button class="ref" data-r="Gen2_15">創 2:15</button>、<button class="ref" data-r="Exo31">出 31:1–11</button>）。</div>
+    <div class="step"><b>求神的榮耀，校正對人的榮耀的追求。</b>以能否服事人、真實見證基督為尺度，檢視成就、聲望與規模（<button class="ref" data-r="Jhn5">約 5:41–44</button>、<button class="ref" data-r="Co10_31">林前 10:31</button>）。</div>
+  </div>
+  <div class="grid2">
+    <div class="card"><span class="tag app">實踐示例</span><h4>一項跨語言的照護資訊工具</h4>它可以幫助使用者理解重要訊息。依上面的原則，團隊應能說明：誰查核翻譯？發現錯譯時誰處理？當事人如何用熟悉的語言取得協助？</div>
+    <div class="card"><span class="tag theo">為什麼這樣問</span><h4>愛鄰舍與服事型的權柄</h4>這些問題是把愛鄰舍與服事型權柄落實的一個例子；實際方案仍需依使用場景與證據評估。</div>
+  </div>
+
+  <div class="reflect">
+    <h4>個人、小組與教會的查經問題</h4>
+    <ol>
+      <li>讀 <button class="ref" data-r="Gen11">創 11:1–9</button>。建造者公開說出哪兩個目的？第 8–9 節怎樣回應第 4 節所說的話？</li>
+      <li>將 <button class="ref" data-r="Gen9_1">創 9:1、7</button>、<button class="ref" data-r="Gen11_4">11:4</button> 與 <button class="ref" data-r="Gen12_1">12:1–3</button>、<button class="ref" data-r="Gen12_8">8</button> 並讀。神給人什麼使命？立名、順服、求告神的名與使別人得福，分別怎樣出現在敘事中？</li>
+      <li>讀 <button class="ref" data-r="Mat20_20">太 20:20–28</button> 與 <button class="ref" data-r="Jhn17">約 17:17–23</button>。面對群體內部的地位競爭，教會的帶領方式怎樣與耶穌的教導相符？</li>
+      <li>讀 <button class="ref" data-r="Act2_5">徒 2:5–13</button>、<button class="ref" data-r="Act2_22">22–36</button>、<button class="ref" data-r="Act2_37">37–41</button>。哪些人聽見神的作為？彼得怎樣把焦點帶到基督？在你的群體裡，誰仍難以聽懂、參與或提出意見？</li>
+      <li>讀 <button class="ref" data-r="Rev7">啟 7:9–17</button>、<button class="ref" data-r="Rev21_22">21:22–27</button>。萬民一同敬拜的盼望，如何影響我們今天對待不同語言、文化群體或同工的態度？</li>
+    </ol>
+  </div>
+</section>
+
+<section class="ch fade" id="end">
+  <div class="ch-no">CONCLUSION</div>
+  <h2>結論：從巴別到羔羊的寶座前</h2>
+  <p class="lead">巴別事件揭露：人能把語言、組織與技術結合起來，用來傳揚自己的名，並維持可控制的安全。耶和華察看、變亂言語、使人分散，計畫於是停止。接著，神呼召亞伯蘭離開熟悉之地，應許賜福給他，並藉他使萬族得福。加拉太書把這福連到基督的救贖和因信領受聖靈，教會因此有經文根據，把亞伯蘭蒙召理解為神主動施恩的歷史。</p>
+  <p>從耶穌的教導來看，信徒使用能力時，應當尊父的名為聖、愛人如己、以服事實踐權柄。五旬節讓不同語言的人聽見同一位神的作為，彼得又把群眾帶到被釘而復活的主面前。巴別與五旬節的對讀提醒教會：福音所形成的合一，可以在可辨認的語言、文化與歷史背景中，藉著真理、愛和共同的敬拜被活出來。啟示錄描繪的終局，是眾族同在寶座和羔羊面前，神與人同住——這也為我們今天怎樣使用權力、技術與言語，指出了方向。</p>
+  <figure class="illus"><svg viewBox="0 0 800 360" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="生命水的河從光中流出，兩岸有結果子的樹，遠處有城門"><defs><linearGradient id="r-sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#FFF7E4"/><stop offset="1" stop-color="#EAF2E1"/></linearGradient><radialGradient id="r-light" cx=".5" cy="0" r=".6"><stop offset="0" stop-color="#FFF1C4"/><stop offset="1" stop-color="#FFF1C4" stop-opacity="0"/></radialGradient><linearGradient id="r-water" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#EAF4FB"/><stop offset="1" stop-color="#9CC0DE"/></linearGradient></defs><rect width="800" height="360" fill="url(#r-sky)"/><rect width="800" height="360" fill="url(#r-light)"/><path d="M180,118 H620 V100 H180Z" fill="#EFE2C2" stroke="#D7C394"/><path d="M238,118 V104 Q250,92 262,104 V118Z" fill="#E6D3A8"/><path d="M328,118 V104 Q340,92 352,104 V118Z" fill="#E6D3A8"/><path d="M448,118 V104 Q460,92 472,104 V118Z" fill="#E6D3A8"/><path d="M538,118 V104 Q550,92 562,104 V118Z" fill="#E6D3A8"/><path d="M388,118 V96 Q400,82 412,96 V118Z" fill="#FFF6DA" stroke="#D7C394"/><path d="M0,128 Q400,112 800,128 V360 H0Z" fill="#DDE8CF"/><path d="M392,118 C390,170 330,240 240,360 L560,360 C470,240 410,170 408,118Z" fill="url(#r-water)"/><g stroke="#fff" stroke-width="2" fill="none" opacity=".7"><path d="M380,200 q20,-6 40,0"/><path d="M330,270 q35,-8 70,0 t70,0"/><path d="M300,330 q40,-8 80,0 t80,0"/></g><g transform="translate(330,180) scale(0.55)"><rect x="-4" y="-30" width="8" height="30" fill="#8a6a3e"/><circle cx="0" cy="-48" r="24" fill="#8FAE74"/><circle cx="-14" cy="-38" r="14" fill="#7E9E66"/><circle cx="14" cy="-38" r="14" fill="#7E9E66"/><circle cx="-10" cy="-52" r="3" fill="#B9562F"/><circle cx="8" cy="-44" r="3" fill="#B8893B"/><circle cx="2" cy="-60" r="3" fill="#B9562F"/><circle cx="-16" cy="-36" r="3" fill="#B8893B"/><circle cx="16" cy="-34" r="3" fill="#B9562F"/></g><g transform="translate(470,180) scale(0.55)"><rect x="-4" y="-30" width="8" height="30" fill="#8a6a3e"/><circle cx="0" cy="-48" r="24" fill="#8FAE74"/><circle cx="-14" cy="-38" r="14" fill="#7E9E66"/><circle cx="14" cy="-38" r="14" fill="#7E9E66"/><circle cx="-10" cy="-52" r="3" fill="#B9562F"/><circle cx="8" cy="-44" r="3" fill="#B8893B"/><circle cx="2" cy="-60" r="3" fill="#B9562F"/><circle cx="-16" cy="-36" r="3" fill="#B8893B"/><circle cx="16" cy="-34" r="3" fill="#B9562F"/></g><g transform="translate(280,240) scale(0.8)"><rect x="-4" y="-30" width="8" height="30" fill="#8a6a3e"/><circle cx="0" cy="-48" r="24" fill="#8FAE74"/><circle cx="-14" cy="-38" r="14" fill="#7E9E66"/><circle cx="14" cy="-38" r="14" fill="#7E9E66"/><circle cx="-10" cy="-52" r="3" fill="#B9562F"/><circle cx="8" cy="-44" r="3" fill="#B8893B"/><circle cx="2" cy="-60" r="3" fill="#B9562F"/><circle cx="-16" cy="-36" r="3" fill="#B8893B"/><circle cx="16" cy="-34" r="3" fill="#B9562F"/></g><g transform="translate(520,240) scale(0.8)"><rect x="-4" y="-30" width="8" height="30" fill="#8a6a3e"/><circle cx="0" cy="-48" r="24" fill="#8FAE74"/><circle cx="-14" cy="-38" r="14" fill="#7E9E66"/><circle cx="14" cy="-38" r="14" fill="#7E9E66"/><circle cx="-10" cy="-52" r="3" fill="#B9562F"/><circle cx="8" cy="-44" r="3" fill="#B8893B"/><circle cx="2" cy="-60" r="3" fill="#B9562F"/><circle cx="-16" cy="-36" r="3" fill="#B8893B"/><circle cx="16" cy="-34" r="3" fill="#B9562F"/></g><g transform="translate(200,330) scale(1.15)"><rect x="-4" y="-30" width="8" height="30" fill="#8a6a3e"/><circle cx="0" cy="-48" r="24" fill="#8FAE74"/><circle cx="-14" cy="-38" r="14" fill="#7E9E66"/><circle cx="14" cy="-38" r="14" fill="#7E9E66"/><circle cx="-10" cy="-52" r="3" fill="#B9562F"/><circle cx="8" cy="-44" r="3" fill="#B8893B"/><circle cx="2" cy="-60" r="3" fill="#B9562F"/><circle cx="-16" cy="-36" r="3" fill="#B8893B"/><circle cx="16" cy="-34" r="3" fill="#B9562F"/></g><g transform="translate(600,330) scale(1.15)"><rect x="-4" y="-30" width="8" height="30" fill="#8a6a3e"/><circle cx="0" cy="-48" r="24" fill="#8FAE74"/><circle cx="-14" cy="-38" r="14" fill="#7E9E66"/><circle cx="14" cy="-38" r="14" fill="#7E9E66"/><circle cx="-10" cy="-52" r="3" fill="#B9562F"/><circle cx="8" cy="-44" r="3" fill="#B8893B"/><circle cx="2" cy="-60" r="3" fill="#B9562F"/><circle cx="-16" cy="-36" r="3" fill="#B8893B"/><circle cx="16" cy="-34" r="3" fill="#B9562F"/></g><g transform="translate(90,300) scale(0.9)"><rect x="-4" y="-30" width="8" height="30" fill="#8a6a3e"/><circle cx="0" cy="-48" r="24" fill="#8FAE74"/><circle cx="-14" cy="-38" r="14" fill="#7E9E66"/><circle cx="14" cy="-38" r="14" fill="#7E9E66"/><circle cx="-10" cy="-52" r="3" fill="#B9562F"/><circle cx="8" cy="-44" r="3" fill="#B8893B"/><circle cx="2" cy="-60" r="3" fill="#B9562F"/><circle cx="-16" cy="-36" r="3" fill="#B8893B"/><circle cx="16" cy="-34" r="3" fill="#B9562F"/></g><g transform="translate(710,300) scale(0.9)"><rect x="-4" y="-30" width="8" height="30" fill="#8a6a3e"/><circle cx="0" cy="-48" r="24" fill="#8FAE74"/><circle cx="-14" cy="-38" r="14" fill="#7E9E66"/><circle cx="14" cy="-38" r="14" fill="#7E9E66"/><circle cx="-10" cy="-52" r="3" fill="#B9562F"/><circle cx="8" cy="-44" r="3" fill="#B8893B"/><circle cx="2" cy="-60" r="3" fill="#B9562F"/><circle cx="-16" cy="-36" r="3" fill="#B8893B"/><circle cx="16" cy="-34" r="3" fill="#B9562F"/></g></svg><span class="mark">象徵示意</span><figcaption>生命水的河從神和羔羊的寶座流出，兩岸有生命樹。 <button class="ref" data-r="Rev22">啟 22:1–2</button></figcaption></figure>
+  <div class="takeaway">從為自己求名，到萬民在羔羊面前同敬拜：這是巴別留給教會的路線圖。</div>
+  <div class="prayer">
+    <h4>回應禱告</h4>
+    天父，我們常想為自己立名，也常想把一切抓在手裡才覺得安全。求你赦免我們的驕傲與不信，叫我們願意聽你的呼召上路。主耶穌，謝謝你來服事人、為我們捨命；求你教我們用你所賜的能力、技術與言語去愛鄰舍、尊你的名為聖。聖靈，求你在不同語言、不同背景的弟兄姊妹中間，使我們在真理和愛裡合一，一同等候萬民在寶座和羔羊面前敬拜的那日。奉主耶穌基督的名求，阿們。
+  </div>
+</section>
+</main>
+
+<footer id="refs" class="fade">
+  <h2>參考資料</h2>
+  <h3>本篇經文（依出現順序）</h3>
+  <p class="small">經文依和合本整理（信望愛站線上聖經文本），點選即可展開全文；連結預設至 Bible Gateway 和合本（CUVMPT）。</p>
+  <ol id="scriptureList"></ol>
+  <h3>和合本線上資源</h3>
+  <ul>
+    <li><a href="https://bible.fhl.net/" target="_blank" rel="noopener">信望愛站線上聖經</a> · <a href="https://www.biblegateway.com/versions/Chinese-Union-Version-Modern-Punctuation-Traditional/" target="_blank" rel="noopener">Bible Gateway 和合本</a> · <a href="https://ebible.org/cmn-cu89t/" target="_blank" rel="noopener">《新標點和合本》全卷索引（eBible）</a> · <a href="https://rcuv.hkbs.org.hk/RCUV1/GEN/11/" target="_blank" rel="noopener">《和合本修訂版》創 11（香港聖經公會）</a></li>
+  </ul>
+  <h3>解經傳統、學術研究與考古</h3>
+  <div class="tbl"><table>
+    <tr><th>#</th><th>資料</th><th>用途</th></tr>
+    <tr id="src-1"><td>1</td><td>香港聖經公會、信望愛聖經資源中心：<a href="https://rcuv.hkbs.org.hk/RCUV1/GEN/11/" target="_blank" rel="noopener">和合本修訂版 創 11</a> · <a href="https://www.biblegateway.com/passage/?search=Genesis%2011%3A1-9&version=RCU17TS" target="_blank" rel="noopener">修訂版對照頁</a> · <a href="https://usbible.fhl.net/new/read.php?id=299&nodic=1" target="_blank" rel="noopener">信望愛 創 11</a></td><td>核對「塔頂通天」、移動方向、「傳揚我們的名」等譯語</td></tr>
+    <tr id="src-2"><td>2</td><td>Biblical Studies Press，<a href="https://www.biblegateway.com/passage/?search=Genesis+11%3A1-9&version=NET%3BCEB" target="_blank" rel="noopener">NET Bible 創 11:1–9 譯註</a></td><td>遷移方向、分散的用語、神宣告中的複數、巴別的音近雙關</td></tr>
+    <tr id="src-3"><td>3</td><td>USCCB，New American Bible Revised Edition：<a href="https://bible.usccb.org/bible/genesis/11" target="_blank" rel="noopener">創 11</a> · <a href="https://bible.usccb.org/bible/genesis/12" target="_blank" rel="noopener">創 12</a></td><td>示拿、巴比倫城名與亞伯蘭蒙召的上下文</td></tr>
+    <tr id="src-4"><td>4</td><td>Thomas L. Constable，<a href="https://soniclight.com/tcon/notes/html/genesis/genesis.htm" target="_blank" rel="noopener"><i>Notes on Genesis</i></a></td><td>列國、分散與列祖敘事的對讀</td></tr>
+    <tr id="src-5"><td>5</td><td>台灣基督長老教會總會，<a href="https://www.pct.org.tw/neweyes/dailyneweyes_epaper.aspx?strDID=20120330" target="_blank" rel="noopener">〈語言的巴別塔？〉</a>，《每日新眼光讀經》，2012/3/30</td><td>台灣教會從創 11 談驕傲與語言</td></tr>
+    <tr id="src-6"><td>6</td><td>Ligonier Ministries，<a href="https://learn.ligonier.org/devotionals/tower-babel" target="_blank" rel="noopener">〈The Tower of Babel〉</a></td><td>改革宗靈修解讀：工程、分散與人的驕傲</td></tr>
+    <tr id="src-7"><td>7</td><td>John Calvin，<a href="https://ccel.org/ccel/calvin/calcom01/calcom01.xvii.i.html" target="_blank" rel="noopener"><i>Commentary on Genesis</i>，卷一，第 11 章</a></td><td>人求名、神降臨的敘事語言與審判</td></tr>
+    <tr id="src-8"><td>8</td><td>Augustine，<a href="https://www.newadvent.org/fathers/120116.htm" target="_blank" rel="noopener"><i>The City of God</i>，卷十六，第 4 章</a></td><td>古代教會對巴別、寧錄、分散與語言變亂的解讀</td></tr>
+    <tr id="src-9"><td>9</td><td>Gregory of Nazianzus，<a href="https://www.newadvent.org/fathers/310241.htm" target="_blank" rel="noopener"><i>Oration 41: On Pentecost</i>，第 16 段</a></td><td>將巴別與五旬節並讀</td></tr>
+    <tr id="src-10"><td>10</td><td>Mikeal C. Parsons，<a href="https://www.workingpreacher.org/commentaries/revised-common-lectionary/day-of-pentecost/commentary-on-acts-21-21-10" target="_blank" rel="noopener">〈Commentary on Acts 2:1–21〉</a>，Working Preacher</td><td>五旬節的語言、約珥經文，以及「路加有意影射巴別」的證據限制</td></tr>
+    <tr id="src-11"><td>11</td><td>Wolfgang Vondey，〈A Political Theology of Glossolalia〉，<i>Journal of Pentecostal Theology</i> 33（2024）：233–251，<a href="https://doi.org/10.1163/17455251-BJA10063" target="_blank" rel="noopener">DOI</a></td><td>巴別、五旬節與哥林多的多語現象及其與權力的關係</td></tr>
+    <tr id="src-12"><td>12</td><td>Herman Bavinck，〈Common Grace〉，Raymond C. Van Leeuwen 譯，<i>Calvin Theological Journal</i> 24.1（1989）：35–65，<a href="https://digitalcommons.calvin.edu/ctj/47/" target="_blank" rel="noopener">期刊典藏</a></td><td>普遍恩典與文化生活</td></tr>
+    <tr id="src-13"><td>13</td><td>UNESCO World Heritage Centre，<a href="https://whc.unesco.org/en/list/278" target="_blank" rel="noopener">〈Babylon〉</a></td><td>巴比倫與埃特曼安基廟塔的考古背景</td></tr>
+    <tr id="src-14"><td>14</td><td>法國文化部考古入口，<a href="https://archeologie.culture.gouv.fr/proche-orient/en/babylon" target="_blank" rel="noopener">〈Babylon〉</a></td><td>巴比倫城址、發掘史與年代資料</td></tr>
+    <tr id="src-15"><td>15</td><td>Wayne Grudem，<i>Systematic Theology</i>：<a href="https://www.waynegrudem.com/test/2008/011308.pdf#page=1" target="_blank" rel="noopener">〈Common Grace〉講義</a> · <a href="https://zondervanacademic.com/products/systematic-theology-second-edition" target="_blank" rel="noopener">第二版書目</a></td><td>普遍恩典的系統神學表述</td></tr>
+    <tr id="src-16"><td>16</td><td>Herman Bavinck，<a href="https://dev.bakeracademic.com/p/Reformed-Dogmatics-Herman-Bavinck/40368" target="_blank" rel="noopener"><i>Reformed Dogmatics</i></a></td><td>改革宗系統神學延伸閱讀</td></tr>
+  </table></div>
+  <p class="small">插圖皆為原創象徵示意，不描繪神或耶穌的形像。</p>
+  <p class="small" style="text-align:center;margin-top:30px">巴別塔事件研究報告 · 從為自己求名，到萬民在羔羊面前同敬拜</p>
+</footer>
+
+<dialog id="dlg" aria-labelledby="dlgTitle">
+  <div class="dlg-head"><h3 id="dlgTitle"></h3><button class="dlg-x" aria-label="關閉" onclick="dlg.close()">×</button></div>
+  <div class="dlg-body" id="dlgBody"></div>
+  <div class="dlg-foot" id="dlgFoot"></div>
+</dialog>
+
+<script>
+const BIBLE_VER = "CUVMPT";
+const SRC_BASE = "https://ebible.org/cmn-cu89t/";
+const V = {"Gen1_26":{"zh":"創世記 1:26–28","en":"Genesis 1:26-28","src":"GEN01.htm","v":[[26,"神說：我們要照著我們的形像、按著我們的樣式造人，使他們管理海裡的魚、空中的鳥、地上的牲畜，和全地，並地上所爬的一切昆蟲。"],[27,"神就照著自己的形像造人，乃是照著他的形像造男造女。"],[28,"神就賜福給他們，又對他們說：要生養眾多，遍滿地面，治理這地，也要管理海裡的魚、空中的鳥，和地上各樣行動的活物。"]]},"Gen2_15":{"zh":"創世記 2:15","en":"Genesis 2:15","src":"GEN02.htm","v":[[15,"耶和華神將那人安置在伊甸園，使他修理，看守。"]]},"Gen3_1":{"zh":"創世記 3:1–7","en":"Genesis 3:1-7","src":"GEN03.htm","v":[[1,"耶和華神所造的，惟有蛇比田野一切的活物更狡猾。蛇對女人說：神豈是真說不許你們吃園中所有樹上的果子嗎？"],[2,"女人對蛇說：園中樹上的果子，我們可以吃，"],[3,"惟有園當中那棵樹上的果子，神曾說：你們不可吃，也不可摸，免得你們死。"],[4,"蛇對女人說：你們不一定死；"],[5,"因為神知道，你們吃的日子眼睛就明亮了，你們便如神能知道善惡。"],[6,"於是女人見那棵樹的果子好作食物，也悅人的眼目，且是可喜愛的，能使人有智慧，就摘下果子來吃了，又給他丈夫，他丈夫也吃了。"],[7,"他們二人的眼睛就明亮了，才知道自己是赤身露體，便拿無花果樹的葉子為自己編做裙子。"]]},"Gen4_17":{"zh":"創世記 4:17–24","en":"Genesis 4:17-24","src":"GEN04.htm","v":[[17,"該隱與妻子同房，他妻子就懷孕，生了以諾。該隱建造了一座城，就按著他兒子的名將那城叫做以諾。"],[18,"以諾生以拿；以拿生米戶雅利；米戶雅利生瑪土撒利；瑪土撒利生拉麥。"],[19,"拉麥娶了兩個妻：一個名叫亞大，一個名叫洗拉。"],[20,"亞大生雅八；雅八就是住帳棚、牧養牲畜之人的祖師。"],[21,"雅八的兄弟名叫猶八；他是一切彈琴吹簫之人的祖師。"],[22,"洗拉又生了土八該隱；他是打造各樣銅鐵利器的【或作：是銅匠鐵匠的祖師】。土八該隱的妹子是拿瑪。"],[23,"拉麥對他兩個妻子說：亞大、洗拉，聽我的聲音；拉麥的妻子，細聽我的話語：壯年人傷我，我把他殺了；少年人損我，我把他害了【或作我殺壯士卻傷自己，我害幼童卻損本身。】"],[24,"若殺該隱，遭報七倍，殺拉麥，必遭報七十七倍。"]]},"Gen6_8":{"zh":"創世記 6:8、18","en":"Genesis 6:8,18","src":"GEN06.htm","v":[[8,"惟有挪亞在耶和華眼前蒙恩。"],[18,"我卻要與你立約；你同你的妻，與兒子兒婦，都要進入方舟。"]]},"Gen9_1":{"zh":"創世記 9:1、7","en":"Genesis 9:1,7","src":"GEN09.htm","v":[[1,"神賜福給挪亞和他的兒子，對他們說：你們要生養眾多，遍滿了地。"],[7,"你們要生養眾多，在地上昌盛繁茂。"]]},"Gen9_8":{"zh":"創世記 9:8–17","en":"Genesis 9:8-17","src":"GEN09.htm","v":[[8,"神曉諭挪亞和他的兒子說："],[9,"我與你們和你們的後裔立約，"],[10,"並與你們這裡的一切活物─就是飛鳥、牲畜、走獸，凡從方舟裡出來的活物─立約。"],[11,"我與你們立約，凡有血肉的，不再被洪水滅絕，也不再有洪水毀壞地了。"],[12,"神說：我與你們並你們這裡的各樣活物所立的永約是有記號的。"],[13,"我把虹放在雲彩中，這就可作我與地立約的記號了。"],[14,"我使雲彩蓋地的時候，必有虹現在雲彩中，"],[15,"我便記念我與你們和各樣有血肉的活物所立的約，水就再不氾濫、毀壞一切有血肉的物了。"],[16,"虹必現在雲彩中，我看見，就要記念我與地上各樣有血肉的活物所立的永約。"],[17,"神對挪亞說：這就是我與地上一切有血肉之物立約的記號了。"]]},"Gen10_5":{"zh":"創世記 10:5、20、31–32","en":"Genesis 10:5,20,31-32","src":"GEN10.htm","v":[[5,"這些人的後裔將各國的地土、海島分開居住，各隨各的方言、宗族立國。"],[20,"這就是含的後裔，各隨他們的宗族、方言，所住的地土、邦國。"],[31,"這就是閃的子孫，各隨他們的宗族、方言，所住的地土、邦國。"],[32,"這些都是挪亞三個兒子的宗族，各隨他們的支派立國。洪水以後，他們在地上分為邦國。"]]},"Gen10_8":{"zh":"創世記 10:8–10","en":"Genesis 10:8-10","src":"GEN10.htm","v":[[8,"古實又生寧錄，他為世上英雄之首。"],[9,"他在耶和華面前是個英勇的獵戶，所以俗語說：像寧錄在耶和華面前是個英勇的獵戶。"],[10,"他國的起頭是巴別、以力、亞甲、甲尼，都在示拿地。"]]},"Gen10_25":{"zh":"創世記 10:25","en":"Genesis 10:25","src":"GEN10.htm","v":[[25,"希伯生了兩個兒子，一個名叫法勒【法勒就是分的意思】，因為那時人就分地居住；法勒的兄弟名叫約坍。"]]},"Gen11":{"zh":"創世記 11:1–9","en":"Genesis 11:1-9","src":"GEN11.htm","v":[[1,"那時，天下人的口音、言語都是一樣。"],[2,"他們往東邊遷移的時候，在示拿地遇見一片平原，就住在那裡。"],[3,"他們彼此商量說：來吧！我們要做磚，把磚燒透了。他們就拿磚當石頭，又拿石漆當灰泥。"],[4,"他們說：來吧！我們要建造一座城和一座塔，塔頂通天，為要傳揚我們的名，免得我們分散在全地上。"],[5,"耶和華降臨，要看看世人所建造的城和塔。"],[6,"耶和華說：看哪，他們成為一樣的人民，都是一樣的言語，如今既做起這事來，以後他們所要做的事就沒有不成就的了。"],[7,"我們下去，在那裡變亂他們的口音，使他們的言語彼此不通。"],[8,"於是耶和華使他們從那裡分散在全地上；他們就停工，不造那城了。"],[9,"因為耶和華在那裡變亂天下人的言語，使眾人分散在全地上，所以那城名叫巴別【就是變亂的意思】。"]]},"Gen11_1":{"zh":"創世記 11:1–2","en":"Genesis 11:1-2","src":"GEN11.htm","v":[[1,"那時，天下人的口音、言語都是一樣。"],[2,"他們往東邊遷移的時候，在示拿地遇見一片平原，就住在那裡。"]]},"Gen11_3":{"zh":"創世記 11:3","en":"Genesis 11:3","src":"GEN11.htm","v":[[3,"他們彼此商量說：來吧！我們要做磚，把磚燒透了。他們就拿磚當石頭，又拿石漆當灰泥。"]]},"Gen11_4":{"zh":"創世記 11:4","en":"Genesis 11:4","src":"GEN11.htm","v":[[4,"他們說：來吧！我們要建造一座城和一座塔，塔頂通天，為要傳揚我們的名，免得我們分散在全地上。"]]},"Gen11_34":{"zh":"創世記 11:3–4","en":"Genesis 11:3-4","src":"GEN11.htm","v":[[3,"他們彼此商量說：來吧！我們要做磚，把磚燒透了。他們就拿磚當石頭，又拿石漆當灰泥。"],[4,"他們說：來吧！我們要建造一座城和一座塔，塔頂通天，為要傳揚我們的名，免得我們分散在全地上。"]]},"Gen11_5":{"zh":"創世記 11:5–7","en":"Genesis 11:5-7","src":"GEN11.htm","v":[[5,"耶和華降臨，要看看世人所建造的城和塔。"],[6,"耶和華說：看哪，他們成為一樣的人民，都是一樣的言語，如今既做起這事來，以後他們所要做的事就沒有不成就的了。"],[7,"我們下去，在那裡變亂他們的口音，使他們的言語彼此不通。"]]},"Gen11_6":{"zh":"創世記 11:6","en":"Genesis 11:6","src":"GEN11.htm","v":[[6,"耶和華說：看哪，他們成為一樣的人民，都是一樣的言語，如今既做起這事來，以後他們所要做的事就沒有不成就的了。"]]},"Gen11_7":{"zh":"創世記 11:7","en":"Genesis 11:7","src":"GEN11.htm","v":[[7,"我們下去，在那裡變亂他們的口音，使他們的言語彼此不通。"]]},"Gen11_8":{"zh":"創世記 11:8–9","en":"Genesis 11:8-9","src":"GEN11.htm","v":[[8,"於是耶和華使他們從那裡分散在全地上；他們就停工，不造那城了。"],[9,"因為耶和華在那裡變亂天下人的言語，使眾人分散在全地上，所以那城名叫巴別【就是變亂的意思】。"]]},"Gen11_10":{"zh":"創世記 11:10–26","en":"Genesis 11:10-26","src":"GEN11.htm","v":[[10,"閃的後代記在下面。洪水以後二年，閃一百歲生了亞法撒。"],[11,"閃生亞法撒之後又活了五百年，並且生兒養女。"],[12,"亞法撒活到三十五歲，生了沙拉。"],[13,"亞法撒生沙拉之後又活了四百零三年，並且生兒養女。"],[14,"沙拉活到三十歲，生了希伯。"],[15,"沙拉生希伯之後又活了四百零三年，並且生兒養女。"],[16,"希伯活到三十四歲，生了法勒。"],[17,"希伯生法勒之後又活了四百三十年，並且生兒養女。"],[18,"法勒活到三十歲，生了拉吳。"],[19,"法勒生拉吳之後又活了二百零九年，並且生兒養女。"],[20,"拉吳活到三十二歲，生了西鹿。"],[21,"拉吳生西鹿之後又活了二百零七年，並且生兒養女。"],[22,"西鹿活到三十歲，生了拿鶴。"],[23,"西鹿生拿鶴之後又活了二百年，並且生兒養女。"],[24,"拿鶴活到二十九歲，生了他拉。"],[25,"拿鶴生他拉之後又活了一百一十九年，並且生兒養女。"],[26,"他拉活到七十歲，生了亞伯蘭、拿鶴、哈蘭。"]]},"Gen11_27":{"zh":"創世記 11:27–32","en":"Genesis 11:27-32","src":"GEN11.htm","v":[[27,"他拉的後代記在下面。他拉生亞伯蘭、拿鶴、哈蘭；哈蘭生羅得。"],[28,"哈蘭死在他的本地迦勒底的吾珥，在他父親他拉之先。"],[29,"亞伯蘭、拿鶴各娶了妻：亞伯蘭的妻子名叫撒萊；拿鶴的妻子名叫密迦，是哈蘭的女兒；哈蘭是密迦和亦迦的父親。"],[30,"撒萊不生育，沒有孩子。"],[31,"他拉帶著他兒子亞伯蘭和他孫子哈蘭的兒子羅得，並他兒婦亞伯蘭的妻子撒萊，出了迦勒底的吾珥，要往迦南地去；他們走到哈蘭，就住在那裡。"],[32,"他拉共活了二百零五歲，就死在哈蘭。"]]},"Gen12_1":{"zh":"創世記 12:1–3","en":"Genesis 12:1-3","src":"GEN12.htm","v":[[1,"耶和華對亞伯蘭說：你要離開本地、本族、父家，往我所要指示你的地去。"],[2,"我必叫你成為大國。我必賜福給你，叫你的名為大；你也要叫別人得福。"],[3,"為你祝福的，我必賜福與他；那咒詛你的，我必咒詛他。地上的萬族都要因你得福。"]]},"Gen12_4":{"zh":"創世記 12:4","en":"Genesis 12:4","src":"GEN12.htm","v":[[4,"亞伯蘭就照著耶和華的吩咐去了；羅得也和他同去。亞伯蘭出哈蘭的時候年七十五歲。"]]},"Gen12_8":{"zh":"創世記 12:8","en":"Genesis 12:8","src":"GEN12.htm","v":[[8,"從那裡他又遷到伯特利東邊的山，支搭帳棚；西邊是伯特利，東邊是艾。他在那裡又為耶和華築了一座壇，求告耶和華的名。"]]},"Gen12_1_9":{"zh":"創世記 12:1–9","en":"Genesis 12:1-9","src":"GEN12.htm","v":[[1,"耶和華對亞伯蘭說：你要離開本地、本族、父家，往我所要指示你的地去。"],[2,"我必叫你成為大國。我必賜福給你，叫你的名為大；你也要叫別人得福。"],[3,"為你祝福的，我必賜福與他；那咒詛你的，我必咒詛他。地上的萬族都要因你得福。"],[4,"亞伯蘭就照著耶和華的吩咐去了；羅得也和他同去。亞伯蘭出哈蘭的時候年七十五歲。"],[5,"亞伯蘭將他妻子撒萊和姪兒羅得，連他們在哈蘭所積蓄的財物、所得的人口，都帶往迦南地去。他們就到了迦南地。"],[6,"亞伯蘭經過那地，到了示劍地方、摩利橡樹那裡。那時迦南人住在那地。"],[7,"耶和華向亞伯蘭顯現，說：我要把這地賜給你的後裔。亞伯蘭就在那裡為向他顯現的耶和華築了一座壇。"],[8,"從那裡他又遷到伯特利東邊的山，支搭帳棚；西邊是伯特利，東邊是艾。他在那裡又為耶和華築了一座壇，求告耶和華的名。"],[9,"後來亞伯蘭又漸漸遷往南地去。"]]},"Gen17_5":{"zh":"創世記 17:5","en":"Genesis 17:5","src":"GEN17.htm","v":[[5,"從此以後，你的名不再叫亞伯蘭，要叫亞伯拉罕，因為我已立你作多國的父。"]]},"Exo31":{"zh":"出埃及記 31:1–11","en":"Exodus 31:1-11","src":"EXO31.htm","v":[[1,"耶和華曉諭摩西說："],[2,"看哪，猶大支派中，戶珥的孫子、烏利的兒子比撒列，我已經提他的名召他。"],[3,"我也以我的靈充滿了他，使他有智慧，有聰明，有知識，能做各樣的工，"],[4,"能想出巧工，用金、銀、銅製造各物，"],[5,"又能刻寶石，可以鑲嵌，能雕刻木頭，能做各樣的工。"],[6,"我分派但支派中、亞希撒抹的兒子亞何利亞伯與他同工。凡心裡有智慧的，我更使他們有智慧，能做我一切所吩咐的，"],[7,"就是會幕和法櫃，並其上的施恩座，與會幕中一切的器具，"],[8,"桌子和桌子的器具，精金的燈臺和燈臺的一切器具並香壇，"],[9,"燔祭壇和壇的一切器具，並洗濯盆與盆座，"],[10,"精工做的禮服，和祭司亞倫並他兒子用以供祭司職分的聖衣，"],[11,"膏油和為聖所用馨香的香料。他們都要照我一切所吩咐的去做。"]]},"Exo35":{"zh":"出埃及記 35:30–35","en":"Exodus 35:30-35","src":"EXO35.htm","v":[[30,"摩西對以色列人說：猶大支派中，戶珥的孫子、烏利的兒子比撒列，耶和華已經提他的名召他，"],[31,"又以神的靈充滿了他，使他有智慧、聰明、知識，能做各樣的工，"],[32,"能想出巧工，用金、銀、銅製造各物，"],[33,"又能刻寶石，可以鑲嵌，能雕刻木頭，能做各樣的巧工。"],[34,"耶和華又使他，和但支派中亞希撒抹的兒子亞何利亞伯，心裡靈明，能教導人。"],[35,"耶和華使他們的心滿有智慧，能做各樣的工，無論是雕刻的工，巧匠的工，用藍色、紫色、朱紅色線，和細麻、繡花的工，並機匠的工，他們都能做，也能想出奇巧的工。"]]},"Deu1_28":{"zh":"申命記 1:28","en":"Deuteronomy 1:28","src":"DEU01.htm","v":[[28,"我們上哪裡去呢？我們的弟兄使我們的心消化，說那地的民比我們又大又高，城邑又廣大又堅固，高得頂天，並且我們在那裡看見亞衲族的人。"]]},"Psa139":{"zh":"詩篇 139:1–12","en":"Psalm 139:1-12","src":"PSA139.htm","v":[[1,"（大衛的詩，交與伶長。）耶和華啊，你已經鑒察我，認識我。"],[2,"我坐下，我起來，你都曉得；你從遠處知道我的意念。"],[3,"我行路，我躺臥，你都細察；你也深知我一切所行的。"],[4,"耶和華啊，我舌頭上的話，你沒有一句不知道的。"],[5,"你在我前後環繞我，按手在我身上。"],[6,"這樣的知識奇妙，是我不能測的，至高，是我不能及的。"],[7,"我往哪裡去躲避你的靈？我往哪裡逃、躲避你的面？"],[8,"我若升到天上，你在那裡；我若在陰間下榻，你也在那裡。"],[9,"我若展開清晨的翅膀，飛到海極居住，"],[10,"就是在那裡，你的手必引導我；你的右手也必扶持我。"],[11,"我若說：黑暗必定遮蔽我，我周圍的亮光必成為黑夜；"],[12,"黑暗也不能遮蔽我，使你不見，黑夜卻如白晝發亮。黑暗和光明，在你看都是一樣。"]]},"Pro16_18":{"zh":"箴言 16:18","en":"Proverbs 16:18","src":"PRO16.htm","v":[[18,"驕傲在敗壞以先；狂心在跌倒之前。"]]},"Joel2":{"zh":"約珥書 2:28–32","en":"Joel 2:28-32","src":"JOL02.htm","v":[[28,"以後，我要將我的靈澆灌凡有血氣的。你們的兒女要說預言；你們的老年人要做異夢，少年人要見異象。"],[29,"在那些日子，我要將我的靈澆灌我的僕人和使女。"],[30,"在天上地下，我要顯出奇事，有血，有火，有煙柱。"],[31,"日頭要變為黑暗，月亮要變為血，這都在耶和華大而可畏的日子未到以前。"],[32,"到那時候，凡求告耶和華名的就必得救；因為照耶和華所說的，在錫安山，耶路撒冷必有逃脫的人，在剩下的人中必有耶和華所召的。"]]},"Mat5_44":{"zh":"馬太福音 5:44–45","en":"Matthew 5:44-45","src":"MAT05.htm","v":[[44,"只是我告訴你們，要愛你們的仇敵，為那逼迫你們的禱告。"],[45,"這樣就可以作你們天父的兒子；因為他叫日頭照好人，也照歹人；降雨給義人，也給不義的人。"]]},"Mat6_9":{"zh":"馬太福音 6:9–10","en":"Matthew 6:9-10","src":"MAT06.htm","v":[[9,"所以，你們禱告要這樣說：我們在天上的父：願人都尊你的名為聖。"],[10,"願你的國降臨；願你的旨意行在地上，如同行在天上。"]]},"Mat6_24":{"zh":"馬太福音 6:24","en":"Matthew 6:24","src":"MAT06.htm","v":[[24,"一個人不能事奉兩個主；不是惡這個，愛那個，就是重這個，輕那個。你們不能又事奉神，又事奉瑪門（瑪門：財利的意思）。"]]},"Mat6_25":{"zh":"馬太福音 6:25–34","en":"Matthew 6:25-34","src":"MAT06.htm","v":[[25,"所以我告訴你們，不要為生命憂慮吃什麼，喝什麼；為身體憂慮穿什麼。生命不勝於飲食嗎？身體不勝於衣裳嗎？"],[26,"你們看那天上的飛鳥，也不種，也不收，也不積蓄在倉裡，你們的天父尚且養活他。你們不比飛鳥貴重得多嗎？"],[27,"你們哪一個能用思慮使壽數多加一刻呢（或作：使身量多加一肘呢）？"],[28,"何必為衣裳憂慮呢？你想野地裡的百合花怎麼長起來；他也不勞苦，也不紡線。"],[29,"然而我告訴你們，就是所羅門極榮華的時候，他所穿戴的，還不如這花一朵呢！"],[30,"你們這小信的人哪！野地裡的草今天還在，明天就丟在爐裡，神還給他這樣的妝飾，何況你們呢！"],[31,"所以，不要憂慮說：吃什麼？喝什麼？穿什麼？"],[32,"這都是外邦人所求的，你們需用的這一切東西，你們的天父是知道的。"],[33,"你們要先求他的國和他的義，這些東西都要加給你們了。"],[34,"所以，不要為明天憂慮，因為明天自有明天的憂慮；一天的難處一天當就夠了。"]]},"Mat6_33":{"zh":"馬太福音 6:33","en":"Matthew 6:33","src":"MAT06.htm","v":[[33,"你們要先求他的國和他的義，這些東西都要加給你們了。"]]},"Mat20_20":{"zh":"馬太福音 20:20–28","en":"Matthew 20:20-28","src":"MAT20.htm","v":[[20,"那時，西庇太兒子的母親同他兩個兒子上前來拜耶穌，求他一件事。"],[21,"耶穌說：你要什麼呢？他說：願你叫我這兩個兒子在你國裡，一個坐在你右邊，一個坐在你左邊。"],[22,"耶穌回答說：你們不知道所求的是什麼；我將要喝的杯，你們能喝嗎？他們說：我們能。"],[23,"耶穌說：我所喝的杯，你們必要喝；只是坐在我的左右，不是我可以賜的，乃是我父為誰預備的，就賜給誰。"],[24,"那十個門徒聽見，就惱怒他們弟兄二人。"],[25,"耶穌叫了他們來，說：你們知道外邦人有君王為主治理他們，有大臣操權管束他們。"],[26,"只是在你們中間，不可這樣；你們中間誰願為大，就必作你們的用人；"],[27,"誰願為首，就必作你們的僕人。"],[28,"正如人子來，不是要受人的服事，乃是要服事人，並且要捨命，作多人的贖價。"]]},"Mat20_25":{"zh":"馬太福音 20:25–28","en":"Matthew 20:25-28","src":"MAT20.htm","v":[[25,"耶穌叫了他們來，說：你們知道外邦人有君王為主治理他們，有大臣操權管束他們。"],[26,"只是在你們中間，不可這樣；你們中間誰願為大，就必作你們的用人；"],[27,"誰願為首，就必作你們的僕人。"],[28,"正如人子來，不是要受人的服事，乃是要服事人，並且要捨命，作多人的贖價。"]]},"Mat23_5":{"zh":"馬太福音 23:5–12","en":"Matthew 23:5-12","src":"MAT23.htm","v":[[5,"他們一切所做的事都是要叫人看見，所以將佩戴的經文做寬了，衣裳的繸子做長了，"],[6,"喜愛筵席上的首座，會堂裡的高位，"],[7,"又喜愛人在街市上問他安，稱呼他拉比（拉比就是夫子）。"],[8,"但你們不要受拉比的稱呼，因為只有一位是你們的夫子；你們都是弟兄。"],[9,"也不要稱呼地上的人為父，因為只有一位是你們的父，就是在天上的父。"],[10,"也不要受師尊的稱呼，因為只有一位是你們的師尊，就是基督。"],[11,"你們中間誰為大，誰就要作你們的用人。"],[12,"凡自高的，必降為卑；自卑的，必升為高。"]]},"Mat28_18":{"zh":"馬太福音 28:18–20","en":"Matthew 28:18-20","src":"MAT28.htm","v":[[18,"耶穌進前來，對他們說：天上地下所有的權柄都賜給我了。"],[19,"所以，你們要去，使萬民作我的門徒，奉父、子、聖靈的名給他們施洗（或作：給他們施洗，歸於父、子、聖靈的名）。"],[20,"凡我所吩咐你們的，都教訓他們遵守，我就常與你們同在，直到世界的末了。"]]},"Mrk12_28":{"zh":"馬可福音 12:28–34","en":"Mark 12:28-34","src":"MRK12.htm","v":[[28,"有一個文士來，聽見他們辯論，曉得耶穌回答的好，就問他說：誡命中哪是第一要緊的呢？"],[29,"耶穌回答說：第一要緊的就是說：以色列啊，你要聽，主─我們神是獨一的主。"],[30,"你要盡心、盡性、盡意、盡力愛主─你的神。"],[31,"其次就是說：要愛人如己。再沒有比這兩條誡命更大的了。"],[32,"那文士對耶穌說：夫子說，神是一位，實在不錯；除了他以外，再沒有別的神；"],[33,"並且盡心、盡智、盡力愛他，又愛人如己，就比一切燔祭和各樣祭祀好的多。"],[34,"耶穌見他回答的有智慧，就對他說：你離神的國不遠了。從此以後，沒有人敢再問他什麼。"]]},"Mrk12_29":{"zh":"馬可福音 12:29–31","en":"Mark 12:29-31","src":"MRK12.htm","v":[[29,"耶穌回答說：第一要緊的就是說：以色列啊，你要聽，主─我們神是獨一的主。"],[30,"你要盡心、盡性、盡意、盡力愛主─你的神。"],[31,"其次就是說：要愛人如己。再沒有比這兩條誡命更大的了。"]]},"Luk13":{"zh":"路加福音 13:1–5","en":"Luke 13:1-5","src":"LUK13.htm","v":[[1,"正當那時，有人將彼拉多使加利利人的血攙雜在他們祭物中的事告訴耶穌。"],[2,"耶穌說；你們以為這些加利利人比眾加利利人更有罪，所以受這害嗎？"],[3,"我告訴你們，不是的！你們若不悔改，都要如此滅亡！"],[4,"從前西羅亞樓倒塌了，壓死十八個人；你們以為那些人比一切住在耶路撒冷的人更有罪嗎？"],[5,"我告訴你們，不是的！你們若不悔改，都要如此滅亡！"]]},"Luk14":{"zh":"路加福音 14:25–33","en":"Luke 14:25-33","src":"LUK14.htm","v":[[25,"有極多的人和耶穌同行。他轉過來對他們說："],[26,"人到我這裡來，若不愛我勝過愛（愛我勝過愛：原文是恨）自己的父母、妻子、兒女、弟兄、姊妹，和自己的性命，就不能作我的門徒。"],[27,"凡不背著自己十字架跟從我的，也不能作我的門徒。"],[28,"你們哪一個要蓋一座樓，不先坐下算計花費，能蓋成不能呢？"],[29,"恐怕安了地基，不能成功，看見的人都笑話他，說："],[30,"這個人開了工，卻不能完工。"],[31,"或是一個王出去和別的王打仗，豈不先坐下酌量，能用一萬兵去敵那領二萬兵來攻打他的嗎？"],[32,"若是不能，就趁敵人還遠的時候，派使者去求和息的條款。"],[33,"這樣，你們無論什麼人，若不撇下一切所有的，就不能作我的門徒。"]]},"Jhn5":{"zh":"約翰福音 5:41–44","en":"John 5:41-44","src":"JHN05.htm","v":[[41,"我不受從人來的榮耀。"],[42,"但我知道，你們心裡沒有神的愛。"],[43,"我奉我父的名來，你們並不接待我；若有別人奉自己的名來，你們倒要接待他。"],[44,"你們互相受榮耀，卻不求從獨一之神來的榮耀，怎能信我呢？"]]},"Jhn6_38":{"zh":"約翰福音 6:38","en":"John 6:38","src":"JHN06.htm","v":[[38,"因為我從天上降下來，不是要按自己的意思行，乃是要按那差我來者的意思行。"]]},"Jhn17":{"zh":"約翰福音 17:17–23","en":"John 17:17-23","src":"JHN17.htm","v":[[17,"求你用真理使他們成聖；你的道就是真理。"],[18,"你怎樣差我到世上，我也照樣差他們到世上。"],[19,"我為他們的緣故，自己分別為聖，叫他們也因真理成聖。"],[20,"我不但為這些人祈求，也為那些因他們的話信我的人祈求，"],[21,"使他們都合而為一。正如你父在我裡面，我在你裡面，使他們也在我們裡面，叫世人可以信你差了我來。"],[22,"你所賜給我的榮耀，我已賜給他們，使他們合而為一，像我們合而為一。"],[23,"我在他們裡面，你在我裡面，使他們完完全全的合而為一，叫世人知道你差了我來，也知道你愛他們如同愛我一樣。"]]},"Act2_1":{"zh":"使徒行傳 2:1–4","en":"Acts 2:1-4","src":"ACT02.htm","v":[[1,"五旬節到了，門徒都聚集在一處。"],[2,"忽然，從天上有響聲下來，好像一陣大風吹過，充滿了他們所坐的屋子，"],[3,"又有舌頭如火焰顯現出來，分開落在他們各人頭上。"],[4,"他們就都被聖靈充滿，按著聖靈所賜的口才說起別國的話來。"]]},"Act2_5":{"zh":"使徒行傳 2:5–13","en":"Acts 2:5-13","src":"ACT02.htm","v":[[5,"那時，有虔誠的猶太人從天下各國來，住在耶路撒冷。"],[6,"這聲音一響，眾人都來聚集，各人聽見門徒用眾人的鄉談說話，就甚納悶；"],[7,"都驚訝希奇說：看哪，這說話的不都是加利利人嗎？"],[8,"我們各人，怎麼聽見他們說我們生來所用的鄉談呢？"],[9,"我們帕提亞人、瑪代人、以攔人，和住在米所波大米、猶太、加帕多家、本都、亞西亞、"],[10,"弗呂家、旁非利亞、埃及的人，並靠近古利奈的呂彼亞一帶地方的人，從羅馬來的客旅中，或是猶太人，或是進猶太教的人，"],[11,"革哩底和亞拉伯人，都聽見他們用我們的鄉談，講說神的大作為。"],[12,"眾人就都驚訝猜疑，彼此說：這是什麼意思呢？"],[13,"還有人譏誚說：他們無非是新酒灌滿了。"]]},"Act2_16":{"zh":"使徒行傳 2:16–21","en":"Acts 2:16-21","src":"ACT02.htm","v":[[16,"這正是先知約珥所說的："],[17,"神說：在末後的日子，我要將我的靈澆灌凡有血氣的。你們的兒女要說預言；你們的少年人要見異象；老年人要做異夢。"],[18,"在那些日子，我要將我的靈澆灌我的僕人和使女，他們就要說預言。"],[19,"在天上、我要顯出奇事；在地下、我要顯出神蹟；有血，有火，有煙霧。"],[20,"日頭要變為黑暗，月亮要變為血；這都在主大而明顯的日子未到以前。"],[21,"到那時候，凡求告主名的，就必得救。"]]},"Act2_22":{"zh":"使徒行傳 2:22–36","en":"Acts 2:22-36","src":"ACT02.htm","v":[[22,"以色列人哪，請聽我的話：神藉著拿撒勒人耶穌在你們中間施行異能、奇事、神蹟，將他證明出來，這是你們自己知道的。"],[23,"他既按著神的定旨先見被交與人，你們就藉著無法之人的手，把他釘在十字架上，殺了。"],[24,"神卻將死的痛苦解釋了，叫他復活，因為他原不能被死拘禁。"],[25,"大衛指著他說：我看見主常在我眼前；他在我右邊，叫我不至於搖動。"],[26,"所以，我心裡歡喜，我的靈（原文是舌）快樂；並且我的肉身要安居在指望中。"],[27,"因你必不將我的靈魂撇在陰間，也不叫你的聖者見朽壞。"],[28,"你已將生命的道路指示我，必叫我因見你的面（或作：叫我在你面前）得著滿足的快樂。"],[29,"弟兄們！先祖大衛的事，我可以明明的對你們說：他死了，也葬埋了，並且他的墳墓直到今日還在我們這裡。"],[30,"大衛既是先知，又曉得神曾向他起誓，要從他的後裔中立一位坐在他的寶座上，"],[31,"就預先看明這事，講論基督復活說：他的靈魂不撇在陰間；他的肉身也不見朽壞。"],[32,"這耶穌，神已經叫他復活了，我們都為這事作見證。"],[33,"他既被神的右手高舉（或作：他既高舉在神的右邊），又從父受了所應許的聖靈，就把你們所看見所聽見的，澆灌下來。"],[34,"大衛並沒有升到天上，但自己說：主對我主說：你坐在我的右邊，"],[35,"等我使你仇敵作你的腳凳。"],[36,"故此，以色列全家當確實的知道，你們釘在十字架上的這位耶穌，神已經立他為主，為基督了。"]]},"Act2_37":{"zh":"使徒行傳 2:37–41","en":"Acts 2:37-41","src":"ACT02.htm","v":[[37,"眾人聽見這話，覺得扎心，就對彼得和其餘的使徒說：弟兄們，我們當怎樣行？"],[38,"彼得說：你們各人要悔改，奉耶穌基督的名受洗，叫你們的罪得赦，就必領受所賜的聖靈；"],[39,"因為這應許是給你們和你們的兒女，並一切在遠方的人，就是主─我們神所召來的。"],[40,"彼得還用許多話作見證，勸勉他們說：你們當救自己脫離這彎曲的世代。"],[41,"於是領受他話的人就受了洗。那一天，門徒約添了三千人，"]]},"Act2_42":{"zh":"使徒行傳 2:42–47","en":"Acts 2:42-47","src":"ACT02.htm","v":[[42,"都恆心遵守使徒的教訓，彼此交接，擘餅，祈禱。"],[43,"眾人都懼怕；使徒又行了許多奇事神蹟。"],[44,"信的人都在一處，凡物公用；"],[45,"並且賣了田產，家業，照各人所需用的分給各人。"],[46,"他們天天同心合意恆切的在殿裡，且在家中擘餅，存著歡喜、誠實的心用飯，"],[47,"讚美神，得眾民的喜愛。主將得救的人天天加給他們。"]]},"Rom1":{"zh":"羅馬書 1:21–25","en":"Romans 1:21-25","src":"ROM01.htm","v":[[21,"因為，他們雖然知道神，卻不當作神榮耀他，也不感謝他。他們的思念變為虛妄，無知的心就昏暗了。"],[22,"自稱為聰明，反成了愚拙，"],[23,"將不能朽壞之神的榮耀變為偶像，彷彿必朽壞的人和飛禽、走獸、昆蟲的樣式。"],[24,"所以，神任憑他們逞著心裡的情慾行污穢的事，以致彼此玷辱自己的身體。"],[25,"他們將神的真實變為虛謊，去敬拜事奉受造之物，不敬奉那造物的主；主乃是可稱頌的，直到永遠。阿們！"]]},"Co10_31":{"zh":"哥林多前書 10:31","en":"1 Corinthians 10:31","src":"1CO10.htm","v":[[31,"所以，你們或吃或喝，無論做什麼，都要為榮耀神而行。"]]},"Gal3_6":{"zh":"加拉太書 3:6–9","en":"Galatians 3:6-9","src":"GAL03.htm","v":[[6,"正如亞伯拉罕信神，這就算為他的義。"],[7,"所以，你們要知道：那以信為本的人，就是亞伯拉罕的子孫。"],[8,"並且聖經既然預先看明，神要叫外邦人因信稱義，就早已傳福音給亞伯拉罕，說：萬國都必因你得福。"],[9,"可見那以信為本的人和有信心的亞伯拉罕一同得福。"]]},"Gal3_13":{"zh":"加拉太書 3:13–14","en":"Galatians 3:13-14","src":"GAL03.htm","v":[[13,"基督既為我們受（原文是成）了咒詛，就贖出我們脫離律法的咒詛；因為經上記著：凡掛在木頭上都是被咒詛的。"],[14,"這便叫亞伯拉罕的福，因基督耶穌可以臨到外邦人，使我們因信得著所應許的聖靈。"]]},"Gal3_16":{"zh":"加拉太書 3:16","en":"Galatians 3:16","src":"GAL03.htm","v":[[16,"所應許的原是向亞伯拉罕和他子孫說的。神並不是說眾子孫，指著許多人，乃是說你那一個子孫，指著一個人，就是基督。"]]},"Gal3_26":{"zh":"加拉太書 3:26–29","en":"Galatians 3:26-29","src":"GAL03.htm","v":[[26,"所以，你們因信基督耶穌都是神的兒子。"],[27,"你們受洗歸入基督的都是披戴基督了。"],[28,"並不分猶太人、希利尼人，自主的、為奴的，或男或女，因為你們在基督耶穌裡都成為一了。"],[29,"你們既屬乎基督，就是亞伯拉罕的後裔，是照著應許承受產業的了。"]]},"Eph2":{"zh":"以弗所書 2:11–22","en":"Ephesians 2:11-22","src":"EPH02.htm","v":[[11,"所以你們應當記念：你們從前按肉體是外邦人，是稱為沒受割禮的；這名原是那些憑人手在肉身上稱為受割禮之人所起的。"],[12,"那時，你們與基督無關，在以色列國民以外，在所應許的諸約上是局外人，並且活在世上沒有指望，沒有神。"],[13,"你們從前遠離神的人，如今卻在基督耶穌裡，靠著他的血，已經得親近了。"],[14,"因他使我們和睦（原文作：因他是我們的和睦），將兩下合而為一，拆毀了中間隔斷的牆；"],[15,"而且以自己的身體廢掉冤仇，就是那記在律法上的規條，為要將兩下藉著自己造成一個新人，如此便成就了和睦。"],[16,"既在十字架上滅了冤仇，便藉這十字架使兩下歸為一體，與神和好了，"],[17,"並且來傳和平的福音給你們遠處的人，也給那近處的人。"],[18,"因為我們兩下藉著他被一個聖靈所感，得以進到父面前。"],[19,"這樣，你們不再作外人和客旅，是與聖徒同國，是神家裡的人了；"],[20,"並且被建造在使徒和先知的根基上，有基督耶穌自己為房角石，"],[21,"各（或作：全）房靠他聯絡得合式，漸漸成為主的聖殿。"],[22,"你們也靠他同被建造，成為神藉著聖靈居住的所在。"]]},"Eph4":{"zh":"以弗所書 4:1–6","en":"Ephesians 4:1-6","src":"EPH04.htm","v":[[1,"我為主被囚的勸你們：既然蒙召，行事為人就當與蒙召的恩相稱。"],[2,"凡事謙虛、溫柔、忍耐，用愛心互相寬容，"],[3,"用和平彼此聯絡，竭力保守聖靈所賜合而為一的心。"],[4,"身體只有一個，聖靈只有一個，正如你們蒙召同有一個指望。"],[5,"一主，一信，一洗，"],[6,"一神，就是眾人的父，超乎眾人之上，貫乎眾人之中，也住在眾人之內。"]]},"Php2":{"zh":"腓立比書 2:3–11","en":"Philippians 2:3-11","src":"PHP02.htm","v":[[3,"凡事不可結黨，不可貪圖虛浮的榮耀；只要存心謙卑，各人看別人比自己強。"],[4,"各人不要單顧自己的事，也要顧別人的事。"],[5,"你們當以基督耶穌的心為心："],[6,"他本有神的形像，不以自己與神同等為強奪的；"],[7,"反倒虛己，取了奴僕的形像，成為人的樣式；"],[8,"既有人的樣子，就自己卑微，存心順服，以至於死，且死在十字架上。"],[9,"所以，神將他升為至高，又賜給他那超乎萬名之上的名，"],[10,"叫一切在天上的、地上的，和地底下的，因耶穌的名無不屈膝，"],[11,"無不口稱耶穌基督為主，使榮耀歸與父神。"]]},"Rev7":{"zh":"啟示錄 7:9–17","en":"Revelation 7:9-17","src":"REV07.htm","v":[[9,"此後，我觀看，見有許多的人，沒有人能數過來，是從各國、各族、各民、各方來的，站在寶座和羔羊面前，身穿白衣，手拿棕樹枝，"],[10,"大聲喊著說：願救恩歸與坐在寶座上我們的神，也歸與羔羊！"],[11,"眾天使都站在寶座和眾長老並四活物的周圍，在寶座前，面伏於地，敬拜神，"],[12,"說：阿們！頌讚、榮耀、智慧、感謝、尊貴、權柄、大力都歸與我們的神，直到永永遠遠。阿們！"],[13,"長老中有一位問我說：這些穿白衣的是誰？是從哪裡來的？"],[14,"我對他說：我主，你知道。他向我說：這些人是從大患難中出來的，曾用羔羊的血把衣裳洗白淨了。"],[15,"所以，他們在神寶座前，晝夜在他殿中事奉他。坐寶座的要用帳幕覆庇他們。"],[16,"他們不再飢，不再渴；日頭和炎熱也必不傷害他們。"],[17,"因為寶座中的羔羊必牧養他們，領他們到生命水的泉源；神也必擦去他們一切的眼淚。"]]},"Rev12_9":{"zh":"啟示錄 12:9","en":"Revelation 12:9","src":"REV12.htm","v":[[9,"大龍就是那古蛇，名叫魔鬼，又叫撒但，是迷惑普天下的。他被摔在地上，他的使者也一同被摔下去。"]]},"Rev18_4":{"zh":"啟示錄 18:4","en":"Revelation 18:4","src":"REV18.htm","v":[[4,"我又聽見從天上有聲音說：我的民哪，你們要從那城出來，免得與他一同有罪，受他所受的災殃；"]]},"Rev18_11":{"zh":"啟示錄 18:11–13","en":"Revelation 18:11-13","src":"REV18.htm","v":[[11,"地上的客商也都為他哭泣悲哀，因為沒有人再買他們的貨物了；"],[12,"這貨物就是金、銀、寶石、珍珠、細麻布、紫色料、綢子、朱紅色料、各樣香木、各樣象牙的器皿、各樣極寶貴的木頭，和銅、鐵、漢白玉的器皿，"],[13,"並肉桂、荳蔻、香料、香膏、乳香、酒、油、細麵、麥子、牛、羊、車、馬，和奴僕、人口。"]]},"Rev21_2":{"zh":"啟示錄 21:2–3","en":"Revelation 21:2-3","src":"REV21.htm","v":[[2,"我又看見聖城新耶路撒冷由神那裡從天而降，預備好了，就如新婦妝飾整齊，等候丈夫。"],[3,"我聽見有大聲音從寶座出來說：看哪，神的帳幕在人間。他要與人同住，他們要作他的子民。神要親自與他們同在，作他們的神。"]]},"Rev21_22":{"zh":"啟示錄 21:22–27","en":"Revelation 21:22-27","src":"REV21.htm","v":[[22,"我未見城內有殿，因主神─全能者和羔羊為城的殿。"],[23,"那城內又不用日月光照；因有神的榮耀光照，又有羔羊為城的燈。"],[24,"列國要在城的光裡行走；地上的君王必將自己的榮耀歸與那城。"],[25,"城門白晝總不關閉，在那裡原沒有黑夜。"],[26,"人必將列國的榮耀、尊貴歸與那城。"],[27,"凡不潔淨的，並那行可憎與虛謊之事的，總不得進那城；只有名字寫在羔羊生命冊上的才得進去。"]]},"Rev22":{"zh":"啟示錄 22:1–5","en":"Revelation 22:1-5","src":"REV22.htm","v":[[1,"天使又指示我在城內街道當中一道生命水的河，明亮如水晶，從神和羔羊的寶座流出來。"],[2,"在河這邊與那邊有生命樹，結十二樣（或作：回）果子，每月都結果子；樹上的葉子乃為醫治萬民。"],[3,"以後再沒有咒詛；在城裡有神和羔羊的寶座；他的僕人都要事奉他，"],[4,"也要見他的面。他的名字必寫在他們的額上。"],[5,"不再有黑夜；他們也不用燈光、日光，因為主神要光照他們。他們要作王，直到永永遠遠。"]]}};
+const bg = (en, ver) => `https://www.biblegateway.com/passage/?search=${encodeURIComponent(en)}&version=${ver}`;
+const dlg = document.getElementById("dlg");
+function openRef(k){
+  const v = V[k]; if(!v) return;
+  document.getElementById("dlgTitle").textContent = v.zh;
+  document.getElementById("dlgBody").innerHTML = v.v.map(([n,t])=>`<sup>${n}</sup>${t}`).join(" ");
+  const links = [[`Bible Gateway 和合本`, bg(v.en, BIBLE_VER)],["CUV",bg(v.en,"CUV")],["KJV",bg(v.en,"KJV")]];
+  if(v.src) links.push(["《新標點和合本》整章", SRC_BASE + v.src]);
+  document.getElementById("dlgFoot").innerHTML = `<span class="small">${v.en}</span>` + links.map(([n,u])=>`<a href="${u}" target="_blank" rel="noopener">${n}</a>`).join("");
+  dlg.showModal();
+}
+document.addEventListener("click", e=>{
+  const b = e.target.closest(".ref"); if(b){ openRef(b.dataset.r); }
+  if(e.target === dlg) dlg.close();
+});
+// 參考資料：經文依出現順序去重
+(function(){
+  const seen = new Set(), ol = document.getElementById("scriptureList");
+  document.querySelectorAll("main .ref").forEach(b=>{
+    const k = b.dataset.r; if(seen.has(k) || !V[k]) return; seen.add(k);
+    const li = document.createElement("li");
+    li.innerHTML = `<a href="${bg(V[k].en, BIBLE_VER)}" target="_blank" rel="noopener">${V[k].zh}</a>`;
+    ol.appendChild(li);
+  });
+})();
+// 進度條與導覽高亮
+const prog = document.getElementById("progress");
+const navLinks = [...document.querySelectorAll("nav.toc a")];
+const secs = navLinks.map(a=>document.querySelector(a.getAttribute("href")));
+function onScroll(){
+  const h = document.documentElement; prog.style.width = (h.scrollTop/(h.scrollHeight-h.clientHeight)*100)+"%";
+  let cur = 0; secs.forEach((s,i)=>{ if(s && s.getBoundingClientRect().top < 120) cur = i; });
+  navLinks.forEach((a,i)=>a.classList.toggle("on", i===cur));
+}
+addEventListener("scroll", onScroll, {passive:true}); onScroll();
+// 捲動淡入
+if("IntersectionObserver" in window){
+  const io = new IntersectionObserver(es=>es.forEach(e=>{ if(e.isIntersecting){ e.target.classList.add("in"); io.unobserve(e.target);} }),{rootMargin:"0px 0px -8% 0px"});
+  document.querySelectorAll(".fade").forEach(el=>io.observe(el));
+} else document.querySelectorAll(".fade").forEach(el=>el.classList.add("in"));
+</script>
+</body>
+</html>
