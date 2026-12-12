@@ -1,0 +1,943 @@
+<!DOCTYPE html>
+<html lang="zh-Hant-TW">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#2455c7">
+<title>退休後，稅率會跳到12%嗎？｜共好小學堂</title>
+<meta name="description" content="綜所稅是累進稅率，只有「超過61萬元的那一段」才算12%。用115、116年度財政部公告數字，白話拆解級距、勞退自提、股利兩種計稅、海外所得與退休金課稅，附簡化版計算器。">
+<link rel="canonical" href="https://www.gungho.idv.tw/KS/TAX12/">
+<meta property="og:type" content="article">
+<meta property="og:title" content="退休後，稅率會跳到12%嗎？｜共好小學堂">
+<meta property="og:description" content="累進稅率是樓梯，不是懸崖：只有超過的那一段才算12%。附115／116年度官方數字、簡化版稅額計算器與勞退自提0/3/6%比較。">
+<meta property="og:url" content="https://www.gungho.idv.tw/KS/TAX12/">
+<meta property="og:site_name" content="共好小學堂">
+<meta property="og:locale" content="zh_TW">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 120 130'%3E%3Cpath d='M60 30 C44 10 22 14 20 26 C34 36 50 36 60 30Z' fill='%235ad6a4' stroke='%231f2a44' stroke-width='3'/%3E%3Cpath d='M60 24 C74 4 98 8 100 20 C86 32 70 32 60 24Z' fill='%237ee3b8' stroke='%231f2a44' stroke-width='3'/%3E%3Cellipse cx='60' cy='88' rx='40' ry='38' fill='%237ee3b8' stroke='%231f2a44' stroke-width='3.5'/%3E%3Ccircle cx='46' cy='84' r='5' fill='%231f2a44'/%3E%3Ccircle cx='74' cy='84' r='5' fill='%231f2a44'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Huninn&family=Noto+Sans+TC:wght@400;500;700;900&display=swap" rel="stylesheet">
+<style>
+:root{
+  --blue:#2455c7; --blue-d:#173a8f; --blue-l:#e6eeff;
+  --sun:#ffc93c;  --sun-l:#fff5d6;
+  --coral:#ff6b6b; --coral-l:#ffe5e5;
+  --mint:#2bb88a; --mint-l:#dcf7ec;
+  --grape:#8a5cf6; --grape-l:#efe8ff;
+  --sky:#38b6ff;  --sky-l:#e0f4ff;
+  --orange:#ff9f43; --orange-l:#fff0e0;
+  --ink:#1f2a44; --ink-2:#4a5674; --line:#e3e8f3; --bg:#fffdf7;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:"Noto Sans TC",system-ui,sans-serif;font-size:17px;line-height:1.85;overflow-x:hidden}
+h1,h2,h3,.hn{font-family:"Huninn","Noto Sans TC",sans-serif;font-weight:400;line-height:1.35}
+a{color:var(--blue)}
+img,svg{max-width:100%}
+.wrap{max-width:1080px;margin:0 auto;padding:0 24px}
+.hl{background:linear-gradient(transparent 58%,var(--sun) 58%);padding:0 2px}
+.nw{white-space:nowrap}
+/* top bar */
+.tbar{position:sticky;top:0;z-index:50;background:rgba(255,253,247,.95);backdrop-filter:blur(6px);border-bottom:3px solid var(--ink)}
+.tbar .wrap{display:flex;align-items:center;gap:12px;height:62px}
+.brand{display:flex;align-items:center;gap:8px;text-decoration:none;color:var(--ink)}
+.brand svg{width:38px;height:40px}
+.brand b{font-family:Huninn,sans-serif;font-weight:400;font-size:19px;display:block;line-height:1.1}
+.brand small{font-size:10px;letter-spacing:.12em;color:var(--ink-2);display:block}
+.tnav{margin-left:auto;display:flex;gap:6px;flex-wrap:nowrap;overflow:hidden}
+.tnav a{font-size:14px;text-decoration:none;color:var(--ink);border:2px solid var(--ink);border-radius:999px;padding:2px 11px;background:#fff;white-space:nowrap}
+.tnav a:hover{background:var(--sun-l)}
+.tnav a.back{background:var(--blue);color:#fff}
+/* hero */
+.hero{position:relative;overflow:hidden;background:linear-gradient(180deg,var(--blue-l),var(--bg));padding:46px 0 80px}
+.hero .dot{position:absolute;border-radius:50%;opacity:.55}
+.hero .wrap{display:grid;grid-template-columns:1.1fr .9fr;gap:28px;align-items:center;position:relative}
+.tag{display:inline-block;background:var(--sun);border:3px solid var(--ink);border-radius:999px;padding:2px 14px;font-weight:700;font-size:15px;box-shadow:0 3px 0 var(--ink)}
+.hero h1{font-size:clamp(32px,5vw,50px);margin:16px 0 10px}
+.hero p.lead{font-size:18.5px;color:var(--ink-2);margin:0 0 22px}
+.btns{display:flex;gap:12px;flex-wrap:wrap}
+.btn{display:inline-block;text-decoration:none;font-weight:700;border:3px solid var(--ink);border-radius:16px;padding:9px 20px;box-shadow:0 4px 0 var(--ink);color:var(--ink);background:#fff;transition:transform .15s}
+.btn:hover{transform:translateY(-2px)}
+.btn.pri{background:var(--blue);color:#fff}
+.heroart{position:relative}
+.heroart svg.main{width:100%;height:auto}
+.wave{position:absolute;left:0;right:0;bottom:-1px;width:100%;height:60px}
+.float{animation:fl 4s ease-in-out infinite}
+.float2{animation:fl 5s ease-in-out infinite .8s}
+@keyframes fl{0%,100%{transform:translateY(0)}50%{transform:translateY(-8px)}}
+@media (prefers-reduced-motion:reduce){.float,.float2{animation:none}html{scroll-behavior:auto}}
+/* sections */
+section.sec{padding:56px 0;scroll-margin-top:62px}
+section.alt-blue{background:linear-gradient(180deg,var(--blue-l),var(--bg))}
+section.alt-coral{background:linear-gradient(180deg,var(--coral-l),var(--bg))}
+section.alt-orange{background:linear-gradient(180deg,var(--orange-l),var(--bg))}
+section.alt-mint{background:linear-gradient(180deg,var(--mint-l),var(--bg))}
+section.alt-sky{background:linear-gradient(180deg,var(--sky-l),var(--bg))}
+section.alt-sun{background:linear-gradient(180deg,var(--sun-l),var(--bg))}
+section.alt-grape{background:linear-gradient(180deg,var(--grape-l),var(--bg))}
+.shead{display:flex;align-items:center;gap:16px;margin-bottom:22px}
+.num{flex:0 0 auto;width:58px;height:58px;border:3px solid var(--ink);border-radius:14px;display:grid;place-items:center;font-family:Huninn,sans-serif;font-size:26px;transform:rotate(-6deg);box-shadow:0 4px 0 var(--ink);color:#fff}
+.eyb{font-size:13px;letter-spacing:.16em;color:var(--ink-2);text-transform:uppercase;font-weight:700}
+.shead h2{margin:0;font-size:clamp(24px,3.4vw,32px)}
+.card{background:#fff;border:3px solid var(--ink);border-radius:22px;padding:22px;box-shadow:0 4px 0 var(--ink);min-width:0}
+.g2{display:grid;grid-template-columns:1fr 1fr;gap:20px}
+.g3{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+.g4{display:grid;grid-template-columns:repeat(4,1fr);gap:16px}
+.g2>*,.g3>*,.g4>*{min-width:0}
+.dash{border:0;border-top:3px dashed var(--line);margin:26px 0}
+.src{display:inline-block;font-size:12.5px;line-height:1.5;text-decoration:none;background:var(--blue-l);color:var(--blue-d);border:1.5px solid var(--blue);border-radius:999px;padding:0 8px;margin:0 2px;vertical-align:2px;white-space:nowrap}
+.src:hover{background:var(--blue);color:#fff}
+.note{font-size:14.5px;color:var(--ink-2)}
+.mini{font-size:15px}
+/* talk */
+.talk{display:flex;gap:16px;align-items:flex-start;margin:14px 0}
+.talk svg{flex:0 0 74px;width:74px;height:80px}
+.bub{position:relative;background:#fff;border:3px solid var(--ink);border-radius:20px;padding:12px 18px;box-shadow:0 4px 0 var(--ink);flex:1;min-width:0}
+.bub:before{content:"";position:absolute;left:-14px;top:22px;border:8px solid transparent;border-right:10px solid var(--ink)}
+.bub b.nm{font-family:Huninn,sans-serif;font-weight:400;display:block;font-size:15px;color:var(--ink-2)}
+.warnline{background:var(--coral-l);border:2.5px dashed var(--coral);border-radius:14px;padding:10px 16px;margin-top:16px;font-weight:500}
+/* stair */
+.stair{display:flex;align-items:flex-end;gap:6px;height:210px;margin:8px 0 6px}
+.stair div{flex:1;border:3px solid var(--ink);border-radius:12px 12px 0 0;display:flex;flex-direction:column;justify-content:flex-start;align-items:center;padding-top:6px;color:#fff;font-family:Huninn,sans-serif;font-size:20px;min-width:0}
+.stair small{font-family:"Noto Sans TC";font-size:12px;line-height:1.3;text-align:center;padding:0 2px}
+.bigc{text-align:center}
+.bigc .big{font-family:Huninn,sans-serif;font-size:40px;line-height:1.1;margin:6px 0}
+.bigc .ic{width:96px;height:96px;margin:0 auto}
+/* tables */
+.tblw{overflow-x:auto;-webkit-overflow-scrolling:touch;border:3px solid var(--ink);border-radius:18px;box-shadow:0 4px 0 var(--ink);background:#fff}
+table.tt{border-collapse:collapse;width:100%;min-width:620px;font-size:15.5px}
+table.tt th,table.tt td{padding:9px 12px;border-bottom:2px solid var(--line);text-align:left;vertical-align:top}
+table.tt thead th{background:var(--blue);color:#fff;font-weight:700}
+table.tt thead th.c2{background:var(--mint)}
+table.tt thead th.c3{background:var(--grape)}
+table.tt tr:last-child td{border-bottom:0}
+table.tt td.r{text-align:right;font-variant-numeric:tabular-nums}
+/* tabs */
+.tabs{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:14px}
+.tabs button{font:inherit;font-weight:700;font-size:15.5px;cursor:pointer;border:3px solid var(--ink);border-radius:999px;padding:5px 16px;background:#fff;color:var(--ink);box-shadow:0 3px 0 var(--ink)}
+.tabs button[aria-selected="true"]{background:var(--orange);color:#fff}
+.tpanel{display:none}
+.tpanel.on{display:block}
+.tpanel h3{margin:0 0 8px;font-size:22px}
+.say{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin-top:12px}
+.say>div{border-radius:16px;padding:12px 16px;border:2.5px solid var(--ink);min-width:0}
+.say .ok{background:var(--mint-l)}
+.say .no{background:var(--coral-l)}
+.say h4{margin:0 0 4px;font-family:Huninn,sans-serif;font-weight:400;font-size:17px}
+.say ul{margin:0;padding-left:20px}
+/* calculator */
+.calc{display:grid;grid-template-columns:1fr 1fr;gap:22px}
+.calc>*{min-width:0}
+.fld{margin-bottom:12px}
+.fld label{display:block;font-weight:700;font-size:15px;margin-bottom:3px}
+.fld input[type=number],.fld select{width:100%;font:inherit;font-size:16px;border:2.5px solid var(--ink);border-radius:12px;padding:6px 10px;background:#fff}
+.fld .hint{font-size:13px;color:var(--ink-2);line-height:1.5}
+.row2{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.row2>*{min-width:0}
+.seg{display:flex;gap:6px;flex-wrap:wrap}
+.seg button{font:inherit;font-size:15px;font-weight:700;cursor:pointer;border:2.5px solid var(--ink);border-radius:12px;padding:4px 12px;background:#fff;color:var(--ink)}
+.seg button.on{background:var(--mint);color:#fff}
+.chk{display:flex;gap:8px;align-items:center;font-size:15px;margin:4px 0;cursor:pointer}
+.chk input{width:20px;height:20px;accent-color:var(--mint)}
+.preset{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:12px}
+.preset button{font:inherit;font-size:14px;cursor:pointer;border:2.5px solid var(--ink);border-radius:999px;padding:3px 12px;background:var(--sun-l);color:var(--ink)}
+.res .line{display:flex;justify-content:space-between;gap:10px;border-bottom:2px dashed var(--line);padding:4px 0;font-size:15.5px}
+.res .line b{font-variant-numeric:tabular-nums;white-space:nowrap}
+.res .tot{font-family:Huninn,sans-serif;font-size:30px;margin:8px 0 2px}
+.pill{display:inline-block;border:2.5px solid var(--ink);border-radius:999px;padding:0 12px;font-weight:700;background:var(--sun)}
+.sbar{display:flex;height:34px;border:3px solid var(--ink);border-radius:12px;overflow:hidden;margin:10px 0 4px;background:#f4f6fb}
+.sbar span{height:100%;transition:width .3s}
+.legend{display:flex;gap:10px;flex-wrap:wrap;font-size:13px}
+.legend i{display:inline-block;width:12px;height:12px;border-radius:3px;border:1.5px solid var(--ink);margin-right:4px;vertical-align:-1px}
+.cmp{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:10px}
+.cmp>div{border:2.5px solid var(--ink);border-radius:14px;padding:8px 12px;background:#fff;min-width:0}
+.cmp>div.best{background:var(--mint-l)}
+.cmp .v{font-family:Huninn,sans-serif;font-size:22px}
+.assume{background:var(--sun-l);border:2.5px dashed var(--orange);border-radius:14px;padding:10px 14px;font-size:14px;line-height:1.7;margin-top:14px}
+input[type=range]{width:100%;accent-color:var(--blue);height:28px}
+/* pension tool */
+.pcols{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin-top:14px}
+.pcols>div{border:3px solid var(--ink);border-radius:18px;padding:12px;background:#fff;box-shadow:0 3px 0 var(--ink);min-width:0}
+.pcols h4{margin:0 0 4px;font-family:Huninn,sans-serif;font-weight:400;font-size:22px;text-align:center}
+.pcols .kv{display:flex;justify-content:space-between;gap:6px;font-size:14.5px;border-bottom:1.5px dashed var(--line);padding:2px 0}
+.pcols .kv b{white-space:nowrap}
+.lock{height:14px;border:2px solid var(--ink);border-radius:8px;overflow:hidden;background:#f4f6fb;margin-top:8px}
+.lock span{display:block;height:100%;background:repeating-linear-gradient(45deg,var(--grape),var(--grape) 6px,#a98bff 6px,#a98bff 12px)}
+/* mech cards */
+.mech{position:relative;padding-top:30px}
+.badge{position:absolute;top:-16px;left:18px;border:3px solid var(--ink);border-radius:999px;padding:1px 12px;font-weight:700;font-size:14px;color:#fff;box-shadow:0 3px 0 var(--ink)}
+.mech p:last-child{margin-bottom:0}
+.lvl{display:flex;gap:12px;align-items:flex-start;margin:10px 0}
+.lvl .dotn{flex:0 0 38px;height:38px;border-radius:50%;border:3px solid var(--ink);display:grid;place-items:center;font-family:Huninn,sans-serif;color:#fff}
+.lvl>div{min-width:0}
+/* checklist */
+.cl{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.cl>label{display:flex;gap:12px;align-items:flex-start;background:#fff;border:3px solid var(--ink);border-radius:16px;padding:12px 14px;cursor:pointer;box-shadow:0 3px 0 var(--ink);min-width:0}
+.cl input{position:absolute;opacity:0;width:1px;height:1px}
+.cl .box{flex:0 0 28px;height:28px;border:3px solid var(--ink);border-radius:8px;background:#fff;display:grid;place-items:center;font-weight:900;color:#fff}
+.cl input:checked+.box{background:var(--mint)}
+.cl input:checked+.box:after{content:"✓"}
+.cl input:focus-visible+.box{outline:3px solid var(--blue);outline-offset:2px}
+.prog{height:26px;border:3px solid var(--ink);border-radius:999px;overflow:hidden;background:#fff;margin:16px 0 6px}
+.prog span{display:block;height:100%;width:0;background:repeating-linear-gradient(45deg,var(--mint),var(--mint) 10px,#5ad6a4 10px,#5ad6a4 20px);transition:width .3s}
+.cheer{display:none;font-weight:700;color:var(--mint)}
+/* quiz */
+.qz{margin-bottom:16px}
+.qz h3{font-size:19px;margin:0 0 10px}
+.opts{display:grid;gap:8px}
+.opts button{font:inherit;font-size:15.5px;text-align:left;cursor:pointer;border:2.5px solid var(--ink);border-radius:14px;padding:8px 14px;background:#fff;color:var(--ink)}
+.opts button.right{background:var(--mint-l);border-color:var(--mint)}
+.opts button.wrong{background:var(--coral-l);border-color:var(--coral)}
+.opts button:disabled{cursor:default}
+.exp{display:none;margin-top:8px;background:var(--sky-l);border-radius:12px;padding:8px 14px;font-size:15px}
+.score{display:none;text-align:center;font-family:Huninn,sans-serif;font-size:24px}
+/* refs */
+.refs ol{padding-left:22px;margin:0}
+.refs li{margin-bottom:10px;font-size:15px;line-height:1.7;scroll-margin-top:80px}
+.refs li:target{background:var(--sun-l);border-radius:8px}
+.refs a{word-break:break-all}
+/* disclaimer */
+.disc{background:var(--coral);border:4px solid var(--ink);border-radius:24px;padding:8px;box-shadow:6px 6px 0 var(--ink)}
+.disc .in{border:3px dashed #fff;border-radius:18px;padding:18px 22px;color:#fff}
+.disc h2{margin:0 0 10px;font-size:24px}
+.disc .first{background:#fff;color:#d63c3c;font-weight:900;border-radius:12px;padding:8px 14px;margin-bottom:10px}
+.disc ul{margin:0;padding-left:20px}
+.disc li{margin:4px 0}
+/* footer */
+footer{background:var(--blue-d);color:#fff;padding:40px 0 30px;margin-top:50px;text-align:center}
+footer .trio{display:flex;justify-content:center;gap:10px}
+footer .trio svg{width:78px;height:80px}
+footer .gold{font-family:Huninn,sans-serif;font-size:22px;margin:12px 0}
+footer .slog{display:inline-block;background:var(--sun);color:var(--ink);border:3px solid var(--ink);border-radius:14px;padding:6px 16px;font-weight:700;margin:6px 0 14px}
+footer a{color:var(--sun)}
+footer small{display:block;opacity:.85;margin-top:8px}
+.totop{position:fixed;right:18px;bottom:18px;width:50px;height:50px;border-radius:50%;border:3px solid var(--ink);background:var(--sun);font-size:22px;font-weight:900;cursor:pointer;box-shadow:0 4px 0 var(--ink);display:none;z-index:60;color:var(--ink)}
+.totop.show{display:block}
+@media (max-width:820px){
+  .wrap{padding:0 16px}
+  .tnav a:not(.back){display:none}
+  .hero .wrap,.g2,.g3,.g4,.calc,.say,.cl,.pcols{grid-template-columns:1fr}
+  .hero{padding:30px 0 70px}
+  .stair{height:180px}
+  .stair div{font-size:16px}
+  .stair small{font-size:10.5px}
+  section.sec{padding:42px 0}
+  .card{padding:18px}
+  .talk svg{flex-basis:56px;width:56px;height:62px}
+}
+@media (max-width:420px){
+  .brand small{display:none}
+  .row2{grid-template-columns:1fr}
+  .cmp{grid-template-columns:1fr}
+}
+</style>
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+<defs>
+<symbol id="sprout" viewBox="0 0 120 130">
+  <path d="M60 52 C60 38 60 30 60 22" stroke="#2bb88a" stroke-width="5" stroke-linecap="round" fill="none"/>
+  <path d="M60 30 C44 10 22 14 20 26 C34 36 50 36 60 30Z" fill="#5ad6a4" stroke="#1f2a44" stroke-width="3"/>
+  <path d="M60 24 C74 4 98 8 100 20 C86 32 70 32 60 24Z" fill="#7ee3b8" stroke="#1f2a44" stroke-width="3"/>
+  <ellipse cx="60" cy="88" rx="40" ry="38" fill="#7ee3b8" stroke="#1f2a44" stroke-width="3.5"/>
+  <circle cx="46" cy="84" r="5" fill="#1f2a44"/><circle cx="74" cy="84" r="5" fill="#1f2a44"/>
+  <circle cx="47.5" cy="82.5" r="1.6" fill="#fff"/><circle cx="75.5" cy="82.5" r="1.6" fill="#fff"/>
+  <ellipse cx="36" cy="96" rx="7" ry="4" fill="#ff9aa2" opacity=".8"/><ellipse cx="84" cy="96" rx="7" ry="4" fill="#ff9aa2" opacity=".8"/>
+  <path d="M52 98 Q60 106 68 98" stroke="#1f2a44" stroke-width="3" fill="none" stroke-linecap="round"/>
+</symbol>
+<symbol id="bird" viewBox="0 0 120 110">
+  <path d="M22 60 L6 50 L14 66Z" fill="#2455c7" stroke="#1f2a44" stroke-width="3" stroke-linejoin="round"/>
+  <ellipse cx="60" cy="60" rx="42" ry="38" fill="#38b6ff" stroke="#1f2a44" stroke-width="3.5"/>
+  <ellipse cx="64" cy="72" rx="26" ry="20" fill="#e0f4ff"/>
+  <path d="M40 58 C30 70 34 84 50 82 C52 72 50 64 40 58Z" fill="#2455c7" stroke="#1f2a44" stroke-width="3" stroke-linejoin="round"/>
+  <path d="M52 24 C50 12 62 10 64 22" fill="#2455c7" stroke="#1f2a44" stroke-width="3"/>
+  <circle cx="74" cy="50" r="5.5" fill="#1f2a44"/><circle cx="75.6" cy="48.4" r="1.8" fill="#fff"/>
+  <path d="M96 54 L112 60 L96 66Z" fill="#ffb020" stroke="#1f2a44" stroke-width="3" stroke-linejoin="round"/>
+  <ellipse cx="82" cy="64" rx="6" ry="3.5" fill="#ff9aa2" opacity=".8"/>
+  <path d="M52 98 v8 M68 98 v8" stroke="#ff9f43" stroke-width="4" stroke-linecap="round"/>
+</symbol>
+<symbol id="star" viewBox="0 0 120 120">
+  <path d="M60 8 L74 42 L110 44 L82 66 L92 102 L60 82 L28 102 L38 66 L10 44 L46 42Z" fill="#ffc93c" stroke="#1f2a44" stroke-width="3.5" stroke-linejoin="round"/>
+  <circle cx="50" cy="56" r="4.5" fill="#1f2a44"/><circle cx="70" cy="56" r="4.5" fill="#1f2a44"/>
+  <circle cx="51.2" cy="54.8" r="1.4" fill="#fff"/><circle cx="71.2" cy="54.8" r="1.4" fill="#fff"/>
+  <path d="M53 66 Q60 72 67 66" stroke="#1f2a44" stroke-width="3" fill="none" stroke-linecap="round"/>
+  <ellipse cx="42" cy="64" rx="5" ry="3" fill="#ff9aa2" opacity=".8"/><ellipse cx="78" cy="64" rx="5" ry="3" fill="#ff9aa2" opacity=".8"/>
+</symbol>
+<!-- 專屬插圖：樓梯 -->
+<symbol id="stairs" viewBox="0 0 120 120">
+  <path d="M14 104 H42 V82 H64 V60 H86 V38 H108 V104 Z" fill="#ffc93c" stroke="#1f2a44" stroke-width="3.5" stroke-linejoin="round"/>
+  <path d="M42 104 V82 M64 104 V60 M86 104 V38" stroke="#1f2a44" stroke-width="3" stroke-linecap="round"/>
+  <text x="28" y="98" font-size="12" text-anchor="middle" fill="#1f2a44" font-family="sans-serif" font-weight="700">5%</text>
+  <text x="53" y="98" font-size="12" text-anchor="middle" fill="#1f2a44" font-family="sans-serif" font-weight="700">12</text>
+  <text x="75" y="98" font-size="12" text-anchor="middle" fill="#1f2a44" font-family="sans-serif" font-weight="700">20</text>
+  <text x="97" y="98" font-size="12" text-anchor="middle" fill="#1f2a44" font-family="sans-serif" font-weight="700">30</text>
+  <circle cx="28" cy="70" r="12" fill="#7ee3b8" stroke="#1f2a44" stroke-width="3"/>
+  <circle cx="24" cy="68" r="2.2" fill="#1f2a44"/><circle cx="32" cy="68" r="2.2" fill="#1f2a44"/>
+  <path d="M24 74 Q28 77 32 74" stroke="#1f2a44" stroke-width="2.2" fill="none" stroke-linecap="round"/>
+  <path d="M28 82 V92" stroke="#1f2a44" stroke-width="3" stroke-linecap="round"/>
+</symbol>
+<!-- 專屬插圖：金幣 -->
+<symbol id="coin" viewBox="0 0 120 120">
+  <ellipse cx="60" cy="78" rx="38" ry="12" fill="#ff9f43" stroke="#1f2a44" stroke-width="3.5"/>
+  <path d="M22 78 V66 M98 78 V66" stroke="#1f2a44" stroke-width="3.5"/>
+  <ellipse cx="60" cy="66" rx="38" ry="12" fill="#ffc93c" stroke="#1f2a44" stroke-width="3.5"/>
+  <circle cx="60" cy="40" r="26" fill="#ffc93c" stroke="#1f2a44" stroke-width="3.5"/>
+  <circle cx="52" cy="38" r="3.5" fill="#1f2a44"/><circle cx="68" cy="38" r="3.5" fill="#1f2a44"/>
+  <circle cx="53" cy="37" r="1.1" fill="#fff"/><circle cx="69" cy="37" r="1.1" fill="#fff"/>
+  <ellipse cx="45" cy="46" rx="4.5" ry="2.6" fill="#ff9aa2" opacity=".8"/><ellipse cx="75" cy="46" rx="4.5" ry="2.6" fill="#ff9aa2" opacity=".8"/>
+  <path d="M54 48 Q60 53 66 48" stroke="#1f2a44" stroke-width="2.8" fill="none" stroke-linecap="round"/>
+</symbol>
+<!-- 專屬插圖：稅單 -->
+<symbol id="paper" viewBox="0 0 120 120">
+  <path d="M28 12 H78 L94 28 V108 H28 Z" fill="#fff" stroke="#1f2a44" stroke-width="3.5" stroke-linejoin="round"/>
+  <path d="M78 12 V28 H94" fill="#e6eeff" stroke="#1f2a44" stroke-width="3" stroke-linejoin="round"/>
+  <path d="M40 40 H80 M40 52 H72" stroke="#2455c7" stroke-width="4" stroke-linecap="round"/>
+  <circle cx="50" cy="76" r="3.5" fill="#1f2a44"/><circle cx="72" cy="76" r="3.5" fill="#1f2a44"/>
+  <circle cx="51" cy="75" r="1.1" fill="#fff"/><circle cx="73" cy="75" r="1.1" fill="#fff"/>
+  <ellipse cx="42" cy="84" rx="5" ry="3" fill="#ff9aa2" opacity=".8"/><ellipse cx="80" cy="84" rx="5" ry="3" fill="#ff9aa2" opacity=".8"/>
+  <path d="M55 88 Q61 93 67 88" stroke="#1f2a44" stroke-width="2.8" fill="none" stroke-linecap="round"/>
+</symbol>
+<!-- 專屬插圖：存錢罐（退休金帳戶） -->
+<symbol id="jar" viewBox="0 0 120 120">
+  <rect x="26" y="30" width="68" height="78" rx="18" fill="#efe8ff" stroke="#1f2a44" stroke-width="3.5"/>
+  <rect x="34" y="18" width="52" height="16" rx="6" fill="#8a5cf6" stroke="#1f2a44" stroke-width="3.5"/>
+  <circle cx="48" cy="62" r="4" fill="#1f2a44"/><circle cx="72" cy="62" r="4" fill="#1f2a44"/>
+  <circle cx="49.2" cy="60.8" r="1.2" fill="#fff"/><circle cx="73.2" cy="60.8" r="1.2" fill="#fff"/>
+  <ellipse cx="40" cy="72" rx="5" ry="3" fill="#ff9aa2" opacity=".8"/><ellipse cx="80" cy="72" rx="5" ry="3" fill="#ff9aa2" opacity=".8"/>
+  <path d="M53 74 Q60 80 67 74" stroke="#1f2a44" stroke-width="2.8" fill="none" stroke-linecap="round"/>
+  <circle cx="60" cy="94" r="8" fill="#ffc93c" stroke="#1f2a44" stroke-width="3"/>
+  <text x="60" y="98" font-size="10" text-anchor="middle" fill="#1f2a44" font-family="sans-serif" font-weight="700">60</text>
+</symbol>
+<!-- 專屬插圖：長輩 -->
+<symbol id="elder" viewBox="0 0 120 130">
+  <path d="M30 128 C30 98 42 86 60 86 C78 86 90 98 90 128Z" fill="#38b6ff" stroke="#1f2a44" stroke-width="3.5" stroke-linejoin="round"/>
+  <circle cx="60" cy="54" r="30" fill="#ffe0c2" stroke="#1f2a44" stroke-width="3.5"/>
+  <path d="M32 46 C34 24 86 24 88 46 C80 34 40 34 32 46Z" fill="#e3e8f3" stroke="#1f2a44" stroke-width="3" stroke-linejoin="round"/>
+  <circle cx="49" cy="56" r="7" fill="none" stroke="#1f2a44" stroke-width="2.5"/><circle cx="71" cy="56" r="7" fill="none" stroke="#1f2a44" stroke-width="2.5"/>
+  <path d="M56 56 H64" stroke="#1f2a44" stroke-width="2.5"/>
+  <circle cx="49" cy="56" r="2.6" fill="#1f2a44"/><circle cx="71" cy="56" r="2.6" fill="#1f2a44"/>
+  <ellipse cx="40" cy="68" rx="5" ry="3" fill="#ff9aa2" opacity=".8"/><ellipse cx="80" cy="68" rx="5" ry="3" fill="#ff9aa2" opacity=".8"/>
+  <path d="M53 70 Q60 76 67 70" stroke="#1f2a44" stroke-width="3" fill="none" stroke-linecap="round"/>
+</symbol>
+</defs>
+</svg>
+
+<header class="tbar">
+  <div class="wrap">
+    <a class="brand" href="https://www.gungho.idv.tw/KS/index.html">
+      <svg viewBox="0 0 120 130" aria-hidden="true"><use href="#sprout"/></svg>
+      <span><b>共好小學堂</b><small>GROW &amp; LEARN TOGETHER</small></span>
+    </a>
+    <nav class="tnav" aria-label="章節">
+      <a href="#ladder">累進樓梯</a>
+      <a href="#numbers">年度數字</a>
+      <a href="#income">退休收入</a>
+      <a href="#calc">計算器</a>
+      <a href="#pension">勞退自提</a>
+      <a href="#quiz">小測驗</a>
+      <a class="back" href="https://www.gungho.idv.tw/KS/index.html">← 回小學堂</a>
+    </nav>
+  </div>
+</header>
+
+<section class="hero" id="top">
+  <span class="dot" style="width:260px;height:260px;background:var(--sun-l);left:-60px;top:-40px"></span>
+  <span class="dot" style="width:180px;height:180px;background:var(--mint-l);right:8%;top:20px"></span>
+  <span class="dot" style="width:120px;height:120px;background:var(--coral-l);left:42%;bottom:40px"></span>
+  <div class="wrap">
+    <div>
+      <span class="tag">✦ 退休理財小知識</span>
+      <h1>退休後，稅率會<span class="hl nw">跳到12%嗎？</span></h1>
+      <p class="lead">常聽到「收入一多就跳到12%，好可怕」。其實綜合所得稅是<b>累進稅率</b>，像爬樓梯：只有<b>超過 61 萬元的那一段</b>才算 12%，前面那一段還是 5%。我們一起用財政部最新公告，把級距、勞退自提、股利和退休金怎麼課稅，慢慢看懂。</p>
+      <div class="btns">
+        <a class="btn pri" href="#key">開始認識</a>
+        <a class="btn" href="#calc">直接跳計算器</a>
+      </div>
+    </div>
+    <div class="heroart">
+      <svg class="main" viewBox="0 0 440 340" role="img" aria-label="小芽、藍鳥和星星站在稅率樓梯旁，旁邊漂著金幣與稅單">
+        <ellipse cx="220" cy="300" rx="200" ry="28" fill="#dcf7ec"/>
+        <rect x="16" y="14" width="250" height="62" rx="20" fill="#fff" stroke="#1f2a44" stroke-width="3"/>
+        <path d="M120 76 L132 94 L144 76Z" fill="#fff" stroke="#1f2a44" stroke-width="3" stroke-linejoin="round"/>
+        <rect x="121" y="72" width="22" height="6" fill="#fff"/>
+        <text x="141" y="40" font-size="17" text-anchor="middle" fill="#1f2a44" font-family="Huninn,sans-serif">只有超過的那一段</text>
+        <text x="141" y="63" font-size="17" text-anchor="middle" fill="#1f2a44" font-family="Huninn,sans-serif">才用 12% 喔！</text>
+        <use href="#stairs" x="250" y="110" width="180" height="180"/>
+        <use href="#sprout" x="40" y="168" width="110" height="120"/>
+        <use href="#bird" x="140" y="190" width="100" height="92"/>
+        <g class="float"><use href="#coin" x="330" y="10" width="78" height="78"/></g>
+        <g class="float2"><use href="#star" x="194" y="98" width="70" height="70"/></g>
+        <g class="float2"><use href="#paper" x="10" y="96" width="64" height="64"/></g>
+      </svg>
+    </div>
+  </div>
+  <svg class="wave" viewBox="0 0 1440 60" preserveAspectRatio="none" aria-hidden="true"><path d="M0 30 C240 60 480 0 720 30 C960 60 1200 0 1440 30 V60 H0Z" fill="#fffdf7"/></svg>
+</section>
+
+<section class="sec" id="key">
+  <div class="wrap">
+    <div class="shead"><div class="num" style="background:var(--blue)">✦</div><div><div class="eyb">Key points</div><h2>先說重點</h2></div></div>
+    <div class="talk"><svg viewBox="0 0 120 130" aria-hidden="true"><use href="#sprout"/></svg>
+      <div class="bub"><b class="nm">小芽</b>115 年度（2026 年賺的錢，2027 年 5 月報稅）綜合所得<b>淨額</b>在 61 萬元以內是 5%，超過 61 萬到 138 萬那一段才是 12%。所以「淨額 62 萬」的人，只有多出來的 1 萬元算 12%。<a class="src" href="#ref2">參考 2</a></div></div>
+    <div class="talk"><svg viewBox="0 0 120 110" aria-hidden="true"><use href="#bird"/></svg>
+      <div class="bub"><b class="nm">藍鳥</b>「淨額」不是薪水。要先扣掉免稅額、標準扣除額、薪資特別扣除額。以單身、只有薪資、用標準扣除額來算，一年薪資大約要超過 107.4 萬元，淨額才會碰到 12% 那一階。<a class="src" href="#ref1">參考 1</a></div></div>
+    <div class="talk"><svg viewBox="0 0 120 120" aria-hidden="true"><use href="#star"/></svg>
+      <div class="bub"><b class="nm">星星</b>116 年度的免稅額、扣除額和級距，財政部已公告「免予調整」，跟 115 年度一樣。<a class="src" href="#ref3">參考 3</a> 勞保老年給付免稅；勞退新制退休金領的時候，算「退職所得」，先扣定額免稅。<a class="src" href="#ref11">參考 11</a><a class="src" href="#ref8">參考 8</a></div></div>
+    <div class="warnline">⚠ 要分清楚：「邊際稅率 12%」不等於「全部收入繳 12%」。真正繳多少，要看全戶所得、扣除項目、股利選哪種計稅、有沒有海外所得，每個家庭都不一樣。本頁只講規則與示範算法，不做任何投資或節稅建議。</div>
+  </div>
+</section>
+
+<section class="sec alt-coral" id="ladder">
+  <div class="wrap">
+    <div class="shead"><div class="num" style="background:var(--coral)">1</div><div><div class="eyb">Progressive tax</div><h2>累進稅率是<span class="hl">樓梯</span>，不是懸崖</h2></div></div>
+    <div class="g2">
+      <div class="card">
+        <h3 style="margin-top:0">五階樓梯（115、116 年度相同）</h3>
+        <div class="stair" aria-label="五個課稅級距">
+          <div style="height:22%;background:var(--mint)">5%<small>0–61萬</small></div>
+          <div style="height:38%;background:var(--sky)">12%<small>61–138萬</small></div>
+          <div style="height:56%;background:var(--orange)">20%<small>138–277萬</small></div>
+          <div style="height:76%;background:var(--coral)">30%<small>277–519萬</small></div>
+          <div style="height:96%;background:var(--grape)">40%<small>519萬以上</small></div>
+        </div>
+        <p class="note" style="margin:6px 0 0">單位：新臺幣，指「綜合所得淨額」。每一階的稅率，只套在落在那一階的錢上。<a class="src" href="#ref2">參考 2</a></p>
+      </div>
+      <div class="card">
+        <h3 style="margin-top:0">一步一步算：淨額 62 萬元</h3>
+        <div class="lvl"><div class="dotn" style="background:var(--mint)">1</div><div>前 61 萬元 × 5% ＝ <b>30,500 元</b></div></div>
+        <div class="lvl"><div class="dotn" style="background:var(--sky)">2</div><div>超過的 1 萬元 × 12% ＝ <b>1,200 元</b></div></div>
+        <div class="lvl"><div class="dotn" style="background:var(--sun);color:var(--ink)">3</div><div>合計 <b>31,700 元</b>，占淨額約 <b>5.1%</b>，不是 12%（62 萬 × 12% ＝ 74,400 元那種算法是錯的）。</div></div>
+        <p class="note" style="margin-bottom:0">財政部公告的寫法就是這樣：「逾 61 萬元至 138 萬元者，課徵 30,500 元，加超過 61 萬元部分之 12%」。<a class="src" href="#ref2">參考 2</a></p>
+      </div>
+    </div>
+    <hr class="dash">
+    <div class="tblw">
+      <table class="tt">
+        <thead><tr><th>綜合所得淨額</th><th>稅額怎麼算（財政部公告）</th><th>速算公式</th><th>舉例：淨額</th><th>稅額</th><th>占淨額</th></tr></thead>
+        <tbody>
+          <tr><td>0–61 萬</td><td>× 5%</td><td>淨額 × 5%</td><td class="r">500,000</td><td class="r">25,000</td><td class="r">5.0%</td></tr>
+          <tr><td>61–138 萬</td><td>30,500 ＋ 超過 61 萬部分 × 12%</td><td>淨額 × 12% − 42,700</td><td class="r">1,000,000</td><td class="r">77,300</td><td class="r">7.7%</td></tr>
+          <tr><td>138–277 萬</td><td>122,900 ＋ 超過 138 萬部分 × 20%</td><td>淨額 × 20% − 153,100</td><td class="r">2,000,000</td><td class="r">246,900</td><td class="r">12.3%</td></tr>
+          <tr><td>277–519 萬</td><td>400,900 ＋ 超過 277 萬部分 × 30%</td><td>淨額 × 30% − 430,100</td><td class="r">4,000,000</td><td class="r">769,900</td><td class="r">19.2%</td></tr>
+          <tr><td>519 萬以上</td><td>1,126,900 ＋ 超過 519 萬部分 × 40%</td><td>淨額 × 40% − 949,100</td><td class="r">6,000,000</td><td class="r">1,450,900</td><td class="r">24.2%</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <p class="note">「速算公式」裡減掉的數字叫<b>累進差額</b>，就是把前面幾階少收的部分補回來；兩種算法結果一樣。<a class="src" href="#ref2">參考 2</a>「占淨額」是平均稅率，還沒算股利可抵減稅額等項目。</p>
+    <div class="g3" style="margin-top:20px">
+      <div class="card mech"><span class="badge" style="background:var(--coral)">觀念 1</span><p><b>邊際稅率</b>：多賺下一塊錢，那一塊要繳幾 %。淨額 62 萬的人，邊際稅率是 12%。</p><p><b>多 1 萬元淨所得，大約多繳 1,200 元，手上還留 8,800 元。</b></p></div>
+      <div class="card mech"><span class="badge" style="background:var(--orange)">觀念 2</span><p><b>平均稅率</b>：總稅額 ÷ 淨額。剛跨進 12% 那一階的人，平均稅率還是很接近 5%。</p><p><b>跨過級距，稅不會一口氣全部重算。</b></p></div>
+      <div class="card mech"><span class="badge" style="background:var(--mint)">觀念 3</span><p><b>淨額</b>＝所得總額 − 免稅額 − 扣除額（含特別扣除額）− 基本生活費差額。這是套稅率前的最後一個數字。</p><p><b>先算對「淨額」，再看站在哪一階。</b></p></div>
+    </div>
+  </div>
+</section>
+
+<section class="sec alt-orange" id="numbers">
+  <div class="wrap">
+    <div class="shead"><div class="num" style="background:var(--orange)">2</div><div><div class="eyb">Official numbers</div><h2>115、116 年度的<span class="hl">官方數字</span></h2></div></div>
+    <p>年度是指「賺錢的那一年」。115 年度＝2026 年的所得，116 年 5 月申報；116 年度＝2027 年的所得，117 年 5 月申報。財政部在 2025-11-27 公告 115 年度金額，2026-12-01 再公告 116 年度「免予調整」（116 年度 CPI 比 115 年度只漲 1.87%，未達 3% 門檻）。<a class="src" href="#ref1">參考 1</a><a class="src" href="#ref3">參考 3</a></p>
+    <div class="tblw">
+      <table class="tt" style="min-width:680px">
+        <thead><tr><th>項目</th><th>114 年度（對照）</th><th class="c2">115 年度（2026 所得）</th><th class="c3">116 年度（2027 所得）</th></tr></thead>
+        <tbody>
+          <tr><td>免稅額（每人）</td><td class="r">97,000</td><td class="r">101,000</td><td class="r">101,000（免予調整）</td></tr>
+          <tr><td>免稅額（本人、配偶或受扶養直系尊親屬年滿 70 歲）</td><td class="r">145,500</td><td class="r">151,500</td><td class="r">151,500（免予調整）</td></tr>
+          <tr><td>標準扣除額：單身／有配偶</td><td class="r">131,000／262,000</td><td class="r">136,000／272,000</td><td class="r">同 115 年度</td></tr>
+          <tr><td>薪資所得特別扣除額（每人上限）</td><td class="r">218,000</td><td class="r">227,000</td><td class="r">同 115 年度</td></tr>
+          <tr><td>身心障礙特別扣除額（每人）</td><td class="r">218,000</td><td class="r">227,000</td><td class="r">同 115 年度</td></tr>
+          <tr><td>5% 級距上限</td><td class="r">590,000</td><td class="r">610,000</td><td class="r">610,000</td></tr>
+          <tr><td>12% 級距</td><td class="r">59–133 萬</td><td class="r">61–138 萬</td><td class="r">61–138 萬</td></tr>
+          <tr><td>每人基本生活所需費用</td><td class="r">213,000</td><td class="r">220,000（2026-12-01 公告）</td><td>尚未公告（通常於該年度年底公告）</td></tr>
+          <tr><td>退職所得：分期（按月）領，每年先減除</td><td class="r">859,000</td><td class="r">894,000</td><td class="r">同 115 年度</td></tr>
+          <tr><td>退職所得：一次領，每一年資免稅額度</td><td class="r">198,000</td><td class="r">206,000（超過部分到 414,000 × 年資，半數計入所得）</td><td class="r">同 115 年度</td></tr>
+          <tr><td>最低稅負制：基本所得額扣除額</td><td class="r">7,500,000</td><td class="r">7,500,000</td><td class="r">7,500,000（免予調整）</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <p class="note">單位：新臺幣元。來源：115 年度公告全文<a class="src" href="#ref2">參考 2</a>、116 年度公告<a class="src" href="#ref3">參考 3</a>、115 年度基本生活費<a class="src" href="#ref4">參考 4</a>、最低稅負制<a class="src" href="#ref7">參考 7</a>。114 年度對照數字取自 115 年度公告新聞稿與稅務入口網（114 年度與 113 年度相同，當年 CPI 漲 2.29% 免予調整）。<a class="src" href="#ref1">參考 1</a><a class="src" href="#ref14">參考 14</a></p>
+    <div class="g2" style="margin-top:18px">
+      <div class="card">
+        <h3 style="margin-top:0">基本生活費差額是什麼？</h3>
+        <p class="mini">115 年度每人 22 萬元，是用 114 年每人可支配所得中位數 366,841 元的 60% 算出來的。全戶「22 萬 × 人數」若比免稅額加扣除額（不含薪資特別扣除額、財產交易損失）還多，多出的差額可以再從所得總額減掉。<a class="src" href="#ref4">參考 4</a></p>
+        <p class="mini" style="margin-bottom:0">例：單身、用標準扣除額，免稅額 101,000 ＋ 標準扣除額 136,000 ＝ 237,000，已經超過 22 萬，就沒有差額。家裡扶養人數多的戶，比較可能有差額。</p>
+      </div>
+      <div class="card">
+        <h3 style="margin-top:0">碰到 12% 要賺多少？（單身示範）</h3>
+        <p class="mini">假設：115 年度、單身、未滿 70 歲、只有薪資、用標準扣除額、沒有扶養。</p>
+        <p class="mini">610,000（5% 上限）＋ 101,000（免稅額）＋ 136,000（標準扣除）＋ 227,000（薪資特別扣除）＝ <b>1,074,000 元</b></p>
+        <p class="mini" style="margin-bottom:0">年薪超過約 107.4 萬元，超過的那一段淨額才會用 12%。如果有勞退自提，提繳的錢不算薪資所得，門檻還會再往上一點。<a class="src" href="#ref9">參考 9</a></p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="sec alt-mint" id="income">
+  <div class="wrap">
+    <div class="shead"><div class="num" style="background:var(--mint)">3</div><div><div class="eyb">Retirement income</div><h2>退休後的錢，<span class="hl">哪些要課稅？</span></h2></div></div>
+    <p>退休後的收入來源不只一種，每一種的課稅規則都不同。點下面的頁籤看看。</p>
+    <div class="tabs" role="tablist" aria-label="收入類型">
+      <button role="tab" id="tb-0" aria-selected="true" aria-controls="tp-0">勞保給付</button>
+      <button role="tab" id="tb-1" aria-selected="false" aria-controls="tp-1" tabindex="-1">勞退新制</button>
+      <button role="tab" id="tb-2" aria-selected="false" aria-controls="tp-2" tabindex="-1">勞退自提</button>
+      <button role="tab" id="tb-3" aria-selected="false" aria-controls="tp-3" tabindex="-1">股利</button>
+      <button role="tab" id="tb-4" aria-selected="false" aria-controls="tp-4" tabindex="-1">海外所得</button>
+    </div>
+    <div class="card">
+      <div class="tpanel on" role="tabpanel" id="tp-0" aria-labelledby="tb-0">
+        <h3>勞保老年給付：免納所得稅</h3>
+        <p>勞保局的說明很直接：依所得稅法第 4 條第 1 項第 7 款，勞工保險的保險給付免納所得稅，老年給付也包含在內。<a class="src" href="#ref11">參考 11</a> 所以不論勞保年金月領或一次領，都不用算進綜合所得。</p>
+        <div class="say"><div class="ok"><h4>✔ 可以說</h4><ul><li>勞保老年給付本身免所得稅。</li></ul></div><div class="no"><h4>✘ 不能說</h4><ul><li>「勞保、勞退都免稅」：勞退新制退休金是另一套制度，規則不同。</li><li>領到的錢存銀行生出的利息也免稅（利息仍是所得）。</li></ul></div></div>
+      </div>
+      <div class="tpanel" role="tabpanel" id="tp-1" aria-labelledby="tb-1">
+        <h3>勞退新制（個人專戶）：算退職所得，先扣定額免稅</h3>
+        <p>勞退新制年滿 60 歲可請領；提繳年資滿 15 年可選月退休金或一次退休金，選定並經勞保局核付後就不能改。月退休金按季發給，未領完的餘額會繼續參與收益分配。<a class="src" href="#ref12">參考 12</a></p>
+        <p>課稅方面，勞保局說明領取總額超過退職所得定額免稅的部分，才要依所得稅法課退職所得稅。<a class="src" href="#ref8">參考 8</a> 115 年度的定額免稅：</p>
+        <ul>
+          <li><b>分期（按月）領</b>：全年領取總額先減 894,000 元，剩下的才是退職所得。</li>
+          <li><b>一次領</b>：206,000 元 × 服務年資以內免稅；超過但在 414,000 元 × 年資以內的部分，半數計入所得；再超過的部分全數計入。<a class="src" href="#ref2">參考 2</a></li>
+        </ul>
+        <div class="say"><div class="ok"><h4>✔ 可以說</h4><ul><li>多數人分期領的勞退金，一年不到 89.4 萬元，退職所得就是 0。</li></ul></div><div class="no"><h4>✘ 不能說</h4><ul><li>「勞退一定終身免稅」：免稅額度每年依物價調整，法規也可能修改，要看領取當年的規定。</li></ul></div></div>
+      </div>
+      <div class="tpanel" role="tabpanel" id="tp-2" aria-labelledby="tb-2">
+        <h3>勞退自提：當年不算薪資所得，但錢會鎖到 60 歲</h3>
+        <p>依勞工退休金條例第 14 條第 3 項，勞工在每月工資 6% 範圍內自願提繳的退休金，不計入提繳年度的薪資所得課稅，一年可以調整 2 次比率。<a class="src" href="#ref9">參考 9</a><a class="src" href="#ref8">參考 8</a> 月提繳工資有分級表，116 年 1 月 1 日起最高一級是 150,000 元（共 62 級），所以每月自提最多約 9,000 元。<a class="src" href="#ref10">參考 10</a></p>
+        <p>勞保局 2026 年的宣導例子：月薪 46,000 元、年終 2 個月，全年薪資 644,000 元；以月提繳工資 48,200 元自提 6%，全年 34,704 元，扣繳憑單上的給付總額就是 609,296 元。<a class="src" href="#ref9">參考 9</a></p>
+        <div class="say"><div class="ok"><h4>✔ 可以說</h4><ul><li>自提的錢當年不課稅，少繳的稅大約是「自提金額 × 你的邊際稅率」。</li></ul></div><div class="no"><h4>✘ 不能說</h4><ul><li>「自提一定划算」：錢要到 60 歲才能領，緊急要用拿不出來；未來領取時依當時規定計算退職所得。</li></ul></div></div>
+      </div>
+      <div class="tpanel" role="tabpanel" id="tp-3" aria-labelledby="tb-3">
+        <h3>股利：兩種計稅方式擇一</h3>
+        <div class="g2">
+          <div>
+            <p><b>A. 合併計稅</b>：全戶股利併入綜合所得總額，再按股利合計 8.5% 算「可抵減稅額」，每一申報戶最多 8 萬元；抵減大於應納稅額時，差額可以退稅。8 萬 ÷ 8.5% 約 94 萬元，股利在這以內可以全額抵減。<a class="src" href="#ref5">參考 5</a></p>
+          </div>
+          <div>
+            <p><b>B. 分開計稅</b>：全戶股利不計入綜合所得總額，按 28% 單一稅率另外算稅，再跟其他所得的應納稅額加總。<a class="src" href="#ref6">參考 6</a></p>
+          </div>
+        </div>
+        <p>單純從算式看：淨額落在 5% 或 12% 的家庭，股利併入後多繳 5% 或 12%，但可抵減 8.5%（有上限），所以 A 的結果常比 B 低；淨額很高、股利很多的家庭，B 才可能較低。實際一定要兩種都試算，下面的計算器會幫你同時算。<a class="src" href="#ref5">參考 5</a><a class="src" href="#ref6">參考 6</a></p>
+        <p>另外別忘了<b>二代健保補充保費</b>：股利單次給付達 2 萬元就要扣，115 年費率 2.11%，單次上限 1,000 萬元。這是健保費，不是所得稅，不能用股利可抵減稅額抵掉。<a class="src" href="#ref13">參考 13</a></p>
+        <div class="say"><div class="ok"><h4>✔ 可以說</h4><ul><li>所得不高的家庭，合併計稅可能還有退稅。</li></ul></div><div class="no"><h4>✘ 不能說</h4><ul><li>「領股利不用繳稅」：還是要申報，也可能有補充保費。</li><li>「選股利就能節稅」：稅只是報酬的一部分，股價波動、集中風險都要另外看。</li></ul></div></div>
+      </div>
+      <div class="tpanel" role="tabpanel" id="tp-4" aria-labelledby="tb-4">
+        <h3>海外所得：100 萬元是「要不要算進去」，750 萬元是「扣除額」</h3>
+        <p>最低稅負制（所得基本稅額）裡，中華民國境內居住的個人，全戶海外所得一年合計<b>未達 100 萬元</b>不用計入基本所得額；<b>達 100 萬元</b>就要<b>全數</b>計入。<a class="src" href="#ref7">參考 7</a></p>
+        <p>算基本稅額時：（基本所得額 − 750 萬元）× 20%。再跟「一般所得稅額」比，一般所得稅額比較高就不用另繳；基本稅額比較高，才補繳差額（可扣抵符合規定的海外已納稅額）。<a class="src" href="#ref7">參考 7</a> 750 萬元自 113 年度起適用，116 年度財政部公告免予調整。<a class="src" href="#ref3">參考 3</a></p>
+        <div class="say"><div class="ok"><h4>✔ 可以說</h4><ul><li>多數一般家庭基本所得額不到 750 萬元，不會產生基本稅額，但海外所得達 100 萬元仍要依規定申報。</li></ul></div><div class="no"><h4>✘ 不能說</h4><ul><li>「海外所得 100 萬以下免稅、750 萬以下免稅」：100 萬是計入門檻、750 萬是扣除額，兩個都不是「免稅額」。</li><li>海外所得不會出現在國稅局提供的所得資料裡，要自己申報。</li></ul></div></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="sec alt-sky" id="calc">
+  <div class="wrap">
+    <div class="shead"><div class="num" style="background:var(--sky)">4</div><div><div class="eyb">Calculator</div><h2>累進稅率<span class="hl">計算器</span>（簡化版）</h2></div></div>
+    <div class="talk"><svg viewBox="0 0 120 110" aria-hidden="true"><use href="#bird"/></svg>
+      <div class="bub"><b class="nm">藍鳥</b>這是用 115 年度公告數字做的<b>示範版</b>，只處理最常見的幾項。可以先按示範角色，再改成你自己想試的數字。真正報稅請用財政部報稅軟體或洽國稅局。</div></div>
+    <div class="calc">
+      <div class="card">
+        <div class="preset" aria-label="示範角色">
+          <button type="button" data-p="a">示範：單身上班族</button>
+          <button type="button" data-p="b">示範：70+退休夫妻</button>
+          <button type="button" data-p="c">示範：股利較多</button>
+        </div>
+        <div class="fld"><label>申報身分</label>
+          <div class="seg" id="filing"><button type="button" data-v="1" class="on">單身</button><button type="button" data-v="2">有配偶合併申報</button></div></div>
+        <div class="fld">
+          <label class="chk"><input type="checkbox" id="age1"> 本人年滿 70 歲</label>
+          <label class="chk"><input type="checkbox" id="age2" disabled> 配偶年滿 70 歲</label>
+        </div>
+        <div class="row2">
+          <div class="fld"><label for="dep">扶養（未滿 70 歲）人數</label><input type="number" id="dep" min="0" max="8" step="1" value="0"></div>
+          <div class="fld"><label for="dep70">扶養 70 歲以上直系尊親屬</label><input type="number" id="dep70" min="0" max="4" step="1" value="0"></div>
+        </div>
+        <div class="row2">
+          <div class="fld"><label for="sal1">本人年薪資（元）</label><input type="number" id="sal1" min="0" step="10000" value="900000"><div class="hint">已扣掉勞退自提的金額</div></div>
+          <div class="fld"><label for="sal2">配偶年薪資（元）</label><input type="number" id="sal2" min="0" step="10000" value="0" disabled></div>
+        </div>
+        <div class="row2">
+          <div class="fld"><label for="pen1">本人分期領退休金（年）</label><input type="number" id="pen1" min="0" step="10000" value="0"><div class="hint">勞退月領等；勞保給付免稅不用填</div></div>
+          <div class="fld"><label for="pen2">配偶分期領退休金（年）</label><input type="number" id="pen2" min="0" step="10000" value="0" disabled></div>
+        </div>
+        <div class="row2">
+          <div class="fld"><label for="div">全戶股利（年）</label><input type="number" id="div" min="0" step="10000" value="0"></div>
+          <div class="fld"><label for="oth">其他所得（年）</label><input type="number" id="oth" min="0" step="10000" value="0"><div class="hint">利息、租金等，填已可計入的所得額</div></div>
+        </div>
+        <div class="fld"><label for="net-try">或：直接拉綜合所得淨額看看（不含股利）</label>
+          <input type="range" id="net-try" min="0" max="3000000" step="10000" value="0" aria-describedby="net-try-v">
+          <div class="hint" id="net-try-v">拉動後會改用你指定的淨額（0 ＝ 不使用，改用上面輸入計算）</div></div>
+      </div>
+      <div class="card res" aria-live="polite">
+        <h3 style="margin-top:0">試算結果（115 年度規則）</h3>
+        <div class="line"><span>所得總額（股利未計）</span><b id="o-gross">–</b></div>
+        <div class="line"><span>免稅額合計</span><b id="o-ex">–</b></div>
+        <div class="line"><span>標準扣除額＋薪資特別扣除額</span><b id="o-ded">–</b></div>
+        <div class="line"><span>基本生活費差額</span><b id="o-blc">–</b></div>
+        <div class="line"><span>綜合所得淨額（股利未計）</span><b id="o-net">–</b></div>
+        <div class="sbar" id="o-bar" aria-hidden="true"></div>
+        <div class="legend"><span><i style="background:var(--mint)"></i>5%</span><span><i style="background:var(--sky)"></i>12%</span><span><i style="background:var(--orange)"></i>20%</span><span><i style="background:var(--coral)"></i>30%</span><span><i style="background:var(--grape)"></i>40%</span></div>
+        <p style="margin:10px 0 0">你的淨額最高站在 <span class="pill" id="o-mr">5%</span> 這一階</p>
+        <p class="mini" id="o-plus" style="margin:4px 0 0"></p>
+        <div class="cmp">
+          <div id="o-A"><div class="mini">A 股利合併計稅</div><div class="v" id="o-ta">–</div><div class="note" id="o-ta2"></div></div>
+          <div id="o-B"><div class="mini">B 股利 28% 分開計稅</div><div class="v" id="o-tb">–</div><div class="note" id="o-tb2"></div></div>
+        </div>
+        <p class="note" id="o-eff" style="margin:8px 0 0"></p>
+        <div class="assume"><b>示範假設、簡化版：</b>只用標準扣除額；不含列舉扣除、儲蓄投資、長照、幼兒學前、身心障礙等特別扣除額，也不含未成年子女免稅額等特殊規定；夫妻薪資不分開計稅；退休金只算分期領（每人先減 894,000 元）；不計最低稅負制、補充保費、已扣繳稅款與海外稅額扣抵。負數表示可能退稅（來自股利可抵減稅額）。實際以財政部報稅軟體或國稅局為準。<a class="src" href="#ref2">參考 2</a><a class="src" href="#ref4">參考 4</a></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="sec alt-grape" id="pension">
+  <div class="wrap">
+    <div class="shead"><div class="num" style="background:var(--grape)">5</div><div><div class="eyb">Voluntary pension</div><h2>勞退自提 <span class="hl nw">0／3／6%</span> 比一比</h2></div></div>
+    <div class="g2">
+      <div class="card">
+        <div class="fld"><label for="pw">月薪：<b id="pw-v">60,000</b> 元</label><input type="range" id="pw" min="30000" max="200000" step="1000" value="60000"></div>
+        <div class="fld"><label for="pb">年終獎金月數</label>
+          <select id="pb"><option value="0">0 個月</option><option value="1">1 個月</option><option value="2" selected>2 個月</option><option value="3">3 個月</option><option value="4">4 個月</option></select></div>
+        <div class="fld"><label for="po">其他所得（年）：<b id="po-v">0</b> 元</label><input type="range" id="po" min="0" max="1500000" step="10000" value="0"></div>
+        <div class="assume" style="margin-top:4px"><b>示範假設：</b>115 年度規則、單身、未滿 70 歲、無扶養、標準扣除額；月提繳工資直接用月薪近似（上限 150,000 元，實際依分級表歸級）；自提只按 12 個月算。省下的稅只是「當年少繳」，錢存在勞退專戶，要年滿 60 歲才能請領。<a class="src" href="#ref10">參考 10</a><a class="src" href="#ref12">參考 12</a></div>
+      </div>
+      <div class="card" style="display:flex;gap:14px;align-items:center">
+        <svg viewBox="0 0 120 120" style="flex:0 0 110px;width:110px;height:110px" aria-hidden="true"><circle cx="60" cy="60" r="50" fill="var(--grape-l)"/><use href="#jar" x="10" y="10" width="100" height="100"/></svg>
+        <div class="mini"><b>怎麼看這張表？</b><br>「少繳的稅」≈ 自提金額 × 邊際稅率。邊際稅率 5% 的人，自提 1 萬元大約少繳 500 元；12% 的人大約少繳 1,200 元。同一筆錢「今天手上少了多少」和「60 歲帳戶多了多少」要一起看。<a class="src" href="#ref9">參考 9</a></div>
+      </div>
+    </div>
+    <div class="pcols" id="pcols" aria-live="polite"></div>
+    <p class="note" style="margin-top:10px">紫色條紋代表「鎖在勞退專戶、60 歲前拿不出來」的金額比例（以年薪計）。這裡沒有估算專戶未來收益，也沒有估算領取時的退職所得稅。</p>
+  </div>
+</section>
+
+<section class="sec alt-sun" id="evidence">
+  <div class="wrap">
+    <div class="shead"><div class="num" style="background:var(--sun);color:var(--ink)">6</div><div><div class="eyb">How to read sources</div><h2>這些數字，<span class="hl">可信度怎麼分？</span></h2></div></div>
+    <p>稅務主題不像醫學有隨機對照試驗（RCT）或世代研究，但一樣有「證據強弱」。我們一起分四層看：</p>
+    <div class="g4">
+      <div class="card mech"><span class="badge" style="background:var(--blue)">第 1 層</span><p><b>法律與財政部公告</b>：所得稅法、勞工退休金條例、行政院公報刊登的年度金額。這是報稅真正用的數字。<a class="src" href="#ref2">參考 2</a></p></div>
+      <div class="card mech"><span class="badge" style="background:var(--mint)">第 2 層</span><p><b>主管機關說明</b>：稅務入口網問答、勞保局宣導。是官方的白話解釋，細節仍以法規為準。<a class="src" href="#ref5">參考 5</a><a class="src" href="#ref11">參考 11</a></p></div>
+      <div class="card mech"><span class="badge" style="background:var(--orange)">第 3 層</span><p><b>新聞與懶人包</b>：常有「免稅門檻」試算，方便但假設常沒寫清楚，年度也容易寫錯（例如把「2026 年度所得」寫成 116 年度）。</p></div>
+      <div class="card mech"><span class="badge" style="background:var(--coral)">第 4 層</span><p><b>本頁計算器、個人試算</b>：示範假設下的估算，只適合理解規則，不能當申報結果。</p></div>
+    </div>
+    <hr class="dash">
+    <div class="g2">
+      <div class="card" style="background:var(--mint-l)">
+        <h3 style="margin-top:0">✔ 能說</h3>
+        <ul>
+          <li>115 年度淨額超過 61 萬元的那一段，才適用 12%。<a class="src" href="#ref2">參考 2</a></li>
+          <li>116 年度的免稅額、扣除額、級距和 115 年度一樣。<a class="src" href="#ref3">參考 3</a></li>
+          <li>勞退自提 6% 以內，當年度不計入薪資所得。<a class="src" href="#ref9">參考 9</a></li>
+          <li>勞保老年給付免納所得稅。<a class="src" href="#ref11">參考 11</a></li>
+          <li>股利有合併（8.5% 抵減、上限 8 萬）和分開（28%）兩種算法。<a class="src" href="#ref5">參考 5</a><a class="src" href="#ref6">參考 6</a></li>
+        </ul>
+      </div>
+      <div class="card" style="background:var(--coral-l)">
+        <h3 style="margin-top:0">✘ 不能說</h3>
+        <ul>
+          <li>「年收入過 61 萬就要繳 12%」：61 萬是淨額，也只有超過部分用 12%。</li>
+          <li>「為了不跨級距，少賺一點比較好」：多賺 1 元最多被課那一階的稅率，到手的錢還是變多（但補充保費、社福資格等門檻要另外看）。</li>
+          <li>「自提勞退一定比較好」「選分開計稅一定比較省」：要看全戶狀況、流動性需求和當年規定。</li>
+          <li>「某某方案最適合你」：每戶收入、扶養、身分、年度都不同，本頁不做個人建議。</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="sec alt-blue" id="frame">
+  <div class="wrap">
+    <div class="shead"><div class="num" style="background:var(--blue)">7</div><div><div class="eyb">Thinking frame</div><h2>比稅率更重要的<span class="hl">四件事</span></h2></div></div>
+    <p>核心不是「追求最低稅率」，而是比較<b>稅後現金流</b>、<b>錢能不能隨時用</b>，還有<b>活很久時錢夠不夠</b>。</p>
+    <div class="tblw">
+      <table class="tt">
+        <thead><tr><th>面向</th><th>要一起比較的事</th></tr></thead>
+        <tbody>
+          <tr><td>自提勞退</td><td>當年少繳的稅、錢鎖到 60 歲的流動性、未來給付方式、緊急預備金夠不夠<a class="src" href="#ref12">參考 12</a></td></tr>
+          <tr><td>股利</td><td>合併與分開計稅都算一次、總報酬（不只股利）、集中在少數標的的風險、補充保費<a class="src" href="#ref13">參考 13</a></td></tr>
+          <tr><td>退休金</td><td>月領與一次領的資格、稅後金額、長壽風險與家庭需求；選定後不能改<a class="src" href="#ref12">參考 12</a></td></tr>
+          <tr><td>海外所得</td><td>是否為境內居住者、所得怎麼歸類、匯率、跨境申報與已納稅額扣抵<a class="src" href="#ref7">參考 7</a></td></tr>
+        </tbody>
+      </table>
+    </div>
+    <div class="g4" style="margin-top:22px">
+      <div class="card"><div style="font-size:30px">🧠</div><b>心理</b><p class="mini">別因為怕跨級距，就拒絕增加收入。看的是「可支配所得」和真正的支出需求。</p></div>
+      <div class="card"><div style="font-size:30px">🏠</div><b>家庭與社會</b><p class="mini">照顧家人的支出、配偶收入、租屋成本，常常比小幅節稅更影響晚年生活。</p></div>
+      <div class="card"><div style="font-size:30px">🏛️</div><b>制度</b><p class="mini">勞保、勞退、商業保險是不同制度，課稅規則不同，不要混在一起算。<a class="src" href="#ref11">參考 11</a></p></div>
+      <div class="card"><div style="font-size:30px">🤝</div><b>誠信與生活</b><p class="mini">勤儉和誠實申報可以並行，不因追求節稅而忽略奉養、照顧家人和生活品質。</p></div>
+    </div>
+    <div class="talk" style="margin-top:22px"><svg viewBox="0 0 120 130" aria-hidden="true"><use href="#elder"/></svg>
+      <div class="bub"><b class="nm">示範角色：林伯伯（虛構）</b>我們夫妻都過 70 歲，一人一年勞退月領 100 萬、股利一年 30 萬。用計算器試算：退職所得每人只剩 10.6 萬，扣完免稅額和標準扣除額，淨額是 0，股利的 8.5% 可抵減稅額 25,500 元還可能退稅。<span class="note">（簡化示範，未計補充保費與其他所得）</span></div></div>
+  </div>
+</section>
+
+<section class="sec alt-mint" id="check">
+  <div class="wrap">
+    <div class="shead"><div class="num" style="background:var(--mint)">8</div><div><div class="eyb">Checklist</div><h2>報稅前的<span class="hl">準備清單</span></h2></div></div>
+    <div class="cl" id="cl">
+      <label><input type="checkbox" data-i="0"><span class="box"></span><span>列出全戶各類收入：薪資、退休金、股利、利息、租金、海外所得。</span></label>
+      <label><input type="checkbox" data-i="1"><span class="box"></span><span>確認全戶人數、誰滿 70 歲、扶養哪些人，免稅額才算得對。</span></label>
+      <label><input type="checkbox" data-i="2"><span class="box"></span><span>勞退自提的金額，有沒有從扣繳憑單的薪資給付總額扣掉。</span></label>
+      <label><input type="checkbox" data-i="3"><span class="box"></span><span>股利「合併計稅」和「28% 分開計稅」兩種都試算一次。</span></label>
+      <label><input type="checkbox" data-i="4"><span class="box"></span><span>全戶海外所得有沒有達 100 萬元；有的話要自己申報基本所得額。</span></label>
+      <label><input type="checkbox" data-i="5"><span class="box"></span><span>退休金是月領還是一次領，用當年度定額免稅金額算退職所得。</span></label>
+      <label><input type="checkbox" data-i="6"><span class="box"></span><span>先留 3 到 6 個月的緊急預備金，再考慮把錢鎖進勞退專戶。</span></label>
+      <label><input type="checkbox" data-i="7"><span class="box"></span><span>用財政部報稅軟體試算，有疑問打電話問國稅局或請專業人士協助。</span></label>
+    </div>
+    <div class="prog"><span id="cl-bar"></span></div>
+    <p style="margin:0"><b id="cl-n">0 / 8</b>　<span class="cheer" id="cl-cheer">全部準備好了！報稅季我們一起從容面對 ✦</span></p>
+    <p class="note">勾選狀態只存在你自己的瀏覽器（localStorage），不會傳到任何地方。</p>
+  </div>
+</section>
+
+<section class="sec alt-coral" id="quiz">
+  <div class="wrap">
+    <div class="shead"><div class="num" style="background:var(--coral)">9</div><div><div class="eyb">Quiz</div><h2>小測驗：<span class="hl">你真的懂了嗎？</span></h2></div></div>
+    <div id="quizbox"></div>
+    <div class="card score" id="score"></div>
+  </div>
+</section>
+
+<section class="sec refs" id="refs">
+  <div class="wrap">
+    <div class="shead"><div class="num" style="background:var(--ink)">📚</div><div><div class="eyb">References</div><h2>參考資料</h2></div></div>
+    <div class="card">
+      <ol>
+        <li id="ref1">財政部（2025-11-27）。公告 115 年度綜合所得稅及所得基本稅額相關免稅額、扣除額、課稅級距及計算退職所得定額免稅之金額（新聞稿）。重點：115 年度 CPI 較 113 年度漲 4.13%，免稅額 9.7 萬→10.1 萬、標準扣除額 13.1 萬→13.6 萬、薪資及身障特別扣除額 21.8 萬→22.7 萬。<a href="https://www.mof.gov.tw/singlehtml/384fb3077bb349ea973e7fc6f13b6974?cntId=34b463dc8f1b49f29d440d92a6fd5139" target="_blank" rel="noopener">https://www.mof.gov.tw/singlehtml/384fb3077bb349ea973e7fc6f13b6974?cntId=34b463dc8f1b49f29d440d92a6fd5139</a></li>
+        <li id="ref2">財政部公告，台財稅字第 11404664070 號（2025-11-27），行政院公報第 31 卷第 224 期。重點：115 年度各項金額、五級課稅級距及稅額計算式、退職所得定額免稅（一次領 206,000／414,000 × 年資；分期領 894,000）。<a href="https://gazette.nat.gov.tw/egFront/eguploadpubWrapper?file=%2FEG_FileManager%2Feguploadpub%2Feg031224%2Fch04%2Ftype3%2Fgov30%2Fnum12%2FEg.htm&amp;metaid=161826" target="_blank" rel="noopener">行政院公報網頁文字版</a></li>
+        <li id="ref3">財政部賦稅署（2026-12-01）。公告 116 年度綜合所得稅及所得基本稅額相關免稅額、扣除額、課稅級距及計算退職所得定額免稅之金額。重點：116 年度 CPI 較 115 年度漲 1.87%，未達 3%，各項金額免予調整；所得基本稅額相關金額亦免予調整。<a href="https://www.dot.gov.tw/singlehtml/ch26?cntId=81e184950e384b6caa0339fd184e29af" target="_blank" rel="noopener">https://www.dot.gov.tw/singlehtml/ch26?cntId=81e184950e384b6caa0339fd184e29af</a></li>
+        <li id="ref4">財政部賦稅署（2026-12-01）。公告 115 年度每人基本生活所需費用金額。重點：每人 22 萬元（較上年增 7,000 元），依 114 年每人可支配所得中位數 366,841 元之 60% 計算，適用 116 年 5 月申報。<a href="https://www.dot.gov.tw/singlehtml/ch26?cntId=36bc6fab4275425c82ae4b32af1e706a" target="_blank" rel="noopener">https://www.dot.gov.tw/singlehtml/ch26?cntId=36bc6fab4275425c82ae4b32af1e706a</a></li>
+        <li id="ref5">財政部稅務入口網。1107 營利所得採「合併計稅減除股利可抵減稅額」應如何課稅呢？重點：股利 8.5% 可抵減稅額，每戶上限 8 萬元，可退稅；所得稅法第 15 條第 4 項。<a href="https://www.etax.nat.gov.tw/etwmain/tax-info/understanding/tax-q-and-a/national/individual-income-tax/taxation-scope/which-income/YmDoYM2" target="_blank" rel="noopener">https://www.etax.nat.gov.tw/etwmain/tax-info/understanding/tax-q-and-a/national/individual-income-tax/taxation-scope/which-income/YmDoYM2</a></li>
+        <li id="ref6">財政部稅務入口網。1108 營利所得採「單一稅率分開計稅」應如何課稅呢？重點：全戶股利按 28% 分開計稅，不計入綜合所得總額；所得稅法第 15 條第 5 項。<a href="https://www.etax.nat.gov.tw/etwmain/tax-info/understanding/tax-q-and-a/national/individual-income-tax/taxation-scope/which-income/zZzO3re" target="_blank" rel="noopener">https://www.etax.nat.gov.tw/etwmain/tax-info/understanding/tax-q-and-a/national/individual-income-tax/taxation-scope/which-income/zZzO3re</a></li>
+        <li id="ref7">財政部稅務入口網。國稅節稅手冊・綜合所得稅篇「拾壹、最低稅負制」（更新 115-04-15）。重點：海外所得全戶達 100 萬元全數計入；基本稅額＝（基本所得額 − 750 萬元）× 20%；與一般所得稅額比較。<a href="https://www.etax.nat.gov.tw/etwmain/tax-info/understanding/tax-saving-manual/national/individual-income-tax/6xKrvGR" target="_blank" rel="noopener">https://www.etax.nat.gov.tw/etwmain/tax-info/understanding/tax-saving-manual/national/individual-income-tax/6xKrvGR</a></li>
+        <li id="ref8">勞動部勞工保險局。勞工退休金－個人自願提繳退休金。重點：每月工資 6% 範圍內自願提繳，當年度自薪資所得總額扣除；領取總額超過退職所得免稅額部分才課退職所得稅。<a href="https://www.bli.gov.tw/0108501.html" target="_blank" rel="noopener">https://www.bli.gov.tw/0108501.html</a></li>
+        <li id="ref9">勞動部勞工保險局（2026-01）。勞工自願提繳退休金不計入薪資所得課稅宣導。重點：勞工退休金條例第 14 條第 3 項；月薪 46,000 元、年薪 644,000 元自提 6% 全年 34,704 元之範例。<a href="https://events.bli.gov.tw/Activities/202601_05/" target="_blank" rel="noopener">https://events.bli.gov.tw/Activities/202601_05/</a></li>
+        <li id="ref10">勞動部（2026-11-20）。勞工退休金月提繳分級表（勞動福 3 字第 1150154418 號令，116 年 1 月 1 日生效）。重點：共 62 級，最高月提繳工資 150,000 元。<a href="https://www.bli.gov.tw/Files/26719" target="_blank" rel="noopener">https://www.bli.gov.tw/Files/26719</a></li>
+        <li id="ref11">勞動部勞工保險局。勞工保險 FAQ：老年給付要不要扣稅？重點：依所得稅法第 4 條第 1 項第 7 款，勞工保險給付免納所得稅。<a href="https://www.bli.gov.tw/0020097.html" target="_blank" rel="noopener">https://www.bli.gov.tw/0020097.html</a></li>
+        <li id="ref12">勞動部勞工保險局。勞工年滿 60 歲，年資滿 15 年，可擇領勞退新制月退休金。重點：未滿 15 年一次領；月退休金按季發給、核付後不能更改、未領餘額續參與收益分配。<a href="https://events.bli.gov.tw/Activities/202511_02/" target="_blank" rel="noopener">https://events.bli.gov.tw/Activities/202511_02/</a></li>
+        <li id="ref13">衛生福利部中央健康保險署。115 年投保單位（雇主）及保險對象補充保險費資料簡表。重點：費率 2.11%；股利單次給付達 2 萬元起扣，上限 1,000 萬元。<a href="https://www.nhi.gov.tw/ch/dl-10392-b1d1f21fddd64fa6ba3391b3c661db65-1.pdf" target="_blank" rel="noopener">https://www.nhi.gov.tw/ch/dl-10392-b1d1f21fddd64fa6ba3391b3c661db65-1.pdf</a></li>
+        <li id="ref14">財政部稅務入口網。外僑綜合所得稅「十七、累進稅率速算公式」（114 年度，更新 115-04-27）；財政部賦稅署 2024-11-28 公告 114 年度各項金額因 CPI 漲 2.29% 免予調整。重點：114 年度級距 59 萬／133 萬／266 萬／498 萬。<a href="https://www.etax.nat.gov.tw/etwmain/alien-tax-service/alien-individual-income-tax/Zv7zzqa" target="_blank" rel="noopener">https://www.etax.nat.gov.tw/etwmain/alien-tax-service/alien-individual-income-tax/Zv7zzqa</a>；<a href="https://www.dot.gov.tw/singlehtml/ch26?cntId=f55dca4144f54f7195a5ddfce4c08fbe" target="_blank" rel="noopener">https://www.dot.gov.tw/singlehtml/ch26?cntId=f55dca4144f54f7195a5ddfce4c08fbe</a></li>
+      </ol>
+    </div>
+  </div>
+</section>
+
+<section class="sec" style="padding-top:10px">
+  <div class="wrap">
+    <div class="disc">
+      <div class="in">
+        <h2>⚠ 重要聲明｜請先看這裡</h2>
+        <div class="first">本站資訊僅供參考，實際以財政部官方資料為準。</div>
+        <ul>
+          <li><b>僅供參考</b>：本頁是稅制規則的白話整理與示範試算，不構成稅務、投資或法律建議。</li>
+          <li><b>無任何推薦或行銷</b>：不推薦任何金融商品、投資標的或節稅方案。</li>
+          <li><b>資料時點</b>：資料以2026年11月底前公開資料為準，查核於2026年12月06日（另含財政部 2026-12-01 已發布之 116 年度公告）。稅法、金額每年可能調整。</li>
+          <li><b>以官方與專業為準</b>：實際稅額以財政部報稅軟體、國稅局核定及相關法規為準；勞退、勞保請以勞動部勞工保險局為準。</li>
+          <li><b>使用前查證</b>：計算器為簡化版、含示範假設，個人狀況不同，重要決定請洽國稅局或合格專業人士。</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <div class="trio">
+      <svg viewBox="0 0 120 130" aria-hidden="true"><use href="#sprout"/></svg>
+      <svg viewBox="0 0 120 110" aria-hidden="true"><use href="#bird"/></svg>
+      <svg viewBox="0 0 120 120" aria-hidden="true"><use href="#star"/></svg>
+    </div>
+    <div class="gold">每一次多懂一點，都是送給自己的小禮物。</div>
+    <div class="slog">12% 只用在超過的那一段；實際稅額以財政部官方資料為準</div>
+    <div><a href="https://www.gungho.idv.tw/KS/index.html">← 回共好小學堂</a></div>
+    <small>共好小學堂 ✦ 一起學習，一起共好</small>
+    <small>本頁插圖為原創 SVG 卡通繪製｜整理日期 2026-12-06</small>
+  </div>
+</footer>
+<button class="totop" id="totop" aria-label="回到頂端">↑</button>
+
+<script>
+(function(){
+  'use strict';
+  var $ = function(id){return document.getElementById(id);};
+  var fmt = function(n){return Math.round(n).toLocaleString('zh-TW');};
+  /* 115 年度（116 年度免予調整）*/
+  var R = {ex:101000, ex70:151500, std:136000, sal:227000, blc:220000, pen:894000};
+  var BR = [[610000,.05,0],[1380000,.12,42700],[2770000,.20,153100],[5190000,.30,430100],[Infinity,.40,949100]];
+  var COL = ['var(--mint)','var(--sky)','var(--orange)','var(--coral)','var(--grape)'];
+  function tax(n){ if(n<=0) return 0; for(var i=0;i<BR.length;i++){ if(n<=BR[i][0]) return n*BR[i][1]-BR[i][2]; } return 0; }
+  function bracketIdx(n){ for(var i=0;i<BR.length;i++){ if(n<=BR[i][0]) return i; } return 4; }
+  function val(id){ var v=parseFloat($(id).value); return isFinite(v)&&v>0?v:0; }
+
+  /* tabs */
+  var tabs = document.querySelectorAll('[role=tab]');
+  function selTab(t){
+    tabs.forEach(function(b){ var on=b===t; b.setAttribute('aria-selected',on?'true':'false'); b.tabIndex=on?0:-1; $(b.getAttribute('aria-controls')).classList.toggle('on',on); });
+  }
+  tabs.forEach(function(b,i){
+    b.addEventListener('click',function(){selTab(b);});
+    b.addEventListener('keydown',function(e){
+      if(e.key==='ArrowRight'||e.key==='ArrowLeft'){ var j=(i+(e.key==='ArrowRight'?1:-1)+tabs.length)%tabs.length; selTab(tabs[j]); tabs[j].focus(); e.preventDefault(); }
+    });
+  });
+
+  /* calculator */
+  var married = false;
+  var segBtns = document.querySelectorAll('#filing button');
+  function setFiling(m){
+    married = m;
+    segBtns.forEach(function(b){ b.classList.toggle('on', (b.getAttribute('data-v')==='2')===m); });
+    ['age2','sal2','pen2'].forEach(function(id){ $(id).disabled=!m; if(!m){ if($(id).type==='checkbox') $(id).checked=false; else $(id).value=0; } });
+    calc();
+  }
+  segBtns.forEach(function(b){ b.addEventListener('click',function(){ setFiling(b.getAttribute('data-v')==='2'); }); });
+
+  function calc(){
+    var n1 = 1 + (married?1:0);
+    var dep = Math.min(8,Math.floor(val('dep'))), dep70 = Math.min(4,Math.floor(val('dep70')));
+    var ex = ($('age1').checked?R.ex70:R.ex) + (married?($('age2').checked?R.ex70:R.ex):0) + dep*R.ex + dep70*R.ex70;
+    var std = married? R.std*2 : R.std;
+    var s1 = val('sal1'), s2 = married?val('sal2'):0;
+    var salDed = Math.min(s1,R.sal) + Math.min(s2,R.sal);
+    var p1 = Math.max(0,val('pen1')-R.pen), p2 = married?Math.max(0,val('pen2')-R.pen):0;
+    var oth = val('oth'), dv = val('div');
+    var gross = s1 + s2 + p1 + p2 + oth;
+    var persons = n1 + dep + dep70;
+    var blc = Math.max(0, R.blc*persons - (ex + std));
+    var raw = gross - ex - std - salDed - blc;
+    var net = Math.max(0, raw);
+    var tryN = parseFloat($('net-try').value)||0;
+    var usingTry = tryN>0;
+    if(usingTry){ net = tryN; raw = tryN; $('net-try-v').textContent = '目前使用你拉的淨額：'+fmt(tryN)+' 元（拉回 0 改用上面輸入）'; }
+    else { $('net-try-v').textContent = '拉動後會改用你指定的淨額（0 ＝ 不使用，改用上面輸入計算）'; }
+    $('o-gross').textContent = usingTry ? '（使用指定淨額）' : fmt(gross)+' 元';
+    $('o-ex').textContent = usingTry ? '–' : fmt(ex)+' 元';
+    $('o-ded').textContent = usingTry ? '–' : fmt(std+salDed)+' 元';
+    $('o-blc').textContent = usingTry ? '–' : fmt(blc)+' 元';
+    $('o-net').textContent = fmt(net)+' 元';
+    /* A: combined */
+    var netA = Math.max(0, raw + dv);
+    var credit = Math.min(dv*0.085, 80000);
+    var tA = tax(netA) - credit;
+    /* B: separate */
+    var tB = tax(net) + dv*0.28;
+    $('o-ta').textContent = (tA<0?'可能退 ':'')+fmt(Math.abs(tA))+' 元';
+    $('o-ta2').textContent = '股利併入後淨額 '+fmt(netA)+'，稅 '+fmt(tax(netA))+' − 抵減 '+fmt(credit);
+    $('o-tb').textContent = fmt(tB)+' 元';
+    $('o-tb2').textContent = '淨額稅 '+fmt(tax(net))+' ＋ 股利×28% '+fmt(dv*0.28);
+    $('o-A').classList.toggle('best', dv>0 && tA<=tB);
+    $('o-B').classList.toggle('best', dv>0 && tB<tA);
+    /* bar for combined net (or net when no dividend) */
+    var show = netA, scale = Math.max(show, 1400000);
+    var bar = $('o-bar'); bar.innerHTML='';
+    var prev = 0;
+    for(var i=0;i<BR.length;i++){
+      var top = Math.min(show, BR[i][0]); var seg = Math.max(0, top-prev);
+      if(seg>0){ var sp=document.createElement('span'); sp.style.width=(seg/scale*100)+'%'; sp.style.background=COL[i]; sp.title=(BR[i][1]*100)+'%：'+fmt(seg)+' 元'; bar.appendChild(sp); }
+      prev = BR[i][0]; if(show<=prev) break;
+    }
+    var bi = bracketIdx(show);
+    $('o-mr').textContent = show>0 ? (BR[bi][1]*100)+'%' : '尚未課稅';
+    $('o-mr').style.background = show>0 ? COL[bi] : '#fff';
+    $('o-plus').textContent = show>0 ? '再多 1 萬元淨所得，大約多繳 '+fmt(tax(show+10000)-tax(show))+' 元，不是整筆重算。' : '淨額為 0，表示扣完免稅額與扣除額後沒有應稅所得。';
+    var best = dv>0 ? Math.min(tA,tB) : tA;
+    $('o-eff').textContent = (show>0 && best>0) ? ('以較低的方案計，約占「淨額含股利」的 '+(best/show*100).toFixed(1)+'%（平均稅率）。'+(dv>0?'綠底為兩案中較低者，僅為算式比較。':'')) : (dv>0?'綠底為兩案中較低者，僅為算式比較。':'');
+  }
+  ['age1','age2','dep','dep70','sal1','sal2','pen1','pen2','div','oth'].forEach(function(id){ $(id).addEventListener('input',function(){ if($('net-try').value!=='0'){ $('net-try').value=0; } calc(); }); });
+  $('net-try').addEventListener('input',calc);
+  var PRESETS = {
+    a:{m:false,age1:false,age2:false,dep:0,dep70:0,sal1:900000,sal2:0,pen1:0,pen2:0,div:0,oth:0},
+    b:{m:true,age1:true,age2:true,dep:0,dep70:0,sal1:0,sal2:0,pen1:1000000,pen2:1000000,div:300000,oth:0},
+    c:{m:true,age1:false,age2:false,dep:0,dep70:0,sal1:1500000,sal2:1200000,pen1:0,pen2:0,div:2000000,oth:100000}
+  };
+  document.querySelectorAll('.preset button').forEach(function(b){
+    b.addEventListener('click',function(){
+      var p = PRESETS[b.getAttribute('data-p')];
+      $('net-try').value = 0;
+      setFiling(p.m);
+      $('age1').checked=p.age1; $('age2').checked=p.age2;
+      ['dep','dep70','sal1','sal2','pen1','pen2','div','oth'].forEach(function(k){ $(k).value=p[k]; });
+      calc();
+    });
+  });
+
+  /* pension tool */
+  function pcalc(){
+    var w = parseFloat($('pw').value), bm = parseFloat($('pb').value), oth = parseFloat($('po').value);
+    $('pw-v').textContent = fmt(w); $('po-v').textContent = fmt(oth);
+    var annual = w*(12+bm);
+    var base = Math.min(w,150000);
+    var html = '', t0 = null;
+    [0,0.03,0.06].forEach(function(r){
+      var c = base*r*12;
+      var salInc = annual - c;
+      var net = Math.max(0, salInc - Math.min(salInc,R.sal) + oth - R.ex - R.std);
+      var t = tax(net);
+      if(t0===null) t0 = t;
+      var save = t0 - t;
+      var cash = annual + oth - c - t;
+      var lockPct = Math.min(100, c/annual*100);
+      html += '<div><h4>自提 '+(r*100)+'%</h4>'+
+        '<div class="kv"><span>一年提繳</span><b>'+fmt(c)+'</b></div>'+
+        '<div class="kv"><span>綜所淨額</span><b>'+fmt(net)+'</b></div>'+
+        '<div class="kv"><span>應納稅額</span><b>'+fmt(t)+'</b></div>'+
+        '<div class="kv"><span>比 0% 少繳</span><b>'+fmt(save)+'</b></div>'+
+        '<div class="kv"><span>當年手上現金</span><b>'+fmt(cash)+'</b></div>'+
+        '<div class="kv"><span>邊際稅率</span><b>'+(net>0?(BR[bracketIdx(net)][1]*100)+'%':'0%')+'</b></div>'+
+        '<div class="lock" title="鎖到60歲的比例"><span style="width:'+lockPct.toFixed(1)+'%"></span></div></div>';
+    });
+    $('pcols').innerHTML = html;
+  }
+  ['pw','pb','po'].forEach(function(id){ $(id).addEventListener('input',pcalc); $(id).addEventListener('change',pcalc); });
+
+  /* checklist */
+  var KEY = 'gungho-ks-tax12-check';
+  var boxes = document.querySelectorAll('#cl input');
+  var saved = [];
+  try { saved = JSON.parse(localStorage.getItem(KEY)||'[]'); if(!Array.isArray(saved)) saved=[]; } catch(e){ saved=[]; }
+  boxes.forEach(function(b){ if(saved.indexOf(b.getAttribute('data-i'))>-1) b.checked=true; b.addEventListener('change',upd); });
+  function upd(){
+    var on=[]; boxes.forEach(function(b){ if(b.checked) on.push(b.getAttribute('data-i')); });
+    $('cl-n').textContent = on.length+' / '+boxes.length;
+    $('cl-bar').style.width = (on.length/boxes.length*100)+'%';
+    $('cl-cheer').style.display = on.length===boxes.length?'inline':'none';
+    try { localStorage.setItem(KEY, JSON.stringify(on)); } catch(e){}
+  }
+
+  /* quiz */
+  var Q = [
+    {q:'115 年度，小美的綜合所得淨額是 62 萬元。她的稅額大約是多少？', o:['74,400 元（62 萬全部 × 12%）','31,700 元（61 萬 × 5% ＋ 1 萬 × 12%）','31,000 元（62 萬全部 × 5%）'], a:1, e:'累進稅率只對超過 61 萬元的那 1 萬元用 12%：30,500 ＋ 1,200 ＝ 31,700 元。'},
+    {q:'「淨額 61 萬元」等於「年薪 61 萬元」嗎？', o:['是，兩個一樣','不是，淨額要先扣免稅額、扣除額等；單身只有薪資時，年薪約 107.4 萬元淨額才到 61 萬'], a:1, e:'610,000 ＋ 101,000 ＋ 136,000 ＋ 227,000 ＝ 1,074,000 元（115 年度、單身、標準扣除、示範假設）。'},
+    {q:'阿明 65 歲退休，領勞保老年年金，一年約 25 萬元。這筆錢要不要計入綜合所得？', o:['要，全部計入','不用，勞保給付依所得稅法免納所得稅','要，但先扣 89.4 萬元'], a:1, e:'勞保老年給付免稅；先扣 89.4 萬元的是勞退新制等「分期領退職所得」的規則。'},
+    {q:'關於「海外所得 100 萬元」，下列哪個說法正確？', o:['100 萬元以下是免稅額，超過的部分才課稅','全戶海外所得達 100 萬元，就要全數計入基本所得額；之後還有 750 萬元扣除額','750 萬元是海外所得的免稅額'], a:1, e:'100 萬元是「要不要計入」的門檻，達到就全數計入；750 萬元是整個基本所得額的扣除額，兩者都不是免稅額。'},
+    {q:'勞退自提 6% 最主要的取捨是什麼？', o:['當年少繳稅，但錢要到 60 歲才能領，流動性變差','完全沒有缺點','可以隨時領出來用'], a:0, e:'自提金額當年不計入薪資所得，但存在勞退專戶，要符合請領條件（年滿 60 歲）才能領。'}
+  ];
+  var qb = $('quizbox'), answered = 0, correct = 0;
+  Q.forEach(function(item,qi){
+    var d = document.createElement('div'); d.className='card qz';
+    var h = document.createElement('h3'); h.textContent = (qi+1)+'. '+item.q; d.appendChild(h);
+    var ops = document.createElement('div'); ops.className='opts';
+    var ex = document.createElement('div'); ex.className='exp';
+    item.o.forEach(function(t,oi){
+      var b = document.createElement('button'); b.type='button'; b.textContent = String.fromCharCode(65+oi)+'. '+t;
+      b.addEventListener('click',function(){
+        var all = ops.querySelectorAll('button');
+        all.forEach(function(x,xi){ x.disabled=true; if(xi===item.a) x.classList.add('right'); });
+        if(oi===item.a){ correct++; ex.textContent='✔ 答對了！'+item.e; } else { b.classList.add('wrong'); ex.textContent='✘ 正解是 '+String.fromCharCode(65+item.a)+'。'+item.e; }
+        ex.style.display='block'; answered++;
+        if(answered===Q.length){ var s=$('score'); s.style.display='block'; s.textContent='你答對 '+correct+' / '+Q.length+' 題'+(correct===Q.length?'，太厲害了！':'，再回頭看看樓梯圖就更清楚囉！'); }
+      });
+      ops.appendChild(b);
+    });
+    d.appendChild(ops); d.appendChild(ex); qb.appendChild(d);
+  });
+
+  /* to top */
+  var tt = $('totop');
+  window.addEventListener('scroll',function(){ tt.classList.toggle('show', window.scrollY>600); },{passive:true});
+  tt.addEventListener('click',function(){ window.scrollTo({top:0,behavior:'smooth'}); });
+
+  calc(); pcalc(); upd();
+})();
+</script>
+</body>
+</html>
