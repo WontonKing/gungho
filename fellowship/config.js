@@ -21,6 +21,7 @@ window.SITE_CONFIG = {
   notesHeading: "讀經筆記",
 
   notes: [
+{  title: "聖經中的家庭失序：從挪亞到大衛",  subtitle: "破碎的家，在神的恩典中被尋找、管教與更新",  url: "broken-families-bible/",},
 {  title: "看顧人的神：創世記第16章",  subtitle: "當人急著替神成就應許，神仍在曠野看見受苦的人",  url: "genesis-16-el-roi/",},
 {  title: "巴別塔事件研究報告",  subtitle: "從為自己求名，到萬民在羔羊面前同敬拜",  url: "tower-of-babel/",},
 {  title: "如果苦難沒有離開",  subtitle: "神的同在、主權，與在基督裡的永恆盼望",  url: "when-suffering-stays/",},
