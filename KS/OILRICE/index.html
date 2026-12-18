@@ -1,0 +1,926 @@
+<!DOCTYPE html>
+<html lang="zh-Hant-TW">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#2455c7">
+<title>煮飯加油，真的比較不升糖？｜共好小學堂</title>
+<meta name="description" content="煮飯加一點油、改用氣泡水，能讓白飯熱量減半、比較不升糖嗎？從直鏈澱粉-脂質複合物（RS5）講起，拆解椰子油熱量減半說法、人體試驗設計與矛盾證據，附熱量試算與在家四組盲測。">
+<link rel="canonical" href="https://www.gungho.idv.tw/KS/OILRICE/">
+<meta property="og:type" content="article">
+<meta property="og:title" content="煮飯加油，真的比較不升糖？｜共好小學堂">
+<meta property="og:description" content="椰子油煮飯熱量減半？用實際研究數字說清楚：澱粉結構、人體試驗設計、矛盾證據，附熱量試算與在家盲測清單。">
+<meta property="og:url" content="https://www.gungho.idv.tw/KS/OILRICE/">
+<meta property="og:site_name" content="共好小學堂">
+<meta property="og:locale" content="zh_TW">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 120 130'%3E%3Cpath d='M60 30 C44 10 22 14 20 26 C34 36 50 36 60 30Z' fill='%235ad6a4' stroke='%231f2a44' stroke-width='3'/%3E%3Cpath d='M60 24 C74 4 98 8 100 20 C86 32 70 32 60 24Z' fill='%237ee3b8' stroke='%231f2a44' stroke-width='3'/%3E%3Cellipse cx='60' cy='88' rx='40' ry='38' fill='%237ee3b8' stroke='%231f2a44' stroke-width='3.5'/%3E%3Ccircle cx='46' cy='84' r='5' fill='%231f2a44'/%3E%3Ccircle cx='74' cy='84' r='5' fill='%231f2a44'/%3E%3Cpath d='M52 98 Q60 106 68 98' stroke='%231f2a44' stroke-width='3' fill='none'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Huninn&family=Noto+Sans+TC:wght@400;500;700;900&display=swap" rel="stylesheet">
+<style>
+:root{
+  --blue:#2455c7; --blue-d:#173a8f; --blue-l:#e6eeff;
+  --sun:#ffc93c;  --sun-l:#fff5d6;
+  --coral:#ff6b6b; --coral-l:#ffe5e5;
+  --mint:#2bb88a; --mint-l:#dcf7ec;
+  --grape:#8a5cf6; --grape-l:#efe8ff;
+  --sky:#38b6ff;  --sky-l:#e0f4ff;
+  --orange:#ff9f43; --orange-l:#fff0e0;
+  --ink:#1f2a44; --ink-2:#4a5674; --line:#e3e8f3; --bg:#fffdf7;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;font-family:"Noto Sans TC",system-ui,sans-serif;font-size:17px;line-height:1.85;color:var(--ink);background:var(--bg)}
+h1,h2,h3,h4,.rd{font-family:"Huninn","Noto Sans TC",sans-serif;font-weight:400}
+a{color:var(--blue)}
+img,svg{max-width:100%}
+.wrap{max-width:1080px;margin:0 auto;padding:0 24px}
+.hl{background:linear-gradient(transparent 58%,var(--sun) 58%);padding:0 2px}
+.nw{white-space:nowrap}
+
+/* top bar */
+.topbar{position:sticky;top:0;z-index:50;background:rgba(255,253,247,.94);backdrop-filter:blur(6px);border-bottom:3px solid var(--ink)}
+.topbar .wrap{display:flex;align-items:center;gap:14px;height:64px}
+.brand{display:flex;align-items:center;gap:8px;text-decoration:none;color:var(--ink)}
+.brand svg{width:38px;height:42px}
+.brand b{font-family:Huninn,sans-serif;font-weight:400;font-size:20px;line-height:1.1;display:block}
+.brand small{font-size:10px;letter-spacing:.12em;color:var(--ink-2);display:block}
+.tnav{margin-left:auto;display:flex;gap:6px;align-items:center;flex-wrap:nowrap;overflow:hidden}
+.tnav a{font-size:14px;text-decoration:none;color:var(--ink);padding:4px 11px;border:2px solid var(--ink);border-radius:999px;background:#fff;white-space:nowrap}
+.tnav a:hover{background:var(--sun-l)}
+.tnav a.home{background:var(--blue);color:#fff}
+
+/* hero */
+.hero{position:relative;overflow:hidden;background:var(--blue-l);padding:56px 0 96px}
+.hero .c{position:absolute;border-radius:50%;opacity:.55}
+.hero .c1{width:320px;height:320px;background:var(--sun-l);top:-90px;right:-60px}
+.hero .c2{width:220px;height:220px;background:var(--mint-l);bottom:-40px;left:-60px}
+.hero .c3{width:140px;height:140px;background:var(--coral-l);top:40px;left:42%}
+.hero .wrap{position:relative;display:grid;grid-template-columns:1.1fr .9fr;gap:30px;align-items:center}
+.hero .wrap>*{min-width:0}
+.tag{display:inline-block;background:#fff;border:2px solid var(--ink);border-radius:999px;padding:2px 14px;font-size:15px;font-weight:700;box-shadow:0 3px 0 var(--ink)}
+.hero h1{font-size:46px;line-height:1.3;margin:18px 0 12px}
+.hero p.lead{font-size:19px;color:var(--ink-2);margin:0 0 22px}
+.btn{display:inline-block;text-decoration:none;font-weight:700;border:3px solid var(--ink);border-radius:16px;padding:10px 20px;margin:4px 8px 4px 0;box-shadow:0 4px 0 var(--ink);color:var(--ink);background:#fff;transition:transform .15s}
+.btn:hover{transform:translateY(-2px)}
+.btn.pri{background:var(--sun)}
+.heroart{position:relative}
+.heroart svg.main{width:100%;height:auto;display:block}
+.bubble{position:relative;background:#fff;border:3px solid var(--ink);border-radius:18px;padding:10px 14px;font-family:Huninn,sans-serif;font-size:16px;line-height:1.55;box-shadow:0 4px 0 var(--ink)}
+.heroart .bubble{position:absolute;top:0;left:4%;max-width:62%}
+.heroart .bubble:after{content:"";position:absolute;bottom:-14px;left:40px;border:12px solid transparent;border-top-color:var(--ink);border-bottom:0}
+.wave{position:absolute;left:0;right:0;bottom:-1px;width:100%;height:60px;display:block}
+.float{animation:float 4s ease-in-out infinite}
+.float.d2{animation-delay:1.2s}.float.d3{animation-delay:2.2s}
+@keyframes float{0%,100%{transform:translateY(0)}50%{transform:translateY(-8px)}}
+@media (prefers-reduced-motion:reduce){.float{animation:none}html{scroll-behavior:auto}}
+
+/* sections */
+section.sec{padding:64px 0;position:relative}
+section.alt-blue{background:linear-gradient(180deg,#fff,var(--blue-l))}
+section.alt-coral{background:linear-gradient(180deg,#fff,var(--coral-l))}
+section.alt-orange{background:linear-gradient(180deg,#fff,var(--orange-l))}
+section.alt-mint{background:linear-gradient(180deg,#fff,var(--mint-l))}
+section.alt-sky{background:linear-gradient(180deg,#fff,var(--sky-l))}
+section.alt-sun{background:linear-gradient(180deg,#fff,var(--sun-l))}
+section.alt-grape{background:linear-gradient(180deg,#fff,var(--grape-l))}
+.sh{display:flex;align-items:center;gap:16px;margin-bottom:24px}
+.num{flex:none;width:58px;height:58px;border:3px solid var(--ink);border-radius:16px;display:grid;place-items:center;font-family:Huninn,sans-serif;font-size:28px;color:#fff;transform:rotate(-6deg);box-shadow:0 4px 0 var(--ink)}
+.eyebrow{font-size:13px;letter-spacing:.18em;color:var(--ink-2);font-weight:700;text-transform:uppercase}
+.sh h2{font-size:32px;line-height:1.3;margin:0}
+.card{background:#fff;border:3px solid var(--ink);border-radius:22px;padding:22px 24px;box-shadow:0 5px 0 var(--ink);min-width:0}
+.grid2{display:grid;grid-template-columns:1fr 1fr;gap:20px}
+.grid3{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+.grid2>*,.grid3>*{min-width:0}
+.dash{border:0;border-top:3px dashed var(--line);margin:28px 0}
+.note{font-size:14.5px;color:var(--ink-2)}
+.src{display:inline-block;font-size:12.5px;line-height:1.4;text-decoration:none;background:var(--blue-l);color:var(--blue-d);border:1.5px solid var(--blue);border-radius:999px;padding:0 8px;margin:0 2px;vertical-align:2px;white-space:nowrap}
+.src:hover{background:var(--sun-l)}
+
+/* talk */
+.talk{display:flex;gap:16px;align-items:flex-start;margin:14px 0}
+.talk svg{flex:none;width:78px;height:84px}
+.talk .bubble{flex:1;min-width:0}
+.talk .bubble:before{content:"";position:absolute;left:-14px;top:24px;border:10px solid transparent;border-right-color:var(--ink);border-left:0}
+.talk.r{flex-direction:row-reverse}
+.talk.r .bubble:before{left:auto;right:-14px;border-right:0;border-left:10px solid var(--ink);border-top:10px solid transparent;border-bottom:10px solid transparent}
+.warnline{background:var(--coral-l);border-left:6px solid var(--coral);border-radius:12px;padding:10px 14px;margin-top:12px;font-weight:500}
+
+/* mechanism cards */
+.mech{position:relative;padding-top:34px}
+.mech .badge{position:absolute;top:-16px;left:18px;background:var(--sun);border:3px solid var(--ink);border-radius:999px;padding:2px 14px;font-family:Huninn,sans-serif;box-shadow:0 3px 0 var(--ink)}
+.mech .icon{width:100px;height:100px;display:block;margin:0 auto 6px}
+.mech h3{margin:4px 0 6px;font-size:21px;text-align:center}
+.mech p{margin:0 0 10px}
+.mech .bt{font-weight:700;border-top:2px dashed var(--line);padding-top:10px;margin:0}
+
+/* story */
+.story{background:var(--grape-l);border:3px solid var(--grape);border-radius:22px;padding:22px 24px;display:grid;grid-template-columns:110px 1fr;gap:18px;align-items:start}
+.story>*{min-width:0}
+.story svg{width:110px;height:auto}
+.story h3{margin:0 0 6px;color:#5b34c9;font-size:22px}
+.story ul{margin:6px 0 0;padding-left:1.2em}
+.limit{background:#fff;border:2px dashed var(--grape);border-radius:14px;padding:10px 14px;margin-top:12px;font-size:15.5px}
+
+/* big numbers */
+.bign{text-align:center}
+.bign .n{font-family:Huninn,sans-serif;font-size:44px;line-height:1.1;color:var(--blue-d)}
+.bign .n small{font-size:20px}
+.bign .lab{font-weight:700;margin:6px 0}
+.bign p{text-align:left;font-size:15.5px;margin:6px 0 0}
+
+/* calculator */
+.calc{display:grid;grid-template-columns:1fr 1.15fr;gap:22px}
+.calc>*{min-width:0}
+.calc label{display:block;font-weight:700;margin-top:12px}
+.calc input[type=range]{width:100%;accent-color:var(--orange)}
+.calc .val{font-family:Huninn,sans-serif;font-size:20px;color:var(--orange)}
+.barrow{margin:12px 0}
+.barrow .bl{display:flex;justify-content:space-between;gap:10px;font-size:15px;font-weight:500}
+.barrow .bt2{height:22px;border:2.5px solid var(--ink);border-radius:999px;background:#fff;overflow:hidden;margin-top:4px}
+.barrow .bf{height:100%;border-radius:999px;transition:width .35s}
+.result{background:var(--orange-l);border:3px solid var(--ink);border-radius:18px;padding:12px 16px;margin-top:12px;font-weight:500}
+.demo{display:inline-block;background:var(--sun-l);border:2px solid var(--ink);border-radius:8px;font-size:13px;padding:0 8px;font-weight:700}
+
+/* tabs */
+.tabs{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:16px}
+.tabs button{font:inherit;font-size:15.5px;font-weight:700;border:3px solid var(--ink);background:#fff;border-radius:14px;padding:6px 14px;cursor:pointer;box-shadow:0 3px 0 var(--ink);color:var(--ink)}
+.tabs button[aria-selected=true]{background:var(--mint);color:#fff}
+.tabpanel{display:none}
+.tabpanel.on{display:block}
+.dtable{display:grid;grid-template-columns:130px 1fr;border:2.5px solid var(--ink);border-radius:16px;overflow:hidden;margin:10px 0}
+.dtable>div{padding:8px 12px;border-bottom:1.5px solid var(--line);min-width:0}
+.dtable>div:nth-child(odd){background:var(--mint-l);font-weight:700}
+.dtable>div:nth-last-child(-n+2){border-bottom:0}
+.lv{display:inline-block;font-size:13px;font-weight:700;border-radius:999px;padding:0 10px;border:2px solid var(--ink);margin-right:6px}
+.lv.vitro{background:var(--sky-l)}.lv.small{background:var(--sun-l)}.lv.rct{background:var(--mint-l)}.lv.sr{background:var(--grape-l)}.lv.news{background:var(--coral-l)}
+
+/* ladder */
+.ladder{display:flex;flex-direction:column;gap:8px}
+.step{display:grid;grid-template-columns:44px 1fr;gap:12px;align-items:center;border:3px solid var(--ink);border-radius:16px;padding:8px 14px;background:#fff}
+.step>*{min-width:0}
+.step .sn{width:40px;height:40px;border-radius:50%;border:3px solid var(--ink);display:grid;place-items:center;font-family:Huninn,sans-serif;font-size:18px}
+.step b{display:block}
+.step span{font-size:15px;color:var(--ink-2)}
+.step.here{box-shadow:6px 6px 0 var(--sun)}
+
+/* can vs cannot */
+.cvs{display:grid;grid-template-columns:1fr 1fr;border:3px solid var(--ink);border-radius:22px;overflow:hidden;background:#fff}
+.cvs>div{padding:14px 18px;min-width:0}
+.cvs .hd{font-family:Huninn,sans-serif;font-size:21px;color:#fff;text-align:center}
+.cvs .hd.ok{background:var(--mint)}.cvs .hd.no{background:var(--coral)}
+.cvs .cell{border-top:2px dashed var(--line)}
+.cvs .cell.ok{background:#f6fffb}.cvs .cell.no{background:#fff8f8;border-left:2px solid var(--line)}
+.cvs .hd.no{border-left:2px solid var(--ink)}
+
+/* checklist */
+.ck{display:flex;gap:12px;align-items:flex-start;background:#fff;border:3px solid var(--ink);border-radius:16px;padding:10px 14px;margin:8px 0;cursor:pointer;box-shadow:0 3px 0 var(--ink)}
+.ck input{position:absolute;opacity:0;pointer-events:none}
+.ck .box{flex:none;width:28px;height:28px;border:3px solid var(--ink);border-radius:8px;background:#fff;display:grid;place-items:center;font-weight:900;color:#fff;margin-top:2px}
+.ck input:checked + .box{background:var(--mint)}
+.ck input:checked + .box:after{content:"✓"}
+.ck input:focus-visible + .box{outline:3px solid var(--blue);outline-offset:2px}
+.prog{height:26px;border:3px solid var(--ink);border-radius:999px;background:#fff;overflow:hidden;margin:10px 0 4px}
+.prog i{display:block;height:100%;width:0;background:repeating-linear-gradient(45deg,var(--mint) 0 12px,#5ad6a4 12px 24px);transition:width .3s}
+.cheer{display:none;background:var(--mint-l);border:3px solid var(--mint);border-radius:16px;padding:10px 14px;font-weight:700;margin-top:8px}
+.cheer.on{display:block}
+.groups{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin:12px 0}
+.groups>div{border:3px solid var(--ink);border-radius:16px;padding:10px;text-align:center;background:#fff;min-width:0}
+.groups b{font-family:Huninn,sans-serif;font-size:26px;display:block}
+
+/* quiz */
+.q{margin-bottom:18px}
+.q h3{font-size:19px;margin:0 0 8px}
+.opts{display:grid;gap:8px}
+.opts button{font:inherit;text-align:left;border:3px solid var(--ink);border-radius:14px;background:#fff;padding:8px 14px;cursor:pointer;color:var(--ink)}
+.opts button:hover:not(:disabled){background:var(--sun-l)}
+.opts button.right{background:var(--mint-l);border-color:var(--mint)}
+.opts button.wrong{background:var(--coral-l);border-color:var(--coral)}
+.opts button:disabled{cursor:default}
+.fb{display:none;margin-top:8px;border-radius:12px;padding:8px 12px;font-size:15.5px}
+.fb.on{display:block}
+.fb.ok{background:var(--mint-l)}.fb.ng{background:var(--coral-l)}
+.score{display:none;text-align:center;font-family:Huninn,sans-serif;font-size:22px;background:var(--sun);border:3px solid var(--ink);border-radius:18px;padding:12px;box-shadow:0 4px 0 var(--ink)}
+.score.on{display:block}
+
+/* refs */
+.refs ol{padding-left:1.4em;margin:0}
+.refs li{margin-bottom:12px;font-size:15.5px;line-height:1.7;scroll-margin-top:80px}
+.refs li:target{background:var(--sun-l);border-radius:8px}
+.refs .one{display:block;color:var(--ink-2);font-size:14.5px}
+
+/* disclaimer */
+.disc{background:var(--coral);border:4px solid var(--ink);border-radius:24px;padding:8px;box-shadow:0 6px 0 var(--ink)}
+.disc .in{border:3px dashed #fff;border-radius:18px;padding:18px 22px;color:#fff}
+.disc h2{margin:0 0 10px;font-size:26px}
+.disc .first{background:#fff;color:#d62828;font-weight:900;border-radius:10px;padding:8px 12px;margin-bottom:10px}
+.disc ul{margin:0;padding-left:1.2em}
+.disc li{margin:4px 0}
+.disc a{color:#fff}
+
+/* footer */
+footer{background:var(--blue-d);color:#fff;padding:44px 0 30px;text-align:center}
+footer .trio{display:flex;justify-content:center;gap:18px;margin-bottom:10px}
+footer .trio svg{width:74px;height:80px}
+footer .gold{font-family:Huninn,sans-serif;font-size:22px;margin:6px 0}
+footer .slogan{display:inline-block;background:var(--sun);color:var(--ink);font-weight:700;border-radius:999px;padding:4px 16px;margin:10px 0}
+footer a{color:#fff}
+footer small{display:block;opacity:.85;margin-top:10px}
+#toTop{position:fixed;right:18px;bottom:18px;width:52px;height:52px;border-radius:50%;border:3px solid var(--ink);background:var(--sun);font-size:24px;font-weight:900;cursor:pointer;box-shadow:0 4px 0 var(--ink);display:none;z-index:60;color:var(--ink)}
+#toTop.on{display:block}
+
+@media (max-width:820px){
+  .wrap{padding:0 16px}
+  .tnav a:not(.home){display:none}
+  .brand b{font-size:17px}
+  .hero{padding:34px 0 80px}
+  .hero .wrap{grid-template-columns:1fr}
+  .hero h1{font-size:33px}
+  .grid2,.grid3,.calc,.story{grid-template-columns:1fr}
+  .story svg{width:90px}
+  .sh h2{font-size:25px}
+  .num{width:48px;height:48px;font-size:23px}
+  .dtable{grid-template-columns:1fr}
+  .dtable>div:nth-child(odd){border-bottom:0}
+  .groups{grid-template-columns:1fr 1fr}
+  .cvs{grid-template-columns:1fr 1fr}
+  .cvs>div{padding:10px 10px;font-size:15px}
+  .talk svg{width:58px;height:64px}
+  .bign .n{font-size:36px}
+}
+</style>
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+<defs>
+<symbol id="sprout" viewBox="0 0 120 130">
+  <path d="M60 52 C60 38 60 30 60 22" stroke="#2bb88a" stroke-width="5" stroke-linecap="round" fill="none"/>
+  <path d="M60 30 C44 10 22 14 20 26 C34 36 50 36 60 30Z" fill="#5ad6a4" stroke="#1f2a44" stroke-width="3"/>
+  <path d="M60 24 C74 4 98 8 100 20 C86 32 70 32 60 24Z" fill="#7ee3b8" stroke="#1f2a44" stroke-width="3"/>
+  <ellipse cx="60" cy="88" rx="40" ry="38" fill="#7ee3b8" stroke="#1f2a44" stroke-width="3.5"/>
+  <circle cx="46" cy="84" r="5" fill="#1f2a44"/><circle cx="74" cy="84" r="5" fill="#1f2a44"/>
+  <circle cx="47.5" cy="82.5" r="1.6" fill="#fff"/><circle cx="75.5" cy="82.5" r="1.6" fill="#fff"/>
+  <ellipse cx="36" cy="96" rx="7" ry="4" fill="#ff9aa2" opacity=".8"/><ellipse cx="84" cy="96" rx="7" ry="4" fill="#ff9aa2" opacity=".8"/>
+  <path d="M52 98 Q60 106 68 98" stroke="#1f2a44" stroke-width="3" fill="none" stroke-linecap="round"/>
+</symbol>
+<symbol id="bird" viewBox="0 0 120 110">
+  <path d="M22 60 L6 50 L14 66Z" fill="#2455c7" stroke="#1f2a44" stroke-width="3" stroke-linejoin="round"/>
+  <ellipse cx="60" cy="60" rx="42" ry="38" fill="#38b6ff" stroke="#1f2a44" stroke-width="3.5"/>
+  <ellipse cx="64" cy="72" rx="26" ry="20" fill="#e0f4ff"/>
+  <path d="M40 58 C30 70 34 84 50 82 C52 72 50 64 40 58Z" fill="#2455c7" stroke="#1f2a44" stroke-width="3" stroke-linejoin="round"/>
+  <path d="M52 24 C50 12 62 10 64 22" fill="#2455c7" stroke="#1f2a44" stroke-width="3"/>
+  <circle cx="74" cy="50" r="5.5" fill="#1f2a44"/><circle cx="75.6" cy="48.4" r="1.8" fill="#fff"/>
+  <path d="M96 54 L112 60 L96 66Z" fill="#ffb020" stroke="#1f2a44" stroke-width="3" stroke-linejoin="round"/>
+  <ellipse cx="82" cy="64" rx="6" ry="3.5" fill="#ff9aa2" opacity=".8"/>
+  <path d="M52 98 v8 M68 98 v8" stroke="#ff9f43" stroke-width="4" stroke-linecap="round"/>
+</symbol>
+<symbol id="star" viewBox="0 0 120 120">
+  <path d="M60 8 L74 42 L110 44 L82 66 L92 102 L60 82 L28 102 L38 66 L10 44 L46 42Z" fill="#ffc93c" stroke="#1f2a44" stroke-width="3.5" stroke-linejoin="round"/>
+  <circle cx="50" cy="56" r="4.5" fill="#1f2a44"/><circle cx="70" cy="56" r="4.5" fill="#1f2a44"/>
+  <circle cx="51.2" cy="54.8" r="1.4" fill="#fff"/><circle cx="71.2" cy="54.8" r="1.4" fill="#fff"/>
+  <path d="M53 66 Q60 72 67 66" stroke="#1f2a44" stroke-width="3" fill="none" stroke-linecap="round"/>
+  <ellipse cx="42" cy="64" rx="5" ry="3" fill="#ff9aa2" opacity=".8"/><ellipse cx="78" cy="64" rx="5" ry="3" fill="#ff9aa2" opacity=".8"/>
+</symbol>
+<!-- 飯碗 -->
+<symbol id="ricebowl" viewBox="0 0 120 110">
+  <path d="M26 50 C26 26 94 26 94 50Z" fill="#fff" stroke="#1f2a44" stroke-width="3.5" stroke-linejoin="round"/>
+  <circle cx="44" cy="40" r="3" fill="#e3e8f3"/><circle cx="60" cy="34" r="3" fill="#e3e8f3"/><circle cx="76" cy="40" r="3" fill="#e3e8f3"/><circle cx="54" cy="44" r="2.5" fill="#e3e8f3"/><circle cx="68" cy="45" r="2.5" fill="#e3e8f3"/>
+  <path d="M14 50 H106 C104 78 86 94 60 94 C34 94 16 78 14 50Z" fill="#ff9f43" stroke="#1f2a44" stroke-width="3.5" stroke-linejoin="round"/>
+  <path d="M44 94 h32 v8 h-32z" fill="#ff9f43" stroke="#1f2a44" stroke-width="3" stroke-linejoin="round"/>
+  <circle cx="48" cy="68" r="4.5" fill="#1f2a44"/><circle cx="72" cy="68" r="4.5" fill="#1f2a44"/>
+  <circle cx="49.3" cy="66.7" r="1.4" fill="#fff"/><circle cx="73.3" cy="66.7" r="1.4" fill="#fff"/>
+  <ellipse cx="38" cy="77" rx="6" ry="3.5" fill="#ff9aa2" opacity=".8"/><ellipse cx="82" cy="77" rx="6" ry="3.5" fill="#ff9aa2" opacity=".8"/>
+  <path d="M53 78 Q60 84 67 78" stroke="#1f2a44" stroke-width="3" fill="none" stroke-linecap="round"/>
+</symbol>
+<!-- 油瓶 -->
+<symbol id="oilbottle" viewBox="0 0 100 130">
+  <path d="M40 8 h20 v16 h-20z" fill="#2bb88a" stroke="#1f2a44" stroke-width="3" stroke-linejoin="round"/>
+  <path d="M38 24 h24 l4 14 C80 46 82 58 82 70 V112 C82 120 76 124 70 124 H30 C24 124 18 120 18 112 V70 C18 58 20 46 34 38Z" fill="#ffc93c" stroke="#1f2a44" stroke-width="3.5" stroke-linejoin="round"/>
+  <path d="M26 72 H74 V104 H26Z" fill="#fff5d6" stroke="#1f2a44" stroke-width="3" stroke-linejoin="round"/>
+  <circle cx="40" cy="84" r="4" fill="#1f2a44"/><circle cx="60" cy="84" r="4" fill="#1f2a44"/>
+  <circle cx="41.2" cy="82.8" r="1.3" fill="#fff"/><circle cx="61.2" cy="82.8" r="1.3" fill="#fff"/>
+  <ellipse cx="32" cy="93" rx="5" ry="3" fill="#ff9aa2" opacity=".8"/><ellipse cx="68" cy="93" rx="5" ry="3" fill="#ff9aa2" opacity=".8"/>
+  <path d="M44 94 Q50 99 56 94" stroke="#1f2a44" stroke-width="3" fill="none" stroke-linecap="round"/>
+</symbol>
+<!-- 氣泡水瓶 -->
+<symbol id="sodabottle" viewBox="0 0 100 130">
+  <path d="M40 6 h20 v12 h-20z" fill="#ff6b6b" stroke="#1f2a44" stroke-width="3" stroke-linejoin="round"/>
+  <path d="M38 18 h24 v10 C76 36 78 48 78 60 V114 C78 120 74 124 68 124 H32 C26 124 22 120 22 114 V60 C22 48 24 36 38 28Z" fill="#e0f4ff" stroke="#1f2a44" stroke-width="3.5" stroke-linejoin="round"/>
+  <circle cx="36" cy="104" r="4" fill="#fff" stroke="#38b6ff" stroke-width="2.5"/><circle cx="62" cy="96" r="5" fill="#fff" stroke="#38b6ff" stroke-width="2.5"/><circle cx="48" cy="112" r="3" fill="#fff" stroke="#38b6ff" stroke-width="2.5"/><circle cx="58" cy="50" r="3.5" fill="#fff" stroke="#38b6ff" stroke-width="2.5"/>
+  <circle cx="40" cy="74" r="4" fill="#1f2a44"/><circle cx="60" cy="74" r="4" fill="#1f2a44"/>
+  <circle cx="41.2" cy="72.8" r="1.3" fill="#fff"/><circle cx="61.2" cy="72.8" r="1.3" fill="#fff"/>
+  <ellipse cx="32" cy="83" rx="5" ry="3" fill="#ff9aa2" opacity=".8"/><ellipse cx="68" cy="83" rx="5" ry="3" fill="#ff9aa2" opacity=".8"/>
+  <path d="M44 84 Q50 89 56 84" stroke="#1f2a44" stroke-width="3" fill="none" stroke-linecap="round"/>
+</symbol>
+<!-- 螺旋包油（直鏈澱粉-脂質複合物示意） -->
+<symbol id="helix" viewBox="0 0 120 120">
+  <circle cx="60" cy="60" r="56" fill="#efe8ff"/>
+  <path d="M22 60 C30 30 40 30 46 60 S62 90 70 60 S86 30 98 60" fill="none" stroke="#8a5cf6" stroke-width="7" stroke-linecap="round"/>
+  <path d="M22 60 C30 90 40 90 46 60 S62 30 70 60 S86 90 98 60" fill="none" stroke="#2455c7" stroke-width="7" stroke-linecap="round" opacity=".55"/>
+  <path d="M16 60 H104" stroke="#ffb020" stroke-width="6" stroke-linecap="round" stroke-dasharray="2 9"/>
+  <circle cx="104" cy="60" r="7" fill="#ffc93c" stroke="#1f2a44" stroke-width="3"/>
+</symbol>
+<!-- 澱粉顆粒膨脹 -->
+<symbol id="granule" viewBox="0 0 120 120">
+  <circle cx="60" cy="60" r="56" fill="#e0f4ff"/>
+  <ellipse cx="38" cy="62" rx="14" ry="12" fill="#fff" stroke="#1f2a44" stroke-width="3"/>
+  <path d="M56 62 h12 m-5 -5 l5 5 l-5 5" stroke="#1f2a44" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+  <ellipse cx="90" cy="62" rx="20" ry="18" fill="#fff5d6" stroke="#1f2a44" stroke-width="3" stroke-dasharray="5 4"/>
+  <path d="M30 34 q4 -8 8 0 q4 8 8 0" stroke="#38b6ff" stroke-width="3" fill="none" stroke-linecap="round"/>
+  <path d="M80 30 q4 -8 8 0 q4 8 8 0" stroke="#38b6ff" stroke-width="3" fill="none" stroke-linecap="round"/>
+</symbol>
+<!-- 冰箱/冷卻 -->
+<symbol id="cool" viewBox="0 0 120 120">
+  <circle cx="60" cy="60" r="56" fill="#dcf7ec"/>
+  <rect x="34" y="20" width="52" height="80" rx="10" fill="#fff" stroke="#1f2a44" stroke-width="3.5"/>
+  <path d="M34 50 H86" stroke="#1f2a44" stroke-width="3"/>
+  <path d="M76 30 v10 M76 60 v14" stroke="#1f2a44" stroke-width="3.5" stroke-linecap="round"/>
+  <path d="M52 74 l0 -14 m-6 4 l12 6 m-12 0 l12 -6" stroke="#38b6ff" stroke-width="3" stroke-linecap="round"/>
+</symbol>
+<!-- 試管 -->
+<symbol id="tube" viewBox="0 0 120 120">
+  <circle cx="60" cy="60" r="56" fill="#e0f4ff"/>
+  <path d="M48 18 h24 M52 18 V86 C52 96 68 96 68 86 V18" fill="#fff" stroke="#1f2a44" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M52 60 H68 V86 C68 96 52 96 52 86Z" fill="#8a5cf6" opacity=".7"/>
+  <circle cx="58" cy="72" r="2.5" fill="#fff"/><circle cx="63" cy="80" r="2" fill="#fff"/>
+</symbol>
+<!-- 天秤 -->
+<symbol id="scale" viewBox="0 0 120 120">
+  <circle cx="60" cy="60" r="56" fill="#fff0e0"/>
+  <path d="M60 24 V92 M40 96 H80 M28 38 H92" stroke="#1f2a44" stroke-width="4" stroke-linecap="round"/>
+  <path d="M28 38 L16 66 H40Z M92 38 L80 60 H104Z" fill="#ffc93c" stroke="#1f2a44" stroke-width="3" stroke-linejoin="round"/>
+  <circle cx="60" cy="24" r="6" fill="#ff6b6b" stroke="#1f2a44" stroke-width="3"/>
+</symbol>
+</defs>
+</svg>
+
+<header class="topbar">
+  <div class="wrap">
+    <a class="brand" href="../index.html" aria-label="回共好小學堂首頁">
+      <svg aria-hidden="true"><use href="#sprout"/></svg>
+      <span><b>共好小學堂</b><small>GROW &amp; LEARN TOGETHER</small></span>
+    </a>
+    <nav class="tnav" aria-label="章節">
+      <a href="#s1">澱粉結構</a>
+      <a href="#s2">熱量減半？</a>
+      <a href="#s3">人體試驗</a>
+      <a href="#s5">能說不能說</a>
+      <a href="#s7">在家實驗</a>
+      <a href="#quiz">小測驗</a>
+      <a class="home" href="../index.html">← 回小學堂</a>
+    </nav>
+  </div>
+</header>
+
+<section class="hero" id="top">
+  <span class="c c1"></span><span class="c c2"></span><span class="c c3"></span>
+  <div class="wrap">
+    <div>
+      <span class="tag">✦ 醫療新知小知識</span>
+      <h1>煮飯<span class="hl nw">加油，</span>真的比較<span class="hl nw">不升糖？</span></h1>
+      <p class="lead">網路說：煮飯加一匙椰子油、再冰一晚，熱量能少一半；也有人說改用氣泡水煮，飯更香更Q。我們把澱粉結構、試驗設計跟矛盾的數字攤開來，一起看清楚哪些能說、哪些還不能說。</p>
+      <a class="btn pri" href="#s1">開始認識 →</a>
+      <a class="btn" href="#calc">直接跳熱量試算</a>
+    </div>
+    <div class="heroart">
+      <div class="bubble">「熱量減半」是推估，<br>實測只差幾大卡喔！</div>
+      <svg class="main" viewBox="0 0 440 340" role="img" aria-label="小芽、藍鳥、星星和飯碗、油瓶、氣泡水瓶站在一起">
+        <ellipse cx="220" cy="300" rx="200" ry="30" fill="#dcf7ec"/>
+        <g class="float"><use href="#oilbottle" x="20" y="90" width="70" height="92"/></g>
+        <g class="float d2"><use href="#sodabottle" x="350" y="80" width="70" height="92"/></g>
+        <use href="#ricebowl" x="160" y="150" width="130" height="120"/>
+        <use href="#sprout" x="60" y="190" width="100" height="108"/>
+        <use href="#bird" x="290" y="200" width="100" height="92"/>
+        <g class="float d3"><use href="#star" x="250" y="100" width="60" height="60"/></g>
+      </svg>
+    </div>
+  </div>
+  <svg class="wave" viewBox="0 0 1440 60" preserveAspectRatio="none" aria-hidden="true"><path d="M0 30 C240 60 480 0 720 30 S1200 60 1440 30 V60 H0Z" fill="#fffdf7"/></svg>
+</section>
+
+<section class="sec" id="s0">
+  <div class="wrap">
+    <div class="sh"><div class="num" style="background:var(--blue)">★</div><div><div class="eyebrow">Key points</div><h2>先說重點</h2></div></div>
+    <div class="talk">
+      <svg aria-hidden="true"><use href="#sprout"/></svg>
+      <div class="bubble">米飯加熱時澱粉會吸水膨脹（糊化）；放涼後一部分會重新排好（回凝）。油裡的脂肪酸也可能鑽進直鏈澱粉的螺旋裡，變成比較難消化的「直鏈澱粉-脂質複合物」，學界把它叫做第五型抗性澱粉（RS5）。這些在試管裡都看得到。<a class="src" href="#ref1">參考 1</a><a class="src" href="#ref4">參考 4</a></div>
+    </div>
+    <div class="talk r">
+      <svg aria-hidden="true"><use href="#bird"/></svg>
+      <div class="bubble">「椰子油煮飯熱量減半」來自 2015 年一場學術會議的口頭發表，當時還沒有人體試驗，50–60% 是研究者的推估。後來真的拿椰子油飯給人吃的試驗，量到的抗性澱粉一碗大約只多 2.5 公克，兩碗飯的熱量幾乎一樣。<a class="src" href="#ref6">參考 6</a><a class="src" href="#ref5">參考 5</a></div>
+    </div>
+    <div class="talk">
+      <svg aria-hidden="true"><use href="#star"/></svg>
+      <div class="bubble">加油的人體試驗都很小（15–32 人）、多半只看一餐後兩三個小時，有些結果只在「次群組」才顯著；氣泡水煮飯則找不到可靠的人體或標準化盲測研究。<a class="src" href="#ref8">參考 8</a><a class="src" href="#ref9">參考 9</a>
+        <div class="warnline">要分清楚：「飯後血糖曲線低一點」≠「熱量少一半」≠「能減重或治療糖尿病」。油本身就有熱量，有用藥的人別因為換食譜就自己調藥。</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="sec alt-coral" id="s1">
+  <div class="wrap">
+    <div class="sh"><div class="num" style="background:var(--coral)">1</div><div><div class="eyebrow">Starch structure</div><h2>一粒米裡的澱粉，怎麼變身？</h2></div></div>
+    <p>米的澱粉主要有兩種：一條長長、比較直的<b>直鏈澱粉</b>（amylose），和分支很多、像樹枝的<b>支鏈澱粉</b>（amylopectin）。消化酵素最喜歡「鬆開、泡軟」的澱粉；排得越緊、越被包住，就越難切開。被小腸消化不掉、跑到大腸給細菌發酵的那部分，叫做<b>抗性澱粉</b>（resistant starch, RS）。</p>
+    <div class="grid3" style="margin-top:28px">
+      <div class="card mech">
+        <span class="badge">機制 1</span>
+        <svg class="icon" aria-hidden="true"><use href="#granule"/></svg>
+        <h3>加熱：糊化</h3>
+        <p>米加水加熱，澱粉顆粒吸水膨脹、原本的結晶結構被打散，酵素很容易下手，這也是白飯升糖快的原因之一。研究中把米澱粉加油加熱後，原本的結晶度都被破壞了。<a class="src" href="#ref1">參考 1</a></p>
+        <p class="bt">剛煮好的熱飯，是最好消化的狀態。</p>
+      </div>
+      <div class="card mech">
+        <span class="badge">機制 2</span>
+        <svg class="icon" aria-hidden="true"><use href="#cool"/></svg>
+        <h3>放涼：回凝（RS3）</h3>
+        <p>冷卻時直鏈澱粉和支鏈澱粉的長枝會重新纏成雙螺旋、把水擠出去，形成第三型抗性澱粉。第一型糖尿病試驗的作者就是用這個原理解釋冷飯。<a class="src" href="#ref11">參考 11</a></p>
+        <p class="bt">冷飯這段已在另一個單元詳細講過，本頁只簡述。</p>
+      </div>
+      <div class="card mech">
+        <span class="badge">機制 3</span>
+        <svg class="icon" aria-hidden="true"><use href="#helix"/></svg>
+        <h3>加油：脂質複合物（RS5）</h3>
+        <p>直鏈澱粉會捲成單股螺旋，中間是疏水的空洞，脂肪酸的長尾巴可以鑽進去，形成「V 型」結晶的直鏈澱粉-脂質複合物，也就是 RS5。<a class="src" href="#ref1">參考 1</a><a class="src" href="#ref4">參考 4</a></p>
+        <p class="bt">前提是要有直鏈澱粉：糯米幾乎沒有，所以幾乎包不住油。</p>
+      </div>
+    </div>
+
+    <hr class="dash">
+    <h3 style="font-size:23px;margin:0 0 10px">試管裡看到什麼？三篇實驗室研究</h3>
+    <div class="grid3">
+      <div class="card">
+        <span class="lv vitro">試管／體外</span>
+        <h4 style="margin:8px 0 4px;font-size:19px">棕櫚油 × 四種米澱粉</h4>
+        <p style="margin:0">華南理工大學等團隊把黑米、糙米、白米、糯米的<b>澱粉</b>跟棕櫚油一起加熱。和油結合的脂質量：黑米、糙米約 2.5%，白米 1.5%，糯米只有 0.5%。X 光繞射看到 V 型峰變高、體外消化變慢、抗性澱粉變多；糯米效果最小。<a class="src" href="#ref1">參考 1</a></p>
+        <p class="note">限制：用的是萃取出的澱粉，不是整粒米飯；沒有人體血糖數據。</p>
+      </div>
+      <div class="card">
+        <span class="lv vitro">試管／體外</span>
+        <h4 style="margin:8px 0 4px;font-size:19px">四種油、三個時間點</h4>
+        <p style="margin:0">印度農業研究院用白米、黑米、紅米，搭配印度酥油、椰子油、初榨椰子油、米糠油，在煮前、煮時、煮後加入。效果最好的是<b>米糠油在煮的時候加入紅米</b>（複合指數 28.67%、抗性澱粉 2.26%），不是椰子油。<a class="src" href="#ref2">參考 2</a></p>
+        <p class="note">重點：油的種類、加的時機、米種都會改變結果。</p>
+      </div>
+      <div class="card">
+        <span class="lv vitro">試管／體外</span>
+        <h4 style="margin:8px 0 4px;font-size:19px">植物油 vs. 酥油、什麼時候加</h4>
+        <p style="margin:0">新加坡團隊比較白米、紅米，用植物油或酥油，在「先炒生米再煮」「煮時加」「煮好再拌炒」三種時間點加入。白米的消化性受「加油時機」影響、不太受「油種」影響；紅米加酥油釋出的葡萄糖最少。作者也寫明：要確定對血糖的影響，還得做人體試驗。<a class="src" href="#ref3">參考 3</a></p>
+      </div>
+    </div>
+    <div class="talk" style="margin-top:22px">
+      <svg aria-hidden="true"><use href="#bird"/></svg>
+      <div class="bubble">2026 年一篇針對米製品 RS5 的系統性文獻回顧整理後認為：高直鏈澱粉的米、某些脂質和多酚有利 RS5 生成，合併處理（例如加油再冷卻）比單一處理效果大；RS5 多的米製品在<b>體外</b>消化較慢、估算升糖指數較低。但它整理的大多是食品實驗室研究。<a class="src" href="#ref4">參考 4</a></div>
+    </div>
+  </div>
+</section>
+
+<section class="sec alt-orange" id="s2">
+  <div class="wrap">
+    <div class="sh"><div class="num" style="background:var(--orange)">2</div><div><div class="eyebrow">Fact check</div><h2>「加椰子油，熱量減半」怎麼來的？</h2></div></div>
+    <div class="story">
+      <svg viewBox="0 0 120 130" aria-hidden="true"><use href="#oilbottle"/></svg>
+      <div>
+        <h3>2015 年：一場會議發表，被新聞放大</h3>
+        <p style="margin:0">2015 年 3 月，斯里蘭卡化學科學學院的團隊在美國化學會（ACS）第 249 屆全國會議上發表：<a class="src" href="#ref6">參考 6</a></p>
+        <ul>
+          <li>篩選 38 種斯里蘭卡米。</li>
+          <li>做法：滾水裡先加 1 茶匙椰子油，再放半杯米，小火煮約 40 分鐘（或滾煮 20–25 分鐘），然後冷藏 12 小時。</li>
+          <li>傳統（非強化）米的抗性澱粉增加約 10 倍。</li>
+          <li>團隊推估：「如果用最適合的米種處理，<b>可能</b>減少約 50–60% 熱量」。</li>
+          <li>新聞稿自己也說：下一步才要做人體試驗。</li>
+        </ul>
+        <div class="limit"><b>推論限制：</b>這是學術會議的發表與新聞稿，不是經過同儕審查的期刊論文；「熱量減半」是推估，不是在人身上量到的數字。</div>
+      </div>
+    </div>
+
+    <h3 style="font-size:23px;margin:30px 0 12px">後來真的量了：抗性澱粉多了，但熱量幾乎沒變</h3>
+    <div class="grid3">
+      <div class="card bign">
+        <div class="n">1.44→3.98<small> 公克</small></div>
+        <div class="lab">每 200 公克飯的抗性澱粉</div>
+        <p>斯里蘭卡兒童試驗：每 100 公克米加 3 公克椰子油煮、冷藏 12 小時再微波。抗性澱粉多了約 2.5 公克（約 2.8 倍，不是 10 倍）。<a class="src" href="#ref5">參考 5</a></p>
+      </div>
+      <div class="card bign">
+        <div class="n">197.4 vs 199.8<small> 大卡</small></div>
+        <div class="lab">同一碗（200 公克）的熱量</div>
+        <p>同一篇論文的營養成分表：一般飯 197.4 大卡、椰子油飯 199.8 大卡，作者把三份餐設計成「等熱量」。椰子油飯並沒有少一半。<a class="src" href="#ref5">參考 5</a></p>
+      </div>
+      <div class="card bign">
+        <div class="n">0.65→1.39<small> 公克</small></div>
+        <div class="lab">每 100 公克乾重的抗性澱粉</div>
+        <p>2026 年泰國茉莉香米實驗：壓力鍋煮、加初榨椰子油、冷藏 24 小時再冷凍。加椰子油約變 2 倍；再加檸檬酸和香蘭葉汁可到 2.08 公克。<a class="src" href="#ref12">參考 12</a></p>
+      </div>
+    </div>
+
+    <div class="card" id="calc" style="margin-top:28px;scroll-margin-top:80px">
+      <h3 style="margin:0 0 4px;font-size:23px">🧮 熱量帳本小試算 <span class="demo">示範假設</span></h3>
+      <p class="note" style="margin:0 0 6px">用兒童試驗量到的數字估算：一般飯每公克約 0.99 大卡（197.4 ÷ 200）；加椰子油冷藏後，每公克飯多出約 0.0127 公克抗性澱粉（2.54 ÷ 200）。我們<b>故意用最寬鬆的假設</b>：多出來的抗性澱粉完全不被吸收、每公克省下 4 大卡。油每公克約 9 大卡。不同米種、做法結果會不同，這只是幫你抓數量級。</p>
+      <div class="calc">
+        <div>
+          <label for="rg">這碗飯的重量：<span class="val" id="rgv">200</span> 公克</label>
+          <input type="range" id="rg" min="100" max="400" step="10" value="200">
+          <label for="og">這碗飯分到的油：<span class="val" id="ogv">1.5</span> 公克</label>
+          <input type="range" id="og" min="0" max="10" step="0.5" value="1.5">
+          <p class="note">參考：網路食譜 300 公克米加 5 毫升油（約 4.5 公克），等於每 100 公克生米約 1.5 公克油；兒童試驗是每 100 公克生米 3 公克。一碗飯實際分到多少，要看一鍋煮幾碗。</p>
+        </div>
+        <div>
+          <div class="barrow"><div class="bl"><span>一般白飯熱量</span><span id="b0t">197 大卡</span></div><div class="bt2"><div class="bf" id="b0" style="background:var(--sky)"></div></div></div>
+          <div class="barrow"><div class="bl"><span>網路說法：少一半</span><span id="b1t">−99 大卡</span></div><div class="bt2"><div class="bf" id="b1" style="background:var(--coral)"></div></div></div>
+          <div class="barrow"><div class="bl"><span>依實測抗性澱粉，最多省</span><span id="b2t">−10 大卡</span></div><div class="bt2"><div class="bf" id="b2" style="background:var(--mint)"></div></div></div>
+          <div class="barrow"><div class="bl"><span>油本身加進來</span><span id="b3t">+14 大卡</span></div><div class="bt2"><div class="bf" id="b3" style="background:var(--orange)"></div></div></div>
+          <div class="result" id="calcOut" aria-live="polite"></div>
+        </div>
+      </div>
+    </div>
+    <div class="talk r" style="margin-top:20px">
+      <svg aria-hidden="true"><use href="#star"/></svg>
+      <div class="bubble">就算用最寬鬆的假設，抗性澱粉最多省下約 5% 的熱量；加進去的油，常常就把這一點點補回來了。「熱量減半」離實測數字很遠。</div>
+    </div>
+  </div>
+</section>
+
+<section class="sec alt-mint" id="s3">
+  <div class="wrap">
+    <div class="sh"><div class="num" style="background:var(--mint)">3</div><div><div class="eyebrow">Human trials</div><h2>拿給人吃的試驗，怎麼做的？</h2></div></div>
+    <p>點下面的頁籤，看每個試驗的「誰、幾人、怎麼做、看多久、結果、限制」。</p>
+    <div class="tabs" role="tablist" aria-label="人體試驗">
+      <button role="tab" id="t1" aria-controls="p1" aria-selected="true">椰子油｜兒童</button>
+      <button role="tab" id="t2" aria-controls="p2" aria-selected="false">芥花油乳化｜日本</button>
+      <button role="tab" id="t3" aria-controls="p3" aria-selected="false">米糠油乳化｜日本</button>
+      <button role="tab" id="t4" aria-controls="p4" aria-selected="false">MCT 油拌飯</button>
+      <button role="tab" id="t5" aria-controls="p5" aria-selected="false">冷飯（對照）</button>
+    </div>
+    <div class="card">
+      <div class="tabpanel on" role="tabpanel" id="p1" aria-labelledby="t1">
+        <span class="lv small">小型交叉試驗（非隨機）</span>
+        <div class="dtable">
+          <div>誰</div><div>斯里蘭卡 20 位 10–14 歲肥胖、無糖尿病的兒童（12 男 8 女）</div>
+          <div>怎麼做</div><div>單盲、<b>非隨機</b>交叉：每人依固定順序吃三餐，各隔一週。①一般飯 ②椰子油飯 ③椰子油飯加扁豆；都是前一天煮好、冷藏 12 小時再微波</div>
+          <div>看多久</div><div>每餐吃完後 3 小時抽血</div>
+          <div>結果</div><div>椰子油飯的血糖增幅曲線下面積比一般飯低（p&lt;0.01），胰島素也較低；飽足感、GLP-1、PYY 沒有差別。奇怪的是，加了扁豆的那餐血糖反而比一般飯高</div>
+          <div>限制</div><div>人數少、非隨機、固定順序可能有「順序效應」；只看單餐；扁豆餐的抗性澱粉沒有實測（疫情關閉實驗室），是用文獻推估</div>
+        </div>
+        <p class="note" style="margin:0">兩組飯都經過冷藏，所以比的是「冷藏飯有加油 vs. 沒加油」，不是「熱飯 vs. 冷飯」。<a class="src" href="#ref5">參考 5</a></p>
+      </div>
+      <div class="tabpanel" role="tabpanel" id="p2" aria-labelledby="t2" hidden>
+        <span class="lv rct">隨機雙盲交叉試驗</span>
+        <div class="dtable">
+          <div>誰</div><div>17 位日本成年男性</div>
+          <div>怎麼做</div><div>雙盲、安慰劑對照、交叉：150 公克越光米飯，一份正常煮，一份加入 18 毫克溶血卵磷脂＋1.8 公克芥花油（做成乳化液）一起煮</div>
+          <div>看多久</div><div>吃完後 30、45、60、90、120 分鐘抽血</div>
+          <div>結果</div><div><b>全部 17 人：血糖、胰島素、三酸甘油酯都沒有顯著差異。</b>只有挑出 BMI ≥ 22 的 11 人另外分析時，30 分鐘血糖較低（p＝0.041）</div>
+          <div>限制</div><div>人數少、只有男性；主要結果是陰性，正面結果來自次群組；作者多來自生產乳化劑的食品公司</div>
+        </div>
+        <p class="note" style="margin:0"><a class="src" href="#ref7">參考 7</a></p>
+      </div>
+      <div class="tabpanel" role="tabpanel" id="p3" aria-labelledby="t3" hidden>
+        <span class="lv small">單臂開放試驗</span>
+        <div class="dtable">
+          <div>誰</div><div>29 位日本男性先吃一般盒裝飯做篩選，排除 14 人後留下 15 人（平均 59 歲、BMI 25）</div>
+          <div>怎麼做</div><div>單臂、開放（大家都知道吃的是哪一種）：200 公克盒裝越光米飯，比較一般飯和加入米糠油乳化液的飯（油脂約占飯重 0.6%，每份多約 1.2 公克油）</div>
+          <div>看多久</div><div>30、60、120 分鐘抽血，加連續血糖機</div>
+          <div>結果</div><div><b>全部 15 人：血糖沒有顯著差異</b>，只有 60 分鐘胰島素較高。挑出 HbA1c ≥ 5.6% 的 9 人、或胰島素分泌指數偏低的 11 人時，血糖高峰較低</div>
+          <div>限制</div><div>非隨機、未盲、人數少、只有男性；兩份飯的熱量是 296 vs. 306 大卡（加油的反而多 10 大卡）；作者多為食品公司研發人員</div>
+        </div>
+        <p class="note" style="margin:0">另一個小地方：論文內文寫加油的飯體外「最終水解率較低」，但表格數字是 93.8%（一般）對 102.5%（加油），方向看起來相反，讀者很難判斷。<a class="src" href="#ref8">參考 8</a></p>
+      </div>
+      <div class="tabpanel" role="tabpanel" id="p4" aria-labelledby="t4" hidden>
+        <span class="lv small">受試者內比較（實用型）</span>
+        <div class="dtable">
+          <div>誰</div><div>32 位日本健康成人</div>
+          <div>怎麼做</div><div>不同早上各吃一次：150 公克盒裝飯＋8 公克魚味噌；另一次在吃之前<b>拌入 12 公克 MCT 油</b>（中鏈三酸甘油酯）。兩餐可利用碳水都是 56.8 公克</div>
+          <div>看多久</div><div>用連續血糖機每 15 分鐘記錄，共 120 分鐘</div>
+          <div>結果</div><div>拌 MCT 油那餐 45、60、75 分鐘的血糖較低，120 分鐘增幅曲線下面積也較低；飽足感沒差，但<b>好吃程度評分較低</b></div>
+          <div>限制</div><div>不是一起煮，是飯煮好才拌油，所以主要不是靠 RS5；12 公克油約多 100 大卡；健康人、只看一餐</div>
+        </div>
+        <p class="note" style="margin:0">這提醒我們：一餐裡「有沒有油」本身就可能讓血糖曲線變平，不一定跟澱粉結構有關。<a class="src" href="#ref9">參考 9</a></p>
+      </div>
+      <div class="tabpanel" role="tabpanel" id="p5" aria-labelledby="t5" hidden>
+        <span class="lv rct">隨機單盲交叉試驗 ×2</span>
+        <div class="dtable">
+          <div>健康成人</div><div>印尼 15 位健康成人：剛煮好的飯 vs. 冷藏 24 小時再加熱的飯。冷藏飯抗性澱粉 1.65 vs. 0.64 公克／100 公克；血糖曲線下面積 125 vs. 152（p＝0.047）<a class="src" href="#ref10">參考 10</a></div>
+          <div>第一型糖尿病</div><div>波蘭 32 位用胰島素幫浦的病人：同樣比較新鮮飯與冷藏 24 小時再加熱的飯。冷藏飯血糖增幅中位數 2.7 vs. 3.9 mmol/L；但打同樣的胰島素劑量，3 小時內發生低血糖的人 12 位（38%）vs. 3 位（9%）<a class="src" href="#ref11">參考 11</a></div>
+          <div>延伸閱讀</div><div>冷飯、抗性澱粉與剩飯保存，請看小學堂〈<a href="../COLDRICE/">隔夜冷飯，真的比較不升糖？</a>〉</div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="sec alt-sky" id="s4">
+  <div class="wrap">
+    <div class="sh"><div class="num" style="background:var(--sky)">4</div><div><div class="eyebrow">Mixed evidence</div><h2>矛盾的地方，跟統計數字白話</h2></div></div>
+    <div class="grid2">
+      <div class="card bign">
+        <div class="n">p＝0.047</div>
+        <div class="lab">剛好跨過門檻</div>
+        <p><b>p 值</b>是「如果其實沒差別，碰巧看到這麼大差異的機率」。習慣上小於 0.05 叫「顯著」。印尼冷飯試驗只有 15 人，p＝0.047 剛好過線，再多幾個人或少幾個人結果可能就不同。<a class="src" href="#ref10">參考 10</a></p>
+      </div>
+      <div class="card bign">
+        <div class="n">17 人→11 人</div>
+        <div class="lab">次群組分析</div>
+        <p>兩個日本乳化油試驗，全部受試者都<b>沒有</b>顯著差異，是挑出部分人（BMI ≥ 22、HbA1c ≥ 5.6%）才看到。切越多組，越容易「碰巧」出現一組顯著，所以次群組結果只能當線索，要另外設計試驗驗證。<a class="src" href="#ref7">參考 7</a><a class="src" href="#ref8">參考 8</a></p>
+      </div>
+      <div class="card bign">
+        <div class="n">0.64 vs 7.52<small> 公克</small></div>
+        <div class="lab">同樣是「新鮮白飯」的抗性澱粉</div>
+        <p>印尼試驗量到每 100 公克 0.64 公克，波蘭試驗量到 7.52 公克，差了十倍以上。米種和檢驗方法不同，不同實驗室的抗性澱粉數字<b>不能直接比</b>，「增加幾倍」也要看起點。<a class="src" href="#ref10">參考 10</a><a class="src" href="#ref11">參考 11</a></p>
+      </div>
+      <div class="card bign">
+        <div class="n">38% vs 9%</div>
+        <div class="lab">血糖低一點，不一定比較安全</div>
+        <p><b>曲線下面積（AUC）</b>是把飯後血糖曲線底下的面積加起來，代表整體升多少。波蘭試驗冷藏飯的面積較小，但打同樣胰島素時，低血糖從 9% 變成 38%。對用胰島素或會引起低血糖藥物的人，「少吸收一點碳水」可能變成風險。<a class="src" href="#ref11">參考 11</a></p>
+      </div>
+    </div>
+    <div class="talk" style="margin-top:22px">
+      <svg aria-hidden="true"><use href="#sprout"/></svg>
+      <div class="bubble"><b>交叉試驗</b>是同一個人輪流吃兩種飯，自己跟自己比，所以 15–32 人就能做；<b>隨機</b>是用抽籤決定先吃哪一種，<b>盲</b>是不讓人知道吃的是哪一種。兒童椰子油試驗非隨機、米糠油試驗沒有盲，這些都會讓結果比較不可靠。<a class="src" href="#ref5">參考 5</a><a class="src" href="#ref8">參考 8</a></div>
+    </div>
+  </div>
+</section>
+
+<section class="sec alt-sun" id="s5">
+  <div class="wrap">
+    <div class="sh"><div class="num" style="background:var(--sun);color:var(--ink)">5</div><div><div class="eyebrow">Evidence ladder</div><h2>證據走到哪一階？能說 vs. 不能說</h2></div></div>
+    <div class="grid2">
+      <div>
+        <h3 style="margin:0 0 10px;font-size:21px">煮飯加油的證據階梯</h3>
+        <div class="ladder">
+          <div class="step"><div class="sn" style="background:var(--grape-l)">6</div><div><b>長期隨機對照試驗、統合分析</b><span>吃好幾週到幾個月，看 HbA1c、體重：目前<b>沒有</b></span></div></div>
+          <div class="step"><div class="sn" style="background:var(--mint-l)">5</div><div><b>單餐隨機交叉試驗</b><span>芥花油乳化 17 人：整體無差異<a class="src" href="#ref7">參考 7</a></span></div></div>
+          <div class="step here"><div class="sn" style="background:var(--sun)">4</div><div><b>單餐非隨機或開放試驗</b><span>椰子油兒童 20 人、米糠油 15 人、MCT 32 人：大多停在這裡<a class="src" href="#ref5">參考 5</a><a class="src" href="#ref9">參考 9</a></span></div></div>
+          <div class="step"><div class="sn" style="background:var(--sky-l)">3</div><div><b>食品實驗室研究的系統性回顧</b><span>RS5 回顧，以體外資料為主<a class="src" href="#ref4">參考 4</a></span></div></div>
+          <div class="step"><div class="sn" style="background:var(--sky-l)">2</div><div><b>試管消化實驗</b><span>棕櫚油、椰子油、米糠油、酥油<a class="src" href="#ref1">參考 1</a><a class="src" href="#ref2">參考 2</a><a class="src" href="#ref3">參考 3</a><a class="src" href="#ref12">參考 12</a></span></div></div>
+          <div class="step"><div class="sn" style="background:var(--coral-l)">1</div><div><b>會議發表、新聞稿</b><span>「熱量減半」推估<a class="src" href="#ref6">參考 6</a></span></div></div>
+        </div>
+      </div>
+      <div>
+        <h3 style="margin:0 0 10px;font-size:21px">對照卡</h3>
+        <div class="cvs">
+          <div class="hd ok">✓ 目前能說</div><div class="hd no">✗ 還不能說</div>
+          <div class="cell ok">油和直鏈澱粉在試管裡會形成複合物，讓澱粉消化變慢</div>
+          <div class="cell no">每一鍋加了油的家常白飯，升糖指數都會變低</div>
+          <div class="cell ok">小型單餐試驗中，有些加油的飯讓飯後血糖曲線低一點</div>
+          <div class="cell no">加油煮飯能減重、降 HbA1c 或治療糖尿病</div>
+          <div class="cell ok">實測到的抗性澱粉增加，一碗大約只有幾公克</div>
+          <div class="cell no">椰子油煮飯熱量減半</div>
+          <div class="cell ok">油的種類、加入時機、米種、冷藏與否都會影響結果</div>
+          <div class="cell no">椰子油一定比其他油有效（試管研究最佳的反而是米糠油）</div>
+          <div class="cell ok">氣泡水的二氧化碳加熱會跑掉</div>
+          <div class="cell no">氣泡水能讓飯更香、去陳米味或更健康</div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="sec alt-blue" id="s6">
+  <div class="wrap">
+    <div class="sh"><div class="num" style="background:var(--blue)">6</div><div><div class="eyebrow">Sparkling water</div><h2>那氣泡水呢？</h2></div></div>
+    <div class="grid2">
+      <div class="card">
+        <svg viewBox="0 0 100 130" style="width:80px;float:right;margin-left:10px" aria-hidden="true"><use href="#sodabottle"/></svg>
+        <h3 style="margin:0 0 6px;font-size:21px">流傳的做法</h3>
+        <p style="margin:0">一份流傳的食譜建議：約兩杯米（300 公克）、2–2.2 杯無糖氣泡水、5 毫升沙拉油一起煮，說可以讓飯更香、更有光澤、口感更好、血糖更穩；白米、糙米、雜糧再各自調整浸泡時間。</p>
+        <p class="note">這是可以自己試試看的食譜，不是驗證過的健康處方。</p>
+      </div>
+      <div class="card">
+        <h3 style="margin:0 0 6px;font-size:21px">目前知道的</h3>
+        <ul style="margin:0;padding-left:1.2em">
+          <li>氣泡水裡的二氧化碳一加熱就會跑掉，可能讓煮的條件跟清水不一樣。</li>
+          <li>我們在 PubMed 沒找到直接、可靠的人體試驗或標準化盲測，證實氣泡水能加快米粒吸水、去除陳米味，或對健康有好處。</li>
+          <li>氣泡水的酸度、米芯滲透速度這些說法，也還查不到可核對的數據。</li>
+          <li>「油膜鎖水」要量成品的含水量才知道，不能當定論。</li>
+        </ul>
+      </div>
+    </div>
+    <div class="talk r" style="margin-top:20px">
+      <svg aria-hidden="true"><use href="#bird"/></svg>
+      <div class="bubble">不用特地買昂貴的特殊水。想知道自己家的飯會不會比較好吃，下一節教你做一個公平的家庭小實驗！</div>
+    </div>
+  </div>
+</section>
+
+<section class="sec alt-mint" id="s7">
+  <div class="wrap">
+    <div class="sh"><div class="num" style="background:var(--mint)">7</div><div><div class="eyebrow">Try at home</div><h2>在家做四組盲測：好不好吃，自己比</h2></div></div>
+    <div class="groups">
+      <div><b style="color:var(--blue)">A</b>一般水<br>不加油</div>
+      <div><b style="color:var(--orange)">B</b>一般水<br>加少量油</div>
+      <div><b style="color:var(--sky)">C</b>無糖氣泡水<br>不加油</div>
+      <div><b style="color:var(--coral)">D</b>無糖氣泡水<br>加少量油</div>
+    </div>
+    <p>這是比<b>口感和香氣</b>的實驗，不是測血糖。照下面的清單一步步勾，進度會存在你自己的瀏覽器裡。</p>
+    <div id="cklist">
+      <label class="ck"><input type="checkbox" data-k="c1"><span class="box"></span><span>四組用<b>同一批米、同一台電鍋、同樣米重和水量</b>（只改「水的種類」和「有沒有加油」）</span></label>
+      <label class="ck"><input type="checkbox" data-k="c2"><span class="box"></span><span>記下每組炊煮<b>前後重量</b>（看含水量有沒有差）</span></label>
+      <label class="ck"><input type="checkbox" data-k="c3"><span class="box"></span><span>請家人幫忙把四碗飯<b>貼上代號</b>，品嚐的人不知道哪碗是哪組</span></label>
+      <label class="ck"><input type="checkbox" data-k="c4"><span class="box"></span><span>每碗分別打分：<b>香氣、軟硬、黏度、光澤</b></span></label>
+      <label class="ck"><input type="checkbox" data-k="c5"><span class="box"></span><span>剩飯<b>盡快冷卻、冷藏</b>，下一餐充分加熱後再比一次「隔餐口感」</span></label>
+      <label class="ck"><input type="checkbox" data-k="c6"><span class="box"></span><span>糙米、雜糧依包裝、鍋具和家人咀嚼需求調整水量；浸泡時間當起點，不是唯一標準</span></label>
+    </div>
+    <div class="prog" aria-hidden="true"><i id="ckbar"></i></div>
+    <div><b id="ckn">0 / 6</b> <span class="note">（勾選只存在你自己的瀏覽器）</span></div>
+    <div class="cheer" id="ckcheer">🎉 完成了！把四組分數攤開來比，就是你們家專屬的煮飯答案，也是很好的跨代廚房活動。</div>
+  </div>
+</section>
+
+<section class="sec alt-grape" id="s8">
+  <div class="wrap">
+    <div class="sh"><div class="num" style="background:var(--grape)">8</div><div><div class="eyebrow">Safety &amp; mindset</div><h2>安全提醒與吃飯的心態</h2></div></div>
+    <div class="grid3">
+      <div class="card">
+        <svg viewBox="0 0 120 120" style="width:84px;display:block;margin:0 auto" aria-hidden="true"><use href="#scale"/></svg>
+        <h3 style="text-align:center;margin:6px 0;font-size:20px">看整餐，不只看一招</h3>
+        <p style="margin:0">影響血糖最大的還是<b>總碳水量</b>和整餐搭配。油仍然提供熱量：每公克約 9 大卡，加多了反而吃進更多。</p>
+      </div>
+      <div class="card">
+        <svg viewBox="0 0 120 120" style="width:84px;display:block;margin:0 auto" aria-hidden="true"><use href="#tube"/></svg>
+        <h3 style="text-align:center;margin:6px 0;font-size:20px">有用藥的人要小心</h3>
+        <p style="margin:0">用胰島素或會引起低血糖的藥物時，換飯的做法可能讓吸收的碳水變少。冷藏飯試驗中低血糖明顯增加。<a class="src" href="#ref11">參考 11</a> 不要因為換食譜就自己調藥，先跟醫師、營養師或衛教師討論。</p>
+      </div>
+      <div class="card">
+        <svg viewBox="0 0 120 120" style="width:84px;display:block;margin:0 auto" aria-hidden="true"><use href="#cool"/></svg>
+        <h3 style="text-align:center;margin:6px 0;font-size:20px">剩飯照規矩</h3>
+        <p style="margin:0">剩飯宜盡快冷卻、冷藏，吃之前充分加熱，不要室溫久放。冷飯有抗性澱粉，不是延長保存的理由。詳見〈<a href="../COLDRICE/">隔夜冷飯，真的比較不升糖？</a>〉。</p>
+      </div>
+    </div>
+    <div class="talk" style="margin-top:22px">
+      <svg aria-hidden="true"><use href="#star"/></svg>
+      <div class="bubble">吃飯不必變成血糖焦慮。帶著節制、感恩、珍惜食物的心，好好吃一碗飯，不必把某一種煮法神化。</div>
+    </div>
+  </div>
+</section>
+
+<section class="sec" id="quiz">
+  <div class="wrap">
+    <div class="sh"><div class="num" style="background:var(--coral)">?</div><div><div class="eyebrow">Quiz</div><h2>小測驗：考考自己</h2></div></div>
+    <div id="quizbox"></div>
+    <div class="score" id="score" aria-live="polite"></div>
+  </div>
+</section>
+
+<section class="sec alt-blue refs" id="sources">
+  <div class="wrap">
+    <div class="sh"><div class="num" style="background:var(--blue)">✎</div><div><div class="eyebrow">References</div><h2>參考資料</h2></div></div>
+    <div class="card">
+      <ol>
+        <li id="ref1">Farooq AM, Dhital S, Li C, Zhang B, Huang Q. Effects of palm oil on structural and in vitro digestion properties of cooked rice starches. <i>Int J Biol Macromol</i>. 2018;107(Pt A):1080-1085. doi:<a href="https://doi.org/10.1016/j.ijbiomac.2017.09.089" target="_blank" rel="noopener">10.1016/j.ijbiomac.2017.09.089</a>｜<a href="https://pubmed.ncbi.nlm.nih.gov/28947222/" target="_blank" rel="noopener">PMID 28947222</a><span class="one">四種米澱粉加棕櫚油：形成 V 型直鏈澱粉-脂質複合物，體外消化變慢；糯米幾乎不形成。</span></li>
+        <li id="ref2">Krishnan V, Mondal D, Bollinedi H, et al. Cooking fat types alter the inherent glycaemic response of niche rice varieties through resistant starch (RS) formation. <i>Int J Biol Macromol</i>. 2020;162:1668-1681. doi:<a href="https://doi.org/10.1016/j.ijbiomac.2020.07.265" target="_blank" rel="noopener">10.1016/j.ijbiomac.2020.07.265</a>｜<a href="https://pubmed.ncbi.nlm.nih.gov/32771516/" target="_blank" rel="noopener">PMID 32771516</a><span class="one">四種油 × 三個加入時間點的體外研究；米糠油煮時加入紅米效果最大。</span></li>
+        <li id="ref3">Kaur B, Ranawana V, Teh AL, Henry CJK. The glycemic potential of white and red rice affected by oil type and time of addition. <i>J Food Sci</i>. 2015;80(10):H2316-H2321. doi:<a href="https://doi.org/10.1111/1750-3841.13070" target="_blank" rel="noopener">10.1111/1750-3841.13070</a>｜<a href="https://pubmed.ncbi.nlm.nih.gov/26352188/" target="_blank" rel="noopener">PMID 26352188</a><span class="one">白米消化性受加油時機影響；作者指出需要人體試驗確認。</span></li>
+        <li id="ref4">Fong HY, Mohsin AZ, Shukri R, et al. A systematic literature review on resistant starch type 5 (RS5) in rice products: formation factors, approaches to enhancement and impact on starch digestibility. <i>Food Chem</i>. 2026;533(Pt 1):151780. doi:<a href="https://doi.org/10.1016/j.foodchem.2026.151780" target="_blank" rel="noopener">10.1016/j.foodchem.2026.151780</a>｜<a href="https://pubmed.ncbi.nlm.nih.gov/42981948/" target="_blank" rel="noopener">PMID 42981948</a><span class="one">米製品 RS5 系統性回顧：高直鏈澱粉、特定脂質與多酚有利生成，合併處理效果較大。</span></li>
+        <li id="ref5">Suntharesan J, Atapattu N, Jasinghe E, et al. Acute postprandial gut hormone, leptin, glucose and insulin responses to resistant starch in obese children: a single blind crossover study. <i>Arch Dis Child</i>. 2023;108(1):47-52. doi:<a href="https://doi.org/10.1136/archdischild-2022-324203" target="_blank" rel="noopener">10.1136/archdischild-2022-324203</a>｜<a href="https://pubmed.ncbi.nlm.nih.gov/36347569/" target="_blank" rel="noopener">PMID 36347569</a><span class="one">20 位肥胖兒童；椰子油冷藏飯抗性澱粉 3.98 vs 1.44 g／200 g，熱量 199.8 vs 197.4 kcal，血糖增幅較低。</span></li>
+        <li id="ref6">American Chemical Society. New low-calorie rice could help cut rising obesity rates（新聞稿，第 249 屆 ACS 全國會議發表，Denver）. 2015-03-23. <a href="https://www.eurekalert.org/news-releases/842584" target="_blank" rel="noopener">EurekAlert! 新聞稿</a><span class="one">「熱量減半」說法來源；抗性澱粉增加約 10 倍、50–60% 熱量為推估，當時尚未做人體試驗。非期刊論文。</span></li>
+        <li id="ref7">Kawada N, Kobayashi H, Mikami A, Susaki K, Matsuoka R, Utsunomiya K. Assessing the postprandial glycemic response to japonica rice (Oryza sativa L. cv. Koshihikari) with a small amount of lysolecithin and canola oil in Japanese adult men: a double-blind, placebo-controlled, crossover study. <i>J Oleo Sci</i>. 2024;73(5):751-760. doi:<a href="https://doi.org/10.5650/jos.ess23260" target="_blank" rel="noopener">10.5650/jos.ess23260</a>｜<a href="https://pubmed.ncbi.nlm.nih.gov/38692897/" target="_blank" rel="noopener">PMID 38692897</a><span class="one">17 人整體無顯著差異；BMI ≥ 22 次群組 30 分鐘血糖較低。</span></li>
+        <li id="ref8">Kawada N, Kamachi K, Tamura M, et al. Impact of rice bran oil emulsified formulation on digestion and glycemic response to japonica rice: an in vitro test and a clinical trial in adult men. <i>Foods</i>. 2024;13(16):2628. doi:<a href="https://doi.org/10.3390/foods13162628" target="_blank" rel="noopener">10.3390/foods13162628</a>｜<a href="https://pubmed.ncbi.nlm.nih.gov/39200555/" target="_blank" rel="noopener">PMID 39200555</a><span class="one">單臂開放試驗 15 人，整體血糖無差異，次群組血糖高峰較低；60 分鐘胰島素較高。</span></li>
+        <li id="ref9">Kodama K, Yoneda M, Kayashita A, Kayashita J. Effect of adding medium-chain triglyceride (MCT) oil to rice on postprandial glucose response in healthy adults: a pragmatic within-subject trial. <i>Cureus</i>. 2026;18(4):e107143. doi:<a href="https://doi.org/10.7759/cureus.107143" target="_blank" rel="noopener">10.7759/cureus.107143</a>｜<a href="https://pubmed.ncbi.nlm.nih.gov/42147644/" target="_blank" rel="noopener">PMID 42147644</a><span class="one">32 人，飯煮好後拌入 12 g MCT 油，血糖增幅較低，但好吃程度評分較低。</span></li>
+        <li id="ref10">Sonia S, Witjaksono F, Ridwan R. Effect of cooling of cooked white rice on resistant starch content and glycemic response. <i>Asia Pac J Clin Nutr</i>. 2015;24(4):620-625. doi:<a href="https://doi.org/10.6133/apjcn.2015.24.4.13" target="_blank" rel="noopener">10.6133/apjcn.2015.24.4.13</a>｜<a href="https://pubmed.ncbi.nlm.nih.gov/26693746/" target="_blank" rel="noopener">PMID 26693746</a><span class="one">15 位健康成人隨機單盲交叉；冷藏再加熱飯血糖面積 125 vs 152（p＝0.047）。</span></li>
+        <li id="ref11">Strozyk S, Rogowicz-Frontczak A, Pilacinski S, LeThanh-Blicharz J, Koperska A, Zozulinska-Ziolkiewicz D. Influence of resistant starch resulting from the cooling of rice on postprandial glycemia in type 1 diabetes. <i>Nutr Diabetes</i>. 2022;12(1):21. doi:<a href="https://doi.org/10.1038/s41387-022-00196-1" target="_blank" rel="noopener">10.1038/s41387-022-00196-1</a>｜<a href="https://pubmed.ncbi.nlm.nih.gov/35429987/" target="_blank" rel="noopener">PMID 35429987</a><span class="one">32 位第一型糖尿病患者；冷藏飯血糖增幅較低，但同劑量胰島素下低血糖 38% vs 9%。</span></li>
+        <li id="ref12">Luang-In V, Pakdeenarong N. A pressure cook-cool process with coconut oil and Thai herbs enhances resistant starch, antioxidant activity, and prebiotic potential in Khao Dawk Mali 105 (KDML 105). <i>Foods</i>. 2026;15(5):834. doi:<a href="https://doi.org/10.3390/foods15050834" target="_blank" rel="noopener">10.3390/foods15050834</a>｜<a href="https://pubmed.ncbi.nlm.nih.gov/41829107/" target="_blank" rel="noopener">PMID 41829107</a><span class="one">泰國茉莉香米實驗室研究：加椰子油冷卻後抗性澱粉 0.65→1.39 g／100 g 乾重。</span></li>
+      </ol>
+    </div>
+  </div>
+</section>
+
+<section class="sec">
+  <div class="wrap">
+    <div class="disc" role="note">
+      <div class="in">
+        <h2>⚠ 重要聲明｜請先看這裡</h2>
+        <div class="first">本站資訊僅供參考，實際以醫療專業人員評估為準。</div>
+        <ul>
+          <li><b>僅供參考：</b>本頁為衛教知識整理，不構成醫療、營養或用藥建議，不能取代醫師、營養師的個別評估。</li>
+          <li><b>無任何推薦或行銷：</b>本頁未推薦任何油品、氣泡水或食品品牌，提到的研究也不代表產品效果。</li>
+          <li><b>資料時點：</b>資料以2026年11月底前公開資料為準，查核於2026年12月13日。</li>
+          <li><b>以專業評估為準：</b>糖尿病、使用胰島素或降血糖藥物、腎臟病或需要控制油脂的人，調整飲食前請先與醫療團隊討論，不要自行改藥。</li>
+          <li><b>使用前查證：</b>研究持續更新，引用前請回到原始文獻確認。出現嚴重低血糖（意識不清、無法進食）等緊急狀況，請立即撥打 119。</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <div class="trio" aria-hidden="true">
+      <svg><use href="#sprout"/></svg><svg><use href="#bird"/></svg><svg><use href="#star"/></svg>
+    </div>
+    <div class="gold">每一次多懂一點，都是送給自己的小禮物。</div>
+    <div class="slogan">加油煮飯：試管有變化，熱量沒減半；有用藥別自己改。</div>
+    <p style="margin:6px 0">本站資訊僅供參考，實際以醫療專業人員評估為準。</p>
+    <p style="margin:6px 0"><a href="../index.html">← 回共好小學堂</a>　｜　<a href="https://www.gungho.idv.tw/KS/index.html">小學堂首頁</a></p>
+    <p style="margin:6px 0">共好小學堂 ✦ 一起學習，一起共好</p>
+    <small>本頁插圖為原創 SVG 卡通繪製｜整理日期 2026-12-13</small>
+  </div>
+</footer>
+<button id="toTop" aria-label="回到頂端">↑</button>
+
+<script>
+(function(){
+  // calculator
+  var rg=document.getElementById('rg'),og=document.getElementById('og');
+  function fmt(n){return Math.round(n);}
+  function calc(){
+    var g=+rg.value,o=+og.value;
+    var base=g*197.4/200;
+    var claim=base*0.5;
+    var rs=g*(3.98-1.44)/200;
+    var save=rs*4;
+    var oil=o*9;
+    var net=oil-save;
+    document.getElementById('rgv').textContent=g;
+    document.getElementById('ogv').textContent=o.toFixed(1);
+    var max=Math.max(base,1);
+    document.getElementById('b0').style.width=(base/max*100)+'%';
+    document.getElementById('b1').style.width=(claim/max*100)+'%';
+    document.getElementById('b2').style.width=Math.max(save/max*100,1)+'%';
+    document.getElementById('b3').style.width=Math.min(oil/max*100,100)+'%';
+    document.getElementById('b0t').textContent=fmt(base)+' 大卡';
+    document.getElementById('b1t').textContent='−'+fmt(claim)+' 大卡';
+    document.getElementById('b2t').textContent='−'+fmt(save)+' 大卡（約 '+(save/base*100).toFixed(1)+'%）';
+    document.getElementById('b3t').textContent='+'+fmt(oil)+' 大卡';
+    var msg;
+    if(net>0.5){msg='這碗飯算下來，反而<b>多了約 '+fmt(net)+' 大卡</b>：油加進來的熱量，比抗性澱粉最多省下的還多。';}
+    else if(net<-0.5){msg='這碗飯最多約<b>少 '+fmt(-net)+' 大卡</b>（約 '+(-net/base*100).toFixed(1)+'%），跟「少一半」的 '+fmt(claim)+' 大卡差很遠。';}
+    else{msg='這碗飯算下來<b>幾乎打平</b>：省下的和油加進來的差不多。';}
+    document.getElementById('calcOut').innerHTML=msg;
+  }
+  rg.addEventListener('input',calc);og.addEventListener('input',calc);calc();
+
+  // tabs
+  var tabs=[].slice.call(document.querySelectorAll('[role=tab]'));
+  function sel(t){
+    tabs.forEach(function(x){
+      var on=x===t;x.setAttribute('aria-selected',on?'true':'false');x.tabIndex=on?0:-1;
+      var p=document.getElementById(x.getAttribute('aria-controls'));
+      p.classList.toggle('on',on);if(on){p.removeAttribute('hidden');}else{p.setAttribute('hidden','');}
+    });
+  }
+  tabs.forEach(function(t,i){
+    t.addEventListener('click',function(){sel(t);});
+    t.addEventListener('keydown',function(e){
+      if(e.key==='ArrowRight'||e.key==='ArrowLeft'){
+        var n=tabs[(i+(e.key==='ArrowRight'?1:tabs.length-1))%tabs.length];sel(n);n.focus();e.preventDefault();
+      }
+    });
+  });
+  sel(tabs[0]);
+
+  // checklist
+  var KEY='gungho-ks-oilrice-check';
+  var boxes=[].slice.call(document.querySelectorAll('#cklist input'));
+  var saved={};
+  try{saved=JSON.parse(localStorage.getItem(KEY)||'{}')||{};}catch(e){saved={};}
+  function upd(){
+    var n=boxes.filter(function(b){return b.checked;}).length;
+    document.getElementById('ckbar').style.width=(n/boxes.length*100)+'%';
+    document.getElementById('ckn').textContent=n+' / '+boxes.length;
+    document.getElementById('ckcheer').classList.toggle('on',n===boxes.length);
+  }
+  boxes.forEach(function(b){
+    if(saved[b.dataset.k])b.checked=true;
+    b.addEventListener('change',function(){
+      saved[b.dataset.k]=b.checked;
+      try{localStorage.setItem(KEY,JSON.stringify(saved));}catch(e){}
+      upd();
+    });
+  });
+  upd();
+
+  // quiz
+  var Q=[
+    {q:'「煮飯加椰子油，熱量減半」最早是從哪裡來的？',o:['大型長期隨機對照試驗','美國化學會 2015 年會議發表與新聞稿中的推估','台灣衛福部的飲食指南'],a:1,e:'它是會議發表，新聞稿寫明「可能」減少 50–60%，當時還沒做人體試驗。'},
+    {q:'斯里蘭卡兒童試驗中，一碗 200 公克的椰子油冷藏飯，熱量跟一般飯比起來如何？',o:['少了一半','幾乎一樣（199.8 vs 197.4 大卡）','多了一倍'],a:1,e:'抗性澱粉多了約 2.5 公克，但兩份餐被設計成等熱量，椰子油飯沒有少一半。'},
+    {q:'兩個日本乳化油試驗，全部受試者一起看時，血糖結果是？',o:['沒有顯著差異，只有挑出部分人分析時才看到差異','血糖降了一半','血糖明顯升高'],a:0,e:'正面結果來自次群組分析（例如 BMI ≥ 22、HbA1c ≥ 5.6%），只能當線索，需要另外驗證。'},
+    {q:'阿姨在打胰島素，聽說冷藏再加熱的飯比較不升糖，最好的做法是？',o:['自己把胰島素劑量減半','照舊打，順便多吃一點','先跟醫療團隊討論，再決定要不要換做法與如何調整'],a:2,e:'第一型糖尿病試驗中，打同樣劑量時低血糖從 9% 增加到 38%；換飯的做法前要先跟醫師或衛教師討論。'},
+    {q:'關於用氣泡水煮飯，哪一句最符合目前的證據？',o:['能去陳米味，已有盲測證實','二氧化碳加熱會跑掉，好不好吃目前沒有可靠研究，可以在家做公平的盲測比比看','氣泡水煮飯可以降血糖'],a:1,e:'目前查不到可靠的人體或標準化盲測研究。想知道答案，可以用 A/B/C/D 四組盲測自己比。'}
+  ];
+  var box=document.getElementById('quizbox'),done=0,right=0;
+  function esc(s){return String(s).replace(/[&<>"']/g,function(c){return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c];});}
+  Q.forEach(function(item,qi){
+    var d=document.createElement('div');d.className='card q';
+    var h='<h3>第 '+(qi+1)+' 題｜'+esc(item.q)+'</h3><div class="opts">';
+    item.o.forEach(function(t,oi){h+='<button type="button" data-q="'+qi+'" data-o="'+oi+'">'+esc(t)+'</button>';});
+    h+='</div><div class="fb" id="fb'+qi+'"></div>';
+    d.innerHTML=h;box.appendChild(d);
+  });
+  box.addEventListener('click',function(e){
+    var b=e.target.closest('button[data-q]');if(!b||b.disabled)return;
+    var qi=+b.dataset.q,oi=+b.dataset.o,it=Q[qi];
+    var btns=box.querySelectorAll('button[data-q="'+qi+'"]');
+    btns.forEach(function(x){x.disabled=true;if(+x.dataset.o===it.a)x.classList.add('right');});
+    var fb=document.getElementById('fb'+qi);
+    if(oi===it.a){right++;fb.className='fb on ok';fb.innerHTML='✅ 答對了！'+esc(it.e);}
+    else{b.classList.add('wrong');fb.className='fb on ng';fb.innerHTML='❌ 再想想，正解是「'+esc(it.o[it.a])+'」。'+esc(it.e);}
+    done++;
+    if(done===Q.length){var s=document.getElementById('score');s.className='score on';s.textContent='你答對 '+right+' / '+Q.length+' 題！'+(right===Q.length?'太厲害了，證據判讀高手！':'回頭看看「能說 vs. 不能說」那張卡，再試一次也很好。');}
+  });
+
+  // to top
+  var tt=document.getElementById('toTop');
+  window.addEventListener('scroll',function(){tt.classList.toggle('on',window.scrollY>600);},{passive:true});
+  tt.addEventListener('click',function(){window.scrollTo({top:0,behavior:'smooth'});});
+})();
+</script>
+</body>
+</html>
