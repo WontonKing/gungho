@@ -1,0 +1,933 @@
+<!DOCTYPE html>
+<html lang="zh-Hant-TW">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#2455c7">
+<title>開口求助，是示弱還是本事？｜共好小學堂</title>
+<meta name="description" content="求助分兩種：要提示自己學會，或只要答案。整理 Nelson-Le Gall、Karabenick、Edmondson 心理安全與看診問題清單研究的設計與證據強弱，附求助句型練習器與小測驗。">
+<link rel="canonical" href="https://www.gungho.idv.tw/KS/ASKHELP/">
+<meta property="og:title" content="開口求助，是示弱還是本事？｜共好小學堂">
+<meta property="og:description" content="工具性求助與依賴性求助差在哪？心理安全研究怎麼做的？看醫生怎麼問？附求助句型練習器與小測驗。">
+<meta property="og:url" content="https://www.gungho.idv.tw/KS/ASKHELP/">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="共好小學堂">
+<meta property="og:locale" content="zh_TW">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 120 130'%3E%3Cpath d='M60 30 C44 10 22 14 20 26 C34 36 50 36 60 30Z' fill='%235ad6a4' stroke='%231f2a44' stroke-width='3'/%3E%3Cpath d='M60 24 C74 4 98 8 100 20 C86 32 70 32 60 24Z' fill='%237ee3b8' stroke='%231f2a44' stroke-width='3'/%3E%3Cellipse cx='60' cy='88' rx='40' ry='38' fill='%237ee3b8' stroke='%231f2a44' stroke-width='3.5'/%3E%3Ccircle cx='46' cy='84' r='5' fill='%231f2a44'/%3E%3Ccircle cx='74' cy='84' r='5' fill='%231f2a44'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Huninn&family=Noto+Sans+TC:wght@400;500;700;900&display=swap" rel="stylesheet">
+<style>
+:root{
+  --blue:#2455c7; --blue-d:#173a8f; --blue-l:#e6eeff;
+  --sun:#ffc93c;  --sun-l:#fff5d6;
+  --coral:#ff6b6b; --coral-l:#ffe5e5;
+  --mint:#2bb88a; --mint-l:#dcf7ec;
+  --grape:#8a5cf6; --grape-l:#efe8ff;
+  --sky:#38b6ff;  --sky-l:#e0f4ff;
+  --orange:#ff9f43; --orange-l:#fff0e0;
+  --ink:#1f2a44; --ink-2:#4a5674; --line:#e3e8f3; --bg:#fffdf7;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;font-family:"Noto Sans TC",system-ui,sans-serif;font-size:17px;line-height:1.85;color:var(--ink);background:var(--bg);overflow-x:hidden}
+h1,h2,h3,h4,.hn{font-family:"Huninn","Noto Sans TC",sans-serif;line-height:1.35;margin:0}
+a{color:var(--blue)}
+img,svg{max-width:100%}
+.wrap{max-width:1080px;margin:0 auto;padding:0 24px}
+.hl{background:linear-gradient(transparent 58%,var(--sun) 58%);padding:0 2px}
+.nw{white-space:nowrap}
+/* top bar */
+.topbar{position:sticky;top:0;z-index:50;background:rgba(255,253,247,.94);backdrop-filter:blur(6px);border-bottom:3px solid var(--ink)}
+.topbar .wrap{display:flex;align-items:center;gap:14px;height:64px}
+.brand{display:flex;align-items:center;gap:8px;text-decoration:none;color:var(--ink)}
+.brand svg{width:38px;height:42px}
+.brand b{font-family:"Huninn";font-size:19px;display:block;line-height:1.1}
+.brand small{font-size:10.5px;letter-spacing:.12em;color:var(--ink-2);display:block}
+.tnav{margin-left:auto;display:flex;gap:6px;flex-wrap:nowrap;overflow:hidden}
+.tnav a{font-size:14px;text-decoration:none;color:var(--ink);border:2px solid var(--ink);border-radius:99px;padding:3px 11px;background:#fff;white-space:nowrap}
+.tnav a:hover{background:var(--sun-l)}
+.tnav a.home{background:var(--blue);color:#fff}
+/* hero */
+.hero{position:relative;overflow:hidden;background:linear-gradient(180deg,var(--sky-l),#fff 80%);padding:54px 0 90px}
+.hero .blob{position:absolute;border-radius:50%;opacity:.55}
+.hero .wrap{position:relative;display:grid;grid-template-columns:1.05fr .95fr;gap:30px;align-items:center}
+.hero .wrap>*{min-width:0}
+.tag{display:inline-block;background:var(--grape);color:#fff;border:3px solid var(--ink);border-radius:99px;padding:2px 16px;font-family:"Huninn";font-size:15px;box-shadow:0 3px 0 var(--ink)}
+.hero h1{font-size:46px;margin:18px 0 14px}
+.hero p.lead{font-size:18.5px;color:var(--ink-2);margin:0 0 22px}
+.btns{display:flex;gap:12px;flex-wrap:wrap}
+.btn{display:inline-block;font-family:"Huninn";font-size:17px;text-decoration:none;border:3px solid var(--ink);border-radius:16px;padding:9px 20px;box-shadow:0 4px 0 var(--ink);color:var(--ink);background:#fff;cursor:pointer}
+.btn.pri{background:var(--sun)}
+.btn:active{transform:translateY(3px);box-shadow:0 1px 0 var(--ink)}
+.heroart{position:relative}
+.heroart svg.main{width:100%;height:auto;display:block}
+.wave{position:absolute;left:0;right:0;bottom:-1px;height:60px;width:100%}
+.float{animation:float 4.5s ease-in-out infinite}
+.float.d2{animation-delay:-1.5s}.float.d3{animation-delay:-3s}
+@keyframes float{0%,100%{transform:translateY(0)}50%{transform:translateY(-8px)}}
+@media (prefers-reduced-motion:reduce){.float{animation:none}html{scroll-behavior:auto}}
+/* sections */
+section.sec{padding:64px 0}
+section.alt-blue{background:linear-gradient(180deg,var(--blue-l),#fff)}
+section.alt-coral{background:linear-gradient(180deg,var(--coral-l),#fff)}
+section.alt-mint{background:linear-gradient(180deg,var(--mint-l),#fff)}
+section.alt-sun{background:linear-gradient(180deg,var(--sun-l),#fff)}
+section.alt-grape{background:linear-gradient(180deg,var(--grape-l),#fff)}
+section.alt-sky{background:linear-gradient(180deg,var(--sky-l),#fff)}
+section.alt-orange{background:linear-gradient(180deg,var(--orange-l),#fff)}
+.sh{display:flex;align-items:center;gap:16px;margin-bottom:26px}
+.num{flex:none;width:58px;height:58px;border:3px solid var(--ink);border-radius:16px;display:grid;place-items:center;font-family:"Huninn";font-size:28px;color:#fff;transform:rotate(-6deg);box-shadow:0 4px 0 var(--ink)}
+.eyebrow{font-size:13px;letter-spacing:.16em;font-weight:700;color:var(--ink-2);text-transform:uppercase}
+.sh h2{font-size:31px}
+.card{background:#fff;border:3px solid var(--ink);border-radius:22px;padding:22px 24px;box-shadow:0 4px 0 var(--ink)}
+.grid2{display:grid;grid-template-columns:1fr 1fr;gap:20px}
+.grid3{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+.grid2>*,.grid3>*{min-width:0}
+.dash{border:0;border-top:3px dashed var(--line);margin:28px 0}
+p{margin:0 0 12px}
+.small{font-size:15px;color:var(--ink-2)}
+a.src{display:inline-block;font-size:12.5px;line-height:1.5;text-decoration:none;background:var(--blue-l);color:var(--blue-d);border:1.5px solid var(--blue);border-radius:99px;padding:0 8px;margin:0 2px;vertical-align:2px;white-space:nowrap}
+a.src:hover{background:var(--blue);color:#fff}
+/* intro talk */
+.talk{display:grid;grid-template-columns:110px 1fr;gap:16px;align-items:start;margin-bottom:18px}
+.talk>*{min-width:0}
+.talk svg{width:100px;height:100px}
+.bub{position:relative;background:#fff;border:3px solid var(--ink);border-radius:20px;padding:14px 18px;box-shadow:5px 5px 0 var(--sun)}
+.bub:before{content:"";position:absolute;left:-14px;top:26px;border:10px solid transparent;border-right-color:var(--ink)}
+.bub b.who2{font-family:"Huninn";display:block;font-size:15px;color:var(--ink-2)}
+.warnline{background:var(--coral-l);border:2px dashed var(--coral);border-radius:14px;padding:10px 14px;margin-top:10px}
+/* tabs */
+.tabs{display:flex;gap:10px;flex-wrap:wrap;margin-bottom:16px}
+.tabs button{font-family:"Huninn";font-size:16.5px;border:3px solid var(--ink);border-radius:14px;padding:8px 16px;background:#fff;cursor:pointer;box-shadow:0 3px 0 var(--ink);color:var(--ink)}
+.tabs button[aria-selected="true"]{background:var(--coral);color:#fff}
+.tabpanel{display:none}
+.tabpanel.on{display:block}
+.tp-grid{display:grid;grid-template-columns:150px 1fr;gap:20px;align-items:start}
+.tp-grid>*{min-width:0}
+.tp-grid svg{width:140px;height:140px}
+.say{background:var(--sun-l);border-radius:14px;padding:10px 14px;margin:8px 0;font-family:"Huninn"}
+/* study cards */
+.study{position:relative;padding-top:30px}
+.badge{position:absolute;top:-16px;left:18px;background:var(--orange);color:#fff;border:3px solid var(--ink);border-radius:99px;padding:1px 14px;font-family:"Huninn";font-size:15px}
+.study h3{font-size:20px;margin-bottom:8px}
+.facts{display:grid;grid-template-columns:auto 1fr;gap:4px 10px;font-size:15.5px;margin:8px 0 10px}
+.facts dt{font-weight:700;color:var(--ink-2)}
+.facts dd{margin:0}
+.keyline{font-weight:700;border-top:2px dashed var(--line);padding-top:10px;margin-top:10px}
+.lvl{display:inline-block;font-size:13px;font-weight:700;border-radius:8px;padding:0 8px;border:2px solid var(--ink)}
+.lv1{background:var(--coral-l)}.lv2{background:var(--sun-l)}.lv3{background:var(--sky-l)}.lv4{background:var(--mint-l)}
+/* big number */
+.bign{display:grid;grid-template-columns:repeat(4,1fr);gap:16px;margin:18px 0}
+.bign>div{min-width:0;background:#fff;border:3px solid var(--ink);border-radius:20px;padding:14px;text-align:center;box-shadow:0 4px 0 var(--ink)}
+.bign b{display:block;font-family:"Huninn";font-size:34px;color:var(--blue-d);line-height:1.2}
+.bign span{font-size:14.5px;color:var(--ink-2)}
+.stat{background:var(--grape-l);border:3px solid var(--ink);border-radius:18px;padding:16px 20px;margin-top:18px}
+.stat h4{font-size:18px;margin-bottom:6px}
+.stat ul{margin:0;padding-left:1.2em}
+/* ladder */
+.ladder{display:flex;flex-direction:column;gap:10px}
+.rung{display:grid;grid-template-columns:52px 1fr;gap:12px;align-items:center;border:3px solid var(--ink);border-radius:16px;padding:10px 14px;background:#fff}
+.rung>*{min-width:0}
+.rung .lvn{width:44px;height:44px;border-radius:50%;border:3px solid var(--ink);display:grid;place-items:center;font-family:"Huninn";font-size:20px}
+.rung.hit{box-shadow:5px 5px 0 var(--sun)}
+.rung small{display:block;color:var(--ink-2);font-size:14.5px}
+.cansay{display:grid;grid-template-columns:1fr 1fr;gap:0;border:3px solid var(--ink);border-radius:20px;overflow:hidden;background:#fff}
+.cansay>div{padding:14px 18px;min-width:0}
+.cansay .h{font-family:"Huninn";font-size:19px;color:#fff}
+.cansay .ok{background:var(--mint)}
+.cansay .no{background:var(--coral)}
+.cansay .c{border-top:2px dashed var(--line);font-size:15.5px}
+.cansay .c:nth-child(odd){border-right:2px dashed var(--line)}
+/* timeline */
+.steps{list-style:none;margin:0;padding:0;display:grid;gap:14px}
+.steps li{display:grid;grid-template-columns:52px 1fr;gap:14px;align-items:start}
+.steps li>*{min-width:0}
+.dot{width:46px;height:46px;border-radius:50%;border:3px solid var(--ink);display:grid;place-items:center;font-family:"Huninn";font-size:21px;background:var(--mint);color:#fff;box-shadow:0 3px 0 var(--ink)}
+/* builder */
+.builder{display:grid;grid-template-columns:1fr 1fr;gap:20px}
+.builder>*{min-width:0}
+.field{margin-bottom:12px}
+.field label{display:block;font-weight:700;font-size:15.5px;margin-bottom:4px}
+.field input,.field select,.field textarea{width:100%;font:inherit;font-size:16px;border:2.5px solid var(--ink);border-radius:12px;padding:8px 12px;background:#fff;color:var(--ink)}
+.chips{display:flex;flex-wrap:wrap;gap:8px}
+.chips button{font:inherit;font-size:15px;border:2.5px solid var(--ink);border-radius:99px;padding:3px 12px;background:#fff;cursor:pointer;color:var(--ink)}
+.chips button[aria-pressed="true"]{background:var(--mint);color:#fff}
+.out{background:var(--sun-l);border:3px dashed var(--ink);border-radius:18px;padding:16px 18px;font-family:"Huninn";font-size:18px;min-height:150px;white-space:pre-wrap;word-break:break-word}
+.verdict{margin-top:12px;border-radius:14px;padding:10px 14px;font-size:15.5px;border:2.5px solid var(--ink)}
+.v-good{background:var(--mint-l)}.v-mid{background:var(--sun-l)}.v-urgent{background:var(--coral-l)}
+/* scenario cards */
+.scn{display:grid;grid-template-columns:repeat(2,1fr);gap:20px}
+.scn>*{min-width:0}
+.scn .card h3{font-size:20px;margin-bottom:6px}
+.scn .card svg{width:84px;height:84px;float:right;margin:0 0 6px 10px}
+.pair{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:8px}
+.pair>div{border-radius:12px;padding:8px 12px;font-size:15.5px;min-width:0}
+.pair .x{background:var(--coral-l)}.pair .o{background:var(--mint-l)}
+/* checklist */
+.ck{display:grid;gap:10px}
+.ck label{display:flex;gap:12px;align-items:flex-start;background:#fff;border:2.5px solid var(--ink);border-radius:14px;padding:10px 14px;cursor:pointer}
+.ck input{position:absolute;opacity:0;width:1px;height:1px}
+.ck .box{flex:none;width:26px;height:26px;border:3px solid var(--ink);border-radius:8px;background:#fff;display:grid;place-items:center;margin-top:3px}
+.ck input:checked+.box{background:var(--mint)}
+.ck input:checked+.box:after{content:"✓";color:#fff;font-weight:900}
+.ck input:focus-visible+.box{outline:3px solid var(--blue);outline-offset:2px}
+.prog{height:22px;border:3px solid var(--ink);border-radius:99px;background:#fff;overflow:hidden;margin:14px 0 6px}
+.prog i{display:block;height:100%;width:0;background:repeating-linear-gradient(45deg,var(--mint),var(--mint) 10px,#5ad6a4 10px,#5ad6a4 20px);transition:width .3s}
+/* quiz */
+.q{margin-bottom:18px}
+.q h3{font-size:19px;margin-bottom:10px}
+.opts{display:grid;gap:8px}
+.opts button{text-align:left;font:inherit;font-size:16px;border:2.5px solid var(--ink);border-radius:14px;padding:9px 14px;background:#fff;cursor:pointer;color:var(--ink)}
+.opts button.right{background:var(--mint-l);border-color:var(--mint)}
+.opts button.wrong{background:var(--coral-l);border-color:var(--coral)}
+.opts button:disabled{cursor:default}
+.fb{display:none;margin-top:10px;border-radius:12px;padding:10px 14px;background:var(--sky-l);font-size:15.5px}
+.fb.on{display:block}
+#score{display:none;font-family:"Huninn";font-size:20px;text-align:center}
+#score.on{display:block}
+/* faith */
+.faith{background:var(--grape-l);border:3px solid var(--ink);border-radius:22px;padding:18px 22px}
+/* refs */
+.refs ol{padding-left:1.4em;margin:0}
+.refs li{margin-bottom:12px;font-size:15.5px;scroll-margin-top:80px}
+.refs li:target{background:var(--sun-l);border-radius:8px}
+.refs .one{display:block;color:var(--ink-2);font-size:14.5px}
+/* disclaimer */
+.disc{background:var(--coral);border:4px solid var(--ink);border-radius:24px;padding:8px;box-shadow:0 6px 0 var(--ink)}
+.disc-in{border:3px dashed #fff;border-radius:18px;padding:18px 22px;color:#fff}
+.disc h2{font-size:25px;margin-bottom:10px}
+.disc .first{background:#fff;color:#d62828;font-weight:900;border-radius:12px;padding:8px 14px;margin-bottom:12px;font-size:17.5px}
+.disc ul{margin:0;padding-left:1.2em}
+.disc li{margin-bottom:6px}
+.hotline{display:flex;flex-wrap:wrap;gap:10px;margin-top:12px}
+.hotline span{background:#fff;color:var(--ink);border:3px solid var(--ink);border-radius:14px;padding:4px 12px;font-weight:700}
+/* footer */
+footer{background:var(--blue-d);color:#fff;padding:46px 0 30px;margin-top:60px;text-align:center}
+footer .pals{display:flex;justify-content:center;gap:18px;margin-bottom:12px}
+footer .pals svg{width:80px;height:80px}
+footer .gold{font-family:"Huninn";font-size:22px;margin:6px 0 14px}
+footer .ybar{display:inline-block;background:var(--sun);color:var(--ink);border:3px solid var(--ink);border-radius:14px;padding:6px 16px;font-weight:700;margin-bottom:14px}
+footer a{color:var(--sun)}
+footer .small{color:#cdd9ff}
+#totop{position:fixed;right:18px;bottom:18px;width:52px;height:52px;border-radius:50%;border:3px solid var(--ink);background:var(--sun);font-size:24px;font-weight:900;box-shadow:0 4px 0 var(--ink);cursor:pointer;display:none;z-index:60;color:var(--ink)}
+#totop.on{display:block}
+.tblw{overflow-x:auto}
+@media (max-width:820px){
+  .wrap{padding:0 16px}
+  .tnav a:not(.home){display:none}
+  .hero{padding:34px 0 80px}
+  .hero .wrap{grid-template-columns:1fr}
+  .hero h1{font-size:33px}
+  .grid2,.grid3,.builder,.scn{grid-template-columns:1fr}
+  .bign{grid-template-columns:1fr 1fr}
+  .sh h2{font-size:25px}
+  .num{width:50px;height:50px;font-size:24px}
+  .talk{grid-template-columns:72px 1fr;gap:12px}
+  .talk svg{width:70px;height:70px}
+  .tp-grid{grid-template-columns:1fr}
+  .tp-grid svg{width:110px;height:110px}
+  .cansay{grid-template-columns:1fr}
+  .cansay .c:nth-child(odd){border-right:0}
+  .cansay .h{display:none}
+  .cansay .c:nth-child(odd){background:var(--mint-l)}
+  .cansay .c:nth-child(odd)::before{content:"✓ 可以說：";font-weight:900;color:#1a8a66;display:block}
+  .cansay .c:nth-child(even)::before{content:"✗ 不能說：";font-weight:900;color:#d62828;display:block}
+  .cansay .c:nth-child(3){border-top:0}
+  .pair{grid-template-columns:1fr}
+  .brand small{display:none}
+  section.sec{padding:48px 0}
+  footer .pals svg{width:62px;height:62px}
+}
+</style>
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+<defs>
+<symbol id="sprout" viewBox="0 0 120 130">
+  <path d="M60 52 C60 38 60 30 60 22" stroke="#2bb88a" stroke-width="5" stroke-linecap="round" fill="none"/>
+  <path d="M60 30 C44 10 22 14 20 26 C34 36 50 36 60 30Z" fill="#5ad6a4" stroke="#1f2a44" stroke-width="3"/>
+  <path d="M60 24 C74 4 98 8 100 20 C86 32 70 32 60 24Z" fill="#7ee3b8" stroke="#1f2a44" stroke-width="3"/>
+  <ellipse cx="60" cy="88" rx="40" ry="38" fill="#7ee3b8" stroke="#1f2a44" stroke-width="3.5"/>
+  <circle cx="46" cy="84" r="5" fill="#1f2a44"/><circle cx="74" cy="84" r="5" fill="#1f2a44"/>
+  <circle cx="47.5" cy="82.5" r="1.6" fill="#fff"/><circle cx="75.5" cy="82.5" r="1.6" fill="#fff"/>
+  <ellipse cx="36" cy="96" rx="7" ry="4" fill="#ff9aa2" opacity=".8"/><ellipse cx="84" cy="96" rx="7" ry="4" fill="#ff9aa2" opacity=".8"/>
+  <path d="M52 98 Q60 106 68 98" stroke="#1f2a44" stroke-width="3" fill="none" stroke-linecap="round"/>
+</symbol>
+<symbol id="bird" viewBox="0 0 120 110">
+  <path d="M22 60 L6 50 L14 66Z" fill="#2455c7" stroke="#1f2a44" stroke-width="3" stroke-linejoin="round"/>
+  <ellipse cx="60" cy="60" rx="42" ry="38" fill="#38b6ff" stroke="#1f2a44" stroke-width="3.5"/>
+  <ellipse cx="64" cy="72" rx="26" ry="20" fill="#e0f4ff"/>
+  <path d="M40 58 C30 70 34 84 50 82 C52 72 50 64 40 58Z" fill="#2455c7" stroke="#1f2a44" stroke-width="3" stroke-linejoin="round"/>
+  <path d="M52 24 C50 12 62 10 64 22" fill="#2455c7" stroke="#1f2a44" stroke-width="3"/>
+  <circle cx="74" cy="50" r="5.5" fill="#1f2a44"/><circle cx="75.6" cy="48.4" r="1.8" fill="#fff"/>
+  <path d="M96 54 L112 60 L96 66Z" fill="#ffb020" stroke="#1f2a44" stroke-width="3" stroke-linejoin="round"/>
+  <ellipse cx="82" cy="64" rx="6" ry="3.5" fill="#ff9aa2" opacity=".8"/>
+  <path d="M52 98 v8 M68 98 v8" stroke="#ff9f43" stroke-width="4" stroke-linecap="round"/>
+</symbol>
+<symbol id="star" viewBox="0 0 120 120">
+  <path d="M60 8 L74 42 L110 44 L82 66 L92 102 L60 82 L28 102 L38 66 L10 44 L46 42Z" fill="#ffc93c" stroke="#1f2a44" stroke-width="3.5" stroke-linejoin="round"/>
+  <circle cx="50" cy="56" r="4.5" fill="#1f2a44"/><circle cx="70" cy="56" r="4.5" fill="#1f2a44"/>
+  <circle cx="51.2" cy="54.8" r="1.4" fill="#fff"/><circle cx="71.2" cy="54.8" r="1.4" fill="#fff"/>
+  <path d="M53 66 Q60 72 67 66" stroke="#1f2a44" stroke-width="3" fill="none" stroke-linecap="round"/>
+  <ellipse cx="42" cy="64" rx="5" ry="3" fill="#ff9aa2" opacity=".8"/><ellipse cx="78" cy="64" rx="5" ry="3" fill="#ff9aa2" opacity=".8"/>
+</symbol>
+<!-- 專屬圖：舉手的長輩 -->
+<symbol id="elder" viewBox="0 0 120 130">
+  <path d="M84 70 L100 30" stroke="#1f2a44" stroke-width="10" stroke-linecap="round"/>
+  <path d="M84 70 L100 30" stroke="#ffd7b5" stroke-width="5" stroke-linecap="round"/>
+  <circle cx="101" cy="26" r="8" fill="#ffd7b5" stroke="#1f2a44" stroke-width="3"/>
+  <path d="M28 128 C28 96 40 82 60 82 C80 82 92 96 92 128Z" fill="#8a5cf6" stroke="#1f2a44" stroke-width="3.5" stroke-linejoin="round"/>
+  <circle cx="60" cy="54" r="30" fill="#ffd7b5" stroke="#1f2a44" stroke-width="3.5"/>
+  <path d="M32 46 C34 24 86 22 88 46 C80 36 70 34 60 34 C50 34 40 36 32 46Z" fill="#e3e8f3" stroke="#1f2a44" stroke-width="3" stroke-linejoin="round"/>
+  <circle cx="49" cy="56" r="7" fill="none" stroke="#1f2a44" stroke-width="2.5"/><circle cx="71" cy="56" r="7" fill="none" stroke="#1f2a44" stroke-width="2.5"/>
+  <path d="M56 56 h8" stroke="#1f2a44" stroke-width="2.5"/>
+  <circle cx="49" cy="56" r="3" fill="#1f2a44"/><circle cx="71" cy="56" r="3" fill="#1f2a44"/>
+  <circle cx="50" cy="55" r="1" fill="#fff"/><circle cx="72" cy="55" r="1" fill="#fff"/>
+  <ellipse cx="40" cy="68" rx="5" ry="3" fill="#ff9aa2" opacity=".8"/><ellipse cx="80" cy="68" rx="5" ry="3" fill="#ff9aa2" opacity=".8"/>
+  <path d="M52 70 Q60 77 68 70" stroke="#1f2a44" stroke-width="3" fill="none" stroke-linecap="round"/>
+</symbol>
+<!-- 專屬圖：手機 -->
+<symbol id="phone" viewBox="0 0 100 100">
+  <circle cx="50" cy="50" r="50" fill="#e0f4ff"/>
+  <rect x="30" y="14" width="40" height="72" rx="9" fill="#2455c7" stroke="#1f2a44" stroke-width="3.5"/>
+  <rect x="35" y="22" width="30" height="52" rx="4" fill="#fff" stroke="#1f2a44" stroke-width="2.5"/>
+  <circle cx="45" cy="44" r="3" fill="#1f2a44"/><circle cx="55" cy="44" r="3" fill="#1f2a44"/>
+  <path d="M44 53 Q50 58 56 53" stroke="#1f2a44" stroke-width="2.5" fill="none" stroke-linecap="round"/>
+  <circle cx="50" cy="80" r="3" fill="#fff"/>
+  <path d="M74 20 q8 -2 10 6 q1 6 -6 8 v4" stroke="#ff9f43" stroke-width="4" fill="none" stroke-linecap="round"/><circle cx="78" cy="44" r="2.6" fill="#ff9f43"/>
+</symbol>
+<!-- 專屬圖：聽診器＋問題單 -->
+<symbol id="clinic" viewBox="0 0 100 100">
+  <circle cx="50" cy="50" r="50" fill="#dcf7ec"/>
+  <rect x="24" y="18" width="44" height="60" rx="6" fill="#fff" stroke="#1f2a44" stroke-width="3.5"/>
+  <rect x="36" y="13" width="20" height="10" rx="3" fill="#ff6b6b" stroke="#1f2a44" stroke-width="3"/>
+  <path d="M32 36 h8 M32 48 h8 M32 60 h8" stroke="#2bb88a" stroke-width="4" stroke-linecap="round"/>
+  <path d="M44 36 h16 M44 48 h16 M44 60 h12" stroke="#1f2a44" stroke-width="3" stroke-linecap="round"/>
+  <path d="M70 30 C82 30 84 50 76 60 C72 66 72 72 78 76" stroke="#1f2a44" stroke-width="3.5" fill="none" stroke-linecap="round"/>
+  <circle cx="80" cy="80" r="7" fill="#38b6ff" stroke="#1f2a44" stroke-width="3"/>
+</symbol>
+<!-- 專屬圖：安全的團隊（三個圓臉圍桌） -->
+<symbol id="team" viewBox="0 0 100 100">
+  <circle cx="50" cy="50" r="50" fill="#fff0e0"/>
+  <ellipse cx="50" cy="74" rx="34" ry="10" fill="#ffc93c" stroke="#1f2a44" stroke-width="3"/>
+  <circle cx="26" cy="50" r="13" fill="#7ee3b8" stroke="#1f2a44" stroke-width="3"/>
+  <circle cx="50" cy="40" r="13" fill="#38b6ff" stroke="#1f2a44" stroke-width="3"/>
+  <circle cx="74" cy="50" r="13" fill="#ff9aa2" stroke="#1f2a44" stroke-width="3"/>
+  <circle cx="22" cy="49" r="2" fill="#1f2a44"/><circle cx="30" cy="49" r="2" fill="#1f2a44"/>
+  <circle cx="46" cy="39" r="2" fill="#1f2a44"/><circle cx="54" cy="39" r="2" fill="#1f2a44"/>
+  <circle cx="70" cy="49" r="2" fill="#1f2a44"/><circle cx="78" cy="49" r="2" fill="#1f2a44"/>
+  <path d="M22 55 Q26 58 30 55 M46 45 Q50 48 54 45 M70 55 Q74 58 78 55" stroke="#1f2a44" stroke-width="2" fill="none" stroke-linecap="round"/>
+  <path d="M60 18 h20 a5 5 0 0 1 5 5 v8 a5 5 0 0 1 -5 5 h-12 l-6 5 v-5 a5 5 0 0 1 -2 -5 v-8 a5 5 0 0 1 0 -5Z" fill="#fff" stroke="#1f2a44" stroke-width="2.5"/>
+  <text x="71" y="31" font-size="11" text-anchor="middle" font-weight="900" fill="#ff6b6b">?</text>
+</symbol>
+<!-- 專屬圖：鑰匙（提示）與箱子（答案） -->
+<symbol id="keybox" viewBox="0 0 100 100">
+  <circle cx="50" cy="50" r="50" fill="#fff5d6"/>
+  <circle cx="34" cy="40" r="12" fill="#ffc93c" stroke="#1f2a44" stroke-width="3.5"/>
+  <circle cx="34" cy="40" r="4" fill="#fff5d6" stroke="#1f2a44" stroke-width="2.5"/>
+  <path d="M44 46 L70 72 M60 62 l6 -6 M66 68 l6 -6" stroke="#1f2a44" stroke-width="4" stroke-linecap="round"/>
+</symbol>
+</defs>
+</svg>
+
+<header class="topbar">
+  <div class="wrap">
+    <a class="brand" href="../index.html" aria-label="回共好小學堂首頁">
+      <svg viewBox="0 0 120 130" aria-hidden="true"><use href="#sprout"/></svg>
+      <span><b>共好小學堂</b><small>GROW &amp; LEARN TOGETHER</small></span>
+    </a>
+    <nav class="tnav" aria-label="章節導覽">
+      <a href="#s1">兩種求助</a>
+      <a href="#s2">研究怎麼做</a>
+      <a href="#s3">心理安全</a>
+      <a href="#s4">看診開口</a>
+      <a href="#tool">練習器</a>
+      <a href="#quiz">小測驗</a>
+      <a class="home" href="../index.html">← 回小學堂</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+<section class="hero" id="top">
+  <div class="blob" style="width:320px;height:320px;background:var(--sun-l);left:-80px;top:-60px"></div>
+  <div class="blob" style="width:240px;height:240px;background:var(--grape-l);right:-40px;top:40px"></div>
+  <div class="blob" style="width:180px;height:180px;background:var(--mint-l);left:40%;bottom:10px"></div>
+  <div class="wrap">
+    <div>
+      <span class="tag">✦ 睡眠情緒小知識</span>
+      <h1>開口求助，是<span class="hl nw">示弱還是本事？</span></h1>
+      <p class="lead">問孫子手機怎麼用、問醫生藥怎麼吃、問同事這步怎麼做……開口前總會猶豫一下。研究發現，關鍵不在「有沒有問」，而在「怎麼問」：要一個提示自己學會，跟只要一個答案，是兩回事。</p>
+      <div class="btns">
+        <a class="btn pri" href="#intro">開始認識 ↓</a>
+        <a class="btn" href="#tool">直接玩句型練習器</a>
+      </div>
+    </div>
+    <div class="heroart">
+      <svg class="main" viewBox="0 0 520 380" role="img" aria-label="長輩舉手發問，小芽、藍鳥與星星在旁邊鼓勵">
+        <ellipse cx="260" cy="340" rx="230" ry="30" fill="#dcf7ec"/>
+        <g class="float"><use href="#phone" x="20" y="40" width="80" height="80"/></g>
+        <g class="float d2"><use href="#clinic" x="420" y="150" width="80" height="80"/></g>
+        <g class="float d3"><use href="#keybox" x="30" y="170" width="66" height="66"/></g>
+        <use href="#elder" x="190" y="150" width="160" height="190"/>
+        <use href="#sprout" x="90" y="240" width="96" height="104"/>
+        <use href="#bird" x="350" y="250" width="100" height="92"/>
+        <use href="#star" x="330" y="40" width="70" height="70"/>
+        <g>
+          <rect x="120" y="40" width="200" height="74" rx="18" fill="#fff" stroke="#1f2a44" stroke-width="3"/>
+          <path d="M230 114 L246 140 L254 114Z" fill="#fff" stroke="#1f2a44" stroke-width="3" stroke-linejoin="round"/>
+          <rect x="231" y="108" width="22" height="9" fill="#fff"/>
+          <text x="220" y="72" text-anchor="middle" font-family="Huninn, sans-serif" font-size="21" fill="#1f2a44">可以給我一個提示，</text>
+          <text x="220" y="99" text-anchor="middle" font-family="Huninn, sans-serif" font-size="21" fill="#1f2a44">我自己來試試嗎？</text>
+        </g>
+      </svg>
+    </div>
+  </div>
+  <svg class="wave" viewBox="0 0 1440 60" preserveAspectRatio="none" aria-hidden="true"><path d="M0 30 C240 60 480 0 720 28 C960 56 1200 6 1440 30 V60 H0Z" fill="#fffdf7"/></svg>
+</section>
+
+<section class="sec" id="intro">
+  <div class="wrap">
+    <div class="sh"><div class="num" style="background:var(--blue)">✦</div><div><div class="eyebrow">Key points</div><h2>先說重點</h2></div></div>
+    <div class="talk">
+      <svg viewBox="0 0 120 130" aria-hidden="true"><use href="#sprout"/></svg>
+      <div class="bub"><b class="who2">小芽</b>教育心理學家早就把求助分成兩種：<b>工具性求助</b>（要提示、要示範，最後自己會）和<b>依賴性求助</b>（只要對方幫我做完）。前者被看成一種學習策略，不是能力差的證明。<a class="src" href="#ref1">參考 1</a><a class="src" href="#ref2">參考 2</a></div>
+    </div>
+    <div class="talk">
+      <svg viewBox="0 0 120 110" aria-hidden="true"><use href="#bird"/></svg>
+      <div class="bub"><b class="who2">藍鳥</b>大學生的統合分析發現：「問得對」的人成績略好，「需要卻躲著不問」的人成績較差。只是這些多是問卷相關研究，數字也小，不能說「多問就會考高分」。<a class="src" href="#ref5">參考 5</a></div>
+    </div>
+    <div class="talk">
+      <svg viewBox="0 0 120 120" aria-hidden="true"><use href="#star"/></svg>
+      <div class="bub"><b class="who2">星星</b>敢不敢問，也看環境。團隊裡如果大家相信「提問不會被笑」，比較會出現提問、認錯、討論這些學習行為。這叫<b>心理安全</b>。<a class="src" href="#ref7">參考 7</a><a class="src" href="#ref8">參考 8</a>
+        <div class="warnline">⚠ 要分清楚：遇到胸痛、跌倒、想傷害自己等<b>緊急狀況</b>，直接請人代為處理、打 119 才是對的，這時不必管「要提示還是要答案」。</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="sec alt-coral" id="s1">
+  <div class="wrap">
+    <div class="sh"><div class="num" style="background:var(--coral)">1</div><div><div class="eyebrow">Two kinds of asking</div><h2>同樣是開口，其實有三種樣子</h2></div></div>
+    <p>美國心理學家 Sharon Nelson-Le Gall 在 1981 年提出：求助其實是一種<b>解決問題的技能</b>，並把它分成「工具性」（instrumental，為了自己學會）和「執行性」（executive，請別人替我完成，中文常叫依賴性求助）。1985 年她在《Review of Research in Education》寫了一篇長文整理這個主題，提醒過去西方研究常把求助看成「不成熟、依賴」，其實是受到重視個人獨立的文化影響。<a class="src" href="#ref2">參考 2</a><a class="src" href="#ref1">參考 1</a></p>
+    <p>點下面的頁籤，看看三種樣子各長怎樣：</p>
+    <div class="card">
+      <div class="tabs" role="tablist" aria-label="求助類型">
+        <button role="tab" id="t-a" aria-controls="p-a" aria-selected="true">🔑 工具性求助</button>
+        <button role="tab" id="t-b" aria-controls="p-b" aria-selected="false" tabindex="-1">📦 依賴性求助</button>
+        <button role="tab" id="t-c" aria-controls="p-c" aria-selected="false" tabindex="-1">🤐 卡住不問</button>
+      </div>
+      <div class="tabpanel on" role="tabpanel" id="p-a" aria-labelledby="t-a">
+        <div class="tp-grid">
+          <svg viewBox="0 0 100 100" aria-hidden="true"><use href="#keybox"/></svg>
+          <div>
+            <h3>要一把鑰匙，自己開門</h3>
+            <p>先說清楚卡在哪，請對方給提示、示範一次或陪著做，之後自己再練。</p>
+            <div class="say">「我拍好照片了，但找不到傳給女兒的按鈕，可以指給我看在哪裡嗎？我自己按。」</div>
+            <p class="small">研究上通常歸為「適應性求助」，跟用心讀書、會用學習策略的人常一起出現。<a class="src" href="#ref3">參考 3</a></p>
+          </div>
+        </div>
+      </div>
+      <div class="tabpanel" role="tabpanel" id="p-b" aria-labelledby="t-b" hidden>
+        <div class="tp-grid">
+          <svg viewBox="0 0 120 110" aria-hidden="true"><use href="#bird"/></svg>
+          <div>
+            <h3>直接把成品拿走</h3>
+            <p>只要答案或請人代勞，當下省事，但下次遇到還是不會。</p>
+            <div class="say">「你幫我傳就好啦！」（下週又要再問一次）</div>
+            <p class="small">不過<b>不是每次都不好</b>：時間很急、事情有安全風險、或這件事你本來就不打算學（例如一年報一次的稅），請人代辦也合理。看的是「這件事我需不需要自己會」。</p>
+          </div>
+        </div>
+      </div>
+      <div class="tabpanel" role="tabpanel" id="p-c" aria-labelledby="t-c" hidden>
+        <div class="tp-grid">
+          <svg viewBox="0 0 120 120" aria-hidden="true"><use href="#star"/></svg>
+          <div>
+            <h3>明明需要，卻撐著不開口</h3>
+            <p>研究叫「迴避求助」（help avoidance）。原因不一定是想獨立，也可能是怕丟臉、覺得會打擾人、對方看起來很忙，或根本不知道去哪裡問。</p>
+            <div class="say">「算了，不要麻煩孩子，我不用 LINE 也沒差。」</div>
+            <p class="small">一項針對 203 位國一、國二學生的問卷研究發現：越覺得「問了會被看扁」的學生，越會躲著不問；而真正推動「好好問」的，是覺得問了有幫助。<a class="src" href="#ref4">參考 4</a></p>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="talk" style="margin-top:24px">
+      <svg viewBox="0 0 120 130" aria-hidden="true"><use href="#sprout"/></svg>
+      <div class="bub"><b class="who2">小芽</b>所以，不能用「有沒有開口」來判斷一個人成不成熟。有人不問是因為真的會，有人不問是因為不敢。</div>
+    </div>
+  </div>
+</section>
+
+<section class="sec alt-orange" id="s2">
+  <div class="wrap">
+    <div class="sh"><div class="num" style="background:var(--orange)">2</div><div><div class="eyebrow">How the studies were done</div><h2>學業求助研究：誰、幾個人、怎麼做</h2></div></div>
+    <p>求助研究最常見的方法是<b>問卷</b>：請學生回答「遇到困難時我會去問老師」這類題目，再和成績、讀書策略比對。這種研究能看出「哪些事常一起出現」，但看不出「誰造成誰」。以下四項研究由淺到深排：</p>
+    <div class="grid2" style="margin-top:30px">
+      <div class="card study">
+        <span class="badge">研究 A</span>
+        <h3>Karabenick 與 Knapp（1991）</h3>
+        <dl class="facts">
+          <dt>誰</dt><dd>美國大學生</dd>
+          <dt>幾人</dt><dd>三個研究，分別 612、541、386 人</dd>
+          <dt>怎麼做</dt><dd>問卷調查，同一時間量求助傾向、讀書策略、自尊、覺得求助有多「丟臉」</dd>
+          <dt>證據</dt><dd><span class="lvl lv2">橫斷相關研究</span></dd>
+        </dl>
+        <p>預期自己會考不好時願意去求助的學生，也比較常做其他「努力型」的學習行為，較會用整理重點、檢查自己懂不懂、安排時間等策略；覺得求助有威脅感的人比較不會去問。作者的結論是：學業上的求助比較像「想把事做好」的行為，而不是依賴。<a class="src" href="#ref3">參考 3</a></p>
+        <p class="keyline">能說：會求助和會讀書常常一起出現。不能說：教人多問，就會變會讀書。</p>
+      </div>
+      <div class="card study">
+        <span class="badge" style="background:var(--coral)">研究 B</span>
+        <h3>Ryan 與 Pintrich（1997）</h3>
+        <dl class="facts">
+          <dt>誰</dt><dd>美國國一、國二學生（數學課）</dd>
+          <dt>幾人</dt><dd>203 人</dd>
+          <dt>怎麼做</dt><dd>一次性問卷：覺得自己社交、課業能力如何，學習目標，對求助的「好處」與「威脅」感受</dd>
+          <dt>證據</dt><dd><span class="lvl lv2">橫斷相關研究</span></dd>
+        </dl>
+        <p>「怕被同學看扁」和「覺得問了有用」都影響會不會<b>躲著不問</b>；但只有「覺得問了有用」能預測<b>好好地問</b>。抱著「想學會」目標的學生，比較覺得求助有好處。<a class="src" href="#ref4">參考 4</a></p>
+        <p class="keyline">能說：降低丟臉感、讓人看見好處，是兩條不同的路。不能說：結果可直接套到長輩身上。</p>
+      </div>
+      <div class="card study">
+        <span class="badge" style="background:var(--grape)">研究 C</span>
+        <h3>Karabenick 與 Newman 主編（2006）</h3>
+        <dl class="facts">
+          <dt>是什麼</dt><dd>學術專書，集合多位學者的章節</dd>
+          <dt>談什麼</dt><dd>學習目標、合作小組、文化差異、學業輔導單位、電腦學習環境、職場裡的求助規範</dd>
+          <dt>證據</dt><dd><span class="lvl lv1">專家整理與理論</span></dd>
+        </dl>
+        <p>重點提醒：求助不只是個人個性，還受到同儕規範、課堂氣氛、文化與「這裡問問題正不正常」的影響。<a class="src" href="#ref6">參考 6</a></p>
+        <p class="keyline">能說：要看情境，不能只怪個人。不能說：書裡有單一最佳做法。</p>
+      </div>
+      <div class="card study">
+        <span class="badge" style="background:var(--mint)">研究 D</span>
+        <h3>Fong 等人（2023）統合分析</h3>
+        <dl class="facts">
+          <dt>誰</dt><dd>大學與大專學生</dd>
+          <dt>幾人</dt><dd>108 篇研究、119 個樣本，合計 37,941 人</dd>
+          <dt>怎麼做</dt><dd>把各研究的「求助 × 成績（GPA、考試）」相關係數合併平均</dd>
+          <dt>證據</dt><dd><span class="lvl lv4">統合分析（但原始研究多是相關研究）</span></dd>
+        </dl>
+        <p>需要時會求助，與成績呈<b>正相關但非常小</b>；分類型看就清楚多了：工具性求助、找老師或學校單位的正式求助，與成績呈小到中度正相關；迴避求助與依賴（執行）性求助，與成績呈負相關。<a class="src" href="#ref5">參考 5</a></p>
+        <p class="keyline">能說：「怎麼問」比「問幾次」更要緊。不能說：求助造成成績變好。</p>
+      </div>
+    </div>
+    <div class="stat">
+      <h4>📏 白話統計小教室</h4>
+      <ul>
+        <li><b>相關係數 r</b>：兩件事一起變動的程度，從 −1 到 +1。正的表示一個高、另一個也偏高；負的表示一個高、另一個偏低。r 很小（例如 0.1 上下）代表「整體看有一點關係，但個人差異很大」。</li>
+        <li><b>橫斷研究</b>：同一時間點量一次，像拍一張照片。看得到誰和誰站在一起，看不到誰先誰後。</li>
+        <li><b>統合分析</b>：把很多研究的結果合起來算平均，比單一研究可靠；但如果原本的研究都是問卷相關研究，合起來也還是「相關」，不會自動變成因果。</li>
+        <li><b>樣本數</b>：37,941 人很大，所以「很小的關係」也能被穩定地測到；人數大不等於效果大。</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<section class="sec alt-sun" id="s3">
+  <div class="wrap">
+    <div class="sh"><div class="num" style="background:var(--sun);color:var(--ink)">3</div><div><div class="eyebrow">Psychological safety</div><h2>心理安全：在「問了不會被笑」的地方，人比較敢學</h2></div></div>
+    <div class="grid2">
+      <div class="card study">
+        <span class="badge" style="background:var(--blue)">經典研究</span>
+        <h3>Edmondson（1999）工作團隊研究</h3>
+        <dl class="facts">
+          <dt>在哪</dt><dd>美國一家約 5,000 名員工的辦公家具製造公司</dd>
+          <dt>誰</dt><dd>51 個工作團隊（34 個功能團隊、9 個自主管理團隊、5 個跨部門產品開發團隊、3 個跨部門專案團隊）</dd>
+          <dt>幾人</dt><dd>427 位成員填問卷（回收率 86%），另有 135 位團隊外部「顧客」主管評團隊表現</dd>
+          <dt>怎麼做</dt><dd>先觀察會議、訪談，再問卷，最後挑學習分數高與低的團隊回訪；同一時期量測</dd>
+          <dt>證據</dt><dd><span class="lvl lv2">橫斷混合方法田野研究</span></dd>
+        </dl>
+        <p>她把<b>團隊心理安全</b>定義為「成員共同相信：在這個團隊冒人際風險是安全的」。結果：心理安全越高，團隊越常出現提問、尋求回饋、討論錯誤等學習行為；學習行為再和外部評的團隊表現連在一起（統計上叫「中介」）。控制心理安全後，「團隊效能感」（覺得我們做得到）就和學習行為沒關係了。<a class="src" href="#ref7">參考 7</a></p>
+        <p class="keyline">作者自己寫明：橫斷問卷設計無法證明因果。</p>
+      </div>
+      <div class="card study">
+        <span class="badge" style="background:var(--mint)">統合分析</span>
+        <h3>Frazier 等人（2017）</h3>
+        <dl class="facts">
+          <dt>規模</dt><dd>136 個獨立樣本，超過 22,000 人、近 5,000 個團隊</dd>
+          <dt>怎麼做</dt><dd>合併研究心理安全「前因」與「結果」（例如資訊分享、學習行為、工作表現）的研究，並比較個人層次與團隊層次</dd>
+          <dt>證據</dt><dd><span class="lvl lv4">統合分析（原始研究以職場問卷為主）</span></dd>
+        </dl>
+        <p>跨研究來看，心理安全和資訊分享、學習行為、工作表現都有關聯。這比單一公司的研究更有說服力，但納入的研究多數仍是職場問卷。<a class="src" href="#ref8">參考 8</a></p>
+        <p class="keyline">能說：這個關聯在很多職場重複出現。不能說：每種文化、每個家庭都一樣有效。</p>
+      </div>
+    </div>
+    <div class="talk" style="margin-top:26px">
+      <svg viewBox="0 0 120 120" aria-hidden="true"><use href="#star"/></svg>
+      <div class="bub"><b class="who2">星星</b>心理安全不是「什麼都好、不用負責」。它的用處是讓問題<b>早一點被說出來</b>，品質要求照樣在。放到家裡：孫子被阿嬤問第三次時不嘆氣，阿嬤下次才敢早點問，而不是等到被詐騙電話騙了才說。</div>
+    </div>
+    <div class="grid3" style="margin-top:20px">
+      <div class="card"><svg viewBox="0 0 100 100" width="70" height="70" aria-hidden="true"><use href="#team"/></svg><h3 style="font-size:18px">職場可以這樣做</h3><p class="small">固定的問答時段、同儕一起做、可以不具名回饋。</p></div>
+      <div class="card"><svg viewBox="0 0 100 100" width="70" height="70" aria-hidden="true"><use href="#phone"/></svg><h3 style="font-size:18px">社區學習據點</h3><p class="small">分段示範、字體放大、重複練習、找同齡夥伴一起學。</p></div>
+      <div class="card"><svg viewBox="0 0 120 130" width="64" height="70" aria-hidden="true"><use href="#elder"/></svg><h3 style="font-size:18px">家裡</h3><p class="small">回應第一句先說「好問題」，而不是「這個不是教過了？」</p></div>
+    </div>
+    <p class="small" style="margin-top:12px">↑ 這三格是<b>實務設計建議</b>，還沒有研究證明哪一種最好，適合各自試試看、留意效果。</p>
+  </div>
+</section>
+
+<section class="sec alt-mint" id="s4">
+  <div class="wrap">
+    <div class="sh"><div class="num" style="background:var(--mint)">4</div><div><div class="eyebrow">Asking your doctor</div><h2>看醫生時，一張「問題清單」能幫你開口嗎？</h2></div></div>
+    <p>醫療上有一種很單純的工具叫<b>問題提示清單</b>（Question Prompt List，QPL）：看診前發給病人一張紙，上面列出常見可以問的問題（例如「這個藥要吃多久？」「有什麼副作用要注意？」），讓病人勾選想問的。研究多在癌症門診做。</p>
+    <div class="bign">
+      <div><b>16 篇</b><span>2015 年系統性回顧納入的癌症 QPL 研究</span></div>
+      <div><b>7 個</b><span>2024 年統合分析納入的隨機對照試驗（晚期癌症）</span></div>
+      <div><b>1,059 人</b><span>這 7 個試驗的參與者總數</span></div>
+      <div><b>0.73</b><span>提問數的標準化平均差（SMD）</span></div>
+    </div>
+    <div class="grid2">
+      <div class="card">
+        <h3 style="font-size:20px">發現了什麼</h3>
+        <p>2015 年的回顧發現，QPL 能增加病人在診間的發問，也有研究看到資訊記得較清楚、追蹤時焦慮較低，但多數研究把清單和其他做法綁在一起。<a class="src" href="#ref10">參考 10</a></p>
+        <p>2024 年由台灣團隊做的統合分析：發 QPL 的病人<b>提問數明顯增加</b>（SMD 0.73，95% 信賴區間 0.28～1.18），對未來的期待也較清楚；但在焦慮、生活品質、臨終照護等<b>健康指標上沒有顯著改善</b>。<a class="src" href="#ref11">參考 11</a></p>
+      </div>
+      <div class="card">
+        <h3 style="font-size:20px">數字怎麼讀</h3>
+        <ul style="margin:0;padding-left:1.2em;font-size:16px">
+          <li><b>SMD（標準化平均差）</b>：各研究量法不同，先換成同一把尺再比。0.2 算小、0.5 中等、0.8 大，0.73 算中到大的差距。</li>
+          <li><b>95% 信賴區間 0.28～1.18</b>：真正效果很可能落在這段；整段都大於 0，所以「提問變多」站得住，但到底多多少，範圍還很寬。</li>
+          <li><b>I² = 83%</b>：各研究結果差異很大（異質性高），平均值要保守看。</li>
+          <li><b>隨機對照試驗</b>：用抽籤決定誰拿清單，比問卷研究更能推論因果。</li>
+        </ul>
+      </div>
+    </div>
+    <div class="talk" style="margin-top:24px">
+      <svg viewBox="0 0 120 110" aria-hidden="true"><use href="#bird"/></svg>
+      <div class="bub"><b class="who2">藍鳥</b>結論很實在：事先寫好問題，<b>確實會讓人多問</b>；但多問不等於病就會好、心就會安。看診前把三個最想問的問題寫在紙上，是不花錢、沒壞處的小練習。</div>
+    </div>
+  </div>
+</section>
+
+<section class="sec alt-grape" id="s5">
+  <div class="wrap">
+    <div class="sh"><div class="num" style="background:var(--grape)">5</div><div><div class="eyebrow">Evidence ladder</div><h2>證據階梯：這頁的研究站在哪一階？</h2></div></div>
+    <div class="grid2">
+      <div class="ladder">
+        <div class="rung"><div class="lvn" style="background:var(--mint-l)">5</div><div><b>統合分析／系統性回顧</b><small>Fong 2023 求助 × 成績；Frazier 2017 心理安全；Wang 2024、Brandes 2015 看診問題清單</small></div></div>
+        <div class="rung hit"><div class="lvn" style="background:var(--sky-l)">4</div><div><b>隨機對照試驗</b><small>看診問題清單（QPL）的 7 個試驗：只證明「提問變多」</small></div></div>
+        <div class="rung"><div class="lvn" style="background:var(--sun-l)">3</div><div><b>追蹤型世代研究</b><small>本頁的學業求助、心理安全核心研究幾乎沒有長期追蹤</small></div></div>
+        <div class="rung hit"><div class="lvn" style="background:var(--orange-l)">2</div><div><b>橫斷問卷／田野研究</b><small>Karabenick 1991、Ryan 1997、Edmondson 1999：大多數求助研究在這一階</small></div></div>
+        <div class="rung"><div class="lvn" style="background:var(--coral-l)">1</div><div><b>理論、專家整理、機制推想</b><small>Nelson-Le Gall 的分類；「求助會活化鏡像神經元」屬這階，還只是假說</small></div></div>
+      </div>
+      <div>
+        <div class="cansay">
+          <div class="h ok">✓ 可以說</div>
+          <div class="h no">✗ 不能說</div>
+          <div class="c">求助分成「為了學會」與「請人代勞」，前者被視為學習策略。</div>
+          <div class="c">開口求助的人一定比較聰明、比較成熟。</div>
+          <div class="c">大學生的工具性求助與成績呈小到中度正相關。</div>
+          <div class="c">多求助就會讓成績變好（研究多是相關）。</div>
+          <div class="c">團隊心理安全與學習行為在多個職場研究中有關聯。</div>
+          <div class="c">任何文化、任何家庭只要營造心理安全，學習就會變好。</div>
+          <div class="c">看診問題清單能讓病人多問問題（隨機試驗）。</div>
+          <div class="c">用了問題清單，焦慮和生活品質就會改善。</div>
+          <div class="c">社會認知（理解別人想法）有多種大腦機制。</div>
+          <div class="c">開口求助會啟動鏡像神經元、加速大腦重組。</div>
+        </div>
+      </div>
+    </div>
+    <div class="talk" style="margin-top:24px">
+      <svg viewBox="0 0 120 130" aria-hidden="true"><use href="#sprout"/></svg>
+      <div class="bub"><b class="who2">小芽</b>網路上常看到「求助會活化大腦的心智化網絡和鏡像神經元」。Frith 夫婦的綜述確實整理了模仿、情緒共鳴、推測別人想法等社會認知機制，<b>但沒有研究證明「開口求助」本身會啟動哪組神經元、讓學習變快</b>。要證明，得有針對求助行為的腦影像研究、對照組和學習成果測量。在那之前，請把它當成待驗證的假說。<a class="src" href="#ref9">參考 9</a></div>
+    </div>
+  </div>
+</section>
+
+<section class="sec alt-blue" id="tool">
+  <div class="wrap">
+    <div class="sh"><div class="num" style="background:var(--blue)">6</div><div><div class="eyebrow">Try it</div><h2>求助五步驟 ＋ 句型練習器</h2></div></div>
+    <div class="grid2">
+      <div>
+        <ol class="steps">
+          <li><span class="dot">1</span><div><b>描述任務</b><br>我正在做什麼？想做到什麼程度？</div></li>
+          <li><span class="dot" style="background:var(--sky)">2</span><div><b>指出卡點</b><br>我已經試過什麼？是哪一步卡住？</div></li>
+          <li><span class="dot" style="background:var(--orange)">3</span><div><b>說出要哪種幫忙</b><br>提示、示範、一起做，還是緊急請人代為處理？</div></li>
+          <li><span class="dot" style="background:var(--grape)">4</span><div><b>回到自己練</b><br>能不能用自己的話講一遍，再自己做一次？</div></li>
+          <li><span class="dot" style="background:var(--coral)">5</span><div><b>回頭想一想</b><br>下次遇到類似狀況，能不能早一點知道該找誰？</div></li>
+        </ol>
+      </div>
+      <div class="card" style="background:var(--sun-l)">
+        <svg viewBox="0 0 120 120" width="70" height="70" style="float:right" aria-hidden="true"><use href="#star"/></svg>
+        <h3 style="font-size:20px">怎麼看自己問得好不好？</h3>
+        <p>不要只算「問了幾次」。可以留意：</p>
+        <ul style="margin:0;padding-left:1.2em">
+          <li>有沒有在卡住後不久就問，而不是拖很久？</li>
+          <li>問完之後，問題真的清楚了嗎？</li>
+          <li>下次能不能自己做得更多一點？</li>
+          <li>開口時，有沒有被好好對待、覺得被尊重？</li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="card" style="margin-top:28px">
+      <h3 style="font-size:22px;margin-bottom:6px">🛠 求助句型練習器</h3>
+      <p class="small">選一個情境，或自己填，按「組合句子」。它會依你選的幫忙方式，判斷比較像工具性還是依賴性求助。內容不會上傳，也不會儲存。</p>
+      <div class="builder">
+        <div>
+          <div class="field">
+            <label for="b-scene">情境範例</label>
+            <select id="b-scene">
+              <option value="phone">📱 問孫子：手機傳照片</option>
+              <option value="doctor">🩺 看醫生：新開的藥</option>
+              <option value="work">💼 問同事：新的系統</option>
+              <option value="class">📚 社區課：老師講太快</option>
+              <option value="urgent">🚑 緊急：家人突然站不穩、說話不清楚</option>
+              <option value="custom">✏️ 我自己填</option>
+            </select>
+          </div>
+          <div class="field"><label for="b-task">① 我想做什麼</label><input id="b-task" maxlength="60"></div>
+          <div class="field"><label for="b-tried">② 我已經做了什麼</label><input id="b-tried" maxlength="60"></div>
+          <div class="field"><label for="b-stuck">③ 卡在哪一步</label><input id="b-stuck" maxlength="60"></div>
+          <div class="field">
+            <span style="display:block;font-weight:700;font-size:15.5px;margin-bottom:6px">④ 我想要的幫忙</span>
+            <div class="chips" id="b-help" role="group" aria-label="想要的幫忙">
+              <button type="button" data-v="hint" aria-pressed="true">給我一個提示</button>
+              <button type="button" data-v="demo" aria-pressed="false">示範一次給我看</button>
+              <button type="button" data-v="together" aria-pressed="false">陪我一起做</button>
+              <button type="button" data-v="doit" aria-pressed="false">直接幫我做完</button>
+              <button type="button" data-v="urgent" aria-pressed="false">緊急，請馬上處理</button>
+            </div>
+          </div>
+          <button class="btn pri" type="button" id="b-go">組合句子</button>
+        </div>
+        <div>
+          <div class="out" id="b-out" aria-live="polite">按「組合句子」看看結果。</div>
+          <div class="verdict" id="b-verdict" hidden></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="sec alt-sky" id="s7">
+  <div class="wrap">
+    <div class="sh"><div class="num" style="background:var(--sky)">7</div><div><div class="eyebrow">Across generations</div><h2>跨世代生活情境：問的人、被問的人都能練</h2></div></div>
+    <p>青少年怕同學怎麼看、上班族怕專業形象受損、長輩可能卡在介面看不清楚、不熟手機，或擔心被說「老了學不會」。與其一直勸人「勇敢問」，不如讓問題<b>容易說出口</b>、讓回答<b>聽得懂</b>、讓人<b>不會被羞辱</b>。下面是生活練習，不是研究結論：</p>
+    <div class="scn">
+      <div class="card">
+        <svg viewBox="0 0 100 100" aria-hidden="true"><use href="#phone"/></svg>
+        <h3>長輩問晚輩手機</h3>
+        <div class="pair">
+          <div class="x">✗ 晚輩：「給我，我弄就好。」</div>
+          <div class="o">✓ 晚輩：「妳按看看，這個綠色的，對！」</div>
+        </div>
+        <p class="small" style="margin-top:8px">讓長輩自己的手指按下去；一次只教一步，請長輩寫下或拍下步驟。</p>
+      </div>
+      <div class="card">
+        <svg viewBox="0 0 100 100" aria-hidden="true"><use href="#clinic"/></svg>
+        <h3>看醫生問問題</h3>
+        <div class="pair">
+          <div class="x">✗ 回家才想到：「剛剛忘了問……」</div>
+          <div class="o">✓ 診前寫好三個問題，進診間先說「我有三個問題」。</div>
+        </div>
+        <p class="small" style="margin-top:8px">聽不懂可以說：「可以用比較簡單的話再講一次嗎？」或「我說一遍，您聽看看對不對。」</p>
+      </div>
+      <div class="card">
+        <svg viewBox="0 0 100 100" aria-hidden="true"><use href="#team"/></svg>
+        <h3>晚輩反過來問長輩</h3>
+        <div class="pair">
+          <div class="x">✗ 長輩：「這麼簡單也不會？」</div>
+          <div class="o">✓ 長輩：「我當年也卡過，你先試這一步。」</div>
+        </div>
+        <p class="small" style="margin-top:8px">給提示、留空間，讓年輕人自己完成，這就是工具性協助。</p>
+      </div>
+      <div class="card">
+        <svg viewBox="0 0 100 100" aria-hidden="true"><use href="#keybox"/></svg>
+        <h3>自己一個人學新東西</h3>
+        <div class="pair">
+          <div class="x">✗ 卡三天不敢問，最後放棄。</div>
+          <div class="o">✓ 先試 15 分鐘，寫下卡點，再找人問那一點。</div>
+        </div>
+        <p class="small" style="margin-top:8px">「15 分鐘」只是示範數字，可依事情大小調整。</p>
+      </div>
+    </div>
+
+    <div class="card" style="margin-top:28px">
+      <h3 style="font-size:21px">✅ 當別人來問我時：好幫手檢核清單</h3>
+      <p class="small">勾選狀態只存在你自己的瀏覽器（localStorage），不會上傳。</p>
+      <div class="ck" id="ck">
+        <label><input type="checkbox" data-i="0"><span class="box"></span><span>先聽完對方卡在哪，不急著搶過來做</span></label>
+        <label><input type="checkbox" data-i="1"><span class="box"></span><span>第一句不說「這不是教過了？」</span></label>
+        <label><input type="checkbox" data-i="2"><span class="box"></span><span>先給提示，對方需要再示範</span></label>
+        <label><input type="checkbox" data-i="3"><span class="box"></span><span>一次只講一個步驟，速度放慢</span></label>
+        <label><input type="checkbox" data-i="4"><span class="box"></span><span>請對方自己再做一次，或用自己的話說一遍</span></label>
+        <label><input type="checkbox" data-i="5"><span class="box"></span><span>尊重對方說「我今天不想學，幫我處理就好」</span></label>
+      </div>
+      <div class="prog" aria-hidden="true"><i id="ck-bar"></i></div>
+      <p id="ck-txt" class="hn">0 / 6</p>
+    </div>
+  </div>
+</section>
+
+<section class="sec" id="s8">
+  <div class="wrap">
+    <div class="sh"><div class="num" style="background:var(--grape)">8</div><div><div class="eyebrow">Faith &amp; ethics</div><h2>信仰與倫理：互相擔當，也尊重拒絕</h2></div></div>
+    <div class="faith">
+      <p>對基督徒來說，聖經裡有兩段常被拿來談互助與謙卑：</p>
+      <p class="hn">「你們各人的重擔要互相擔當，如此，就完全了基督的律法。」——《加拉太書》6:2（和合本）</p>
+      <p class="hn">「你們中間若有缺少智慧的，應當求那厚賜與眾人、也不斥責人的神，主就必賜給他。」——《雅各書》1:5（和合本）<a class="src" href="#ref12">參考 12</a></p>
+      <p class="small">這是信仰上的詮釋，不是心理學實驗證據，也不必勉強沒有這個信仰的人接受。不論是教學者還是照顧者，都要尊重對方的自主、保密，以及說「不用幫我」的權利。</p>
+    </div>
+  </div>
+</section>
+
+<section class="sec alt-coral" id="quiz">
+  <div class="wrap">
+    <div class="sh"><div class="num" style="background:var(--coral)">✎</div><div><div class="eyebrow">Quiz</div><h2>小測驗：你會分辨了嗎？</h2></div></div>
+    <div id="quizbox"></div>
+    <div class="card" id="score"></div>
+  </div>
+</section>
+
+<section class="sec refs" id="refs">
+  <div class="wrap">
+    <div class="sh"><div class="num" style="background:var(--ink)">📚</div><div><div class="eyebrow">References</div><h2>參考資料</h2></div></div>
+    <ol>
+      <li id="ref1">Nelson-Le Gall S. Help-seeking behavior in learning. <i>Review of Research in Education</i>. 1985;12:55–90. <a href="https://doi.org/10.3102/0091732X012001055" target="_blank" rel="noopener">DOI: 10.3102/0091732X012001055</a><span class="one">把求助視為主動學習策略的經典回顧，討論文化對「求助＝依賴」看法的影響。</span></li>
+      <li id="ref2">Nelson-Le Gall S. Help-seeking: an understudied problem-solving skill in children. <i>Developmental Review</i>. 1981;1(3):224–246. <a href="https://doi.org/10.1016/0273-2297(81)90019-8" target="_blank" rel="noopener">DOI: 10.1016/0273-2297(81)90019-8</a><span class="one">提出工具性與執行性（依賴性）求助的區分。</span></li>
+      <li id="ref3">Karabenick SA, Knapp JR. Relationship of academic help seeking to the use of learning strategies and other instrumental achievement behavior in college students. <i>Journal of Educational Psychology</i>. 1991;83(2):221–230. <a href="https://doi.org/10.1037/0022-0663.83.2.221" target="_blank" rel="noopener">DOI: 10.1037/0022-0663.83.2.221</a><span class="one">三個大學生問卷研究（612、541、386 人）：求助與學習策略使用呈正相關。</span></li>
+      <li id="ref4">Ryan AM, Pintrich PR. "Should I ask for help?" The role of motivation and attitudes in adolescents' help seeking in math class. <i>Journal of Educational Psychology</i>. 1997;89(2):329–341. <a href="https://doi.org/10.1037/0022-0663.89.2.329" target="_blank" rel="noopener">DOI: 10.1037/0022-0663.89.2.329</a><span class="one">203 位七、八年級學生問卷：威脅感與好處感影響迴避求助，好處感預測適應性求助。</span></li>
+      <li id="ref5">Fong CJ, Gonzales C, Hill-Troglin Cox C, Shinn HB. Academic help-seeking and achievement of postsecondary students: a meta-analytic investigation. <i>Journal of Educational Psychology</i>. 2023;115(1):1–21. <a href="https://doi.org/10.1037/edu0000725" target="_blank" rel="noopener">DOI: 10.1037/edu0000725</a><span class="one">108 篇研究、119 樣本、37,941 人：工具性與正式求助與成績正相關，迴避與執行性求助負相關。</span></li>
+      <li id="ref6">Karabenick SA, Newman RS, eds. <i>Help Seeking in Academic Settings: Goals, Groups, and Contexts</i>. Mahwah, NJ: Lawrence Erlbaum Associates; 2006. ISBN 9780805852202. <a href="https://www.routledge.com/Help-Seeking-in-Academic-Settings-Goals-Groups-and-Contexts/Karabenick-Newman/p/book/9780805852202" target="_blank" rel="noopener">出版社頁面</a><span class="one">學術專書：目標、合作小組、文化、輔導單位與職場中的求助。</span></li>
+      <li id="ref7">Edmondson A. Psychological safety and learning behavior in work teams. <i>Administrative Science Quarterly</i>. 1999;44(2):350–383. <a href="https://doi.org/10.2307/2666999" target="_blank" rel="noopener">DOI: 10.2307/2666999</a><span class="one">51 個工作團隊、427 位成員：團隊心理安全與學習行為相關，學習行為中介心理安全與表現。</span></li>
+      <li id="ref8">Frazier ML, Fainshmidt S, Klinger RL, Pezeshkan A, Vracheva V. Psychological safety: a meta-analytic review and extension. <i>Personnel Psychology</i>. 2017;70(1):113–165. <a href="https://doi.org/10.1111/peps.12183" target="_blank" rel="noopener">DOI: 10.1111/peps.12183</a><span class="one">136 個樣本、逾 22,000 人的心理安全前因與結果統合分析。</span></li>
+      <li id="ref9">Frith CD, Frith U. Mechanisms of social cognition. <i>Annual Review of Psychology</i>. 2012;63:287–313. <a href="https://doi.org/10.1146/annurev-psych-120710-100449" target="_blank" rel="noopener">DOI: 10.1146/annurev-psych-120710-100449</a>｜<a href="https://pubmed.ncbi.nlm.nih.gov/21838544/" target="_blank" rel="noopener">PMID 21838544</a><span class="one">社會認知機制綜述（模仿、情緒鏡映、心智化）；未直接研究求助行為。</span></li>
+      <li id="ref10">Brandes K, Linn AJ, Butow PN, van Weert JCM. The characteristics and effectiveness of Question Prompt List interventions in oncology: a systematic review of the literature. <i>Psycho-Oncology</i>. 2015;24(3):245–252. <a href="https://doi.org/10.1002/pon.3637" target="_blank" rel="noopener">DOI: 10.1002/pon.3637</a>｜<a href="https://pubmed.ncbi.nlm.nih.gov/25082386/" target="_blank" rel="noopener">PMID 25082386</a><span class="one">16 篇研究：問題清單能增加病人發問，部分研究見到記憶與焦慮改善。</span></li>
+      <li id="ref11">Wang SJ, Hu WY, Chang YC. Question prompt list intervention for patients with advanced cancer: a systematic review and meta-analysis. <i>Supportive Care in Cancer</i>. 2024;32(4):231. <a href="https://doi.org/10.1007/s00520-024-08432-3" target="_blank" rel="noopener">DOI: 10.1007/s00520-024-08432-3</a>｜<a href="https://pubmed.ncbi.nlm.nih.gov/38492095/" target="_blank" rel="noopener">PMID 38492095</a><span class="one">7 個隨機對照試驗、1,059 人：提問數 SMD 0.73（95% CI 0.28–1.18），焦慮與生活品質無顯著改善。</span></li>
+      <li id="ref12">《聖經》和合本：《加拉太書》6:2；《雅各書》1:5。<span class="one">信仰文本，非經驗研究。</span></li>
+    </ol>
+  </div>
+</section>
+
+<section class="sec" style="padding-top:10px">
+  <div class="wrap">
+    <div class="disc" role="note">
+      <div class="disc-in">
+        <h2>⚠ 重要聲明｜請先看這裡</h2>
+        <div class="first">本站資訊僅供參考，實際以醫療專業人員評估為準。</div>
+        <ul>
+          <li><b>僅供參考</b>：本頁整理教育心理學、組織研究與醫病溝通研究，不構成醫療、心理治療或法律建議。</li>
+          <li><b>無任何推薦或行銷</b>：不推薦特定課程、產品或機構。</li>
+          <li><b>資料時點</b>：資料以2026年11月底前公開資料為準，查核於2026年12月13日。</li>
+          <li><b>以專業評估為準</b>：情緒低落、壓力大到影響生活，請找醫師、心理師或社工評估。</li>
+          <li><b>使用前查證</b>：研究多在美國學生與企業團隊進行，套用到長輩、不同文化前請保留判斷。</li>
+        </ul>
+        <p style="margin:12px 0 0;font-weight:700">撐不住的時候，開口找人也是一種求助：</p>
+        <div class="hotline">
+          <span>📞 1925 安心專線（24 小時）</span>
+          <span>📞 1995 生命線</span>
+          <span>🚑 119 緊急救護</span>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="pals" aria-hidden="true">
+      <svg viewBox="0 0 120 130"><use href="#sprout"/></svg>
+      <svg viewBox="0 0 120 110"><use href="#bird"/></svg>
+      <svg viewBox="0 0 120 120"><use href="#star"/></svg>
+    </div>
+    <p class="gold">每一次多懂一點，都是送給自己的小禮物。</p>
+    <div class="ybar">開口求助不丟臉；要提示自己學會，緊急時直接找人處理。</div>
+    <p class="small">本站資訊僅供參考，實際以醫療專業人員評估為準。</p>
+    <p><a href="../index.html">← 回共好小學堂</a></p>
+    <p class="small">共好小學堂 ✦ 一起學習，一起共好<br>本頁插圖為原創 SVG 卡通繪製｜整理日期 2026-12-13</p>
+  </div>
+</footer>
+<button id="totop" type="button" aria-label="回到頂端">↑</button>
+
+<script>
+(function(){
+  function esc(s){return String(s).replace(/[&<>"']/g,function(c){return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c];});}
+  /* tabs */
+  var tabs=[].slice.call(document.querySelectorAll('[role=tab]'));
+  function sel(t){
+    tabs.forEach(function(b){var on=b===t;b.setAttribute('aria-selected',on);b.tabIndex=on?0:-1;var p=document.getElementById(b.getAttribute('aria-controls'));p.hidden=!on;p.classList.toggle('on',on);});
+  }
+  tabs.forEach(function(b,i){
+    b.addEventListener('click',function(){sel(b);});
+    b.addEventListener('keydown',function(e){var n=null;if(e.key==='ArrowRight')n=tabs[(i+1)%tabs.length];if(e.key==='ArrowLeft')n=tabs[(i-1+tabs.length)%tabs.length];if(n){e.preventDefault();sel(n);n.focus();}});
+  });
+  /* builder */
+  var S={
+    phone:{task:'用手機把剛拍的照片傳給女兒',tried:'打開相簿、點開照片了',stuck:'找不到傳到 LINE 的按鈕',help:'hint'},
+    doctor:{task:'照新開的藥按時吃',tried:'看過藥袋上的說明了',stuck:'不確定飯前還是飯後、忘記吃要不要補',help:'demo'},
+    work:{task:'在新系統裡請假',tried:'登入後找過選單了',stuck:'送出時一直跳出錯誤訊息',help:'together'},
+    'class':{task:'跟上社區電腦課的進度',tried:'回家照筆記再做過一次了',stuck:'第三步複製貼上一直失敗',help:'demo'},
+    urgent:{task:'照顧在家的家人',tried:'叫他名字、扶他坐下了',stuck:'他突然站不穩、說話含糊',help:'urgent'},
+    custom:{task:'',tried:'',stuck:'',help:'hint'}
+  };
+  var H={hint:'可以給我一個提示嗎？我想自己試試看。',demo:'可以示範一次給我看嗎？看完我自己再做一遍。',together:'可以陪我一起做一次嗎？我來按，你在旁邊看。',doit:'可以直接幫我處理好嗎？',urgent:'請馬上幫我打 119！'};
+  var V={
+    hint:['v-good','🔑 工具性求助：你說清楚了卡點，也保留了自己動手的機會。'],
+    demo:['v-good','🔑 工具性求助：先看示範、再自己做，是很好的學法。記得做完用自己的話說一遍。'],
+    together:['v-good','🔑 工具性求助：一起做能邊做邊問，適合步驟多的事。'],
+    doit:['v-mid','📦 比較像依賴性求助。如果這件事你以後還會常遇到，下次可以改成「示範一次」；如果是一次性、很急或有風險的事，請人代辦也合理。'],
+    urgent:['v-urgent','🚑 緊急狀況不必練句型：直接撥 119，或請身邊的人立刻幫忙。突然站不穩、說話不清楚可能是急症，越快就醫越好。']
+  };
+  var sc=document.getElementById('b-scene'),ft=document.getElementById('b-task'),fr=document.getElementById('b-tried'),fs=document.getElementById('b-stuck');
+  var chips=[].slice.call(document.querySelectorAll('#b-help button'));
+  var help='hint';
+  function setHelp(v){help=v;chips.forEach(function(c){c.setAttribute('aria-pressed',c.getAttribute('data-v')===v);});}
+  chips.forEach(function(c){c.addEventListener('click',function(){setHelp(c.getAttribute('data-v'));});});
+  function load(){var d=S[sc.value];ft.value=d.task;fr.value=d.tried;fs.value=d.stuck;setHelp(d.help);}
+  sc.addEventListener('change',load);load();
+  document.getElementById('b-go').addEventListener('click',function(){
+    var t=ft.value.trim(),r=fr.value.trim(),s=fs.value.trim();
+    var out=document.getElementById('b-out'),vd=document.getElementById('b-verdict');
+    var lines=[];
+    if(help==='urgent'){lines.push(s?('緊急！'+s+'。'):'緊急！');lines.push(H.urgent);}
+    else{
+      lines.push('不好意思，打擾一下。');
+      lines.push('我想'+(t||'（做一件事）')+'，');
+      if(r)lines.push('我已經'+r+'，');
+      lines.push('但是卡在'+(s||'（某一步）')+'。');
+      lines.push(H[help]);
+    }
+    out.innerHTML=esc(lines.join('\n'));
+    var v=V[help];vd.className='verdict '+v[0];vd.textContent=v[1];vd.hidden=false;
+    if(!t&&help!=='urgent'){vd.textContent+=' 小提醒：把①填上，對方更容易幫到點上。';}
+  });
+  /* checklist */
+  var KEY='gungho-ks-askhelp-helper';
+  var boxes=[].slice.call(document.querySelectorAll('#ck input'));
+  var st=[];try{st=JSON.parse(localStorage.getItem(KEY)||'[]')||[];}catch(e){st=[];}
+  function upd(){var n=boxes.filter(function(b){return b.checked;}).length;document.getElementById('ck-bar').style.width=(n/boxes.length*100)+'%';document.getElementById('ck-txt').textContent=n+' / '+boxes.length+(n===boxes.length?'　🎉 你是讓人敢開口的好幫手！':'');}
+  boxes.forEach(function(b,i){b.checked=!!st[i];b.addEventListener('change',function(){st=boxes.map(function(x){return x.checked;});try{localStorage.setItem(KEY,JSON.stringify(st));}catch(e){}upd();});});
+  upd();
+  /* quiz */
+  var Q=[
+    {q:'阿嬤想學用手機視訊。下列哪一句最像「工具性求助」？',o:['「你幫我打給阿姨就好。」','「我按了綠色的鍵沒反應，你指給我看要按哪裡，我自己按。」','「算了，我不要學了。」'],a:1,e:'說出卡點、請對方指出位置、自己動手，就是工具性求助。第一句是請人代勞，第三句是迴避求助。'},
+    {q:'Fong 等人 2023 年的統合分析（37,941 位大學生）最適合怎麼解讀？',o:['多求助會讓成績變好，已經證實','工具性求助與成績正相關，迴避求助與成績負相關，但多是相關研究','求助跟成績完全無關'],a:1,e:'統合分析合併的多半是問卷相關研究，所以只能說「有關聯」，不能說求助「造成」成績變好。'},
+    {q:'Edmondson 1999 年研究 51 個工作團隊，作者自己指出的限制是什麼？',o:['只研究了醫院','橫斷問卷設計無法證明因果','樣本只有 10 個人'],a:1,e:'研究在一家製造公司進行，427 位成員填問卷；作者寫明同一時間點的橫斷設計無法證明因果。'},
+    {q:'看診問題清單（QPL）的隨機對照試驗統合分析，比較有把握的結論是？',o:['病人提問數增加','焦慮明顯下降','生活品質明顯變好'],a:0,e:'7 個試驗、1,059 人：提問數 SMD 0.73（95% CI 0.28～1.18）；焦慮、生活品質沒有顯著改善。'},
+    {q:'家人突然站不穩、講話含糊，這時候應該？',o:['先上網查原因，自己學會再說','先想好工具性求助句型','立刻打 119 請專業人員處理'],a:2,e:'緊急安全情境，直接請人代為處置才是正確的求助。這時不用管「提示還是答案」。'}
+  ];
+  var box=document.getElementById('quizbox'),done=0,right=0;
+  Q.forEach(function(it,qi){
+    var d=document.createElement('div');d.className='card q';
+    var h='<h3>第 '+(qi+1)+' 題：'+esc(it.q)+'</h3><div class="opts">';
+    it.o.forEach(function(op,oi){h+='<button type="button" data-o="'+oi+'">'+esc(op)+'</button>';});
+    h+='</div><div class="fb"></div>';d.innerHTML=h;box.appendChild(d);
+    var bs=[].slice.call(d.querySelectorAll('.opts button')),fb=d.querySelector('.fb');
+    bs.forEach(function(b){b.addEventListener('click',function(){
+      var oi=+b.getAttribute('data-o');
+      bs.forEach(function(x,xi){x.disabled=true;if(xi===it.a)x.classList.add('right');});
+      if(oi===it.a){right++;fb.textContent='✅ 答對了！'+it.e;}else{b.classList.add('wrong');fb.textContent='❌ 正確答案是「'+it.o[it.a]+'」。'+it.e;}
+      fb.classList.add('on');done++;
+      if(done===Q.length){var s=document.getElementById('score');s.textContent='你答對 '+right+' / '+Q.length+' 題！'+(right===Q.length?' 太厲害了，下次開口更有底氣！':' 回頭看看前面的章節，再試一次也很好。');s.classList.add('on');}
+    });});
+  });
+  /* to top */
+  var tt=document.getElementById('totop');
+  window.addEventListener('scroll',function(){tt.classList.toggle('on',window.scrollY>600);},{passive:true});
+  tt.addEventListener('click',function(){window.scrollTo({top:0,behavior:'smooth'});});
+})();
+</script>
+</body>
+</html>
