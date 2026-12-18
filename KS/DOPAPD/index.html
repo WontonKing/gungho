@@ -1,0 +1,709 @@
+<!DOCTYPE html>
+<html lang="zh-Hant-TW">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#2455c7">
+<meta name="description" content="2025 年 eLife 小鼠研究把多巴胺神經元長期「催到最忙」，兩週就掉了約四成軸突。本頁整理研究設計、證據階梯、能說與不能說的界線，還有帕金森早期警訊檢核與互動時間軸。">
+<title>多巴胺太忙，會累出帕金森？｜共好小學堂</title>
+<link rel="canonical" href="https://www.gungho.idv.tw/KS/DOPAPD/">
+<meta property="og:type" content="article">
+<meta property="og:title" content="多巴胺太忙，會累出帕金森？">
+<meta property="og:description" content="小鼠實驗把多巴胺神經元長期催忙，兩週掉約四成軸突。從動物證據到人的推論界線，一次看懂。">
+<meta property="og:url" content="https://www.gungho.idv.tw/KS/DOPAPD/">
+<meta property="og:site_name" content="共好小學堂">
+<meta property="og:locale" content="zh_TW">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 120 130'%3E%3Cellipse cx='60' cy='88' rx='40' ry='38' fill='%237ee3b8' stroke='%231f2a44' stroke-width='3.5'/%3E%3Cpath d='M60 30 C44 10 22 14 20 26 C34 36 50 36 60 30Z' fill='%235ad6a4' stroke='%231f2a44' stroke-width='3'/%3E%3Ccircle cx='46' cy='84' r='5' fill='%231f2a44'/%3E%3Ccircle cx='74' cy='84' r='5' fill='%231f2a44'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Huninn&family=Noto+Sans+TC:wght@400;500;700;900&display=swap" rel="stylesheet">
+<style>
+:root{
+  --blue:#2455c7; --blue-d:#173a8f; --blue-l:#e6eeff;
+  --sun:#ffc93c;  --sun-l:#fff5d6;
+  --coral:#ff6b6b; --coral-l:#ffe5e5;
+  --mint:#2bb88a; --mint-l:#dcf7ec;
+  --grape:#8a5cf6; --grape-l:#efe8ff;
+  --sky:#38b6ff;  --sky-l:#e0f4ff;
+  --orange:#ff9f43; --orange-l:#fff0e0;
+  --ink:#1f2a44; --ink-2:#4a5674; --line:#e3e8f3; --bg:#fffdf7;
+}
+*{box-sizing:border-box}
+html,body{max-width:100%;overflow-x:hidden}
+body{margin:0;background:var(--bg);color:var(--ink);
+  font-family:"Noto Sans TC","Huninn",system-ui,-apple-system,"Microsoft JhengHei",sans-serif;
+  font-size:17px;line-height:1.85;}
+h1,h2,h3,h4,.dp-num,.dp-bub,.dp-big{font-family:"Huninn","Noto Sans TC",system-ui,sans-serif;font-weight:400}
+img,svg{max-width:100%}
+a{color:var(--blue-d)}
+.dp-wrap{max-width:1040px;margin:0 auto;padding:0 20px}
+/* top bar */
+.dp-top{position:sticky;top:0;z-index:50;background:rgba(255,253,247,.95);backdrop-filter:blur(6px);border-bottom:3px solid var(--ink)}
+.dp-topin{max-width:1040px;margin:0 auto;padding:8px 20px;display:flex;align-items:center;gap:12px;flex-wrap:wrap}
+.dp-brand{display:flex;align-items:center;gap:8px;text-decoration:none;color:var(--ink)}
+.dp-brand svg{width:38px;height:38px}
+.dp-brand b{font-family:"Huninn",sans-serif;font-size:1.05rem;display:block;line-height:1.2}
+.dp-brand small{font-size:.62rem;letter-spacing:.14em;color:var(--ink-2)}
+.dp-navs{margin-left:auto;display:flex;gap:8px;flex-wrap:wrap}
+.dp-navs a{font-size:.83rem;text-decoration:none;color:var(--ink);background:#fff;border:2.5px solid var(--ink);border-radius:999px;padding:3px 12px;box-shadow:0 3px 0 var(--ink)}
+.dp-navs a:hover{transform:translateY(2px);box-shadow:0 1px 0 var(--ink)}
+.dp-back{background:var(--sun)!important}
+@media(max-width:820px){.dp-navs a:not(.dp-back){display:none}}
+/* hero */
+.dp-hero{position:relative;overflow:hidden;background:linear-gradient(180deg,var(--blue-l),var(--bg))}
+.dp-hero .dp-blob{position:absolute;border-radius:50%;opacity:.55}
+.dp-grid2{display:grid;grid-template-columns:1.15fr .85fr;gap:26px;align-items:center;padding:34px 0 10px;position:relative;z-index:2}
+.dp-tag{display:inline-block;background:var(--sun);border:3px solid var(--ink);border-radius:999px;padding:3px 16px;font-size:.86rem;box-shadow:0 4px 0 var(--ink)}
+h1{font-size:2.5rem;line-height:1.3;margin:16px 0 10px}
+.hl{background:linear-gradient(transparent 62%,var(--sun) 62%)}
+.dp-lead{color:var(--ink-2);font-size:1.03rem}
+.dp-btns{display:flex;gap:12px;flex-wrap:wrap;margin-top:18px}
+.dp-btn{display:inline-block;text-decoration:none;border:3px solid var(--ink);border-radius:999px;padding:9px 20px;font-family:"Huninn",sans-serif;box-shadow:0 5px 0 var(--ink);background:#fff;color:var(--ink)}
+.dp-btn.p{background:var(--blue);color:#fff}
+.dp-btn:hover{transform:translateY(2px);box-shadow:0 3px 0 var(--ink)}
+.dp-wave{display:block;width:100%;height:58px}
+/* generic blocks */
+section{padding:44px 0}
+.dp-sec-h{display:flex;align-items:flex-start;gap:14px;margin-bottom:8px}
+.dp-num{flex:none;width:52px;height:52px;display:grid;place-items:center;border:3px solid var(--ink);border-radius:16px;font-size:1.4rem;transform:rotate(-6deg);box-shadow:4px 4px 0 var(--ink)}
+.dp-eye{font-size:.68rem;letter-spacing:.18em;color:var(--ink-2);text-transform:uppercase}
+.dp-sec-h h2{margin:0;font-size:1.6rem;line-height:1.35}
+.dp-card{background:#fff;border:3px solid var(--ink);border-radius:22px;padding:20px;box-shadow:0 5px 0 var(--ink);min-width:0}
+.dp-soft{border-radius:26px;padding:26px 0;}
+.dp-g3{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+.dp-g2{display:grid;grid-template-columns:repeat(2,1fr);gap:16px}
+.dp-g3>*,.dp-g2>*{min-width:0}
+@media(max-width:820px){.dp-grid2,.dp-g3,.dp-g2{grid-template-columns:1fr}h1{font-size:1.95rem}.dp-wrap{padding:0 16px}.dp-topin{padding:8px 16px}}
+.dp-ico{width:88px;height:88px;display:block;margin:0 auto 6px}
+.dp-big{font-size:2.3rem;color:var(--blue-d);line-height:1.1}
+.dp-dash{border:0;border-top:3px dashed var(--line);margin:18px 0}
+.src{display:inline-block;font-size:.74rem;line-height:1.5;text-decoration:none;background:var(--blue-l);color:var(--blue-d);border:2px solid var(--blue);border-radius:999px;padding:0 8px;margin:0 2px;white-space:nowrap}
+.src:hover{background:var(--blue);color:#fff}
+/* talk bubbles */
+.dp-talk{display:flex;gap:14px;align-items:flex-start;margin:14px 0}
+.dp-talk svg{flex:none;width:78px;height:78px}
+.dp-bub{background:#fff;border:3px solid var(--ink);border-radius:20px;padding:12px 16px;box-shadow:0 4px 0 var(--ink);position:relative;min-width:0}
+.dp-bub.s{background:var(--mint-l)}.dp-bub.b{background:var(--sky-l)}.dp-bub.y{background:var(--sun-l)}
+/* tabs */
+.dp-tabs{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:14px}
+.dp-tab{font-family:"Huninn",sans-serif;font-size:.92rem;cursor:pointer;background:#fff;border:3px solid var(--ink);border-radius:999px;padding:6px 16px;box-shadow:0 4px 0 var(--ink)}
+.dp-tab[aria-selected="true"]{background:var(--grape);color:#fff}
+.dp-panel[hidden]{display:none}
+/* ladder */
+.dp-rung{display:flex;gap:12px;align-items:flex-start;border:3px solid var(--ink);border-radius:18px;padding:12px 14px;margin-bottom:10px;background:#fff;box-shadow:0 4px 0 var(--ink)}
+.dp-rung>b{flex:none;display:grid;place-items:center;width:34px;height:34px;border-radius:50%;border:3px solid var(--ink);font-family:"Huninn",sans-serif}
+.dp-rung.now{background:var(--sun-l)}
+/* table */
+.tblw{overflow-x:auto;border:3px solid var(--ink);border-radius:18px;box-shadow:0 5px 0 var(--ink);background:#fff}
+table{border-collapse:collapse;width:100%;min-width:560px}
+th,td{padding:11px 13px;border-bottom:2px dashed var(--line);text-align:left;vertical-align:top;font-size:.95rem}
+thead th{background:var(--coral);color:#fff;font-family:"Huninn",sans-serif;border-bottom:3px solid var(--ink)}
+thead th.ok{background:var(--mint)}
+
+@media(max-width:820px){
+  .tblw{overflow-x:visible}
+  table{min-width:0}
+  thead{display:none}
+  tbody tr{display:block;border-bottom:3px solid var(--ink)}
+  tbody tr:last-child{border-bottom:0}
+  tbody td{display:block;border-bottom:2px dashed var(--line)}
+  tbody td:last-child{border-bottom:0}
+  tbody td::before{content:attr(data-l);display:block;font-family:"Huninn",sans-serif;font-size:.8rem;color:var(--ink-2);margin-bottom:2px}
+}
+/* tool */
+.dp-tool{background:linear-gradient(180deg,var(--grape-l),#fff);border:3px solid var(--ink);border-radius:26px;padding:22px;box-shadow:0 6px 0 var(--ink)}
+.dp-range{width:100%;accent-color:var(--grape);min-width:0}
+.dp-stat{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin:14px 0}
+.dp-stat>div{background:#fff;border:3px solid var(--ink);border-radius:16px;padding:10px;text-align:center}
+.dp-stat .v{font-family:"Huninn",sans-serif;font-size:1.5rem;color:var(--blue-d)}
+.dp-stat .k{font-size:.76rem;color:var(--ink-2)}
+@media(max-width:560px){.dp-stat{grid-template-columns:1fr}}
+.dp-barw{height:26px;border:3px solid var(--ink);border-radius:999px;background:var(--sun-l);overflow:hidden}
+.dp-barf{height:100%;background:repeating-linear-gradient(45deg,var(--coral),var(--coral) 10px,#ff8e8e 10px,#ff8e8e 20px);width:0;transition:width .4s}
+/* checklist */
+.dp-chk{display:flex;gap:10px;align-items:flex-start;background:#fff;border:3px solid var(--ink);border-radius:16px;padding:10px 12px;margin-bottom:9px;cursor:pointer;box-shadow:0 4px 0 var(--ink)}
+.dp-chk input{appearance:none;flex:none;width:24px;height:24px;border:3px solid var(--ink);border-radius:7px;margin:4px 0 0;cursor:pointer;background:#fff}
+.dp-chk input:checked{background:var(--mint)}
+.dp-chk input:checked::after{content:"✓";color:#fff;font-size:17px;display:grid;place-items:center;height:100%;margin-top:-3px}
+/* quiz */
+.dp-q{background:#fff;border:3px solid var(--ink);border-radius:20px;padding:16px;margin-bottom:14px;box-shadow:0 5px 0 var(--ink)}
+.dp-opt{display:block;width:100%;text-align:left;font:inherit;font-size:.96rem;background:var(--bg);border:2.5px solid var(--ink);border-radius:14px;padding:9px 12px;margin:7px 0;cursor:pointer}
+.dp-opt:hover{background:var(--sun-l)}
+.dp-opt.good{background:var(--mint-l);border-color:var(--mint)}
+.dp-opt.bad{background:var(--coral-l);border-color:var(--coral)}
+.dp-fb{display:none;margin-top:8px;padding:10px 12px;border-radius:14px;background:var(--blue-l);border:2.5px dashed var(--blue);font-size:.93rem}
+.dp-fb.show{display:block}
+/* disclaimer + footer */
+.dp-dis{background:var(--coral-l);border:4px solid var(--ink);border-radius:26px;padding:6px;box-shadow:0 6px 0 var(--ink)}
+.dp-dis-in{border:3px dashed var(--coral);border-radius:20px;padding:18px}
+.dp-dis h3{margin:0 0 10px;font-size:1.25rem}
+.dp-redline{background:#fff;color:#d12121;font-weight:700;border-radius:10px;padding:8px 12px;display:block}
+.dp-dis ul{margin:12px 0 0;padding-left:20px}
+.dp-dis li{margin-bottom:6px}
+footer{background:var(--blue-d);color:#fff;margin-top:40px;padding:34px 0 24px;text-align:center}
+footer a{color:#ffe9a8}
+.dp-slogan{display:inline-block;background:var(--sun);color:var(--ink);border:3px solid var(--ink);border-radius:999px;padding:6px 18px;margin:12px 0;font-family:"Huninn",sans-serif}
+.dp-mates{display:flex;justify-content:center;gap:6px}
+.dp-mates svg{width:76px;height:76px}
+.dp-refs li{margin-bottom:12px;font-size:.93rem}
+.dp-up{position:fixed;right:16px;bottom:16px;width:52px;height:52px;border-radius:50%;border:3px solid var(--ink);background:var(--sun);box-shadow:0 4px 0 var(--ink);display:none;place-items:center;cursor:pointer;font-size:1.3rem;z-index:60}
+.dp-up.on{display:grid}
+.float{animation:fl 5s ease-in-out infinite}
+@keyframes fl{0%,100%{transform:translateY(0)}50%{transform:translateY(-8px)}}
+@media(prefers-reduced-motion:reduce){.float{animation:none}}
+</style>
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs>
+<symbol id="sprout" viewBox="0 0 120 130">
+  <path d="M60 52 C60 38 60 30 60 22" stroke="#2bb88a" stroke-width="5" stroke-linecap="round" fill="none"/>
+  <path d="M60 30 C44 10 22 14 20 26 C34 36 50 36 60 30Z" fill="#5ad6a4" stroke="#1f2a44" stroke-width="3"/>
+  <path d="M60 24 C74 4 98 8 100 20 C86 32 70 32 60 24Z" fill="#7ee3b8" stroke="#1f2a44" stroke-width="3"/>
+  <ellipse cx="60" cy="88" rx="40" ry="38" fill="#7ee3b8" stroke="#1f2a44" stroke-width="3.5"/>
+  <circle cx="46" cy="84" r="5" fill="#1f2a44"/><circle cx="74" cy="84" r="5" fill="#1f2a44"/>
+  <circle cx="47.5" cy="82.5" r="1.6" fill="#fff"/><circle cx="75.5" cy="82.5" r="1.6" fill="#fff"/>
+  <ellipse cx="36" cy="96" rx="7" ry="4" fill="#ff9aa2" opacity=".8"/><ellipse cx="84" cy="96" rx="7" ry="4" fill="#ff9aa2" opacity=".8"/>
+  <path d="M52 98 Q60 106 68 98" stroke="#1f2a44" stroke-width="3" fill="none" stroke-linecap="round"/>
+</symbol>
+<symbol id="bird" viewBox="0 0 120 110">
+  <path d="M22 60 L6 50 L14 66Z" fill="#2455c7" stroke="#1f2a44" stroke-width="3" stroke-linejoin="round"/>
+  <ellipse cx="60" cy="60" rx="42" ry="38" fill="#38b6ff" stroke="#1f2a44" stroke-width="3.5"/>
+  <ellipse cx="64" cy="72" rx="26" ry="20" fill="#e0f4ff"/>
+  <path d="M40 58 C30 70 34 84 50 82 C52 72 50 64 40 58Z" fill="#2455c7" stroke="#1f2a44" stroke-width="3" stroke-linejoin="round"/>
+  <path d="M52 24 C50 12 62 10 64 22" fill="#2455c7" stroke="#1f2a44" stroke-width="3"/>
+  <circle cx="74" cy="50" r="5.5" fill="#1f2a44"/><circle cx="75.6" cy="48.4" r="1.8" fill="#fff"/>
+  <path d="M96 54 L112 60 L96 66Z" fill="#ffb020" stroke="#1f2a44" stroke-width="3" stroke-linejoin="round"/>
+  <ellipse cx="82" cy="64" rx="6" ry="3.5" fill="#ff9aa2" opacity=".8"/>
+  <path d="M52 98 v8 M68 98 v8" stroke="#ff9f43" stroke-width="4" stroke-linecap="round"/>
+</symbol>
+<symbol id="star" viewBox="0 0 120 120">
+  <path d="M60 8 L74 42 L110 44 L82 66 L92 102 L60 82 L28 102 L38 66 L10 44 L46 42Z" fill="#ffc93c" stroke="#1f2a44" stroke-width="3.5" stroke-linejoin="round"/>
+  <circle cx="50" cy="56" r="4.5" fill="#1f2a44"/><circle cx="70" cy="56" r="4.5" fill="#1f2a44"/>
+  <circle cx="51.2" cy="54.8" r="1.4" fill="#fff"/><circle cx="71.2" cy="54.8" r="1.4" fill="#fff"/>
+  <path d="M53 66 Q60 72 67 66" stroke="#1f2a44" stroke-width="3" fill="none" stroke-linecap="round"/>
+  <ellipse cx="42" cy="64" rx="5" ry="3" fill="#ff9aa2" opacity=".8"/><ellipse cx="78" cy="64" rx="5" ry="3" fill="#ff9aa2" opacity=".8"/>
+</symbol>
+<!-- 原創主題圖：神經元 -->
+<symbol id="neuron" viewBox="0 0 120 120">
+  <circle cx="60" cy="60" r="50" fill="#efe8ff"/>
+  <path d="M60 60 L22 34 M60 60 L18 70 M60 60 L40 96 M60 60 L82 26" stroke="#1f2a44" stroke-width="3.2" stroke-linecap="round"/>
+  <path d="M60 62 C78 70 96 76 104 92" stroke="#8a5cf6" stroke-width="5" fill="none" stroke-linecap="round"/>
+  <circle cx="104" cy="92" r="7" fill="#ffc93c" stroke="#1f2a44" stroke-width="3"/>
+  <circle cx="60" cy="60" r="22" fill="#b79bff" stroke="#1f2a44" stroke-width="3.5"/>
+  <circle cx="53" cy="57" r="3.6" fill="#1f2a44"/><circle cx="67" cy="57" r="3.6" fill="#1f2a44"/>
+  <circle cx="54" cy="56" r="1.2" fill="#fff"/><circle cx="68" cy="56" r="1.2" fill="#fff"/>
+  <path d="M54 67 Q60 72 66 67" stroke="#1f2a44" stroke-width="2.8" fill="none" stroke-linecap="round"/>
+  <ellipse cx="46" cy="65" rx="4.5" ry="2.8" fill="#ff9aa2" opacity=".8"/><ellipse cx="74" cy="65" rx="4.5" ry="2.8" fill="#ff9aa2" opacity=".8"/>
+</symbol>
+<!-- 原創主題圖：實驗小鼠 -->
+<symbol id="mouse" viewBox="0 0 120 120">
+  <circle cx="60" cy="60" r="50" fill="#e0f4ff"/>
+  <path d="M96 76 C110 76 112 60 102 58" stroke="#1f2a44" stroke-width="3.2" fill="none" stroke-linecap="round"/>
+  <circle cx="34" cy="44" r="12" fill="#ffd7df" stroke="#1f2a44" stroke-width="3"/>
+  <circle cx="74" cy="44" r="12" fill="#ffd7df" stroke="#1f2a44" stroke-width="3"/>
+  <ellipse cx="56" cy="68" rx="40" ry="30" fill="#d6dbe8" stroke="#1f2a44" stroke-width="3.5"/>
+  <circle cx="42" cy="64" r="4.6" fill="#1f2a44"/><circle cx="66" cy="64" r="4.6" fill="#1f2a44"/>
+  <circle cx="43.2" cy="62.8" r="1.4" fill="#fff"/><circle cx="67.2" cy="62.8" r="1.4" fill="#fff"/>
+  <ellipse cx="32" cy="76" rx="6" ry="3.4" fill="#ff9aa2" opacity=".8"/><ellipse cx="76" cy="76" rx="6" ry="3.4" fill="#ff9aa2" opacity=".8"/>
+  <circle cx="54" cy="76" r="4" fill="#ff9aa2" stroke="#1f2a44" stroke-width="2.4"/>
+  <path d="M46 84 Q54 90 62 84" stroke="#1f2a44" stroke-width="2.8" fill="none" stroke-linecap="round"/>
+</symbol>
+<!-- 原創主題圖：階梯 -->
+<symbol id="ladder" viewBox="0 0 120 120">
+  <circle cx="60" cy="60" r="50" fill="#dcf7ec"/>
+  <path d="M34 104 L50 22 M86 104 L70 22" stroke="#1f2a44" stroke-width="4" stroke-linecap="round"/>
+  <path d="M44 86 H76 M48 66 H72 M52 46 H68" stroke="#2bb88a" stroke-width="6" stroke-linecap="round"/>
+  <circle cx="60" cy="26" r="9" fill="#ffc93c" stroke="#1f2a44" stroke-width="3"/>
+</symbol>
+<!-- 原創主題圖：藥罐 -->
+<symbol id="pill" viewBox="0 0 120 120">
+  <circle cx="60" cy="60" r="50" fill="#fff0e0"/>
+  <rect x="38" y="28" width="44" height="16" rx="6" fill="#ff9f43" stroke="#1f2a44" stroke-width="3.2"/>
+  <rect x="32" y="44" width="56" height="52" rx="12" fill="#fff" stroke="#1f2a44" stroke-width="3.5"/>
+  <path d="M60 58 v24 M48 70 h24" stroke="#ff6b6b" stroke-width="7" stroke-linecap="round"/>
+</symbol>
+</defs></svg>
+
+<div class="dp-top">
+  <div class="dp-topin">
+    <a class="dp-brand" href="../index.html"><svg><use href="#sprout"></use></svg>
+      <span><b>共好小學堂</b><small>GROW &amp; LEARN TOGETHER</small></span></a>
+    <nav class="dp-navs">
+      <a href="#s1">研究在做什麼</a>
+      <a href="#s3">證據階梯</a>
+      <a href="#s5">互動時間軸</a>
+      <a href="#s7">警訊檢核</a>
+      <a href="#quiz">小測驗</a>
+      <a class="dp-back" href="../index.html">← 回小學堂</a>
+    </nav>
+  </div>
+</div>
+
+<header class="dp-hero">
+  <span class="dp-blob" style="width:240px;height:240px;background:var(--sun-l);left:-70px;top:30px"></span>
+  <span class="dp-blob" style="width:180px;height:180px;background:var(--grape-l);right:-40px;top:140px"></span>
+  <span class="dp-blob" style="width:120px;height:120px;background:var(--mint-l);right:30%;top:-30px"></span>
+  <div class="dp-wrap">
+    <div class="dp-grid2">
+      <div>
+        <span class="dp-tag">✦ 大腦保健小知識</span>
+        <h1>多巴胺太忙，<br><span class="hl" style="white-space:nowrap">會累出帕金森？</span></h1>
+        <p class="dp-lead">2025 年一篇小鼠研究，把製造多巴胺的神經元「長期催到最忙」，兩週後牠們的神經末梢掉了大約四成。這個發現很重要，但它說的是小鼠、是人工操控，不是在說你用腦太多、工作太累就會得帕金森氏症。我們一起把界線看清楚。</p>
+        <div class="dp-btns">
+          <a class="dp-btn p" href="#s1">開始認識</a>
+          <a class="dp-btn" href="#s5">直接玩互動時間軸</a>
+        </div>
+      </div>
+      <div style="text-align:center">
+        <svg viewBox="0 0 320 250" style="width:100%;max-width:340px" role="img" aria-label="小芽、藍鳥與星星站在草地上，討論忙碌的神經元">
+          <ellipse cx="160" cy="214" rx="130" ry="26" fill="#dcf7ec"/>
+          <g class="float"><use href="#neuron" x="196" y="20" width="86" height="86"/></g>
+          <use href="#sprout" x="34" y="112" width="92" height="100"/>
+          <use href="#bird" x="118" y="132" width="88" height="80"/>
+          <use href="#star" x="196" y="140" width="76" height="76"/>
+          <g>
+            <rect x="18" y="20" width="176" height="74" rx="18" fill="#fff" stroke="#1f2a44" stroke-width="3.5"/>
+            <path d="M74 94 L62 118 L96 94Z" fill="#fff" stroke="#1f2a44" stroke-width="3.5" stroke-linejoin="round"/>
+            <path d="M74 94 H96" stroke="#fff" stroke-width="5"/>
+            <text x="106" y="48" font-family="Huninn,sans-serif" font-size="17" fill="#1f2a44" text-anchor="middle">小鼠的證據，</text>
+            <text x="106" y="76" font-family="Huninn,sans-serif" font-size="17" fill="#1f2a44" text-anchor="middle">先別急著套到人身上</text>
+          </g>
+        </svg>
+      </div>
+    </div>
+  </div>
+  <svg class="dp-wave" viewBox="0 0 1440 60" preserveAspectRatio="none" aria-hidden="true">
+    <path d="M0 30 C180 60 360 0 720 24 C1080 48 1260 10 1440 32 L1440 60 L0 60Z" fill="#fffdf7"/>
+  </svg>
+</header>
+
+<!-- 先說重點 -->
+<section style="padding-top:10px">
+  <div class="dp-wrap">
+    <div class="dp-card" style="background:linear-gradient(180deg,var(--sun-l),#fff)">
+      <h2 style="margin:0 0 6px;font-size:1.4rem">先說重點</h2>
+      <div class="dp-talk"><svg><use href="#sprout"></use></svg>
+        <div class="dp-bub s"><b>小芽：</b>科學家用「化學遺傳學」這招，在小鼠腦中裝一個人工開關，再把開關持續打開，讓多巴胺神經元連續好幾週比平常更活躍。結果牠們伸進紋狀體的神經末梢先壞掉，兩週約少了四成；再撐到第四週，連細胞本體都開始減少。<a class="src" href="#ref1">參考 1</a></div></div>
+      <div class="dp-talk"><svg><use href="#bird"></use></svg>
+        <div class="dp-bub b"><b>藍鳥：</b>而且掉的是黑質那一群「比較嬌貴」的細胞，旁邊腹側被蓋區通往伏隔核的那些反而撐得住，剛好對應帕金森氏症的病理特徵。這是機制線索，不是人的因果證明。<a class="src" href="#ref1">參考 1</a></div></div>
+      <div class="dp-talk"><svg><use href="#star"></use></svg>
+        <div class="dp-bub y"><b>星星：</b><b>要分清楚！</b>實驗裡被操控的「神經細胞放電活動」，跟我們日常說的「動腦很用力」「工作很過勞」「追劇很開心」完全是三件事。沒有任何研究說少做快樂的事能預防帕金森氏症，已在吃藥的人更不可以自己停藥。</div></div>
+    </div>
+  </div>
+</section>
+
+<!-- 1 研究在做什麼 -->
+<section id="s1" style="background:linear-gradient(180deg,#fff,var(--grape-l))">
+  <div class="dp-wrap">
+    <div class="dp-sec-h">
+      <div class="dp-num" style="background:var(--grape);color:#fff">1</div>
+      <div><div class="dp-eye">What they actually did</div><h2>這個實驗到底怎麼做的？</h2></div>
+    </div>
+    <p>很多報導只寫「神經元太忙會死掉」，但一篇研究的價值，幾乎都藏在「誰、幾隻、怎麼做、做多久」裡。點點看下面四個頁籤，把這篇 eLife 2025 的設計拆開來看。<a class="src" href="#ref1">參考 1</a></p>
+    <div class="dp-tabs" role="tablist" aria-label="研究設計四步">
+      <button class="dp-tab" role="tab" id="t1" aria-controls="p1" aria-selected="true">① 對象</button>
+      <button class="dp-tab" role="tab" id="t2" aria-controls="p2" aria-selected="false">② 操作</button>
+      <button class="dp-tab" role="tab" id="t3" aria-controls="p3" aria-selected="false">③ 量什麼</button>
+      <button class="dp-tab" role="tab" id="t4" aria-controls="p4" aria-selected="false">④ 對照組</button>
+    </div>
+    <div class="dp-panel dp-card" id="p1" role="tabpanel" aria-labelledby="t1">
+      <div class="dp-g2">
+        <div><h3 style="margin-top:0">誰被研究？</h3>
+          <p>是基因改造的小鼠，不是人。研究者用一種「只在多巴胺神經元裡動作」的基因工具（DAT-Cre 小鼠），在牠們四到五個月大時，把病毒載體打進中腦兩側的黑質緻密部與腹側被蓋區，讓人工受體只長在多巴胺神經元上。<a class="src" href="#ref1">參考 1</a></p>
+          <p style="color:var(--ink-2);font-size:.92rem">白話說：牠們是被裝了「專屬遙控開關」的小鼠，人類腦中沒有這種開關。</p></div>
+        <div style="text-align:center"><svg class="dp-ico" style="width:150px;height:150px"><use href="#mouse"></use></svg></div>
+      </div>
+    </div>
+    <div class="dp-panel dp-card" id="p2" role="tabpanel" aria-labelledby="t2" hidden>
+      <h3 style="margin-top:0">怎麼「一直催忙」？</h3>
+      <p>這招叫 <b>化學遺傳學（DREADD）</b>：人工受體 hM3Dq 平常不理會任何東西，只對一種特製藥物 CNO 有反應。過去研究多半一天打一、兩針，這篇改成<b>把 CNO 加在飲用水裡（每公升 300 毫克）讓小鼠隨時喝</b>，連續 1、2 或 4 週，目的是製造「持續性」而不是「一陣一陣」的高活動。<a class="src" href="#ref1">參考 1</a></p>
+      <hr class="dp-dash">
+      <p style="margin:0"><b>怎麼知道真的變忙了？</b>研究者把腦片拿出來做電生理紀錄，確認這些細胞的自發放電頻率確實上升；另外用鈣離子螢光探針長期監測，看到細胞內鈣離子基礎值在第 10 到 17 天出現一次很大的攀升，和末梢壞掉的時間重疊。<a class="src" href="#ref1">參考 1</a></p>
+    </div>
+    <div class="dp-panel dp-card" id="p3" role="tabpanel" aria-labelledby="t3" hidden>
+      <h3 style="margin-top:0">量了哪些東西？</h3>
+      <ul>
+        <li><b>軸突（神經末梢）：</b>染色看紋狀體裡多巴胺纖維的濃淡。兩週時背側紋狀體的纖維少了約 <b>40%</b>。</li>
+        <li><b>細胞本體：</b>用立體測量法數細胞。兩週時「還沒」減少，到四週才顯著下降——先斷電線、後死細胞。</li>
+        <li><b>行為：</b>滾輪活動量。第一天變活潑，第三天起夜間（小鼠本來最活躍的時段）活動明顯下降，像作息被打亂。</li>
+        <li><b>基因表現：</b>空間轉錄體分析，看到多巴胺合成、儲存、運輸相關基因表現下降。<a class="src" href="#ref1">參考 1</a></li>
+      </ul>
+    </div>
+    <div class="dp-panel dp-card" id="p4" role="tabpanel" aria-labelledby="t4" hidden>
+      <h3 style="margin-top:0">對照組怎麼排？</h3>
+      <p>這是這篇做得漂亮的地方。對照組喝的是一樣甜的糖水（2% 蔗糖），因為 CNO 很苦，不補糖就變成「苦水 vs 甜水」的差別。另外還有一組小鼠<b>只喝 CNO、身上沒有人工受體</b>，結果活動量和神經纖維都沒變化——證明壞掉的原因是「受體被活化」，不是藥本身有毒。<a class="src" href="#ref1">參考 1</a></p>
+      <div class="dp-talk"><svg><use href="#star"></use></svg><div class="dp-bub y">看研究時先找對照組：如果兩組只差「有沒有吃藥」，卻連甜味、照顧方式都不一樣，結論就要打折扣。</div></div>
+    </div>
+  </div>
+</section>
+
+<!-- 2 統計白話 -->
+<section id="s2">
+  <div class="dp-wrap">
+    <div class="dp-sec-h">
+      <div class="dp-num" style="background:var(--sky);color:#fff">2</div>
+      <div><div class="dp-eye">Numbers in plain words</div><h2>那些數字，白話是什麼意思？</h2></div>
+    </div>
+    <div class="dp-g3">
+      <div class="dp-card"><div class="dp-big">約 40%</div><p style="margin:4px 0 0"><b>兩週的軸突流失</b><br>指的是染色強度比對照組少約四成，是「平均差」，不是每隻小鼠都剛好四成，組內本來就有高有低。<a class="src" href="#ref1">參考 1</a></p></div>
+      <div class="dp-card"><div class="dp-big">2 → 4 週</div><p style="margin:4px 0 0"><b>時序很關鍵</b><br>兩週只壞末梢、四週才掉細胞。這種「先後順序」比單一時間點的數字更能說明機制。</p></div>
+      <div class="dp-card"><div class="dp-big">每組<br>約 2–5 隻</div><p style="margin:4px 0 0"><b>樣本數很小</b><br>動物實驗常是個位數隻。數量小代表結論要靠「多個方法互相印證」，不能只看一張圖。</p></div>
+    </div>
+    <hr class="dp-dash">
+    <div class="dp-g2">
+      <div class="dp-card" style="background:var(--blue-l)">
+        <h3 style="margin-top:0">p 值在說什麼？</h3>
+        <p style="margin:0">p 值小（例如小於 0.05），意思是「如果兩組其實沒差別，卻湊巧看到這麼大的差距，機率不高」。它<b>不等於</b>差距很大，也不等於對人有意義。小樣本研究即使 p 值漂亮，仍需要別的實驗室重做一次。</p>
+      </div>
+      <div class="dp-card" style="background:var(--mint-l)">
+        <h3 style="margin-top:0">「一致方向」是什麼？</h3>
+        <p style="margin:0">研究者把小鼠變化的基因，拿去跟早期帕金森氏症病人的腦組織比對，發現多數基因變動的<b>方向一致</b>（同樣變多或同樣變少）。方向一致提高了「機制可能相通」的可信度，但這是相關性的對照，不是證明人也是被「太活躍」害的。<a class="src" href="#ref1">參考 1</a></p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- 3 證據階梯 -->
+<section id="s3" style="background:linear-gradient(180deg,#fff,var(--mint-l))">
+  <div class="dp-wrap">
+    <div class="dp-sec-h">
+      <div class="dp-num" style="background:var(--mint);color:#fff">3</div>
+      <div><div class="dp-eye">Evidence ladder</div><h2>這篇研究站在階梯的第幾階？</h2></div>
+    </div>
+    <div class="dp-g2" style="align-items:start">
+      <div>
+        <div class="dp-rung"><b style="background:var(--coral-l)">1</b><div><b>細胞實驗</b><br><span style="color:var(--ink-2);font-size:.92rem">培養皿裡的細胞，最快最便宜，離人最遠。</span></div></div>
+        <div class="dp-rung now"><b style="background:var(--sun)">2</b><div><b>動物機制研究　←　本頁這篇在這裡</b><br><span style="color:var(--ink-2);font-size:.92rem">可以操控原因、觀察結果，因果很清楚——但是「在小鼠身上、在人工條件下」的因果。<a class="src" href="#ref1">參考 1</a></span></div></div>
+        <div class="dp-rung"><b style="background:var(--sky-l)">3</b><div><b>人的橫斷研究</b><br><span style="color:var(--ink-2);font-size:.92rem">同一時間量一群人，只能看到「同時存在」，分不出誰先誰後。</span></div></div>
+        <div class="dp-rung"><b style="background:var(--grape-l)">4</b><div><b>世代研究</b><br><span style="color:var(--ink-2);font-size:.92rem">追蹤同一群人好幾年，能看先後，但難排除其他生活差異。</span></div></div>
+        <div class="dp-rung"><b style="background:var(--mint-l)">5</b><div><b>隨機對照試驗（RCT）</b><br><span style="color:var(--ink-2);font-size:.92rem">抽籤決定做什麼，才能講「這個做法造成那個結果」。</span></div></div>
+        <div class="dp-rung"><b style="background:var(--blue-l)">6</b><div><b>系統性回顧與統合分析</b><br><span style="color:var(--ink-2);font-size:.92rem">把多篇結果整合，是目前最高階的人體證據。</span></div></div>
+      </div>
+      <div class="dp-card" style="background:#fff">
+        <svg class="dp-ico" style="width:120px;height:120px"><use href="#ladder"></use></svg>
+        <h3 style="text-align:center;margin:4px 0 10px">離人還有幾步？</h3>
+        <p>要說「人的多巴胺神經元太活躍會造成帕金森氏症」，至少還缺：人身上長期活動量的測量方法、長時間追蹤的世代資料，以及能證明「把活動降下來就比較不會退化」的介入試驗。目前這些都還沒有。</p>
+        <p style="margin-bottom:0">期刊編輯團隊對這篇的評語是：發現「重要」、退化與行為改變的證據「令人信服」，同時也點出鈣離子阻斷藥的救援實驗只是先導性小實驗、空間轉錄體的細胞解析度有限等限制。<a class="src" href="#ref1">參考 1</a></p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- 4 能說 vs 不能說 -->
+<section id="s4">
+  <div class="dp-wrap">
+    <div class="dp-sec-h">
+      <div class="dp-num" style="background:var(--coral);color:#fff">4</div>
+      <div><div class="dp-eye">Can say / cannot say</div><h2>能說什麼？不能說什麼？</h2></div>
+    </div>
+    <div class="tblw">
+      <table>
+        <thead><tr><th class="ok" style="width:50%">✅ 根據證據可以這樣說</th><th>⛔ 這樣說就超過了</th></tr></thead>
+        <tbody>
+          <tr><td data-l="✅ 可以這樣說">在小鼠身上，人工讓多巴胺神經元長期過度活躍，會造成黑質的神經末梢先流失、之後細胞減少。<a class="src" href="#ref1">參考 1</a></td><td data-l="⛔ 這樣說就超過了">「神經元用太多就會死」——實驗操控的是細胞放電，不是你今天讀了幾小時書。</td></tr>
+          <tr><td data-l="✅ 可以這樣說">黑質那群細胞對活動負荷特別脆弱，可能和它們自帶節律、鈣離子進出多、軸突分支龐大有關。<a class="src" href="#ref1">參考 1</a></td><td data-l="⛔ 這樣說就超過了">「帕金森氏症就是細胞過勞死造成的」——病理機制多重，單一原因說法過度簡化。</td></tr>
+          <tr><td data-l="✅ 可以這樣說">這個模型提供了不靠毒素就能造出類似退化的動物模型，有助未來研究。<a class="src" href="#ref1">參考 1</a></td><td data-l="⛔ 這樣說就超過了">「所以努力工作、常加班會得帕金森氏症」——沒有任何人體研究支持這個因果。</td></tr>
+          <tr><td data-l="✅ 可以這樣說">動作遲緩、靜止時顫抖、肢體僵硬是臨床上判斷巴金森症候群的核心動作表現，需由神經科醫師評估。<a class="src" href="#ref3">參考 3</a></td><td data-l="⛔ 這樣說就超過了">「手會抖就是帕金森」——抖的原因很多，診斷要看整體，不能自己對號入座。</td></tr>
+          <tr><td data-l="✅ 可以這樣說">規律身體活動對整體健康有益，成人每週 150–300 分鐘中等強度活動是一般建議。<a class="src" href="#ref5">參考 5</a></td><td data-l="⛔ 這樣說就超過了">「運動（或睡覺、冥想）可以預防帕金森氏症」——這篇動物研究沒有測試任何預防方法。</td></tr>
+          <tr><td data-l="✅ 可以這樣說">睡眠在小鼠腦中會讓細胞間隙變大、加快代謝廢物排出，是睡眠重要性的經典證據。<a class="src" href="#ref2">參考 2</a></td><td data-l="⛔ 這樣說就超過了">「多睡就能把造成帕金森的蛋白清掉」——該研究測的是 β 類澱粉蛋白、對象是小鼠，和帕金森氏症不是同一條線。</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <div class="dp-talk"><svg><use href="#bird"></use></svg><div class="dp-bub b">順帶一提，多巴胺還常被拿來解釋「一直滑短影音停不下來」，那是另一個題目，我們在〈一直滑短影音，是上癮嗎？〉單元聊過，和這裡的神經退化不是同一回事。</div></div>
+  </div>
+</section>
+
+<!-- 5 互動時間軸 -->
+<section id="s5" style="background:linear-gradient(180deg,#fff,var(--grape-l))">
+  <div class="dp-wrap">
+    <div class="dp-sec-h">
+      <div class="dp-num" style="background:var(--blue);color:#fff">5</div>
+      <div><div class="dp-eye">Interactive timeline</div><h2>動手拉：小鼠實驗的時間軸</h2></div>
+    </div>
+    <div class="dp-tool">
+      <label for="wk" style="font-family:Huninn,sans-serif;font-size:1.05rem">把滑桿往右拉，看看持續活化第 <span id="wklab" style="color:var(--blue-d)">0</span> 天時，研究者觀察到什麼：</label>
+      <input class="dp-range" id="wk" type="range" min="0" max="28" step="1" value="0" aria-label="持續活化天數">
+      <div style="display:flex;justify-content:space-between;font-size:.78rem;color:var(--ink-2)"><span>第 0 天</span><span>第 7 天</span><span>第 14 天</span><span>第 28 天</span></div>
+      <div class="dp-stat">
+        <div><div class="v" id="vAx">0%</div><div class="k">紋狀體軸突流失（示意）</div></div>
+        <div><div class="v" id="vCell">無變化</div><div class="k">中腦細胞數</div></div>
+        <div><div class="v" id="vCa">基礎值</div><div class="k">細胞內鈣離子</div></div>
+      </div>
+      <div class="dp-barw"><div class="dp-barf" id="bar"></div></div>
+      <p id="wkText" style="margin-top:14px"><b>第 0 天：</b>小鼠開始喝加了 CNO 的水，一切才正要開始。</p>
+      <p style="font-size:.84rem;color:var(--ink-2);margin:0">※ 本工具只呈現該研究報告過的時間點與方向（第 7 天前後末梢開始流失、約兩週時軸突少約四成且細胞數未變、第 10–17 天鈣離子大幅上升、四週時多數末梢流失且細胞數下降）；中間天數為示範性插補，不是研究的實際測量值；第 14 天之後研究只描述「大部分末梢流失」，沒有給精確百分比。<a class="src" href="#ref1">參考 1</a></p>
+    </div>
+  </div>
+</section>
+
+<!-- 6 為什麼是黑質 -->
+<section id="s6">
+  <div class="dp-wrap">
+    <div class="dp-sec-h">
+      <div class="dp-num" style="background:var(--orange);color:#fff">6</div>
+      <div><div class="dp-eye">Why these cells</div><h2>為什麼偏偏是「那一群」細胞？</h2></div>
+    </div>
+    <div class="dp-g3">
+      <div class="dp-card" style="background:var(--orange-l);position:relative">
+        <span style="position:absolute;top:-14px;left:16px;background:var(--orange);color:#fff;border:3px solid var(--ink);border-radius:999px;padding:1px 12px;font-size:.78rem">機制 1</span>
+        <svg class="dp-ico"><use href="#neuron"></use></svg>
+        <p>黑質的多巴胺神經元會自己「打拍子」放電，過程中鈣離子不斷進進出出，把鈣送出去又要耗能量。<b>它們本來就活在高耗能的狀態。</b></p>
+      </div>
+      <div class="dp-card" style="background:var(--coral-l);position:relative">
+        <span style="position:absolute;top:-14px;left:16px;background:var(--coral);color:#fff;border:3px solid var(--ink);border-radius:999px;padding:1px 12px;font-size:.78rem">機制 2</span>
+        <svg class="dp-ico"><use href="#ladder"></use></svg>
+        <p>它們的軸突分支特別多、特別長，像一棵超大的樹要供養。<b>末梢最遠、最先撐不住，所以退化從末梢開始。</b><a class="src" href="#ref1">參考 1</a></p>
+      </div>
+      <div class="dp-card" style="background:var(--grape-l);position:relative">
+        <span style="position:absolute;top:-14px;left:16px;background:var(--grape);color:#fff;border:3px solid var(--ink);border-radius:999px;padding:1px 12px;font-size:.78rem">機制 3</span>
+        <svg class="dp-ico"><use href="#pill"></use></svg>
+        <p>研究者試過用鈣離子通道阻斷藥（isradipine）保護，先導實驗<b>沒有救回來</b>。代表「鈣離子」可能只是故事的一部分，吃鈣阻斷藥更不是護腦方法。<a class="src" href="#ref1">參考 1</a></p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- 7 警訊檢核 -->
+<section id="s7" style="background:linear-gradient(180deg,#fff,var(--sun-l))">
+  <div class="dp-wrap">
+    <div class="dp-sec-h">
+      <div class="dp-num" style="background:var(--sun)">7</div>
+      <div><div class="dp-eye">Early signs checklist</div><h2>哪些變化值得找神經科談談？</h2></div>
+    </div>
+    <p>比起擔心「腦細胞會不會過勞」，更實際的是認得早期警訊。下面整理自帕金森基金會的十項早期徵兆，<b>勾一項不代表什麼，但勾到兩項以上，就值得安排一次門診</b>。<a class="src" href="#ref4">參考 4</a>這不是診斷工具，勾選結果不會儲存。</p>
+    <div id="chklist">
+      <label class="dp-chk"><input type="checkbox"><span><b>靜止時手會抖</b>｜手指、拇指、下巴在放鬆不動時出現輕微顫抖。（運動後、緊張、受傷或某些藥物也會抖）</span></label>
+      <label class="dp-chk"><input type="checkbox"><span><b>字愈寫愈小</b>｜字體明顯變小、字距擠在一起。（手僵、視力不好也會影響字跡）</span></label>
+      <label class="dp-chk"><input type="checkbox"><span><b>聞不太到味道</b>｜對熟悉的食物氣味變得不敏感。（感冒鼻塞也會，但好了應該恢復）</span></label>
+      <label class="dp-chk"><input type="checkbox"><span><b>睡覺時動作很大</b>｜睡夢中拳打腳踢、把夢境演出來，枕邊人會被嚇到。</span></label>
+      <label class="dp-chk"><input type="checkbox"><span><b>動作或走路變不順</b>｜身體僵硬、走路時手臂不太擺動、腳好像黏在地上。（關節炎、受傷也會）</span></label>
+      <label class="dp-chk"><input type="checkbox"><span><b>長期便祕</b>｜常常需要很用力才能排便。（水分、纖維不足或止痛藥也會造成）</span></label>
+      <label class="dp-chk"><input type="checkbox"><span><b>聲音變小變啞</b>｜別人常說你講話很小聲、氣音很多。（感冒好了聲音應該回來）</span></label>
+      <label class="dp-chk"><input type="checkbox"><span><b>表情變少</b>｜臉看起來嚴肅、生氣或沒精神，但心情其實沒事。</span></label>
+      <label class="dp-chk"><input type="checkbox"><span><b>站起來會頭暈</b>｜起身時常頭暈甚至快昏倒，可能和血壓偏低有關。</span></label>
+      <label class="dp-chk"><input type="checkbox"><span><b>駝背、身體往一邊歪</b>｜站姿變得前傾或歪斜。（疼痛、骨骼問題也會）</span></label>
+    </div>
+    <div class="dp-barw" style="margin:14px 0 8px"><div class="dp-barf" id="cbar"></div></div>
+    <p id="cmsg" style="font-family:Huninn,sans-serif">已勾選 0 / 10 項</p>
+    <div class="dp-talk"><svg><use href="#sprout"></use></svg><div class="dp-bub s">臨床上判斷巴金森症候群，核心是「動作變慢」再加上「靜止型顫抖」或「肢體僵硬」其中一項，而且要由醫師排除其他原因才算數。<a class="src" href="#ref3">參考 3</a>自己勾完清單只是幫你把話講清楚，不是答案。</div></div>
+  </div>
+</section>
+
+<!-- 8 生活怎麼做 -->
+<section id="s8">
+  <div class="dp-wrap">
+    <div class="dp-sec-h">
+      <div class="dp-num" style="background:var(--mint);color:#fff">8</div>
+      <div><div class="dp-eye">Daily life</div><h2>那我們日常可以怎麼做？</h2></div>
+    </div>
+    <div class="dp-g2">
+      <div class="dp-card" style="background:var(--mint-l)">
+        <h3 style="margin-top:0">✅ 可以放心做的</h3>
+        <ul style="margin-bottom:0">
+          <li>照常閱讀、學習、聊天、做喜歡的事。<b>不必因為怕「神經元過勞」而少動腦、少快樂。</b></li>
+          <li>維持規律作息與睡眠，身體活動量依自己能力安排；成人一般建議每週 150–300 分鐘中等強度活動，加上每週肌力訓練。<a class="src" href="#ref5">參考 5</a></li>
+          <li>動作變慢、走路變小步、睡夢中大動作、持續跌倒時，<b>找神經內科評估</b>，不要自己猜。</li>
+        </ul>
+      </div>
+      <div class="dp-card" style="background:var(--coral-l)">
+        <h3 style="margin-top:0">⛔ 千萬不要做的</h3>
+        <ul style="margin-bottom:0">
+          <li><b>不要自行停藥、減藥或改藥。</b>已確診的人靠藥物維持生活功能，任何調整都要跟照護團隊討論。</li>
+          <li>不要用睡眠、冥想、保健食品取代正規治療。</li>
+          <li>不要因為看到「過度活躍會害死神經元」就刻意壓抑情緒、放棄社交或興趣。</li>
+          <li>不要把疾病解釋成「他太拚才會這樣」。這類說法會讓病人與家屬多揹一層自責，而且沒有證據。</li>
+        </ul>
+      </div>
+    </div>
+    <div class="dp-talk"><svg><use href="#star"></use></svg><div class="dp-bub y">職場該不該改善過勞、該不該讓人好好休息？該。但理由是「人本來就需要休息」，不需要硬掛上一篇小鼠研究來當證據。</div></div>
+  </div>
+</section>
+
+<!-- quiz -->
+<section id="quiz" style="background:linear-gradient(180deg,#fff,var(--blue-l))">
+  <div class="dp-wrap">
+    <div class="dp-sec-h">
+      <div class="dp-num" style="background:var(--blue-d);color:#fff">9</div>
+      <div><div class="dp-eye">Quick quiz</div><h2>小測驗：你抓到界線了嗎？</h2></div>
+    </div>
+    <div id="quizbox"></div>
+    <p id="score" style="font-family:Huninn,sans-serif;font-size:1.15rem"></p>
+  </div>
+</section>
+
+<!-- refs -->
+<section id="refs">
+  <div class="dp-wrap">
+    <div class="dp-sec-h">
+      <div class="dp-num" style="background:#fff">📚</div>
+      <div><div class="dp-eye">References</div><h2>參考資料</h2></div>
+    </div>
+    <ol class="dp-refs">
+      <li id="ref1"><b>Rademacher K, Doric Z, Haddad D, et al.（通訊作者 Nakamura K）. Chronic hyperactivation of midbrain dopamine neurons causes preferential dopamine neuron degeneration. <i>eLife</i>. 2025;13:RP98775.</b><br>
+        DOI：<a href="https://doi.org/10.7554/eLife.98775" target="_blank" rel="noopener">10.7554/eLife.98775</a>｜PMID：<a href="https://pubmed.ncbi.nlm.nih.gov/40856691/" target="_blank" rel="noopener">40856691</a><br>
+        <span style="color:var(--ink-2)">本頁核心研究。以化學遺傳學（hM3Dq／CNO 加在飲用水）長期活化小鼠中腦多巴胺神經元，兩週時紋狀體軸突流失約四成而細胞數未減、四週時細胞數顯著下降，並以空間轉錄體與早期帕金森氏症病人組織比對。</span></li>
+      <li id="ref2"><b>Xie L, Kang H, Xu Q, et al. Sleep drives metabolite clearance from the adult brain. <i>Science</i>. 2013;342(6156):373-377.</b><br>
+        DOI：<a href="https://doi.org/10.1126/science.1241224" target="_blank" rel="noopener">10.1126/science.1241224</a>｜PMID：<a href="https://pubmed.ncbi.nlm.nih.gov/24136970/" target="_blank" rel="noopener">24136970</a><br>
+        <span style="color:var(--ink-2)">睡眠與清除代謝物的經典小鼠研究：睡眠或麻醉時腦細胞間隙約增加六成、β 類澱粉蛋白清除加快。本頁用來說明「睡眠重要」與「睡眠能預防帕金森氏症」是兩回事——該研究測的不是帕金森氏症相關蛋白。</span></li>
+      <li id="ref3"><b>Postuma RB, Berg D, Stern M, et al. MDS clinical diagnostic criteria for Parkinson's disease. <i>Movement Disorders</i>. 2015;30(12):1591-1601.</b><br>
+        DOI：<a href="https://doi.org/10.1002/mds.26424" target="_blank" rel="noopener">10.1002/mds.26424</a>｜PMID：<a href="https://pubmed.ncbi.nlm.nih.gov/26474316/" target="_blank" rel="noopener">26474316</a><br>
+        <span style="color:var(--ink-2)">國際運動障礙學會診斷準則：核心為動作遲緩加上靜止型顫抖或肢體僵硬，並須排除其他病因。</span></li>
+      <li id="ref4"><b>Parkinson's Foundation. 10 Early Signs of Parkinson's Disease.</b><br>
+        <a href="https://www.parkinson.org/understanding-parkinsons/10-early-signs" target="_blank" rel="noopener">parkinson.org/understanding-parkinsons/10-early-signs</a><br>
+        <span style="color:var(--ink-2)">十項早期徵兆與「什麼情況算正常」的對照，本頁檢核清單依此整理；該會亦註明單一徵兆不需驚慌、多項並存才建議就醫。</span></li>
+      <li id="ref5"><b>Bull FC, Al-Ansari SS, Biddle S, et al. World Health Organization 2020 guidelines on physical activity and sedentary behaviour. <i>British Journal of Sports Medicine</i>. 2020;54(24):1451-1462.</b><br>
+        DOI：<a href="https://doi.org/10.1136/bjsports-2020-102955" target="_blank" rel="noopener">10.1136/bjsports-2020-102955</a>｜PMID：<a href="https://pubmed.ncbi.nlm.nih.gov/33239350/" target="_blank" rel="noopener">33239350</a><br>
+        <span style="color:var(--ink-2)">WHO 2020 身體活動指引：成人每週 150–300 分鐘中等強度（或 75–150 分鐘高強度）有氧活動，並建議每週做肌力訓練。屬一般健康建議，非本頁研究證實的疾病預防手段。</span></li>
+    </ol>
+  </div>
+</section>
+
+<!-- disclaimer -->
+<section style="padding-top:0">
+  <div class="dp-wrap">
+    <div class="dp-dis">
+      <div class="dp-dis-in">
+        <h3>⚠ 重要聲明｜請先看這裡</h3>
+        <span class="dp-redline">本站資訊僅供參考，實際以醫療專業人員評估為準。</span>
+        <ul>
+          <li><b>僅供參考：</b>本頁為衛教整理，不構成醫療、診斷或治療建議，也不能取代神經內科或動作障礙專科醫師的評估。</li>
+          <li><b>無任何推薦或行銷：</b>本頁不推薦任何藥物、保健食品、檢查或機構，提到的藥物名稱僅為說明研究內容。</li>
+          <li><b>這是動物研究：</b>核心證據來自小鼠的人工操控實驗，不能推論人類的用腦、工作、情緒或壓力會造成帕金森氏症。</li>
+          <li><b>不可自行停藥：</b>已確診者請勿因本頁內容自行停藥、減藥、改藥或以睡眠、冥想取代治療，任何調整請與照護團隊討論。</li>
+          <li><b>資料時點：</b>資料以2026年11月底前公開資料為準，查核於2026年12月13日。醫學指引與研究會更新，使用前請再查證。</li>
+          <li><b>心情撐不住時請找人說：</b>衛福部安心專線 1925、生命線 1995；緊急狀況請撥 119。</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="dp-wrap">
+    <div class="dp-mates">
+      <svg><use href="#sprout"></use></svg><svg><use href="#bird"></use></svg><svg><use href="#star"></use></svg>
+    </div>
+    <p style="font-family:Huninn,sans-serif;font-size:1.2rem;margin:10px 0 0">每一次多懂一點，都是送給自己的小禮物。</p>
+    <div class="dp-slogan">看懂證據的界線，比記住結論更重要</div>
+    <p style="margin:6px 0"><a href="../index.html">← 回共好小學堂</a></p>
+    <p style="font-size:.82rem;opacity:.85;margin:4px 0 0">共好小學堂 ✦ 一起學習，一起共好</p>
+    <p style="font-size:.78rem;opacity:.8;margin:4px 0 0">本頁插圖為原創 SVG 卡通繪製｜整理日期 2026-12-13</p>
+  </div>
+</footer>
+<button class="dp-up" id="up" aria-label="回到頂端">↑</button>
+
+<script>
+(function(){
+  "use strict";
+  /* tabs */
+  var tabs=[].slice.call(document.querySelectorAll('.dp-tab'));
+  tabs.forEach(function(t){
+    t.addEventListener('click',function(){
+      tabs.forEach(function(o){
+        o.setAttribute('aria-selected','false');
+        document.getElementById(o.getAttribute('aria-controls')).hidden=true;
+      });
+      t.setAttribute('aria-selected','true');
+      document.getElementById(t.getAttribute('aria-controls')).hidden=false;
+    });
+  });
+
+  /* timeline tool */
+  var wk=document.getElementById('wk'),lab=document.getElementById('wklab'),
+      vAx=document.getElementById('vAx'),vCell=document.getElementById('vCell'),
+      vCa=document.getElementById('vCa'),bar=document.getElementById('bar'),txt=document.getElementById('wkText');
+  function axLoss(d){
+    if(d<=0)return 0;
+    if(d<=7)return 15*d/7;
+    if(d<=14)return 15+25*(d-7)/7;
+    return 40+30*(d-14)/14;
+  }
+  function render(){
+    var d=parseInt(wk.value,10);
+    lab.textContent=d;
+    var a=axLoss(d);
+    vAx.textContent=(d>14?'大部分':Math.round(a)+'%');
+    bar.style.width=Math.min(100,a)+'%';
+    vCell.textContent=d<21?'尚未減少':'開始下降';
+    vCa.textContent=d<10?'接近基礎值':(d<=17?'大幅上升':'維持偏高');
+    var m;
+    if(d===0){m='<b>第 0 天：</b>小鼠開始喝加了 CNO 的水，一切才正要開始。';}
+    else if(d<=3){m='<b>第 1–3 天：</b>第一天活動量變多，第三天起夜間活動反而明顯下降，像是作息被打亂。';}
+    else if(d<=9){m='<b>約第 7 天：</b>腦片紀錄顯示自發放電確實變快；紋狀體的多巴胺末梢已經開始減少，但細胞本體還在。';}
+    else if(d<=17){m='<b>第 10–17 天：</b>細胞內鈣離子基礎值出現一次明顯攀升，剛好和末梢流失同時發生。研究者推測鈣離子可能參與其中。';}
+    else if(d<=21){m='<b>約第 14 天：</b>背側紋狀體軸突約少了四成，但用立體測量法數中腦細胞，數量還沒有顯著減少——先壞電線，還沒死細胞。';}
+    else {m='<b>約第 28 天：</b>通往背側紋狀體的末梢大部分流失，中腦多巴胺細胞數也顯著下降；通往伏隔核、嗅結節的纖維則相對被保留下來。';}
+    txt.innerHTML=m+' <a class="src" href="#ref1">參考 1</a>';
+  }
+  wk.addEventListener('input',render);
+  render();
+
+  /* checklist (不儲存) */
+  var boxes=[].slice.call(document.querySelectorAll('#chklist input'));
+  var cbar=document.getElementById('cbar'),cmsg=document.getElementById('cmsg');
+  function cupd(){
+    var n=boxes.filter(function(b){return b.checked;}).length;
+    cbar.style.width=(n/boxes.length*100)+'%';
+    var s='已勾選 '+n+' / '+boxes.length+' 項';
+    if(n===0){s+='｜很好，目前沒有注意到這些變化。';}
+    else if(n===1){s+='｜只有一項先別緊張，可以觀察一陣子，有變化再就醫。';}
+    else {s+='｜勾到兩項以上，建議安排神經內科門診聊聊，把這張清單帶去當紀錄。';}
+    cmsg.textContent=s;
+  }
+  boxes.forEach(function(b){b.addEventListener('change',cupd);});
+  cupd();
+
+  /* quiz */
+  var QS=[
+    {q:'這篇 eLife 2025 研究最準確的一句話摘要是？',
+     o:['人類用腦過度會造成帕金森氏症','在小鼠身上人工讓多巴胺神經元長期過度活躍，會先造成軸突流失、之後細胞減少','睡眠不足會害死多巴胺神經元','吃鈣離子阻斷藥可以保護神經元'],
+     a:1,e:'研究對象是裝了人工受體的小鼠，活動是被藥物人工撐高的。研究中鈣離子阻斷藥的先導實驗並沒有保護效果。'},
+    {q:'為什麼對照組要喝「加了糖的水」？',
+     o:['糖可以保護神經元','因為 CNO 很苦，不補糖兩組連味道都不同，就分不清是藥還是苦味造成差別','為了讓小鼠長胖','糖水是帕金森氏症的治療'],
+     a:1,e:'好的對照組要讓兩組「只差在想研究的那一件事」。這篇另外還有「只喝 CNO、沒有人工受體」的對照組，證明不是藥本身有毒。'},
+    {q:'在證據階梯上，這篇研究屬於哪一層？下一步需要什麼？',
+     o:['隨機對照試驗，已可直接改變生活建議','統合分析，結論最穩','動物機制研究，還需要人的長期追蹤與介入試驗','橫斷研究，只看得到相關'],
+     a:2,e:'動物實驗能清楚操控因果，但那是小鼠身上的因果。要談人，還缺長期世代資料與介入試驗。'},
+    {q:'朋友看完新聞說「所以不要太努力、少做讓自己興奮的事，才能保護腦細胞」，你會怎麼回？',
+     o:['有道理，應該減少社交和興趣','可以開始吃鈣片壓住神經活動','這是誤會：實驗操控的是細胞放電，不是日常的用腦或快樂，沒有證據支持少做快樂的事能護腦','乾脆多睡覺就能把致病蛋白清掉'],
+     a:2,e:'把疾病說成「太努力的報應」，只會讓病人和家屬多一層自責。想休息是好事，但理由是人本來就需要休息。'},
+    {q:'家人最近走路變小步、手在放鬆時會抖、表情也變少，最合適的做法是？',
+     o:['先自己上網查，有兩項符合就確診','安排神經內科門診評估，把觀察到的變化記下來帶去','先買保健食品吃三個月看看','等到完全走不動再就醫'],
+     a:1,e:'動作遲緩加上靜止型顫抖或僵硬是臨床核心表現，但診斷要由醫師整體評估並排除其他原因。清單只是幫你把話講清楚。'}
+  ];
+  var box=document.getElementById('quizbox'),score=document.getElementById('score'),done=0,right=0;
+  QS.forEach(function(item,i){
+    var d=document.createElement('div');d.className='dp-q';
+    var h=document.createElement('h3');h.style.marginTop='0';h.style.fontSize='1.1rem';
+    h.textContent='Q'+(i+1)+'. '+item.q;d.appendChild(h);
+    var fb=document.createElement('div');fb.className='dp-fb';
+    item.o.forEach(function(op,j){
+      var b=document.createElement('button');b.type='button';b.className='dp-opt';
+      b.textContent=String.fromCharCode(65+j)+'. '+op;
+      b.addEventListener('click',function(){
+        if(d.dataset.done==='1')return;
+        d.dataset.done='1';done++;
+        var btns=[].slice.call(d.querySelectorAll('.dp-opt'));
+        btns.forEach(function(x,k){if(k===item.a)x.classList.add('good');});
+        if(j===item.a){right++;fb.innerHTML='<b>答對了！</b>'+item.e;}
+        else{b.classList.add('bad');fb.innerHTML='<b>再想一下～</b>正解是 '+String.fromCharCode(65+item.a)+'。'+item.e;}
+        fb.classList.add('show');
+        if(done===QS.length){
+          score.textContent='你答對了 '+right+' / '+QS.length+' 題。'+(right===QS.length?'太強了，證據界線抓得很準！':'再回去看看「能說 vs 不能說」那張表，會更清楚喔。');
+        }
+      });
+      d.appendChild(b);
+    });
+    d.appendChild(fb);box.appendChild(d);
+  });
+
+  /* back to top */
+  var up=document.getElementById('up');
+  window.addEventListener('scroll',function(){
+    up.classList.toggle('on',window.scrollY>600);
+  });
+  up.addEventListener('click',function(){window.scrollTo({top:0,behavior:'smooth'});});
+})();
+</script>
+</body>
+</html>
