@@ -21,6 +21,7 @@ window.SITE_CONFIG = {
   notesHeading: "讀經筆記",
 
   notes: [
+{  title: "大衛的禱告與「我的神」",  subtitle: "在患難、悔罪與順服中，向立約的神說：你是我的神",  url: "david-my-god/",},
 {  title: "雅各在伯特利的許願",  subtitle: "神先應許，人後回應——從石枕之夜讀到一生的牧養",  url: "jacob-vow-bethel/",},
 {  title: "聖經中的家庭失序：從挪亞到大衛",  subtitle: "破碎的家，在神的恩典中被尋找、管教與更新",  url: "broken-families-bible/",},
 {  title: "看顧人的神：創世記第16章",  subtitle: "當人急著替神成就應許，神仍在曠野看見受苦的人",  url: "genesis-16-el-roi/",},
