@@ -1,0 +1,1067 @@
+<!DOCTYPE html>
+<html lang="zh-Hant-TW">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#2455c7">
+<title>吃 MIND 飲食，能防失智嗎？｜共好小學堂</title>
+<meta name="description" content="MIND 飲食能防失智嗎？從 Morris 2015 世代研究到 Barnes 2023 隨機試驗，白話解釋 HR、信賴區間與陰性結果，破解補充劑迷思，附 WHO 指引強度與 MIND 15 項食物自評。">
+<link rel="canonical" href="https://www.gungho.idv.tw/KS/MINDDIET/">
+<meta property="og:type" content="article">
+<meta property="og:title" content="吃 MIND 飲食，能防失智嗎？｜共好小學堂">
+<meta property="og:description" content="觀察研究說 MIND 吃得好的人失智較少，三年隨機試驗卻沒差？一起看懂研究設計、陰性結果與補充劑迷思，附 MIND 食物自評。">
+<meta property="og:url" content="https://www.gungho.idv.tw/KS/MINDDIET/">
+<meta property="og:site_name" content="共好小學堂">
+<meta property="og:locale" content="zh_TW">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 120 130'%3E%3Cpath d='M60 30 C44 10 22 14 20 26 C34 36 50 36 60 30Z' fill='%235ad6a4' stroke='%231f2a44' stroke-width='3'/%3E%3Cpath d='M60 24 C74 4 98 8 100 20 C86 32 70 32 60 24Z' fill='%237ee3b8' stroke='%231f2a44' stroke-width='3'/%3E%3Cellipse cx='60' cy='88' rx='40' ry='38' fill='%237ee3b8' stroke='%231f2a44' stroke-width='3.5'/%3E%3Ccircle cx='46' cy='84' r='5' fill='%231f2a44'/%3E%3Ccircle cx='74' cy='84' r='5' fill='%231f2a44'/%3E%3Cpath d='M52 98 Q60 106 68 98' stroke='%231f2a44' stroke-width='3' fill='none'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Huninn&family=Noto+Sans+TC:wght@400;500;700;900&display=swap" rel="stylesheet">
+<style>
+:root{
+--blue:#2455c7; --blue-d:#173a8f; --blue-l:#e6eeff;
+--sun:#ffc93c;  --sun-l:#fff5d6;
+--coral:#ff6b6b; --coral-l:#ffe5e5;
+--mint:#2bb88a; --mint-l:#dcf7ec;
+--grape:#8a5cf6; --grape-l:#efe8ff;
+--sky:#38b6ff;  --sky-l:#e0f4ff;
+--orange:#ff9f43; --orange-l:#fff0e0;
+--ink:#1f2a44; --ink-2:#4a5674; --line:#e3e8f3; --bg:#fffdf7;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;font-family:"Noto Sans TC",system-ui,sans-serif;font-size:17px;line-height:1.85;color:var(--ink);background:var(--bg)}
+h1,h2,h3,h4,.rd{font-family:"Huninn","Noto Sans TC",sans-serif;font-weight:400}
+a{color:var(--blue)}
+img,svg{max-width:100%}
+.wrap{max-width:1080px;margin:0 auto;padding:0 24px}
+.hl{background:linear-gradient(transparent 58%,var(--sun) 58%);padding:0 2px}
+.nw{white-space:nowrap}
+
+/* top bar */
+.topbar{position:sticky;top:0;z-index:50;background:rgba(255,253,247,.94);backdrop-filter:blur(6px);border-bottom:3px solid var(--ink)}
+.topbar .wrap{display:flex;align-items:center;gap:14px;height:64px}
+.brand{display:flex;align-items:center;gap:8px;text-decoration:none;color:var(--ink)}
+.brand svg{width:38px;height:42px}
+.brand b{font-family:Huninn,sans-serif;font-weight:400;font-size:20px;line-height:1.1;display:block}
+.brand small{font-size:10px;letter-spacing:.12em;color:var(--ink-2);display:block}
+.tnav{margin-left:auto;display:flex;gap:6px;align-items:center;flex-wrap:nowrap;overflow:hidden}
+.tnav a{font-size:14px;text-decoration:none;color:var(--ink);padding:4px 11px;border:2px solid var(--ink);border-radius:999px;background:#fff;white-space:nowrap}
+.tnav a:hover{background:var(--sun-l)}
+.tnav a.home{background:var(--blue);color:#fff}
+
+/* hero */
+.hero{position:relative;overflow:hidden;background:var(--blue-l);padding:56px 0 96px}
+.hero .c{position:absolute;border-radius:50%;opacity:.55}
+.hero .c1{width:320px;height:320px;background:var(--sun-l);top:-90px;right:-60px}
+.hero .c2{width:220px;height:220px;background:var(--mint-l);bottom:-40px;left:-60px}
+.hero .c3{width:140px;height:140px;background:var(--coral-l);top:40px;left:42%}
+.hero .wrap{position:relative;display:grid;grid-template-columns:1.1fr .9fr;gap:30px;align-items:center}
+.hero .wrap>*{min-width:0}
+.tag{display:inline-block;background:#fff;border:2px solid var(--ink);border-radius:999px;padding:2px 14px;font-size:15px;font-weight:700;box-shadow:0 3px 0 var(--ink)}
+.hero h1{font-size:46px;line-height:1.3;margin:18px 0 12px}
+.hero p.lead{font-size:19px;color:var(--ink-2);margin:0 0 22px}
+.btn{display:inline-block;text-decoration:none;font-weight:700;border:3px solid var(--ink);border-radius:16px;padding:10px 20px;margin:4px 8px 4px 0;box-shadow:0 4px 0 var(--ink);color:var(--ink);background:#fff;transition:transform .15s}
+.btn:hover{transform:translateY(-2px)}
+.btn.pri{background:var(--sun)}
+.heroart{position:relative}
+.heroart svg.main{width:100%;height:auto;display:block}
+.bubble{position:relative;background:#fff;border:3px solid var(--ink);border-radius:18px;padding:10px 14px;font-family:Huninn,sans-serif;font-size:16px;line-height:1.55;box-shadow:0 4px 0 var(--ink)}
+.heroart .bubble{position:absolute;top:0;left:4%;max-width:62%}
+.heroart .bubble:after{content:"";position:absolute;bottom:-14px;left:40px;border:12px solid transparent;border-top-color:var(--ink);border-bottom:0}
+.wave{position:absolute;left:0;right:0;bottom:-1px;width:100%;height:60px;display:block}
+.float{animation:float 4s ease-in-out infinite}
+.float.d2{animation-delay:1.2s}.float.d3{animation-delay:2.2s}
+@keyframes float{0%,100%{transform:translateY(0)}50%{transform:translateY(-8px)}}
+@media (prefers-reduced-motion:reduce){.float{animation:none}html{scroll-behavior:auto}}
+
+/* sections */
+section.sec{padding:64px 0;position:relative}
+section.alt-blue{background:linear-gradient(180deg,#fff,var(--blue-l))}
+section.alt-coral{background:linear-gradient(180deg,#fff,var(--coral-l))}
+section.alt-orange{background:linear-gradient(180deg,#fff,var(--orange-l))}
+section.alt-mint{background:linear-gradient(180deg,#fff,var(--mint-l))}
+section.alt-sky{background:linear-gradient(180deg,#fff,var(--sky-l))}
+section.alt-sun{background:linear-gradient(180deg,#fff,var(--sun-l))}
+section.alt-grape{background:linear-gradient(180deg,#fff,var(--grape-l))}
+.sh{display:flex;align-items:center;gap:16px;margin-bottom:24px}
+.num{flex:none;width:58px;height:58px;border:3px solid var(--ink);border-radius:16px;display:grid;place-items:center;font-family:Huninn,sans-serif;font-size:28px;color:#fff;transform:rotate(-6deg);box-shadow:0 4px 0 var(--ink)}
+.eyebrow{font-size:13px;letter-spacing:.18em;color:var(--ink-2);font-weight:700;text-transform:uppercase}
+.sh h2{font-size:32px;line-height:1.3;margin:0}
+.card{background:#fff;border:3px solid var(--ink);border-radius:22px;padding:22px 24px;box-shadow:0 5px 0 var(--ink);min-width:0}
+.grid2{display:grid;grid-template-columns:1fr 1fr;gap:20px}
+.grid3{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+.grid2>*,.grid3>*{min-width:0}
+.dash{border:0;border-top:3px dashed var(--line);margin:28px 0}
+.note{font-size:14.5px;color:var(--ink-2)}
+.src{display:inline-block;font-size:12.5px;line-height:1.4;text-decoration:none;background:var(--blue-l);color:var(--blue-d);border:1.5px solid var(--blue);border-radius:999px;padding:0 8px;margin:0 2px;vertical-align:2px;white-space:nowrap}
+.src:hover{background:var(--sun-l)}
+
+/* talk */
+.talk{display:flex;gap:16px;align-items:flex-start;margin:14px 0}
+.talk svg{flex:none;width:78px;height:84px}
+.talk .bubble{flex:1;min-width:0}
+.talk .bubble:before{content:"";position:absolute;left:-14px;top:24px;border:10px solid transparent;border-right-color:var(--ink);border-left:0}
+.talk.r{flex-direction:row-reverse}
+.talk.r .bubble:before{left:auto;right:-14px;border-right:0;border-left:10px solid var(--ink);border-top:10px solid transparent;border-bottom:10px solid transparent}
+.warnline{background:var(--coral-l);border-left:6px solid var(--coral);border-radius:12px;padding:10px 14px;margin-top:12px;font-weight:500}
+
+/* story */
+.story{background:var(--grape-l);border:3px solid var(--grape);border-radius:22px;padding:22px 24px;display:grid;grid-template-columns:110px 1fr;gap:18px;align-items:start}
+.story>*{min-width:0}
+.story svg{width:110px;height:auto}
+.story h3{margin:0 0 6px;color:#5b34c9;font-size:22px}
+.story ul{margin:6px 0 0;padding-left:1.2em}
+.limit{background:#fff;border:2px dashed var(--grape);border-radius:14px;padding:10px 14px;margin-top:12px;font-size:15.5px}
+
+/* big numbers */
+.bign{text-align:center}
+.bign .n{font-family:Huninn,sans-serif;font-size:44px;line-height:1.1;color:var(--blue-d)}
+.bign .n small{font-size:20px}
+.bign .lab{font-weight:700;margin:6px 0}
+.bign p{text-align:left;font-size:15.5px;margin:6px 0 0}
+
+.demo{display:inline-block;background:var(--sun-l);border:2px solid var(--ink);border-radius:8px;font-size:13px;padding:0 8px;font-weight:700}
+
+/* tabs */
+.tabs{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:16px}
+.tabs button{font:inherit;font-size:15.5px;font-weight:700;border:3px solid var(--ink);background:#fff;border-radius:14px;padding:6px 14px;cursor:pointer;box-shadow:0 3px 0 var(--ink);color:var(--ink)}
+.tabs button[aria-selected=true]{background:var(--mint);color:#fff}
+.tabpanel{display:none}
+.tabpanel.on{display:block}
+.dtable{display:grid;grid-template-columns:130px 1fr;border:2.5px solid var(--ink);border-radius:16px;overflow:hidden;margin:10px 0}
+.dtable>div{padding:8px 12px;border-bottom:1.5px solid var(--line);min-width:0}
+.dtable>div:nth-child(odd){background:var(--mint-l);font-weight:700}
+.dtable>div:nth-last-child(-n+2){border-bottom:0}
+.lv{display:inline-block;font-size:13px;font-weight:700;border-radius:999px;padding:0 10px;border:2px solid var(--ink);margin-right:6px}
+.lv.vitro{background:var(--sky-l)}.lv.small{background:var(--sun-l)}.lv.rct{background:var(--mint-l)}.lv.sr{background:var(--grape-l)}.lv.news{background:var(--coral-l)}
+
+/* ladder */
+.ladder{display:flex;flex-direction:column;gap:8px}
+.step{display:grid;grid-template-columns:44px 1fr;gap:12px;align-items:center;border:3px solid var(--ink);border-radius:16px;padding:8px 14px;background:#fff}
+.step>*{min-width:0}
+.step .sn{width:40px;height:40px;border-radius:50%;border:3px solid var(--ink);display:grid;place-items:center;font-family:Huninn,sans-serif;font-size:18px}
+.step b{display:block}
+.step span{font-size:15px;color:var(--ink-2)}
+.step.here{box-shadow:6px 6px 0 var(--sun)}
+
+/* can vs cannot */
+.cvs{display:grid;grid-template-columns:1fr 1fr;border:3px solid var(--ink);border-radius:22px;overflow:hidden;background:#fff}
+.cvs>div{padding:14px 18px;min-width:0}
+.cvs .hd{font-family:Huninn,sans-serif;font-size:21px;color:#fff;text-align:center}
+.cvs .hd.ok{background:var(--mint)}.cvs .hd.no{background:var(--coral)}
+.cvs .cell{border-top:2px dashed var(--line)}
+.cvs .cell.ok{background:#f6fffb}.cvs .cell.no{background:#fff8f8;border-left:2px solid var(--line)}
+.cvs .hd.no{border-left:2px solid var(--ink)}
+
+/* checklist */
+.ck{display:flex;gap:12px;align-items:flex-start;background:#fff;border:3px solid var(--ink);border-radius:16px;padding:10px 14px;margin:8px 0;cursor:pointer;box-shadow:0 3px 0 var(--ink)}
+.ck input{position:absolute;opacity:0;pointer-events:none}
+.ck .box{flex:none;width:28px;height:28px;border:3px solid var(--ink);border-radius:8px;background:#fff;display:grid;place-items:center;font-weight:900;color:#fff;margin-top:2px}
+.ck input:checked + .box{background:var(--mint)}
+.ck input:checked + .box:after{content:"✓"}
+.ck input:focus-visible + .box{outline:3px solid var(--blue);outline-offset:2px}
+.prog{height:26px;border:3px solid var(--ink);border-radius:999px;background:#fff;overflow:hidden;margin:10px 0 4px}
+.prog i{display:block;height:100%;width:0;background:repeating-linear-gradient(45deg,var(--mint) 0 12px,#5ad6a4 12px 24px);transition:width .3s}
+.cheer{display:none;background:var(--mint-l);border:3px solid var(--mint);border-radius:16px;padding:10px 14px;font-weight:700;margin-top:8px}
+.cheer.on{display:block}
+
+/* quiz */
+.q{margin-bottom:18px}
+.q h3{font-size:19px;margin:0 0 8px}
+.opts{display:grid;gap:8px}
+.opts button{font:inherit;text-align:left;border:3px solid var(--ink);border-radius:14px;background:#fff;padding:8px 14px;cursor:pointer;color:var(--ink)}
+.opts button:hover:not(:disabled){background:var(--sun-l)}
+.opts button.right{background:var(--mint-l);border-color:var(--mint)}
+.opts button.wrong{background:var(--coral-l);border-color:var(--coral)}
+.opts button:disabled{cursor:default}
+.fb{display:none;margin-top:8px;border-radius:12px;padding:8px 12px;font-size:15.5px}
+.fb.on{display:block}
+.fb.ok{background:var(--mint-l)}.fb.ng{background:var(--coral-l)}
+.score{display:none;text-align:center;font-family:Huninn,sans-serif;font-size:22px;background:var(--sun);border:3px solid var(--ink);border-radius:18px;padding:12px;box-shadow:0 4px 0 var(--ink)}
+.score.on{display:block}
+
+/* refs */
+.refs ol{padding-left:1.4em;margin:0}
+.refs li{margin-bottom:12px;font-size:15.5px;line-height:1.7;scroll-margin-top:80px}
+.refs li:target{background:var(--sun-l);border-radius:8px}
+.refs .one{display:block;color:var(--ink-2);font-size:14.5px}
+
+/* disclaimer */
+.disc{background:var(--coral);border:4px solid var(--ink);border-radius:24px;padding:8px;box-shadow:0 6px 0 var(--ink)}
+.disc .in{border:3px dashed #fff;border-radius:18px;padding:18px 22px;color:#fff}
+.disc h2{margin:0 0 10px;font-size:26px}
+.disc .first{background:#fff;color:#d62828;font-weight:900;border-radius:10px;padding:8px 12px;margin-bottom:10px}
+.disc ul{margin:0;padding-left:1.2em}
+.disc li{margin:4px 0}
+.disc a{color:#fff}
+
+/* footer */
+footer{background:var(--blue-d);color:#fff;padding:44px 0 30px;text-align:center}
+footer .trio{display:flex;justify-content:center;gap:18px;margin-bottom:10px}
+footer .trio svg{width:74px;height:80px}
+footer .gold{font-family:Huninn,sans-serif;font-size:22px;margin:6px 0}
+footer .slogan{display:inline-block;background:var(--sun);color:var(--ink);font-weight:700;border-radius:999px;padding:4px 16px;margin:10px 0}
+footer a{color:#fff}
+footer small{display:block;opacity:.85;margin-top:10px}
+#toTop{position:fixed;right:18px;bottom:18px;width:52px;height:52px;border-radius:50%;border:3px solid var(--ink);background:var(--sun);font-size:24px;font-weight:900;cursor:pointer;box-shadow:0 4px 0 var(--ink);display:none;z-index:60;color:var(--ink)}
+#toTop.on{display:block}
+
+
+/* MINDDIET extras */
+.fgrid{display:grid;grid-template-columns:repeat(5,1fr);gap:12px;margin:14px 0}
+.fgrid>div{min-width:0;background:#fff;border:3px solid var(--ink);border-radius:16px;padding:10px 8px;text-align:center;box-shadow:0 3px 0 var(--ink);font-weight:700;font-size:15.5px;line-height:1.45}
+.fgrid>div i{display:block;font-style:normal;font-size:28px;line-height:1.2}
+.fgrid>div small{display:block;font-weight:500;color:var(--ink-2);font-size:13px}
+.fgrid.lim>div{background:var(--coral-l)}
+.fgrid .wine{background:#f3f3f3;border-style:dashed}
+.gtitle{font-family:Huninn,sans-serif;font-size:21px;margin:18px 0 4px}
+.tblw{overflow-x:auto;margin:12px 0;border:3px solid var(--ink);border-radius:18px;background:#fff}
+.tblw table{border-collapse:collapse;width:100%;min-width:560px;font-size:15.5px}
+.tblw th,.tblw td{padding:8px 12px;border-bottom:1.5px solid var(--line);text-align:left;vertical-align:top}
+.tblw th{background:var(--blue-l);font-weight:700}
+.tblw tr:last-child td{border-bottom:0}
+.tblw td.c,.tblw th.c{text-align:center}
+.strong{display:inline-block;border-radius:999px;border:2px solid var(--ink);padding:0 8px;font-size:13px;font-weight:700;white-space:nowrap}
+.strong.s{background:var(--mint-l)}.strong.c{background:var(--sun-l)}.strong.x{background:var(--coral-l)}
+.forest{background:#fff;border:3px solid var(--ink);border-radius:18px;padding:12px 14px;margin:12px 0}
+.forest{overflow-x:auto}
+.forest svg{width:100%;height:auto;display:block}
+.cmp{margin:10px 0}
+.cmp .row{display:grid;grid-template-columns:120px 1fr 92px;gap:10px;align-items:center;margin:8px 0}
+.cmp .row>*{min-width:0}
+.cmp .trk{height:26px;border:2.5px solid var(--ink);border-radius:999px;background:#fff;overflow:hidden}
+.cmp .fil{height:100%;border-radius:999px}
+.cmp b.v{font-family:Huninn,sans-serif;font-weight:400;font-size:19px}
+.whyp{display:grid;grid-template-columns:120px 1fr;gap:18px;align-items:start}
+.whyp>*{min-width:0}
+.whyp svg{width:110px;height:auto}
+.myth{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+.myth>div{min-width:0}
+.myth .m{background:var(--coral-l);border:3px solid var(--ink);border-radius:18px;padding:12px 16px}
+.myth .f{background:var(--mint-l);border:3px solid var(--ink);border-radius:18px;padding:12px 16px}
+.myth h4{margin:0 0 4px;font-size:18px}
+.mcal{display:grid;grid-template-columns:1.35fr .65fr;gap:22px;align-items:start}
+.mcal>*{min-width:0}
+.mitem{background:#fff;border:3px solid var(--ink);border-radius:16px;padding:10px 14px;margin:0 0 10px;box-shadow:0 3px 0 var(--ink)}
+.mitem .nm{font-weight:700;display:flex;justify-content:space-between;gap:8px;flex-wrap:wrap}
+.mitem .nm span{font-size:13.5px;color:var(--ink-2);font-weight:500}
+.seg{display:flex;flex-wrap:wrap;gap:6px;margin-top:6px;border:0;padding:0}
+.seg label{position:relative;cursor:pointer}
+.seg input{position:absolute;opacity:0;pointer-events:none}
+.seg span{display:inline-block;border:2.5px solid var(--ink);border-radius:12px;padding:3px 10px;font-size:14.5px;background:#fff}
+.seg input:checked+span{background:var(--grape);color:#fff}
+.seg input:focus-visible+span{outline:3px solid var(--blue);outline-offset:2px}
+.mitem.wine{background:#f6f6f6;border-style:dashed;box-shadow:none}
+.sticky{position:sticky;top:84px}
+.gauge{background:#fff;border:3px solid var(--ink);border-radius:22px;padding:16px;box-shadow:6px 6px 0 var(--grape);text-align:center}
+.gauge .big{font-family:Huninn,sans-serif;font-size:52px;line-height:1.1;color:#5b34c9}
+.gauge .big small{font-size:22px;color:var(--ink-2)}
+.gauge .prog i{background:repeating-linear-gradient(45deg,var(--grape) 0 12px,#a98bff 12px 24px)}
+.gauge .tip{text-align:left;font-size:15px;background:var(--grape-l);border-radius:12px;padding:8px 12px;margin-top:10px}
+.mbtns{margin-top:10px}
+.mbtns button{font:inherit;font-weight:700;border:3px solid var(--ink);border-radius:14px;background:#fff;padding:6px 14px;cursor:pointer;box-shadow:0 3px 0 var(--ink);color:var(--ink);margin:4px}
+.rtab{width:100%}
+.rtab td:first-child{font-weight:700;white-space:nowrap}
+@media (max-width:820px){
+.wrap{padding:0 16px}
+.tnav a:not(.home){display:none}
+.brand b{font-size:17px}
+.hero{padding:34px 0 80px}
+.hero .wrap{grid-template-columns:1fr}
+.hero h1{font-size:33px}
+.grid2,.grid3,.calc,.story,.mcal,.myth,.whyp{grid-template-columns:1fr}
+.story svg,.whyp svg{width:90px}
+.sh h2{font-size:25px}
+.num{width:48px;height:48px;font-size:23px}
+.dtable{grid-template-columns:1fr}
+.dtable>div:nth-child(odd){border-bottom:0}
+.cvs{grid-template-columns:1fr 1fr}
+.cvs>div{padding:10px 10px;font-size:15px}
+.talk svg{width:58px;height:64px}
+.bign .n{font-size:36px}
+.fgrid{grid-template-columns:repeat(2,1fr)}
+.cmp .row{grid-template-columns:84px 1fr 70px;gap:6px;font-size:14.5px}
+.sticky{position:static}
+.forest svg{min-width:560px}
+.heroart .bubble{max-width:70%;font-size:15px}
+}
+</style>
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+<defs>
+<symbol id="sprout" viewBox="0 0 120 130">
+<path d="M60 52 C60 38 60 30 60 22" stroke="#2bb88a" stroke-width="5" stroke-linecap="round" fill="none"/>
+<path d="M60 30 C44 10 22 14 20 26 C34 36 50 36 60 30Z" fill="#5ad6a4" stroke="#1f2a44" stroke-width="3"/>
+<path d="M60 24 C74 4 98 8 100 20 C86 32 70 32 60 24Z" fill="#7ee3b8" stroke="#1f2a44" stroke-width="3"/>
+<ellipse cx="60" cy="88" rx="40" ry="38" fill="#7ee3b8" stroke="#1f2a44" stroke-width="3.5"/>
+<circle cx="46" cy="84" r="5" fill="#1f2a44"/><circle cx="74" cy="84" r="5" fill="#1f2a44"/>
+<circle cx="47.5" cy="82.5" r="1.6" fill="#fff"/><circle cx="75.5" cy="82.5" r="1.6" fill="#fff"/>
+<ellipse cx="36" cy="96" rx="7" ry="4" fill="#ff9aa2" opacity=".8"/><ellipse cx="84" cy="96" rx="7" ry="4" fill="#ff9aa2" opacity=".8"/>
+<path d="M52 98 Q60 106 68 98" stroke="#1f2a44" stroke-width="3" fill="none" stroke-linecap="round"/>
+</symbol>
+<symbol id="bird" viewBox="0 0 120 110">
+<path d="M22 60 L6 50 L14 66Z" fill="#2455c7" stroke="#1f2a44" stroke-width="3" stroke-linejoin="round"/>
+<ellipse cx="60" cy="60" rx="42" ry="38" fill="#38b6ff" stroke="#1f2a44" stroke-width="3.5"/>
+<ellipse cx="64" cy="72" rx="26" ry="20" fill="#e0f4ff"/>
+<path d="M40 58 C30 70 34 84 50 82 C52 72 50 64 40 58Z" fill="#2455c7" stroke="#1f2a44" stroke-width="3" stroke-linejoin="round"/>
+<path d="M52 24 C50 12 62 10 64 22" fill="#2455c7" stroke="#1f2a44" stroke-width="3"/>
+<circle cx="74" cy="50" r="5.5" fill="#1f2a44"/><circle cx="75.6" cy="48.4" r="1.8" fill="#fff"/>
+<path d="M96 54 L112 60 L96 66Z" fill="#ffb020" stroke="#1f2a44" stroke-width="3" stroke-linejoin="round"/>
+<ellipse cx="82" cy="64" rx="6" ry="3.5" fill="#ff9aa2" opacity=".8"/>
+<path d="M52 98 v8 M68 98 v8" stroke="#ff9f43" stroke-width="4" stroke-linecap="round"/>
+</symbol>
+<symbol id="star" viewBox="0 0 120 120">
+<path d="M60 8 L74 42 L110 44 L82 66 L92 102 L60 82 L28 102 L38 66 L10 44 L46 42Z" fill="#ffc93c" stroke="#1f2a44" stroke-width="3.5" stroke-linejoin="round"/>
+<circle cx="50" cy="56" r="4.5" fill="#1f2a44"/><circle cx="70" cy="56" r="4.5" fill="#1f2a44"/>
+<circle cx="51.2" cy="54.8" r="1.4" fill="#fff"/><circle cx="71.2" cy="54.8" r="1.4" fill="#fff"/>
+<path d="M53 66 Q60 72 67 66" stroke="#1f2a44" stroke-width="3" fill="none" stroke-linecap="round"/>
+<ellipse cx="42" cy="64" rx="5" ry="3" fill="#ff9aa2" opacity=".8"/><ellipse cx="78" cy="64" rx="5" ry="3" fill="#ff9aa2" opacity=".8"/>
+</symbol>
+<!-- 腦袋寶寶 -->
+<symbol id="brainy" viewBox="0 0 130 120">
+<path d="M30 70 C14 66 12 44 26 38 C24 22 42 12 54 20 C60 8 82 8 88 20 C102 14 118 26 112 42 C124 50 120 70 104 72 C102 88 82 94 72 86 C62 94 42 92 38 80 C34 78 31 75 30 70Z" fill="#ffb3c6" stroke="#1f2a44" stroke-width="3.5" stroke-linejoin="round"/>
+<path d="M46 34 C52 40 50 48 44 50 M84 30 C78 38 82 46 90 46 M64 22 C60 30 66 36 64 44" stroke="#e0789a" stroke-width="3" fill="none" stroke-linecap="round"/>
+<circle cx="54" cy="60" r="5" fill="#1f2a44"/><circle cx="80" cy="60" r="5" fill="#1f2a44"/>
+<circle cx="55.5" cy="58.5" r="1.6" fill="#fff"/><circle cx="81.5" cy="58.5" r="1.6" fill="#fff"/>
+<ellipse cx="44" cy="70" rx="6" ry="3.5" fill="#ff9aa2" opacity=".8"/><ellipse cx="90" cy="70" rx="6" ry="3.5" fill="#ff9aa2" opacity=".8"/>
+<path d="M60 72 Q67 79 74 72" stroke="#1f2a44" stroke-width="3" fill="none" stroke-linecap="round"/>
+<path d="M58 92 v18 M76 92 v18" stroke="#1f2a44" stroke-width="3.5" stroke-linecap="round"/>
+</symbol>
+<!-- 綠葉菜碗 -->
+<symbol id="greens" viewBox="0 0 120 120">
+<circle cx="60" cy="60" r="56" fill="#dcf7ec"/>
+<path d="M36 54 C28 32 44 22 54 34 C56 20 74 18 76 34 C88 24 100 38 88 54Z" fill="#5ad6a4" stroke="#1f2a44" stroke-width="3" stroke-linejoin="round"/>
+<path d="M54 34 C56 42 58 48 60 54 M76 34 C72 42 70 48 70 54" stroke="#1f2a44" stroke-width="2.5" fill="none" stroke-linecap="round"/>
+<path d="M20 54 H100 C98 80 82 94 60 94 C38 94 22 80 20 54Z" fill="#fff" stroke="#1f2a44" stroke-width="3.5" stroke-linejoin="round"/>
+<circle cx="48" cy="70" r="4" fill="#1f2a44"/><circle cx="72" cy="70" r="4" fill="#1f2a44"/>
+<circle cx="49.2" cy="68.8" r="1.3" fill="#fff"/><circle cx="73.2" cy="68.8" r="1.3" fill="#fff"/>
+<ellipse cx="40" cy="78" rx="5" ry="3" fill="#ff9aa2" opacity=".8"/><ellipse cx="80" cy="78" rx="5" ry="3" fill="#ff9aa2" opacity=".8"/>
+<path d="M54 79 Q60 84 66 79" stroke="#1f2a44" stroke-width="3" fill="none" stroke-linecap="round"/>
+</symbol>
+<!-- 莓果 -->
+<symbol id="berry" viewBox="0 0 120 120">
+<circle cx="60" cy="60" r="56" fill="#efe8ff"/>
+<circle cx="40" cy="44" r="14" fill="#8a5cf6" stroke="#1f2a44" stroke-width="3"/>
+<path d="M36 36 l4 4 l4 -4" stroke="#1f2a44" stroke-width="2.5" fill="none" stroke-linecap="round"/>
+<circle cx="64" cy="66" r="28" fill="#6c63ff" stroke="#1f2a44" stroke-width="3.5"/>
+<path d="M58 42 l6 6 l6 -6" stroke="#1f2a44" stroke-width="3" fill="none" stroke-linecap="round"/>
+<circle cx="55" cy="66" r="4" fill="#1f2a44"/><circle cx="73" cy="66" r="4" fill="#1f2a44"/>
+<circle cx="56.2" cy="64.8" r="1.3" fill="#fff"/><circle cx="74.2" cy="64.8" r="1.3" fill="#fff"/>
+<ellipse cx="48" cy="75" rx="5" ry="3" fill="#ff9aa2" opacity=".8"/><ellipse cx="80" cy="75" rx="5" ry="3" fill="#ff9aa2" opacity=".8"/>
+<path d="M59 76 Q64 81 69 76" stroke="#1f2a44" stroke-width="3" fill="none" stroke-linecap="round"/>
+</symbol>
+<!-- 小魚 -->
+<symbol id="fishy" viewBox="0 0 120 120">
+<circle cx="60" cy="60" r="56" fill="#e0f4ff"/>
+<path d="M86 60 L108 42 L104 60 L108 78Z" fill="#ff9f43" stroke="#1f2a44" stroke-width="3" stroke-linejoin="round"/>
+<ellipse cx="56" cy="60" rx="38" ry="24" fill="#38b6ff" stroke="#1f2a44" stroke-width="3.5"/>
+<path d="M60 38 C66 48 66 72 60 82" stroke="#1f2a44" stroke-width="2.5" fill="none" stroke-linecap="round"/>
+<circle cx="34" cy="56" r="4.5" fill="#1f2a44"/><circle cx="35.4" cy="54.6" r="1.4" fill="#fff"/>
+<ellipse cx="38" cy="67" rx="5" ry="3" fill="#ff9aa2" opacity=".8"/>
+<path d="M22 64 Q26 68 30 65" stroke="#1f2a44" stroke-width="3" fill="none" stroke-linecap="round"/>
+</symbol>
+<!-- 補充劑罐 -->
+<symbol id="pills" viewBox="0 0 120 120">
+<circle cx="60" cy="60" r="56" fill="#fff0e0"/>
+<rect x="36" y="20" width="48" height="16" rx="5" fill="#ff6b6b" stroke="#1f2a44" stroke-width="3"/>
+<rect x="32" y="36" width="56" height="66" rx="12" fill="#fff" stroke="#1f2a44" stroke-width="3.5"/>
+<rect x="40" y="54" width="40" height="30" rx="6" fill="#ffc93c" stroke="#1f2a44" stroke-width="2.5"/>
+<path d="M50 69 h20" stroke="#1f2a44" stroke-width="3" stroke-linecap="round"/>
+<path d="M90 90 l14 -14 a7 7 0 0 1 10 10 l-14 14 a7 7 0 0 1 -10 -10Z" fill="#8a5cf6" stroke="#1f2a44" stroke-width="2.5"/>
+</symbol>
+<!-- 天秤 -->
+<symbol id="scale2" viewBox="0 0 120 120">
+<circle cx="60" cy="60" r="56" fill="#fff5d6"/>
+<path d="M60 24 V92 M40 96 H80 M28 38 H92" stroke="#1f2a44" stroke-width="4" stroke-linecap="round"/>
+<path d="M28 38 L16 64 H40Z M92 38 L80 64 H104Z" fill="#7ee3b8" stroke="#1f2a44" stroke-width="3" stroke-linejoin="round"/>
+<circle cx="60" cy="24" r="6" fill="#2455c7" stroke="#1f2a44" stroke-width="3"/>
+</symbol>
+</defs>
+</svg>
+
+<header class="topbar">
+<div class="wrap">
+<a class="brand" href="../index.html" aria-label="回共好小學堂首頁">
+<svg aria-hidden="true"><use href="#sprout"/></svg>
+<span><b>共好小學堂</b><small>GROW &amp; LEARN TOGETHER</small></span>
+</a>
+<nav class="tnav" aria-label="章節">
+<a href="#s2">觀察研究</a>
+<a href="#s3">隨機試驗</a>
+<a href="#s4">為何不同</a>
+<a href="#s6">補充劑</a>
+<a href="#calc">自評</a>
+<a href="#quiz">小測驗</a>
+<a class="home" href="../index.html">← 回小學堂</a>
+</nav>
+</div>
+</header>
+
+<section class="hero" id="top">
+<span class="c c1"></span><span class="c c2"></span><span class="c c3"></span>
+<div class="wrap">
+<div>
+<span class="tag">✦ 大腦保健小知識</span>
+<h1>吃 <span class="hl nw">MIND 飲食，</span>能<span class="hl nw">防失智嗎？</span></h1>
+<p class="lead">十年前一篇研究說：照 MIND 飲食吃得最好的那群長輩，阿茲海默症少了一半。2023 年真的找 604 位長輩隨機分組吃了三年，結果兩組卻差不多。到底該信哪一個？我們一起把研究設計、統計數字和補充劑迷思攤開來看。</p>
+<a class="btn pri" href="#s0">開始認識 →</a>
+<a class="btn" href="#calc">直接做 MIND 自評</a>
+</div>
+<div class="heroart">
+<div class="bubble">觀察看到「有關」，<br>試驗還沒證實「有效」！</div>
+<svg class="main" viewBox="0 0 440 340" role="img" aria-label="小芽、藍鳥、星星和腦袋寶寶、綠葉菜碗、莓果、小魚站在一起">
+<ellipse cx="220" cy="300" rx="200" ry="30" fill="#dcf7ec"/>
+<g class="float"><use href="#greens" x="14" y="110" width="80" height="80"/></g>
+<g class="float d2"><use href="#berry" x="350" y="92" width="76" height="76"/></g>
+<g class="float d3"><use href="#fishy" x="354" y="196" width="66" height="66"/></g>
+<use href="#brainy" x="150" y="128" width="150" height="140"/>
+<use href="#sprout" x="56" y="196" width="96" height="104"/>
+<use href="#bird" x="282" y="210" width="88" height="82"/>
+<g class="float"><use href="#star" x="276" y="116" width="54" height="54"/></g>
+</svg>
+</div>
+</div>
+<svg class="wave" viewBox="0 0 1440 60" preserveAspectRatio="none" aria-hidden="true"><path d="M0 30 C240 60 480 0 720 30 S1200 60 1440 30 V60 H0Z" fill="#fffdf7"/></svg>
+</section>
+
+<section class="sec" id="s0">
+<div class="wrap">
+<div class="sh"><div class="num" style="background:var(--blue)">★</div><div><div class="eyebrow">Key points</div><h2>先說重點</h2></div></div>
+<div class="talk">
+<svg aria-hidden="true"><use href="#sprout"/></svg>
+<div class="bubble">MIND 飲食是把地中海飲食和得舒飲食（DASH）混在一起，再特別加強<b>綠葉蔬菜</b>和<b>莓果</b>的吃法。美國芝加哥的長者世代研究發現：分數最高的三分之一，阿茲海默症發生速率約只有最低組的一半（HR 0.47）。<a class="src" href="#ref1">參考 1</a><a class="src" href="#ref2">參考 2</a></div>
+</div>
+<div class="talk r">
+<svg aria-hidden="true"><use href="#bird"/></svg>
+<div class="bubble">但那是<b>觀察性研究</b>：吃得好的人也比較會運動、讀書較多、糖尿病較少。真正把人隨機分組的 3 年試驗（604 人），MIND 組和對照組的認知分數都進步，兩組只差 0.035 個標準單位，統計上不顯著。<a class="src" href="#ref3">參考 3</a></div>
+</div>
+<div class="talk">
+<svg aria-hidden="true"><use href="#star"/></svg>
+<div class="bubble">那吃維他命比較快嗎？Cochrane 整理 28 個試驗、超過 8 萬 3 千人，<b>沒有</b>找到哪一種維生素或礦物質補充能明確守住認知；WHO 也<b>強烈建議不要</b>為了防失智吃 B 群、E、魚油或綜合維他命。<a class="src" href="#ref4">參考 4</a><a class="src" href="#ref7">參考 7</a><a class="src" href="#ref8">參考 8</a>
+<div class="warnline">要分清楚：「吃得好的人比較少失智」≠「改吃 MIND 就能防失智」；「試驗沒差」≠「飲食不重要」。整體吃得均衡、控制體重血壓血糖、多動多社交，仍然是值得做的事。</div>
+</div>
+</div>
+</div>
+</section>
+
+<section class="sec alt-coral" id="s1">
+<div class="wrap">
+<div class="sh"><div class="num" style="background:var(--coral)">1</div><div><div class="eyebrow">What is MIND</div><h2>MIND 飲食是什麼？15 項食物一次看</h2></div></div>
+<p>MIND 是 <b>Mediterranean-DASH Intervention for Neurodegenerative Delay</b> 的縮寫，意思是「延緩神經退化的地中海－得舒混合飲食」。2015 年由芝加哥 Rush 大學的 Morris 團隊提出，根據過去飲食與失智的研究，挑出 15 個食物項目來打分數：10 種「多吃」、5 種「少吃」，每項 0、0.5 或 1 分，滿分 15 分。<a class="src" href="#ref2">參考 2</a></p>
+<div class="gtitle" style="color:#178a66">✓ 建議常吃的 10 類</div>
+<div class="fgrid">
+<div><i>🥬</i>綠葉蔬菜<small>每週 ≥ 6 份</small></div>
+<div><i>🥕</i>其他蔬菜<small>每天 ≥ 1 份</small></div>
+<div><i>🫐</i>莓果<small>每週 ≥ 2 份</small></div>
+<div><i>🥜</i>堅果<small>每週 ≥ 5 份</small></div>
+<div><i>🫘</i>豆類<small>每週 &gt; 3 次</small></div>
+<div><i>🌾</i>全穀<small>每天 ≥ 3 份</small></div>
+<div><i>🐟</i>魚（非油炸）<small>每週 ≥ 1 次</small></div>
+<div><i>🍗</i>家禽（非油炸）<small>每週 ≥ 2 次</small></div>
+<div><i>🫒</i>橄欖油<small>家中主要用油</small></div>
+<div class="wine"><i>🍷</i>葡萄酒<small>原始計分有此項；本頁不建議</small></div>
+</div>
+<div class="gtitle" style="color:#c73d3d">✗ 建議少吃的 5 類</div>
+<div class="fgrid lim">
+<div><i>🥩</i>紅肉與肉製品<small>每週 &lt; 4 次</small></div>
+<div><i>🧈</i>奶油、條狀人造奶油<small>每天 &lt; 1 匙</small></div>
+<div><i>🧀</i>起司<small>每週 &lt; 1 份</small></div>
+<div><i>🍰</i>糕點甜食<small>每週 &lt; 5 份</small></div>
+<div><i>🍟</i>油炸、速食<small>每週 &lt; 1 次</small></div>
+</div>
+<p class="note">門檻取自 Morris 等人 2015 年的計分表。<a class="src" href="#ref2">參考 2</a> 「一份」在原始研究是以美國食物頻率問卷的份量計算，跟台灣的「一份」不完全相同。</p>
+<div class="grid3" style="margin-top:22px">
+<div class="card">
+<svg viewBox="0 0 120 120" style="width:84px;display:block;margin:0 auto" aria-hidden="true"><use href="#greens"/></svg>
+<h3 style="text-align:center;margin:6px 0;font-size:20px">和地中海飲食哪裡不一樣？</h3>
+<p style="margin:0">MIND 不要求每天三四份水果、不強調乳製品和馬鈴薯，魚只要求每週一次；但多了「綠葉蔬菜」和「莓果」兩個獨立項目，因為之前的世代研究看到這兩類跟認知退化較慢有關。<a class="src" href="#ref1">參考 1</a></p>
+</div>
+<div class="card">
+<svg viewBox="0 0 120 120" style="width:84px;display:block;margin:0 auto" aria-hidden="true"><use href="#berry"/></svg>
+<h3 style="text-align:center;margin:6px 0;font-size:20px">為什麼是這些食物？</h3>
+<p style="margin:0">設計者的理由是：綠葉菜有葉酸、維生素 E、類胡蘿蔔素；莓果有類黃酮；魚有 omega-3；少吃飽和脂肪與反式脂肪。這些多半來自動物實驗與觀察研究，是「可能的機制」，不是已證實的療效。<a class="src" href="#ref2">參考 2</a></p>
+</div>
+<div class="card">
+<svg viewBox="0 0 120 120" style="width:84px;display:block;margin:0 auto" aria-hidden="true"><use href="#scale2"/></svg>
+<h3 style="text-align:center;margin:6px 0;font-size:20px">那一杯葡萄酒呢？</h3>
+<p style="margin:0">原始計分給「每天一杯酒」1 分，但這同樣只是觀察到的關聯。<b>喝酒有害健康</b>，不要為了「紅酒護腦」開始喝酒；開車不喝酒，喝酒不開車。下面的自評工具<b>不計</b>這一項。</p>
+</div>
+</div>
+<p style="margin-top:20px">想看其他飲食主題？整體飲食品質指標請看〈<a href="../AHEI/">吃出健康老化</a>〉，超加工食品與大腦請看〈<a href="../UPFBRAIN/">超加工食品，會傷大腦嗎？</a>〉，護心又顧肌的搭配請看〈<a href="../PORTDIET/">護心又顧肌，飲食怎麼配？</a>〉。本頁專心談 MIND 與「研究怎麼讀」。</p>
+</div>
+</section>
+
+<section class="sec alt-orange" id="s2">
+<div class="wrap">
+<div class="sh"><div class="num" style="background:var(--orange)">2</div><div><div class="eyebrow">Observational cohort</div><h2>2015 年的世代研究：看到了什麼？</h2></div></div>
+<div class="story">
+<svg viewBox="0 0 130 120" aria-hidden="true"><use href="#brainy"/></svg>
+<div>
+<h3>Rush 記憶與老化計畫（MAP）</h3>
+<p style="margin:0"><span class="lv news" style="background:var(--sun-l)">前瞻性世代研究</span>芝加哥一群退休社區的長者，先填一份 144 項的食物頻率問卷，之後每年做神經學檢查和認知測驗。</p>
+<ul>
+<li><b>對象：</b>923 位 58–98 歲、一開始沒有阿茲海默症的人（平均約 81 歲，七成五是女性）</li>
+<li><b>追蹤：</b>平均 4.5 年，共有 144 人新診斷阿茲海默症</li>
+<li><b>比法：</b>把 MIND 分數分成高、中、低三組（三分位），比較發病速率</li>
+</ul>
+<div class="limit">限制：只填一次飲食問卷；莓果只問了草莓、橄欖油只問「家裡主要用什麼油」；作者自己寫明「觀察性設計無法解釋成因果」。<a class="src" href="#ref1">參考 1</a></div>
+</div>
+</div>
+<div class="grid3" style="margin-top:24px">
+<div class="card bign">
+<div class="n">0.47</div>
+<div class="lab">最高 vs 最低三分之一（HR）</div>
+<p>分數 8.5–12.5 分的人，對比 2.5–6.5 分的人。95% 信賴區間 0.29–0.76。<a class="src" href="#ref1">參考 1</a></p>
+</div>
+<div class="card bign">
+<div class="n">0.65</div>
+<div class="lab">中間 vs 最低三分之一（HR）</div>
+<p>分數 7–8 分。95% 信賴區間 0.44–0.98，上限很接近 1。<a class="src" href="#ref1">參考 1</a></p>
+</div>
+<div class="card bign">
+<div class="n">7.5<small> 年</small></div>
+<div class="lab">認知退化速度的差距</div>
+<p>同一個計畫另一篇分析 960 人、平均追蹤 4.7 年：最高組的退化速度，相當於年輕 7.5 歲。<a class="src" href="#ref2">參考 2</a></p>
+</div>
+</div>
+<div class="talk" style="margin-top:22px">
+<svg aria-hidden="true"><use href="#bird"/></svg>
+<div class="bubble"><b>HR（風險比）怎麼看？</b>HR 0.47 的意思是：在追蹤期間的任何時間點，高分組「發生」阿茲海默症的速率約是低分組的 47%，也就是相對低 53%。它是<b>相對</b>比較，不是說「每 100 人會少 53 人得病」。<br><b>95% 信賴區間（CI）</b>是「真實數值大概落在哪」的範圍：0.29–0.76 沒有跨過 1，所以統計上顯著；但範圍很寬，代表 144 個病例的數字還不夠精準。</div>
+</div>
+
+<hr class="dash">
+<h3 style="font-size:23px;margin:0 0 10px">吃得好的人，其他地方也不一樣</h3>
+<p style="margin:0 0 6px">研究的基本資料表就透露了干擾因素（confounder）：高分組本來就比較有利。<a class="src" href="#ref1">參考 1</a></p>
+<div class="tblw">
+<table>
+<thead><tr><th>基本資料（年齡標準化）</th><th class="c">低分組</th><th class="c">中分組</th><th class="c">高分組</th></tr></thead>
+<tbody>
+<tr><td>MIND 平均分數</td><td class="c">5.6</td><td class="c">7.5</td><td class="c">9.6</td></tr>
+<tr><td>教育年數</td><td class="c">14.3</td><td class="c">15.1</td><td class="c">15.6</td></tr>
+<tr><td>每週運動時數</td><td class="c">2.5</td><td class="c">3.5</td><td class="c">4.3</td></tr>
+<tr><td>糖尿病比例</td><td class="c">24%</td><td class="c">21%</td><td class="c">17%</td></tr>
+<tr><td>BMI ≥ 30 比例</td><td class="c">31%</td><td class="c">22%</td><td class="c">24%</td></tr>
+<tr><td>憂鬱症狀數（平均）</td><td class="c">1.3</td><td class="c">0.9</td><td class="c">0.9</td></tr>
+</tbody>
+</table>
+</div>
+<div class="grid2">
+<div class="card">
+<h3 style="margin:0 0 6px;font-size:20px">研究者有「校正」啊？</h3>
+<p style="margin:0">有。主要模型已校正年齡、性別、教育、APOE-ε4 基因、運動、認知活動和總熱量；加入糖尿病、高血壓、中風、心肌梗塞後，結果幾乎不變。但再加入憂鬱與體重，<b>中分組的 HR 變成 0.77（0.51–1.17），不再顯著</b>；高分組 0.50（0.30–0.83）仍顯著。<a class="src" href="#ref1">參考 1</a></p>
+<p class="note">而且只能校正「有量到」的東西，收入、社交、整體生活型態量不完。</p>
+</div>
+<div class="card">
+<h3 style="margin:0 0 6px;font-size:20px">會不會是「先生病、才吃不好」？</h3>
+<p style="margin:0">阿茲海默症在診斷前好幾年就可能慢慢開始，胃口和買菜煮飯能力會先改變，這叫<b>反向因果</b>。作者排除前 2 年、前 3 年就診斷的病例後，高分組 HR 仍約 0.53，算是部分回應這個疑慮，但追蹤時間仍短（從填問卷到診斷平均 3.8 年）。<a class="src" href="#ref1">參考 1</a></p>
+</div>
+</div>
+</div>
+</section>
+
+<section class="sec alt-mint" id="s3">
+<div class="wrap">
+<div class="sh"><div class="num" style="background:var(--mint)">3</div><div><div class="eyebrow">Randomized trial</div><h2>2023 年的隨機試驗：真的分組吃三年</h2></div></div>
+<p>觀察研究的作者自己也說：要知道是不是因果，得做隨機試驗。<a class="src" href="#ref2">參考 2</a> 同一個團隊（Morris 在試驗期間過世，由 Barnes 等人完成）就在 2017–2018 年於芝加哥與波士頓招募長者，結果 2023 年刊登在《新英格蘭醫學期刊》。<a class="src" href="#ref3">參考 3</a></p>
+<div class="dtable">
+<div>研究設計</div><div><span class="lv rct">隨機對照試驗</span>兩中心、1:1 隨機分組、3 年</div>
+<div>對象</div><div>篩檢 1,929 人，收 604 人（MIND 組 301、對照組 303）；65 歲以上、認知正常（MoCA ≥ 22）、BMI ≥ 25、有一等親失智、原本飲食不理想（14 項簡易問卷 ≤ 8 分）</div>
+<div>MIND 組</div><div>MIND 飲食＋每天少吃約 250 大卡；每月送藍莓（每週 2.5 杯）、綜合堅果（每週約 142 公克）、特級初榨橄欖油（每週 14 匙）</div>
+<div>對照組</div><div>照平常吃，但同樣每天少吃約 250 大卡；同樣次數的營養諮詢與減重支持；以 30 美元禮券取代食物</div>
+<div>主要結果</div><div>12 項認知測驗合成的「整體認知分數」從基線到第 3 年的變化</div>
+<div>完成率</div><div>93.4%</div>
+</div>
+<h3 style="font-size:22px;margin:22px 0 4px">三年後的整體認知分數變化</h3>
+<div class="cmp" aria-label="整體認知分數變化比較">
+<div class="row"><span>MIND 組</span><div class="trk"><div class="fil" style="width:82%;background:var(--grape)"></div></div><b class="v">+0.205</b></div>
+<div class="row"><span>對照組</span><div class="trk"><div class="fil" style="width:68%;background:var(--sky)"></div></div><b class="v">+0.170</b></div>
+<div class="row"><span>兩組差距</span><div class="trk"><div class="fil" style="width:14%;background:var(--sun)"></div></div><b class="v">0.035</b></div>
+</div>
+<p class="note">長條長度僅為示意比例（以 0.25 標準單位為滿格）。</p>
+<div class="grid3" style="margin-top:14px">
+<div class="card bign">
+<div class="n">P＝0.23</div>
+<div class="lab">差距不顯著</div>
+<p>差距 0.035 標準單位，95% CI −0.022 到 0.092，跨過 0。<a class="src" href="#ref3">參考 3</a></p>
+</div>
+<div class="card bign">
+<div class="n">−5.0 <small>vs</small> −4.8</div>
+<div class="lab">兩組都瘦了（公斤）</div>
+<p>MIND 組減 5.0 公斤、對照組減 4.8 公斤，幾乎一樣。<a class="src" href="#ref3">參考 3</a></p>
+</div>
+<div class="card bign">
+<div class="n">≈</div>
+<div class="lab">腦部 MRI 也相近</div>
+<p>白質高訊號、海馬迴體積、灰質白質總體積的變化，兩組差不多。<a class="src" href="#ref3">參考 3</a></p>
+</div>
+</div>
+<div class="talk r" style="margin-top:22px">
+<svg aria-hidden="true"><use href="#star"/></svg>
+<div class="bubble"><b>「標準單位」是什麼？</b>12 項測驗的單位都不同，研究者把每項換成 z 分數（跟基線平均相比差幾個標準差）再平均。0.035 個標準單位非常小，大約是 1 個標準差的 3.5%。血液中的葉黃素、胡蘿蔔素等指標顯示 MIND 組確實有照著吃。<a class="src" href="#ref3">參考 3</a></div>
+</div>
+</div>
+</section>
+
+<section class="sec alt-sky" id="s4">
+<div class="wrap">
+<div class="sh"><div class="num" style="background:var(--sky)">4</div><div><div class="eyebrow">Why different</div><h2>觀察 vs 試驗：為什麼結果不一樣？</h2></div></div>
+<p>點選下面的頁籤，看看六個常見原因。這些不是「哪一篇錯了」，而是兩種研究回答的問題本來就不同。</p>
+<div class="tabs" role="tablist" aria-label="結果不同的原因">
+<button type="button" role="tab" id="t1" aria-controls="p1" aria-selected="true">① 干擾因素</button>
+<button type="button" role="tab" id="t2" aria-controls="p2" aria-selected="false">② 對照組也變好</button>
+<button type="button" role="tab" id="t3" aria-controls="p3" aria-selected="false">③ 時間長短</button>
+<button type="button" role="tab" id="t4" aria-controls="p4" aria-selected="false">④ 結果指標</button>
+<button type="button" role="tab" id="t5" aria-controls="p5" aria-selected="false">⑤ 練習效應</button>
+<button type="button" role="tab" id="t6" aria-controls="p6" aria-selected="false">⑥ 族群不同</button>
+</div>
+<div class="card tabpanel on" role="tabpanel" id="p1" aria-labelledby="t1">
+<h3 style="margin:0 0 6px">干擾因素：吃得好的人，生活整體都比較好</h3>
+<p style="margin:0">世代研究裡，高分組教育較高、運動較多、糖尿病較少。即使統計校正，也只能校正有量到的項目。隨機分組的好處是：擲骰子決定誰吃什麼，量得到、量不到的因素都會平均分到兩組。<a class="src" href="#ref1">參考 1</a><a class="src" href="#ref3">參考 3</a></p>
+</div>
+<div class="card tabpanel" role="tabpanel" id="p2" aria-labelledby="t2" hidden>
+<h3 style="margin:0 0 6px">對照組不是「什麼都沒做」</h3>
+<p style="margin:0">試驗的對照組也有營養諮詢、減重支持，而且同樣瘦了約 5 公斤。作者推測對照組很可能也順便改善了飲食。所以這個試驗比的是「MIND＋減重」對「一般飲食＋減重」，而不是「MIND」對「亂吃」。兩組都進步，差距就被縮小了。<a class="src" href="#ref3">參考 3</a></p>
+</div>
+<div class="card tabpanel" role="tabpanel" id="p3" aria-labelledby="t3" hidden>
+<h3 style="margin:0 0 6px">三年，對大腦可能太短</h3>
+<p style="margin:0">失智的腦部變化往往累積十幾二十年。世代研究反映的是「長年的飲食習慣」；試驗只介入 3 年，而且受試者原本認知正常、三年內本來就很少人會明顯退化。作者也提到，可能要更長時間才看得到效果，也可能這種介入本來就沒有額外效果。<a class="src" href="#ref3">參考 3</a></p>
+</div>
+<div class="card tabpanel" role="tabpanel" id="p4" aria-labelledby="t4" hidden>
+<h3 style="margin:0 0 6px">量的東西不一樣</h3>
+<p style="margin:0">2015 年的研究看「有沒有被診斷阿茲海默症」，試驗看「認知測驗分數的變化」和 MRI。對認知正常的人來說，3 年內分數變化很小，要看出兩組差別需要非常大的效果或更多人。<a class="src" href="#ref1">參考 1</a><a class="src" href="#ref3">參考 3</a></p>
+</div>
+<div class="card tabpanel" role="tabpanel" id="p5" aria-labelledby="t5" hidden>
+<h3 style="margin:0 0 6px">考越多次，分數越高</h3>
+<p style="margin:0">同一套測驗每年做一次，人會越來越熟悉題型，這叫<b>練習效應</b>。作者指出這可能是兩組分數「都上升」的原因之一。這也提醒我們：只看「吃了之後分數變好」而沒有對照組的研究或廣告，很容易誤導。<a class="src" href="#ref3">參考 3</a></p>
+</div>
+<div class="card tabpanel" role="tabpanel" id="p6" aria-labelledby="t6" hidden>
+<h3 style="margin:0 0 6px">誰被研究，結論就只能推到誰</h3>
+<p style="margin:0">試驗受試者是 65 歲以上、體重過重、有失智家族史、教育程度高、以歐洲裔為主的美國長者，黑人約一成。結果不一定能套用到台灣長輩、體重正常者或已有輕度認知障礙的人。觀察研究的對象則是芝加哥退休社區居民，同樣有代表性問題。<a class="src" href="#ref3">參考 3</a></p>
+</div>
+<div class="whyp" style="margin-top:22px">
+<svg viewBox="0 0 120 130" aria-hidden="true"><use href="#sprout"/></svg>
+<div class="bubble">一句話記：<b>觀察研究</b>回答「吃這樣的人，後來怎麼樣？」；<b>隨機試驗</b>回答「叫一個人改吃這樣，會不會因此不一樣？」第二個問題才是我們真正想知道的，但它也最難做、最貴、時間最受限。</div>
+</div>
+</div>
+</section>
+
+<section class="sec alt-sun" id="s5">
+<div class="wrap">
+<div class="sh"><div class="num" style="background:var(--sun);color:var(--ink)">5</div><div><div class="eyebrow">Reading null results</div><h2>陰性結果怎麼讀？「沒差」不等於「沒用」</h2></div></div>
+<p>「試驗結果不顯著」常被說成「MIND 飲食沒用」，這樣說太快了。用一把「信賴區間尺」看比較清楚：</p>
+<div class="forest">
+<svg viewBox="0 0 640 220" role="img" aria-label="信賴區間示意：觀察研究 HR 與試驗差距">
+<text x="10" y="22" font-size="15" font-weight="700" fill="#1f2a44">A. 世代研究 HR（1 ＝ 沒差，越左越少發病）</text>
+<line x1="482" y1="34" x2="482" y2="96" stroke="#1f2a44" stroke-width="2.5" stroke-dasharray="5 4"/>
+<text x="140" y="46" font-size="13" fill="#1f2a44">高分組 0.47（0.29–0.76）</text>
+<line x1="140" y1="56" x2="406" y2="56" stroke="#ff9f43" stroke-width="6" stroke-linecap="round"/>
+<circle cx="274" cy="56" r="8" fill="#ff9f43" stroke="#1f2a44" stroke-width="2.5"/>
+<text x="255" y="76" font-size="13" fill="#1f2a44">中分組 0.65（0.44–0.98）</text>
+<line x1="255" y1="86" x2="476" y2="86" stroke="#ffc93c" stroke-width="6" stroke-linecap="round"/>
+<circle cx="363" cy="86" r="7" fill="#ffc93c" stroke="#1f2a44" stroke-width="2.5"/>
+<text x="472" y="112" font-size="13" fill="#4a5674">1.0</text>
+<text x="140" y="112" font-size="13" fill="#4a5674">0.3</text>
+<text x="280" y="112" font-size="13" fill="#4a5674">0.5</text>
+<text x="10" y="146" font-size="15" font-weight="700" fill="#1f2a44">B. 試驗兩組差距（0 ＝ 沒差，越右越有利 MIND）</text>
+<line x1="40" y1="180" x2="600" y2="180" stroke="#e3e8f3" stroke-width="2"/>
+<line x1="240" y1="158" x2="240" y2="202" stroke="#1f2a44" stroke-width="2.5" stroke-dasharray="5 4"/>
+<text x="236" y="214" font-size="13" fill="#4a5674">0</text>
+<text x="420" y="214" font-size="13" fill="#4a5674">+0.1</text>
+<text x="50" y="214" font-size="13" fill="#4a5674">−0.1</text>
+<line x1="200" y1="180" x2="406" y2="180" stroke="#8a5cf6" stroke-width="6" stroke-linecap="round"/>
+<circle cx="303" cy="180" r="8" fill="#8a5cf6" stroke="#1f2a44" stroke-width="2.5"/>
+<text x="420" y="174" font-size="13" fill="#1f2a44">0.035（−0.022 到 0.092）</text>
+</svg>
+<p class="note" style="margin:6px 0 0">示意圖依論文數字繪製，A 圖為近似對數刻度；手機可左右滑動看完整圖。<a class="src" href="#ref1">參考 1</a><a class="src" href="#ref3">參考 3</a></p>
+</div>
+<div class="grid2">
+<div class="card">
+<h3 style="margin:0 0 6px;font-size:20px">P 值 0.23 代表什麼？</h3>
+<p style="margin:0">P 值是「假設兩組其實完全一樣，還會因為抽樣運氣看到這麼大（或更大）差距的機率」。0.23 表示這種差距靠運氣就很常出現，所以不能宣稱 MIND 組比較好。它<b>不是</b>「MIND 有 77% 機率有效」。</p>
+</div>
+<div class="card">
+<h3 style="margin:0 0 6px;font-size:20px">信賴區間告訴我們更多</h3>
+<p style="margin:0">區間 −0.022 到 0.092：真實差距可能是零、略差一點點，最多也只到 0.092 個標準單位。換句話說，在這群人、這 3 年裡，<b>大效果幾乎被排除了</b>；但很小的好處，這個試驗無法排除。</p>
+</div>
+</div>
+<h3 style="font-size:22px;margin:24px 0 8px">讀陰性試驗的五個問題（勾勾看）</h3>
+<div id="nulllist">
+<label class="ck"><input type="checkbox" data-k="n1"><span class="box"></span><span><b>對照組做了什麼？</b>MIND 試驗的對照組也減重、也有諮詢，比的是「多出來的效果」。</span></label>
+<label class="ck"><input type="checkbox" data-k="n2"><span class="box"></span><span><b>信賴區間多寬？</b>上限 0.092 很小，代表大效果不太可能；但小效果還不能排除。</span></label>
+<label class="ck"><input type="checkbox" data-k="n3"><span class="box"></span><span><b>時間夠長嗎？</b>3 年對預防失智可能太短。</span></label>
+<label class="ck"><input type="checkbox" data-k="n4"><span class="box"></span><span><b>受試者是誰？</b>認知正常、體重過重、有家族史的美國長者。</span></label>
+<label class="ck"><input type="checkbox" data-k="n5"><span class="box"></span><span><b>大家有照做嗎？</b>MIND 組血中營養指標上升、完成率 93.4%，執行得不錯，所以「沒照做」不太能解釋結果。</span></label>
+</div>
+<div class="prog" aria-hidden="true"><i id="nbar"></i></div>
+<div><b id="nn">0 / 5</b> <span class="note">（勾選只存在你自己的瀏覽器）</span></div>
+<div class="cheer" id="ncheer">🎉 五個問題都想過了！結論是：這個試驗<b>沒有證明</b> MIND 比一般健康減重飲食更護腦，但也沒有證明「怎麼吃都一樣」。</div>
+</div>
+</section>
+
+<section class="sec alt-grape" id="s6">
+<div class="wrap">
+<div class="sh"><div class="num" style="background:var(--grape)">6</div><div><div class="eyebrow">Supplement myths</div><h2>補充劑迷思：吃膠囊能代替吃飯嗎？</h2></div></div>
+<div class="story">
+<svg viewBox="0 0 120 120" aria-hidden="true"><use href="#pills"/></svg>
+<div>
+<h3>Cochrane 系統性回顧（2018）</h3>
+<p style="margin:0"><span class="lv sr">系統性回顧＋統合分析</span>納入 28 個隨機對照試驗、超過 83,000 位 40 歲以上、認知正常的人，至少補充 3 個月。<a class="src" href="#ref4">參考 4</a></p>
+<ul>
+<li><b>B 群（葉酸、B6、B12）：</b>14 個試驗、27,882 人；到 5 年內對整體認知「可能幾乎沒有影響」，標準化平均差（SMD）介於 −0.03 到 0.06。</li>
+<li><b>抗氧化維生素（β-胡蘿蔔素、C、E）：</b>8 個試驗、47,840 人，結果不一；只有長期（β-胡蘿蔔素平均 18 年、維生素 C 5–10 年）出現低確定性的小訊號。維生素 E 對失智發生沒有效果，其中一個試驗還發現服用者攝護腺癌診斷增加。</li>
+<li><b>維生素 D3＋鈣：</b>4,143 人，失智 HR 0.94（0.72–1.24），沒有差別。</li>
+<li><b>硒：</b>3,711 人，失智 HR 0.83（0.61–1.13），沒有差別；鋅＋銅、綜合補充也幾乎沒影響。</li>
+</ul>
+<div class="limit">作者結論：沒有證據顯示任何維生素或礦物質補充策略，對中老年認知正常者有「有意義的」效果；但很多試驗原本不是為了研究認知而設計，證據確定性多為中到低。<a class="src" href="#ref4">參考 4</a></div>
+</div>
+</div>
+<div class="talk" style="margin-top:22px">
+<svg aria-hidden="true"><use href="#bird"/></svg>
+<div class="bubble"><b>SMD（標準化平均差）</b>是把不同量表的結果換成同一把尺：0 是沒差，0.2 算小效果、0.5 中等、0.8 大。−0.03 到 0.06 幾乎就是貼在零上。</div>
+</div>
+<div class="card" style="margin-top:18px">
+<h3 style="margin:0 0 6px;font-size:20px">那「綜合維他命有效」的新聞呢？</h3>
+<p style="margin:0">美國 COSMOS-Mind 試驗讓 2,262 位平均 73 歲的長者每天吃一般劑量綜合維他命或安慰劑 3 年，用電話做認知測驗：綜合維他命組整體認知 z 分數多 0.07（95% CI 0.02–0.12，P＝0.007），可可萃取物則沒效果。<a class="src" href="#ref5">參考 5</a> 這是一個值得注意的訊號，但效果很小、受試者九成是白人、測驗是電話版，作者也說需要在更多元的族群中確認。WHO 2026 年第二版指引仍<b>維持不建議</b>為了防失智吃綜合維他命。<a class="src" href="#ref8">參考 8</a></p>
+</div>
+<h3 style="font-size:22px;margin:24px 0 10px">迷思 vs 事實</h3>
+<div class="myth">
+<div class="m"><h4>✗「吃藍莓馬上變聰明」</h4><p style="margin:0">MIND 試驗每週送 2.5 杯藍莓、還有堅果和橄欖油，吃了 3 年，認知分數也沒比對照組明顯好。單一「超級食物」更不可能立竿見影。<a class="src" href="#ref3">參考 3</a></p></div>
+<div class="f"><h4>✓ 看整體飲食型態</h4><p style="margin:0">WHO 第二版把建議從「地中海式」改成更寬的「健康、均衡的飲食型態」，並提到地中海、DASH、MIND 都符合這個方向。<a class="src" href="#ref8">參考 8</a></p></div>
+<div class="m"><h4>✗「劑量越高越有效」</h4><p style="margin:0">高劑量維生素 E 沒有降低失智，還在一個試驗中伴隨攝護腺癌診斷增加。補充劑不是越多越好。<a class="src" href="#ref4">參考 4</a></p></div>
+<div class="f"><h4>✓ 有缺乏才補</h4><p style="margin:0">WHO 的「不建議」是針對沒有缺乏的人。已確診維生素 B12 缺乏等情況，請依醫師處方補充。<a class="src" href="#ref8">參考 8</a></p></div>
+<div class="m"><h4>✗「魚油天天吃，保護大腦」</h4><p style="margin:0">WHO 2019 與 2026 都不建議為降低失智風險補充 omega-3 魚油。<a class="src" href="#ref7">參考 7</a><a class="src" href="#ref8">參考 8</a></p></div>
+<div class="f"><h4>✓ 用藥的人先問</h4><p style="margin:0">吃抗凝血劑或抗血小板藥物的人，想吃高劑量魚油前，請先問醫師或藥師。</p></div>
+</div>
+</div>
+</section>
+
+<section class="sec alt-blue" id="s7">
+<div class="wrap">
+<div class="sh"><div class="num" style="background:var(--blue)">7</div><div><div class="eyebrow">WHO guidelines</div><h2>WHO 指引怎麼說？建議強度一次看</h2></div></div>
+<p>WHO 在 2019 年發布第一版《降低認知衰退與失智風險指引》，2026 年 7 月發布第二版。指引會標兩件事：<b>證據確定性</b>（研究多可靠）和<b>建議強度</b>（強烈建議＝大多數人都該這樣做；有條件建議＝可以考慮，因人而異）。<a class="src" href="#ref7">參考 7</a><a class="src" href="#ref8">參考 8</a></p>
+<div class="tblw">
+<table>
+<thead><tr><th>項目</th><th>2019 第一版</th><th>2026 第二版</th></tr></thead>
+<tbody>
+<tr><td>飲食型態</td><td>地中海式飲食「可以建議」給認知正常與輕度認知障礙者 <span class="strong c">有條件</span> 證據：中</td><td>改為「健康、均衡的飲食型態可以建議」<span class="strong c">有條件</span> 證據：中（更新）</td></tr>
+<tr><td>健康均衡飲食</td><td>依 WHO 健康飲食建議推薦給所有成人 <span class="strong c">有條件</span> 證據：低到高</td><td>併入上一列</td></tr>
+<tr><td>維生素 B、E、omega-3、綜合補充</td><td>不應為降低風險而建議 <span class="strong x">強烈反對</span> 證據：中</td><td>不建議（沒有缺乏者）<span class="strong x">強烈反對</span> 證據：中（維持）</td></tr>
+<tr><td>身體活動（認知正常）</td><td><span class="strong s">強烈建議</span> 證據：中</td><td><span class="strong s">強烈建議</span>（維持）</td></tr>
+<tr><td>戒菸</td><td><span class="strong s">強烈建議</span> 證據：低</td><td>維持</td></tr>
+<tr><td>減少危險飲酒</td><td><span class="strong c">有條件</span> 證據：中</td><td><span class="strong c">有條件</span>（維持）</td></tr>
+<tr><td>多面向介入</td><td>—</td><td>依個人量身打造的多面向介入「可以提供」<span class="strong c">有條件</span> 證據：中到高（新增）</td></tr>
+</tbody>
+</table>
+</div>
+<p class="note">2019 版內容依 WHO 執行摘要；2026 版依 WHO 第二版全文整理，細節請以 WHO 原文為準。血壓、糖尿病依既有指引管理（強烈建議），但「專為降低失智風險」的證據確定性很低。</p>
+<div class="grid2" style="margin-top:16px">
+<div class="card">
+<span class="lv rct">隨機對照試驗</span>
+<h3 style="margin:8px 0 4px;font-size:20px">芬蘭 FINGER：飲食只是其中一塊</h3>
+<p style="margin:0">1,260 位 60–77 歲、失智風險分數偏高的芬蘭人，隨機分到 2 年「飲食＋運動＋認知訓練＋血管風險追蹤」或一般健康建議。整體認知分數每年多進步 0.022（95% CI 0.002–0.042，P＝0.030）。效果小但顯著，而且是「好幾件事一起做」。<a class="src" href="#ref6">參考 6</a></p>
+</div>
+<div class="card">
+<svg viewBox="0 0 120 120" style="width:80px;float:right;margin-left:10px" aria-hidden="true"><use href="#scale2"/></svg>
+<h3 style="margin:0 0 4px;font-size:20px">所以飲食的位置在哪？</h3>
+<p style="margin:0">WHO 對飲食的建議強度是「有條件」，對身體活動是「強烈」，對補充劑是「強烈反對」。比起糾結某一種食物，把飲食放進「運動、睡眠、社交、控制三高」的整體計畫裡，比較符合目前證據。<a class="src" href="#ref8">參考 8</a></p>
+</div>
+</div>
+</div>
+</section>
+
+<section class="sec alt-mint" id="s8">
+<div class="wrap">
+<div class="sh"><div class="num" style="background:var(--mint)">8</div><div><div class="eyebrow">Can say / cannot say</div><h2>能說 vs 不能說</h2></div></div>
+<div class="grid2">
+<div>
+<h3 style="margin:0 0 10px;font-size:21px">MIND 與失智的證據階梯</h3>
+<div class="ladder">
+<div class="step"><div class="sn" style="background:var(--grape-l)">5</div><div><b>長期、以失智為終點的隨機試驗</b><span>目前<b>沒有</b></span></div></div>
+<div class="step here"><div class="sn" style="background:var(--sun)">4</div><div><b>3 年隨機對照試驗（認知分數）</b><span>604 人，兩組差異不顯著<a class="src" href="#ref3">參考 3</a></span></div></div>
+<div class="step"><div class="sn" style="background:var(--mint-l)">3</div><div><b>多面向介入隨機試驗</b><span>FINGER：小幅改善，飲食只是其一<a class="src" href="#ref6">參考 6</a></span></div></div>
+<div class="step"><div class="sn" style="background:var(--sky-l)">2</div><div><b>前瞻性世代研究</b><span>923 人 HR 0.47；960 人退化較慢<a class="src" href="#ref1">參考 1</a><a class="src" href="#ref2">參考 2</a></span></div></div>
+<div class="step"><div class="sn" style="background:var(--coral-l)">1</div><div><b>動物實驗、營養機制</b><span>莓果、維生素 E、omega-3 的可能作用</span></div></div>
+</div>
+</div>
+<div>
+<h3 style="margin:0 0 10px;font-size:21px">對照卡</h3>
+<div class="cvs">
+<div class="hd ok">✓ 目前能說</div><div class="hd no">✗ 還不能說</div>
+<div class="cell ok">MIND 分數高的長者，觀察上阿茲海默症較少</div>
+<div class="cell no">改吃 MIND 能降低一半失智風險</div>
+<div class="cell ok">3 年試驗中，MIND＋減重與一般飲食＋減重，認知變化差不多</div>
+<div class="cell no">MIND 飲食沒用、怎麼吃都一樣</div>
+<div class="cell ok">健康均衡飲食是 WHO 的有條件建議</div>
+<div class="cell no">MIND 已被證實能預防失智</div>
+<div class="cell ok">沒有缺乏的人，補充 B、E、魚油、綜合維他命防失智證據不足</div>
+<div class="cell no">保健食品可以取代均衡飲食</div>
+<div class="cell ok">運動、戒菸、控制三高等多面向一起做較符合證據</div>
+<div class="cell no">吃某一種超級食物就能護腦</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+
+<section class="sec alt-grape" id="calc">
+<div class="wrap">
+<div class="sh"><div class="num" style="background:var(--grape)">9</div><div><div class="eyebrow">Self-check</div><h2>MIND 食物自評小工具 <span class="demo">示範用</span></h2></div></div>
+<p>依 Morris 2015 計分表，回想<b>最近一個月平常</b>的吃法，每項選一個。<a class="src" href="#ref2">參考 2</a> 原始 15 項中的「葡萄酒」本頁不計分，所以滿分是 14 分。選擇只存在你自己的瀏覽器。</p>
+<div class="mcal">
+<div id="mform"></div>
+<div class="sticky">
+<div class="gauge" aria-live="polite">
+<div class="note">你的示範分數</div>
+<div class="big"><span id="msc">0</span><small> / 14</small></div>
+<div class="prog" aria-hidden="true"><i id="mbar"></i></div>
+<div id="mdone" class="note">已作答 0 / 14 項</div>
+<div class="tip" id="mtip">選完各項後，這裡會列出可以先從哪裡小小調整。</div>
+<div class="mbtns"><button type="button" id="mreset">全部清除</button></div>
+</div>
+<div class="card" style="margin-top:16px;font-size:15px">
+<b>對照參考（不是診斷）</b>
+<p style="margin:4px 0 0">2015 年芝加哥研究的 15 分制中，三分位為 2.5–6.5、7–8、8.5–12.5 分。<a class="src" href="#ref1">參考 1</a> 本頁少了酒的項目、份量也是美國標準，分數<b>不能</b>直接對照，也<b>不能</b>換算成你的失智風險。</p>
+</div>
+</div>
+</div>
+</div>
+</section>
+
+<section class="sec alt-orange" id="s10">
+<div class="wrap">
+<div class="sh"><div class="num" style="background:var(--orange)">10</div><div><div class="eyebrow">At the table</div><h2>台灣餐桌怎麼做？</h2></div></div>
+<div class="tblw">
+<table>
+<thead><tr><th>原則</th><th>外食族做法</th><th>長輩做法</th></tr></thead>
+<tbody>
+<tr><td>全穀</td><td>白飯換五穀飯或地瓜</td><td>煮軟一點，注意咀嚼吞嚥</td></tr>
+<tr><td>蔬菜</td><td>便當加一份深綠色蔬菜</td><td>切細烹煮，增加份量</td></tr>
+<tr><td>魚與豆</td><td>選清蒸魚、豆腐</td><td>每週幾次魚類，兼顧蛋白質、預防肌少症</td></tr>
+<tr><td>堅果、莓果</td><td>無調味、小份量</td><td>注意熱量與牙口，可磨碎或打成泥</td></tr>
+<tr><td>少吃</td><td>少油炸、甜點、含糖飲料</td><td>加工肉品少吃</td></tr>
+</tbody>
+</table>
+</div>
+<div class="grid3" style="margin-top:18px">
+<div class="card">
+<svg viewBox="0 0 120 120" style="width:84px;display:block;margin:0 auto" aria-hidden="true"><use href="#fishy"/></svg>
+<h3 style="text-align:center;margin:6px 0;font-size:20px">社區共餐可以這樣</h3>
+<p style="margin:0">社區共餐、長者營養餐可以多放深綠色蔬菜、魚和豆製品，少用油炸與甜點。這些改變本來就符合一般健康飲食，不必等「防失智」證據完全確定。</p>
+</div>
+<div class="card">
+<svg viewBox="0 0 130 120" style="width:90px;display:block;margin:0 auto" aria-hidden="true"><use href="#brainy"/></svg>
+<h3 style="text-align:center;margin:6px 0;font-size:20px">這些狀況要看醫師</h3>
+<p style="margin:0">明顯記憶退步、在熟悉的地方迷路、個性或判斷力改變、日常事務越來越做不來，請到神經內科、精神科或記憶門診評估，不要只靠調整飲食。</p>
+</div>
+<div class="card">
+<svg viewBox="0 0 120 120" style="width:84px;display:block;margin:0 auto" aria-hidden="true"><use href="#pills"/></svg>
+<h3 style="text-align:center;margin:6px 0;font-size:20px">保健食品先停看聽</h3>
+<p style="margin:0">想吃補充劑時，先問自己：我有被驗出缺乏嗎？會不會和正在吃的藥互相影響？把清單帶給醫師或藥師看，比自己加量安全。</p>
+</div>
+</div>
+<div class="talk r" style="margin-top:22px">
+<svg aria-hidden="true"><use href="#sprout"/></svg>
+<div class="bubble">吃飯不必變成「防失智考試」。挑一兩項最容易做到的，例如每餐多一份綠色蔬菜、每週吃兩次魚，再加上天天散步、跟朋友聊天，長期做下去就很好。</div>
+</div>
+</div>
+</section>
+
+<section class="sec" id="quiz">
+<div class="wrap">
+<div class="sh"><div class="num" style="background:var(--coral)">?</div><div><div class="eyebrow">Quiz</div><h2>小測驗：考考自己</h2></div></div>
+<div id="quizbox"></div>
+<div class="score" id="score" aria-live="polite"></div>
+</div>
+</section>
+
+<section class="sec alt-blue refs" id="sources">
+<div class="wrap">
+<div class="sh"><div class="num" style="background:var(--blue)">✎</div><div><div class="eyebrow">References</div><h2>參考資料</h2></div></div>
+<div class="card">
+<ol>
+<li id="ref1">Morris MC, Tangney CC, Wang Y, Sacks FM, Bennett DA, Aggarwal NT. MIND diet associated with reduced incidence of Alzheimer's disease. <i>Alzheimers Dement</i>. 2015;11(9):1007-1014. doi:<a href="https://doi.org/10.1016/j.jalz.2014.11.009" target="_blank" rel="noopener">10.1016/j.jalz.2014.11.009</a>｜<a href="https://pubmed.ncbi.nlm.nih.gov/25681666/" target="_blank" rel="noopener">PMID 25681666</a><span class="one">Rush MAP 前瞻性世代，923 人、平均 4.5 年、144 例阿茲海默症；MIND 高分組 HR 0.47（0.29–0.76）、中分組 0.65（0.44–0.98）。</span></li>
+<li id="ref2">Morris MC, Tangney CC, Wang Y, et al. MIND diet slows cognitive decline with aging. <i>Alzheimers Dement</i>. 2015;11(9):1015-1022. doi:<a href="https://doi.org/10.1016/j.jalz.2015.04.011" target="_blank" rel="noopener">10.1016/j.jalz.2015.04.011</a>｜<a href="https://pubmed.ncbi.nlm.nih.gov/26086182/" target="_blank" rel="noopener">PMID 26086182</a><span class="one">MIND 15 項計分表出處；960 人、平均 4.7 年，高分組認知退化速度相當於年輕 7.5 歲。</span></li>
+<li id="ref3">Barnes LL, Dhana K, Liu X, et al. Trial of the MIND diet for prevention of cognitive decline in older persons. <i>N Engl J Med</i>. 2023;389(7):602-611. doi:<a href="https://doi.org/10.1056/NEJMoa2302368" target="_blank" rel="noopener">10.1056/NEJMoa2302368</a>｜<a href="https://pubmed.ncbi.nlm.nih.gov/37466280/" target="_blank" rel="noopener">PMID 37466280</a><span class="one">兩中心 3 年 RCT，604 人，兩組皆輕度熱量限制；整體認知 +0.205 vs +0.170，差 0.035（−0.022 至 0.092），P＝0.23；MRI 相近。</span></li>
+<li id="ref4">Rutjes AW, Denton DA, Di Nisio M, et al. Vitamin and mineral supplementation for maintaining cognitive function in cognitively healthy people in mid and late life. <i>Cochrane Database Syst Rev</i>. 2018;12(12):CD011906. doi:<a href="https://doi.org/10.1002/14651858.CD011906.pub2" target="_blank" rel="noopener">10.1002/14651858.CD011906.pub2</a>｜<a href="https://pubmed.ncbi.nlm.nih.gov/30556597/" target="_blank" rel="noopener">PMID 30556597</a><span class="one">28 個 RCT、逾 83,000 人；未發現任何維生素或礦物質補充策略對認知有有意義的效果，證據確定性多為中到低。</span></li>
+<li id="ref5">Baker LD, Manson JE, Rapp SR, et al. Effects of cocoa extract and a multivitamin on cognitive function: a randomized clinical trial. <i>Alzheimers Dement</i>. 2023;19(4):1308-1319. doi:<a href="https://doi.org/10.1002/alz.12767" target="_blank" rel="noopener">10.1002/alz.12767</a>｜<a href="https://pubmed.ncbi.nlm.nih.gov/36102337/" target="_blank" rel="noopener">PMID 36102337</a><span class="one">COSMOS-Mind，2,262 人 3 年；綜合維他命整體認知 z＋0.07（0.02–0.12），可可萃取物無效；需在多元族群確認。</span></li>
+<li id="ref6">Ngandu T, Lehtisalo J, Solomon A, et al. A 2 year multidomain intervention of diet, exercise, cognitive training, and vascular risk monitoring versus control to prevent cognitive decline in at-risk elderly people (FINGER): a randomised controlled trial. <i>Lancet</i>. 2015;385(9984):2255-2263. doi:<a href="https://doi.org/10.1016/S0140-6736(15)60461-5" target="_blank" rel="noopener">10.1016/S0140-6736(15)60461-5</a>｜<a href="https://pubmed.ncbi.nlm.nih.gov/25771249/" target="_blank" rel="noopener">PMID 25771249</a><span class="one">1,260 人多面向介入 2 年，整體認知每年組間差 0.022（0.002–0.042），P＝0.030。</span></li>
+<li id="ref7">World Health Organization. <i>Risk reduction of cognitive decline and dementia: WHO guidelines</i>. Geneva: WHO; 2019. ISBN 978-92-4-155054-3. <a href="https://www.who.int/publications/i/item/9789241550543" target="_blank" rel="noopener">WHO 出版頁</a><span class="one">第一版：地中海式飲食有條件建議（證據中）；維生素 B、E、PUFA、綜合補充強烈反對（證據中）。</span></li>
+<li id="ref8">World Health Organization. <i>Risk reduction of cognitive decline and dementia: WHO guidelines, second edition</i>. Geneva: WHO; 2026. ISBN 978-92-4-012355-7. <a href="https://www.who.int/publications/i/item/9789240123557" target="_blank" rel="noopener">WHO 出版頁</a><span class="one">2026 年 7 月發布；飲食改為「健康均衡飲食型態」有條件建議，補充劑反對建議維持，新增多面向介入。</span></li>
+</ol>
+</div>
+</div>
+</section>
+
+<section class="sec">
+<div class="wrap">
+<div class="disc" role="note">
+<div class="in">
+<h2>⚠ 重要聲明｜請先看這裡</h2>
+<div class="first">本站資訊僅供參考，實際以醫療專業人員評估為準。</div>
+<ul>
+<li><b>僅供參考：</b>本頁為衛教知識整理，不構成醫療、營養或用藥建議，也不能取代醫師、營養師、藥師的個別評估；自評工具為示範用，不是診斷或風險評估工具。</li>
+<li><b>無任何推薦或行銷：</b>本頁未推薦任何食品、保健食品或品牌，提到的研究也不代表任何產品效果。</li>
+<li><b>資料時點：</b>資料以2026年11月底前公開資料為準，查核於2026年12月20日。</li>
+<li><b>以專業評估為準：</b>正在服用抗凝血劑、有腎臟病、吞嚥困難、體重過輕或已有記憶問題的人，調整飲食或補充劑前請先與醫療團隊討論。</li>
+<li><b>使用前查證：</b>研究與指引持續更新，引用前請回到原始文獻確認。喝酒有害健康；開車不喝酒，喝酒不開車。</li>
+<li><b>求助資源：</b>家中長輩照顧問題可撥 1966 長照專線；心情低落、壓力大可撥 1925 安心專線或 1995 生命線；緊急狀況請撥 119。</li>
+</ul>
+</div>
+</div>
+</div>
+</section>
+
+<footer>
+<div class="wrap">
+<div class="trio" aria-hidden="true">
+<svg><use href="#sprout"/></svg><svg><use href="#bird"/></svg><svg><use href="#star"/></svg>
+</div>
+<div class="gold">每一次多懂一點，都是送給自己的小禮物。</div>
+<div class="slogan">MIND 飲食：觀察有關聯，試驗未證實；補充劑別代替好好吃飯。</div>
+<p style="margin:6px 0">本站資訊僅供參考，實際以醫療專業人員評估為準。</p>
+<p style="margin:6px 0"><a href="../index.html">← 回共好小學堂</a>　｜　<a href="https://www.gungho.idv.tw/KS/index.html">小學堂首頁</a></p>
+<p style="margin:6px 0">共好小學堂 ✦ 一起學習，一起共好</p>
+<small>本頁插圖為原創 SVG 卡通繪製｜整理日期 2026-12-20</small>
+</div>
+</footer>
+<button id="toTop" aria-label="回到頂端">↑</button>
+
+<script>
+(function(){
+function esc(s){return String(s).replace(/[&<>"']/g,function(c){return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c];});}
+
+// tabs
+var tabs=[].slice.call(document.querySelectorAll('[role=tab]'));
+function sel(t){
+tabs.forEach(function(x){
+var on=x===t;x.setAttribute('aria-selected',on?'true':'false');x.tabIndex=on?0:-1;
+var p=document.getElementById(x.getAttribute('aria-controls'));
+p.classList.toggle('on',on);if(on){p.removeAttribute('hidden');}else{p.setAttribute('hidden','');}
+});
+}
+tabs.forEach(function(t,i){
+t.addEventListener('click',function(){sel(t);});
+t.addEventListener('keydown',function(e){
+if(e.key==='ArrowRight'||e.key==='ArrowLeft'){
+var n=tabs[(i+(e.key==='ArrowRight'?1:tabs.length-1))%tabs.length];sel(n);n.focus();e.preventDefault();
+}
+});
+});
+sel(tabs[0]);
+
+// null-result checklist
+var NKEY='gungho-ks-minddiet-null';
+var nb=[].slice.call(document.querySelectorAll('#nulllist input'));
+var ns={};
+try{ns=JSON.parse(localStorage.getItem(NKEY)||'{}')||{};}catch(e){ns={};}
+function nupd(){
+var n=nb.filter(function(b){return b.checked;}).length;
+document.getElementById('nbar').style.width=(n/nb.length*100)+'%';
+document.getElementById('nn').textContent=n+' / '+nb.length;
+document.getElementById('ncheer').classList.toggle('on',n===nb.length);
+}
+nb.forEach(function(b){
+if(ns[b.dataset.k])b.checked=true;
+b.addEventListener('change',function(){ns[b.dataset.k]=b.checked;try{localStorage.setItem(NKEY,JSON.stringify(ns));}catch(e){}nupd();});
+});
+nupd();
+
+// MIND calculator (demo)
+var ITEMS=[
+{k:'leafy',n:'🥬 綠葉蔬菜',h:'菠菜、地瓜葉、青江菜、生菜等',o:['每週 2 份以下','每週 3–5 份','每週 6 份以上'],s:[0,.5,1],tip:'每天一餐加一份深綠色葉菜'},
+{k:'veg',n:'🥕 其他蔬菜',h:'番茄、紅蘿蔔、花椰菜、瓜類等',o:['每週不到 5 份','每週 5–6 份','每天至少 1 份'],s:[0,.5,1],tip:'便當或晚餐多加一道非葉菜類蔬菜'},
+{k:'berry',n:'🫐 莓果',h:'藍莓、草莓等',o:['每週不到 1 份','每週約 1 份','每週 2 份以上'],s:[0,.5,1],tip:'點心偶爾換成一小碗莓果'},
+{k:'nut',n:'🥜 堅果',h:'無調味為佳',o:['每月不到 1 次','每月 1 次到每週 4 份','每週 5 份以上'],s:[0,.5,1],tip:'無調味堅果一小把當點心（注意熱量與牙口）'},
+{k:'olive',n:'🫒 橄欖油',h:'家中主要用油',o:['不是主要用油','是家中主要用油'],s:[0,1],tip:'涼拌或低溫烹調時可考慮用橄欖油'},
+{k:'butter',n:'🧈 奶油、條狀人造奶油',h:'抹麵包、烘焙、料理',o:['每天超過 2 匙','每天 1–2 匙','每天不到 1 匙'],s:[0,.5,1],tip:'抹醬少用奶油、人造奶油'},
+{k:'cheese',n:'🧀 起司',h:'含披薩、焗烤上的起司',o:['每週 7 份以上','每週 1–6 份','每週不到 1 份'],s:[0,.5,1],tip:'焗烤、起司點心少一點'},
+{k:'grain',n:'🌾 全穀',h:'糙米、五穀飯、燕麥、全麥麵包',o:['每天不到 1 份','每天 1–2 份','每天 3 份以上'],s:[0,.5,1],tip:'白飯換一部分糙米、五穀或地瓜'},
+{k:'fish',n:'🐟 魚（非油炸）',h:'清蒸、煮湯、烤魚',o:['很少吃','每月 1–3 次','每週 1 次以上'],s:[0,.5,1],tip:'每週安排一次清蒸或煮湯的魚'},
+{k:'bean',n:'🫘 豆類',h:'黃豆製品、毛豆、扁豆、紅豆等',o:['每週不到 1 次','每週 1–3 次','每週超過 3 次'],s:[0,.5,1],tip:'用豆腐、豆干、毛豆取代部分肉類'},
+{k:'poultry',n:'🍗 家禽（非油炸）',h:'雞、鴨、火雞，不炸',o:['每週不到 1 次','每週約 1 次','每週 2 次以上'],s:[0,.5,1],tip:'把部分紅肉換成不炸的雞肉'},
+{k:'redmeat',n:'🥩 紅肉與肉製品',h:'豬、牛、羊、香腸、火腿、漢堡肉',o:['每週 7 次以上','每週 4–6 次','每週不到 4 次'],s:[0,.5,1],tip:'加工肉品先減量，紅肉一週少幾次'},
+{k:'fried',n:'🍟 油炸、速食',h:'炸雞、薯條、鹹酥雞等',o:['每週 4 次以上','每週 1–3 次','每週不到 1 次'],s:[0,.5,1],tip:'外食選滷、蒸、烤，少點炸物'},
+{k:'sweet',n:'🍰 糕點甜食',h:'蛋糕、餅乾、甜麵包、糖果',o:['每週 7 份以上','每週 5–6 份','每週不到 5 份'],s:[0,.5,1],tip:'甜點改成水果或減半份量'}
+];
+var MKEY='gungho-ks-minddiet-calc';
+var mv={};
+try{mv=JSON.parse(localStorage.getItem(MKEY)||'{}')||{};}catch(e){mv={};}
+var form=document.getElementById('mform');
+var html='';
+ITEMS.forEach(function(it,i){
+html+='<div class="mitem"><div class="nm">'+esc(it.n)+'<span>'+esc(it.h)+'</span></div><div class="seg" role="radiogroup" aria-label="'+esc(it.n)+'">';
+it.o.forEach(function(t,j){
+html+='<label><input type="radio" name="m_'+it.k+'" value="'+j+'"'+(String(mv[it.k])===String(j)?' checked':'')+'><span>'+esc(t)+'（'+it.s[j]+'）</span></label>';
+});
+html+='</div></div>';
+});
+html+='<div class="mitem wine"><div class="nm">🍷 葡萄酒<span>原始計分第 15 項</span></div><p style="margin:4px 0 0;font-size:15px">原始研究給「每天一杯」1 分，本頁<b>不計分</b>。喝酒有害健康，不喝的人不要為了護腦開始喝；開車不喝酒，喝酒不開車。</p></div>';
+form.innerHTML=html;
+function mupd(){
+var sc=0,done=0,low=[];
+ITEMS.forEach(function(it){
+var c=form.querySelector('input[name="m_'+it.k+'"]:checked');
+if(c){done++;var v=it.s[+c.value];sc+=v;if(v<1)low.push({t:it.tip,v:v});}
+});
+document.getElementById('msc').textContent=(Math.round(sc*10)/10).toString();
+document.getElementById('mbar').style.width=(sc/14*100)+'%';
+document.getElementById('mdone').textContent='已作答 '+done+' / 14 項';
+var tip=document.getElementById('mtip');
+if(done<ITEMS.length){tip.textContent='還有 '+(ITEMS.length-done)+' 項沒選，選完會列出可以先從哪裡小小調整。';}
+else if(!low.length){tip.innerHTML='每一項都拿到滿分！維持就好，也別忘了運動、睡眠和社交。';}
+else{
+low.sort(function(a,b){return a.v-b.v;});
+tip.innerHTML='<b>可以先試的 1–3 件小事：</b><br>'+low.slice(0,3).map(function(x){return '・'+esc(x.t);}).join('<br>')+'<br><span class="note">分數只是飲食習慣的示範回顧，不代表失智風險。</span>';
+}
+}
+form.addEventListener('change',function(e){
+var t=e.target;if(t.type!=='radio')return;
+mv[t.name.slice(2)]=t.value;
+try{localStorage.setItem(MKEY,JSON.stringify(mv));}catch(err){}
+mupd();
+});
+document.getElementById('mreset').addEventListener('click',function(){
+mv={};try{localStorage.removeItem(MKEY);}catch(e){}
+[].forEach.call(form.querySelectorAll('input[type=radio]'),function(r){r.checked=false;});
+mupd();
+});
+mupd();
+
+// quiz
+var Q=[
+{q:'2015 年芝加哥研究發現 MIND 高分組阿茲海默症 HR 0.47，最恰當的解讀是？',o:['改吃 MIND 就能讓失智風險減半','吃得像 MIND 的長者，觀察上發病速率較低，但可能受教育、運動等因素影響','每 100 人會少 53 人失智'],a:1,e:'這是觀察性世代研究，HR 是相對比較，不能直接說成因果，也不是絕對人數。'},
+{q:'2023 年 MIND 隨機試驗的對照組做了什麼？',o:['什麼都沒做，照常亂吃','同樣輕度熱量限制、同樣的諮詢與減重支持','吃安慰劑膠囊'],a:1,e:'兩組都每天少吃約 250 大卡、都瘦了約 5 公斤，比的是 MIND 多出來的效果。'},
+{q:'試驗兩組差距 0.035（95% CI −0.022 到 0.092），P＝0.23。哪一句最正確？',o:['證明 MIND 完全沒用','MIND 有 77% 的機率有效','沒有證明 MIND 比對照飲食更好；大效果不太可能，小效果無法排除'],a:2,e:'信賴區間跨過 0 代表不顯著；上限只到 0.092，表示大效果幾乎被排除。'},
+{q:'王伯伯沒有驗出任何缺乏，想每天吃高劑量維生素 E 和魚油「防失智」。依目前證據？',o:['WHO 強烈不建議為防失智補充這些；有用藥的話先問醫師或藥師','越早吃越好，劑量加倍更有效','只要吃了就可以不用運動'],a:0,e:'Cochrane 回顧沒找到有意義的效果，維生素 E 試驗中還伴隨攝護腺癌診斷增加；WHO 2019 與 2026 都強烈反對。'},
+{q:'如果想「降低失智風險」，哪個做法最符合 WHO 指引的方向？',o:['每天只吃藍莓','健康均衡飲食，再加上規律運動、戒菸、控制三高等多面向一起做','改喝紅酒護腦'],a:1,e:'飲食是有條件建議、運動是強烈建議，2026 年新增多面向介入。喝酒有害健康。'}
+];
+var box=document.getElementById('quizbox'),done=0,right=0;
+Q.forEach(function(item,qi){
+var d=document.createElement('div');d.className='card q';
+var h='<h3>第 '+(qi+1)+' 題｜'+esc(item.q)+'</h3><div class="opts">';
+item.o.forEach(function(t,oi){h+='<button type="button" data-q="'+qi+'" data-o="'+oi+'">'+esc(t)+'</button>';});
+h+='</div><div class="fb" id="fb'+qi+'"></div>';
+d.innerHTML=h;box.appendChild(d);
+});
+box.addEventListener('click',function(e){
+var b=e.target.closest('button[data-q]');if(!b||b.disabled)return;
+var qi=+b.dataset.q,oi=+b.dataset.o,it=Q[qi];
+var btns=box.querySelectorAll('button[data-q="'+qi+'"]');
+btns.forEach(function(x){x.disabled=true;if(+x.dataset.o===it.a)x.classList.add('right');});
+var fb=document.getElementById('fb'+qi);
+if(oi===it.a){right++;fb.className='fb on ok';fb.innerHTML='✅ 答對了！'+esc(it.e);}
+else{b.classList.add('wrong');fb.className='fb on ng';fb.innerHTML='❌ 再想想，正解是「'+esc(it.o[it.a])+'」。'+esc(it.e);}
+done++;
+if(done===Q.length){var s=document.getElementById('score');s.className='score on';s.textContent='你答對 '+right+' / '+Q.length+' 題！'+(right===Q.length?'太厲害了，研究判讀高手！':'回頭看看「能說 vs 不能說」那張卡，再試一次也很好。');}
+});
+
+// to top
+var tt=document.getElementById('toTop');
+window.addEventListener('scroll',function(){tt.classList.toggle('on',window.scrollY>600);},{passive:true});
+tt.addEventListener('click',function(){window.scrollTo({top:0,behavior:'smooth'});});
+})();
+</script>
+</body>
+</html>
