@@ -1,0 +1,478 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>大衛的禱告與「我的神」</title>
+<meta name="description" content="從大衛詩篇中的「你是我的神」出發，對照雅各、尼希米與眾聖徒的禱告，再走到耶穌的教導與「阿爸！父！」的呼叫。">
+<meta property="og:type" content="article">
+<meta property="og:title" content="大衛的禱告與「我的神」">
+<meta property="og:description" content="在患難、悔罪與順服中，向立約的神說：你是我的神">
+<meta property="og:url" content="https://www.gungho.idv.tw/fellowship/david-my-god/">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;500;700&family=Noto+Serif+TC:wght@500;700;900&display=swap" rel="stylesheet">
+<style>
+:root{
+  --bg:#FBF8F1; --ink:#2f2a22; --muted:#6d6354; --line:#e6dccb; --card:#fffdf8;
+  --gold:#B8893B; --sky:#5E8FBF; --clay:#B9562F; --olive:#6F8A5A;
+  --gold-soft:#f5ead2; --sky-soft:#e6eff7; --clay-soft:#f6e4da; --olive-soft:#e8eedf;
+  --serif:"Noto Serif TC","Songti TC",serif; --sans:"Noto Sans TC","PingFang TC","Microsoft JhengHei",sans-serif;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:64px}
+body{margin:0;font-family:var(--sans);color:var(--ink);line-height:1.85;font-size:17px;
+  background:var(--bg);
+  background-image:radial-gradient(1200px 600px at 85% -10%,rgba(184,137,59,.13),transparent 60%),
+                   radial-gradient(900px 500px at -10% 20%,rgba(94,143,191,.10),transparent 60%);
+  background-attachment:fixed}
+a{color:var(--sky)}
+#progress{position:fixed;top:0;left:0;height:3px;width:0;background:linear-gradient(90deg,var(--gold),var(--clay));z-index:60}
+header.top{position:sticky;top:0;z-index:50;background:rgba(251,248,241,.92);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+.top-in{max-width:1080px;margin:0 auto;display:flex;align-items:center;gap:16px;padding:8px 18px}
+.brand{font-family:var(--serif);font-weight:700;color:var(--ink);text-decoration:none;white-space:nowrap;font-size:15px}
+.brand span{color:var(--gold)}
+nav.toc{display:flex;gap:4px;overflow-x:auto;scrollbar-width:none;flex:1}
+nav.toc::-webkit-scrollbar{display:none}
+nav.toc a{white-space:nowrap;font-size:13.5px;color:var(--muted);text-decoration:none;padding:4px 10px;border-radius:999px}
+nav.toc a.on,nav.toc a:hover{background:var(--gold-soft);color:var(--ink)}
+.hero{position:relative;text-align:center;padding:92px 20px 70px;overflow:hidden}
+.hero::before{content:"";position:absolute;left:50%;top:40%;width:620px;height:620px;transform:translate(-50%,-50%);
+  background:radial-gradient(circle,rgba(255,240,200,.85),rgba(255,240,200,0) 65%);z-index:-1}
+.eyebrow{display:inline-block;font-size:13.5px;letter-spacing:.2em;color:var(--gold);border:1px solid var(--gold);border-radius:999px;padding:3px 14px;margin-bottom:22px}
+.hero h1{font-family:var(--serif);font-weight:900;font-size:clamp(32px,6vw,56px);line-height:1.3;margin:0 0 18px}
+.hero .sub{font-family:var(--serif);font-size:clamp(17px,2.4vw,22px);color:var(--muted);max-width:760px;margin:0 auto}
+.hero .key{margin:34px auto 0;max-width:620px;font-family:var(--serif);font-size:19px;color:var(--ink)}
+.hero .key small{display:block;margin-top:6px}
+main{max-width:860px;margin:0 auto;padding:0 20px 40px}
+section{padding:54px 0 30px;border-top:1px solid var(--line)}
+section:first-of-type{border-top:none}
+.sec-k{font-size:13px;letter-spacing:.18em;color:var(--sky);font-weight:700}
+h2{font-family:var(--serif);font-size:clamp(25px,3.6vw,32px);line-height:1.4;margin:6px 0 18px}
+h3{font-family:var(--serif);font-size:20px;margin:30px 0 10px}
+p{margin:0 0 1em}
+.lead{font-size:18.5px;color:#3e372c}
+.ref{font:inherit;font-size:.86em;background:var(--sky-soft);color:#2f5f8f;border:1px solid #c9dbeb;border-radius:6px;padding:0 6px;margin:0 2px;cursor:pointer;line-height:1.6;white-space:nowrap}
+.ref:hover,.ref:focus-visible{background:#d4e4f2;outline:none}
+.card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:18px 20px;box-shadow:0 1px 0 rgba(0,0,0,.02),0 6px 18px -12px rgba(120,90,40,.25)}
+.grid{display:grid;gap:14px;margin:18px 0}
+.g2{grid-template-columns:repeat(2,minmax(0,1fr))}
+.g3{grid-template-columns:repeat(3,minmax(0,1fr))}
+.card h4{font-family:var(--serif);margin:0 0 6px;font-size:17.5px}
+.card p:last-child{margin-bottom:0}
+.quote{font-family:var(--serif);font-size:17.5px;color:#4a3d28;border-left:3px solid var(--gold-soft);padding-left:12px;margin:6px 0 10px}
+.heb{font-family:"SBL Hebrew","Ezra SIL","Times New Roman",serif;font-size:1.2em;direction:rtl;unicode-bidi:isolate}
+.term{display:flex;gap:14px;align-items:flex-start}
+.term .heb{font-size:30px;color:var(--gold);min-width:92px;text-align:center}
+.pills{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin:16px 0}
+.pill{background:var(--gold-soft);border-radius:999px;padding:5px 14px;font-size:15px}
+.pill.s{background:var(--sky-soft)}.pill.c{background:var(--clay-soft)}.pill.o{background:var(--olive-soft)}
+.arrow{color:var(--gold)}
+table{width:100%;border-collapse:collapse;margin:16px 0;font-size:15.5px;background:var(--card);border-radius:12px;overflow:hidden}
+th,td{border-bottom:1px solid var(--line);padding:10px 12px;text-align:left;vertical-align:top}
+th{background:var(--gold-soft);font-family:var(--serif);font-weight:700}
+tr:last-child td{border-bottom:none}
+.tbl{overflow-x:auto;border:1px solid var(--line);border-radius:12px}
+.tbl table{margin:0}
+.takeaway{border-left:4px solid var(--gold);background:linear-gradient(90deg,var(--gold-soft),transparent);padding:12px 18px;margin:26px 0 6px;font-family:var(--serif);font-size:18px;border-radius:0 10px 10px 0}
+.aside{border:1.5px dashed #d7c49e;border-radius:12px;padding:10px 16px;margin:18px 0;font-size:15px;color:#6b5a3c;background:rgba(255,253,246,.7)}
+.aside b{color:var(--clay);font-weight:700;margin-right:6px}
+.pair{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin:18px 0}
+.pair .card:first-child{border-top:4px solid var(--sky)}
+.pair .card:last-child{border-top:4px solid var(--olive)}
+.pair h4 small{font-family:var(--sans);font-size:12.5px;letter-spacing:.14em;color:var(--muted);display:block;font-weight:500}
+.bubbles{display:flex;flex-direction:column;gap:12px;margin:20px 0}
+.bubble{max-width:82%;padding:12px 16px;border-radius:16px;position:relative;font-size:16px}
+.bubble .who{display:block;font-size:12.5px;letter-spacing:.12em;color:var(--muted);margin-bottom:2px}
+.bubble.l{background:var(--gold-soft);border-bottom-left-radius:4px;align-self:flex-start}
+.bubble.r{background:var(--sky-soft);border-bottom-right-radius:4px;align-self:flex-end}
+.steps{counter-reset:st;display:grid;gap:12px;margin:18px 0}
+.step{counter-increment:st;display:grid;grid-template-columns:44px 1fr;gap:12px;align-items:start}
+.step::before{content:counter(st);width:40px;height:40px;border-radius:50%;background:var(--gold);color:#fff;display:grid;place-items:center;font-family:var(--serif);font-weight:700;font-size:18px}
+.step h4{margin:4px 0 2px;font-family:var(--serif);font-size:17.5px}
+.reflect{background:var(--olive-soft);border-radius:14px;padding:16px 20px;margin:20px 0}
+.reflect h4{margin:0 0 6px;font-family:var(--serif);color:#4d6340}
+.reflect ol,.reflect ul{margin:0;padding-left:1.3em}
+.prayer{background:linear-gradient(180deg,#fffaf0,#fbf1dc);border:1px solid #ecd9ad;border-radius:16px;padding:22px 26px;margin:22px 0;font-family:var(--serif);font-size:18px;line-height:2}
+.prayer h4{font-size:14px;letter-spacing:.2em;color:var(--gold);margin:0 0 6px;font-family:var(--sans)}
+.prayer .note{font-family:var(--sans);font-size:13px;color:var(--muted);margin-top:8px}
+figure.illus{margin:30px 0;background:var(--card);border:1px solid var(--line);border-radius:16px;overflow:hidden}
+figure.illus svg{display:block;width:100%;height:auto}
+figure.illus figcaption{padding:10px 16px 12px;font-size:15px;color:var(--muted);font-family:var(--serif)}
+footer{border-top:1px solid var(--line);margin-top:30px;padding:40px 20px 60px;background:rgba(245,234,210,.35)}
+.foot-in{max-width:860px;margin:0 auto}
+footer h2{font-size:24px}
+#reflist{columns:2;column-gap:28px;padding-left:1.2em;font-size:14.5px}
+#reflist li{break-inside:avoid;margin-bottom:4px}
+#reflist a{margin-left:6px;font-size:13px}
+.small{font-size:14px;color:var(--muted)}
+dialog{border:none;border-radius:16px;padding:0;max-width:min(640px,92vw);width:100%;box-shadow:0 20px 60px rgba(40,30,10,.35);background:var(--card);color:var(--ink)}
+dialog::backdrop{background:rgba(47,42,34,.45)}
+.dlg-h{display:flex;justify-content:space-between;align-items:center;padding:14px 20px;border-bottom:1px solid var(--line);background:var(--gold-soft)}
+.dlg-h h3{margin:0;font-size:19px}
+.dlg-h button{border:none;background:none;font-size:26px;line-height:1;cursor:pointer;color:var(--muted)}
+.dlg-b{padding:16px 22px;font-family:var(--serif);font-size:18px;line-height:2;max-height:60vh;overflow:auto}
+.dlg-b sup{color:var(--gold);font-family:var(--sans);font-size:.62em;margin-right:3px;font-weight:700}
+.dlg-f{padding:12px 20px 16px;border-top:1px solid var(--line);font-size:14px;display:flex;flex-wrap:wrap;gap:8px 14px;align-items:center}
+.dlg-f .ver{color:var(--muted)}
+.fade{opacity:0;transform:translateY(14px);transition:opacity .7s ease,transform .7s ease}
+.fade.in{opacity:1;transform:none}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}.fade{opacity:1;transform:none;transition:none}}
+@media (max-width:720px){
+  body{font-size:16.5px}
+  .g2,.g3,.pair{grid-template-columns:1fr}
+  .bubble{max-width:94%}
+  #reflist{columns:1}
+  .brand{display:none}
+  .hero{padding:64px 18px 50px}
+  .term .heb{min-width:70px;font-size:26px}
+}
+@media print{
+  header.top,#progress,dialog,.aside{display:none!important}
+  body{background:#fff;font-size:12pt}
+  .fade{opacity:1;transform:none}
+  section{break-inside:auto;padding:24px 0}
+  .card,figure.illus,.prayer{break-inside:avoid;box-shadow:none}
+  .ref{border:none;background:none;color:#2f5f8f;padding:0}
+}
+</style>
+</head>
+<body>
+<div id="progress"></div>
+<header class="top"><div class="top-in">
+  <a class="brand" href="#top">大衛的禱告<span>·</span>我的神</a>
+  <nav class="toc" aria-label="章節導覽">
+    <a href="#s1">稱謂</a><a href="#s2">五句宣告</a><a href="#s3">詩18與31</a><a href="#s4">雅各與大衛</a>
+    <a href="#s5">眾人的禱告</a><a href="#s6">立約與悔罪</a><a href="#s7">在基督裡</a><a href="#s8">仇敵與鄰舍</a>
+    <a href="#s9">應用</a><a href="#s10">討論與禱告</a><a href="#refs">參考資料</a>
+  </nav>
+</div></header>
+
+<div class="hero" id="top">
+  <div class="eyebrow">詩篇研讀 · 從舊約到新約</div>
+  <h1>大衛的禱告與「我的神」</h1>
+  <p class="sub">在患難、悔罪與順服中，向立約的神說：你是我的神</p>
+  <p class="key">「耶和華啊，我仍舊倚靠你；我說：你是我的神。」<small><button class="ref" data-r="Ps31:14-15">詩 31:14</button></small></p>
+</div>
+
+<main>
+
+<section id="s0" class="fade">
+  <p class="lead">大衛常對神說「我的神」。這句話不只是禱告開頭的稱呼，也表明他承認神是誰、記得神立約的信實，並在困境中投靠神；犯罪後，他也向這位神認罪、學習順服。</p>
+  <p>不過，聖經從不用「說了幾次我的神」來衡量信心。一個人說這句話的時候，可能正在讚美，也可能正在哀哭；可能剛脫離險境，也可能危機還在眼前。從整本聖經來看，「我的神」根植於神先施恩的立約，最後在耶穌基督裡得到完全的成全。耶穌教導我們先求天父的名、國度與旨意，也容許我們在苦難中真實地哭訴，又呼召門徒愛仇敵、饒恕人，並照顧軟弱的人。</p>
+  <div class="pills">
+    <span class="pill">神的身分</span><span class="arrow">→</span>
+    <span class="pill s">立約的信實</span><span class="arrow">→</span>
+    <span class="pill c">困境中投靠</span><span class="arrow">→</span>
+    <span class="pill o">悔罪與順服</span><span class="arrow">→</span>
+    <span class="pill">在基督裡呼叫「阿爸！父！」</span>
+  </div>
+</section>
+
+<section id="s1" class="fade">
+  <div class="sec-k">一 · 稱謂</div>
+  <h2>「我的神」是怎麼說出來的？</h2>
+  <p>「耶和華我的神啊」、「你是我的神」、「我的神」，和「我的磐石」、「我的避難所」這類說法，意思相近，卻不完全一樣。前三種是直接向神稱呼或宣告；後者是用比喻描寫神所賜的保護。「你是我的主」<button class="ref" data-r="Ps16:2">詩 16:2</button>也是美好的認信，但原文用的是「主」（<i>ʾĂdōnāy</i>），不是「我的神」。</p>
+  <h3>希伯來原文裡的三種說法</h3>
+  <div class="grid">
+    <div class="card term"><span class="heb">אֱלֹהַי</span><div><h4><i>ʾĔlōhay</i>　我的神</h4><p>「神」加上「我的」詞尾，表達說話者與神之間個人的關係。</p></div></div>
+    <div class="card term"><span class="heb">אֵלִי</span><div><h4><i>ʾĒlî</i>　我的神</h4><p>同樣譯作「我的神」，如 <button class="ref" data-r="Ps22:1-2">詩 22:1</button>、<button class="ref" data-r="Ps63:1">詩 63:1</button>、<button class="ref" data-r="Ps140:6">詩 140:6</button>。詩 63:1 接著說尋求與渴慕，詩 140:6 接著求神垂聽，語氣由上下文決定。</p></div></div>
+    <div class="card term"><span class="heb">יְהוָה אֱלֹהַי</span><div><h4><i>YHWH ʾĔlōhay</i>　耶和華我的神</h4><p>把神立約的聖名和個人的認信連在一起，如 <button class="ref" data-r="Ps7:1">詩 7:1</button>、<button class="ref" data-r="Ps18:28">詩 18:28</button>、<button class="ref" data-r="Ps30:2">詩 30:2</button>。</p></div></div>
+  </div>
+  <p>詞尾能告訴我們說話的人說了「我的」，卻不能單憑詞形判斷他信心的深淺。這句話的分量，要從整篇詩的處境去讀。</p>
+  <p>另外，詩篇標題的「大衛的詩」（<i>lĕdāwid</i>），希伯來文前置詞 <i>lĕ-</i> 可以解作「大衛所作」，也可以解作「屬於大衛」或「獻給大衛」。我們按傳統標題把這些詩當作大衛的禱告來讀，同時也記得：沒有大衛標題的詩（例如詩 91、118），不必自行歸給他。</p>
+  <div class="pair">
+    <div class="card"><h4><small>經文脈絡</small>不靠多說</h4><p>耶穌提醒門徒，不要以為話多了就必蒙垂聽，因為天父早已知道我們的需要。<button class="ref" data-r="Mt6:7-8">太 6:7–8</button></p></div>
+    <div class="card"><h4><small>靈修應用</small>也不怕重複</h4><p>在客西馬尼園，耶穌第三次禱告，說的話仍與先前一樣。<button class="ref" data-r="Mt26:44">太 26:44</button> 為同一個痛苦一再禱告，不是缺乏信心。</p></div>
+  </div>
+  <div class="aside"><b>旁白</b>禱告不是集點卡，蓋滿十格「我的神」也換不到贈品；但對天父來說，同一句話說第三遍，祂也沒有嫌你囉嗦。</div>
+  <div class="takeaway">決定禱告分量的不是字數，而是說話的人是否憑信心、悔改與順服來到神面前。</div>
+</section>
+
+<section id="s2" class="fade">
+  <div class="sec-k">二 · 經文</div>
+  <h2>大衛的五句「你是我的神」</h2>
+  <p>以下五處，都是詩人直接向神說「你是我的神」。每一句後面接的話都不一樣，讓我們看見同一句認信能放進生命的不同景況。</p>
+  <div class="grid g2">
+    <div class="card"><h4>回顧自幼的眷顧</h4><p class="quote">從我母親生我，你就是我的神。</p><p><button class="ref" data-r="Ps22:10">詩 22:10</button> 這句話夾在被離棄的哀聲 <button class="ref" data-r="Ps22:1-2">22:1–2</button> 和會中的讚美 <button class="ref" data-r="Ps22:22-24">22:22–24</button> 之間，要整篇讀，才看得出哀歌如何走到讚美。</p></div>
+    <div class="card"><h4>受威脅時仍倚靠</h4><p class="quote">耶和華啊，我仍舊倚靠你；我說：你是我的神。</p><p><button class="ref" data-r="Ps31:14-15">詩 31:14–15</button> 在被毀謗、受威脅的恐懼中，詩人仍說出這句話，接著把一生的事交在神手中。</p></div>
+    <div class="card"><h4>曠野中的尋求</h4><p class="quote">神啊，你是我的神，我要切切地尋求你。</p><p><button class="ref" data-r="Ps63:1">詩 63:1</button> 標題說大衛當時在猶大曠野。這首詩的重點是渴慕與尋求神；標題沒有說是哪一次逃難，就不必替它指定日期。</p></div>
+    <div class="card"><h4>懇求神垂聽</h4><p class="quote">我曾對耶和華說：你是我的神。</p><p><button class="ref" data-r="Ps140:6">詩 140:6</button> 說完這句認信，詩人立刻求神留心聽他懇求的聲音。</p></div>
+    <div class="card"><h4>願意被引導</h4><p class="quote">求你指教我遵行你的旨意，因你是我的神。</p><p><button class="ref" data-r="Ps143:10">詩 143:10</button> 認信和生活連在一起：既然你是我的神，我的路就要讓你的靈引導。前面 <button class="ref" data-r="Ps143:2">143:2</button> 也承認，凡活著的人在神面前沒有一個是義的。</p></div>
+    <div class="card" style="background:var(--gold-soft)"><h4>這只是樣本</h4><p>這五節是常被引用的例子，不是完整的名單。不同譯本的「神」或「上帝」用字也會不同；讀的時候以章節和上下文為準。</p></div>
+  </div>
+
+  <figure class="illus fade"><svg viewBox="0 0 800 400" role="img" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" class="ill-svg"><defs><linearGradient id="w-sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#cfe0ef"/><stop offset=".55" stop-color="#f6e7c8"/><stop offset="1" stop-color="#f3d9a8"/></linearGradient><radialGradient id="w-sun"><stop offset="0" stop-color="#fff6dc"/><stop offset=".35" stop-color="#f7dc9c" stop-opacity=".9"/><stop offset="1" stop-color="#f7dc9c" stop-opacity="0"/></radialGradient></defs><rect width="800" height="400" fill="url(#w-sky)"/><circle cx="560" cy="205" r="120" fill="url(#w-sun)"/><circle cx="560" cy="205" r="30" fill="#fff4d6"/><path d="M0,250 Q120,215 260,240 T520,232 T800,246 L800,400 L0,400 Z" fill="#e3c18c"/><path d="M0,290 Q160,260 330,285 T640,278 T800,292 L800,400 L0,400 Z" fill="#d4a96d"/><path d="M0,340 Q200,315 420,338 T800,332 L800,400 L0,400 Z" fill="#c2925a"/><g stroke="#a87b45" stroke-width="1.6" fill="none" opacity=".7"><path d="M90,372 l30,-10 l22,14 l28,-8"/><path d="M120,362 l-6,-14"/><path d="M610,366 l26,-12 l30,10 l20,-6"/><path d="M636,354 l4,-14"/><path d="M330,382 l24,-8 l18,10"/></g><g stroke="#8a6638" stroke-width="2.4" fill="none" stroke-linecap="round"><path d="M170,300 v-22 m0,8 l-12,-12 m12,6 l10,-14"/><path d="M700,296 v-18 m0,6 l-10,-9 m10,4 l8,-11"/></g><circle cx="400" cy="264.9" r="8.4" fill="#5b4630"/><path d="M393.7,274.4 Q384.2,293.2 382.1,330 L417.9,330 Q415.8,293.2 406.3,274.4 Z" fill="#5b4630"/><path d="M393.7,279.6 L379.0,252.3" stroke="#5b4630" stroke-width="5.2" stroke-linecap="round"/><path d="M406.3,279.6 L421.0,252.3" stroke="#5b4630" stroke-width="5.2" stroke-linecap="round"/><ellipse cx="400" cy="332" rx="26" ry="4" fill="#9c7443" opacity=".5"/><g class="tag"><rect x="688" y="366" width="100" height="24" rx="12" fill="#FBF8F1" fill-opacity=".85"/><text x="738" y="383" text-anchor="middle" font-size="13" fill="#7a6a4f" font-family="Noto Sans TC, sans-serif">象徵示意</text></g></svg><figcaption>在乾旱疲乏無水之地，詩人渴想神。<button class="ref" data-r="Ps63:1">詩 63:1</button></figcaption></figure>
+
+  <h3>「耶和華我的神啊」：呼喚與讚美</h3>
+  <p>除了直接宣告，大衛的詩裡也常用「我的神」來呼喚神或讚美神：</p>
+  <div class="tbl"><table>
+    <tr><th style="width:30%">經文</th><th>詩人在做什麼</th></tr>
+    <tr><td><button class="ref" data-r="Ps145:1">詩 145:1</button></td><td>呼喚「我的神我的王」，許諾要尊崇祂。大衛自己是以色列王，卻承認耶和華才是真正的王。</td></tr>
+    <tr><td><button class="ref" data-r="Ps18:28">詩 18:28</button></td><td>前半句對神說「你必點著我的燈」，後半句轉為描述「耶和華我的神必照明我的黑暗」。詩 18 篇裡還有其他「我的神」，例如 <button class="ref" data-r="Ps18:1-3">18:2</button>、<button class="ref" data-r="Ps18:6">18:6</button>。</td></tr>
+    <tr><td><button class="ref" data-r="Ps30:2">詩 30:2</button>、<button class="ref" data-r="Ps30:12">30:12</button></td><td>從求醫治開始，以「我要稱謝你，直到永遠」作結。</td></tr>
+    <tr><td><button class="ref" data-r="Ps40:5">詩 40:5</button>、<button class="ref" data-r="Ps40:8">40:8</button></td><td>數算神的奇事，又說「我樂意照你的旨意行」。同一篇的 <button class="ref" data-r="Ps40:12">40:12</button> 卻承認罪孽比頭髮還多，可見順服並不等於無罪。希伯來書把這段話用在基督身上 <button class="ref" data-r="Heb10:7">來 10:7</button>。</td></tr>
+    <tr><td><button class="ref" data-r="Ps86:2">詩 86:2</button>、<button class="ref" data-r="Ps86:12">86:12</button></td><td>求神拯救倚靠祂的僕人，又一心稱讚。<button class="ref" data-r="Ps86:5">86:5</button> 說神本為良善、樂意饒恕，呼應神向摩西宣告的本性 <button class="ref" data-r="Ex34:6">出 34:6</button>。</td></tr>
+    <tr><td><button class="ref" data-r="Ps7:1">詩 7:1</button></td><td>被人追趕時投靠神，求神救拔。</td></tr>
+    <tr><td><button class="ref" data-r="Ps22:1-2">詩 22:1</button></td><td>「我的神，我的神」：同一節兩次呼喚，接著發出「為甚麼」的痛問。這是赤誠的哀求，不是抽象的口號。</td></tr>
+  </table></div>
+  <div class="takeaway">「你是我的神」可以在讚美時說，也可以在哭泣、害怕、求問的時候說。</div>
+</section>
+
+<section id="s3" class="fade">
+  <div class="sec-k">三 · 兩首詩</div>
+  <h2>詩篇 18 與 31：脫險後的回顧，危難中的投靠</h2>
+  <h3>詩 18：脫險之後，回頭看患難</h3>
+  <p>詩 18 的標題，和撒母耳記下 22 章開頭一樣，說這是神救大衛脫離仇敵和掃羅之手那日所唱的詩 <button class="ref" data-r="2Sa22:1">撒下 22:1</button>。全詩從愛與認信開始 <button class="ref" data-r="Ps18:1-3">詩 18:1–3</button>，回顧急難中的呼求 <button class="ref" data-r="Ps18:6">18:6</button>，最後以頌讚收尾。所以，這首詩是脫險後的感恩，內容卻回到患難當中。大衛的信靠貫穿兩個場景。</p>
+  <p>詩中「按著我的公義報答我」<button class="ref" data-r="Ps18:20">18:20</button>，要放在大衛被掃羅無辜追殺的處境裡讀：他沒有背叛，也沒有殺害耶和華的受膏者。這句話不能拿來說大衛靠行為稱義，或從不犯罪；詩 143:2 和詩 51 都在旁邊提醒我們。結尾 <button class="ref" data-r="Ps18:50">18:50</button> 把眼光轉向大衛和他的後裔，可以和神給大衛的應許並讀 <button class="ref" data-r="2Sa7:14-15">撒下 7:14–15</button>：神的慈愛不離開，但後裔犯罪時仍要受管教。王蒙慈愛，並不代表王的每個決定都得神認可。</p>
+
+  <figure class="illus fade"><svg viewBox="0 0 800 400" role="img" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" class="ill-svg"><defs><linearGradient id="f-sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#bfd6ea"/><stop offset="1" stop-color="#f7f0df"/></linearGradient><linearGradient id="f-rock" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#c9b293"/><stop offset="1" stop-color="#8f7556"/></linearGradient></defs><rect width="800" height="400" fill="url(#f-sky)"/><circle cx="150" cy="72" r="40" fill="#fff4d2" opacity=".9"/><path d="M150,72 L714,278" stroke="#fff7df" stroke-width="18" opacity=".18"/><path d="M150,72 L662,386" stroke="#fff7df" stroke-width="18" opacity=".18"/><path d="M150,72 L589,481" stroke="#fff7df" stroke-width="18" opacity=".18"/><path d="M150,72 L499,560" stroke="#fff7df" stroke-width="18" opacity=".18"/><path d="M0,330 Q200,300 400,320 T800,310 L800,400 L0,400 Z" fill="#b9c79f"/><path d="M300,330 L340,200 L380,170 L420,120 L470,110 L520,140 L560,190 L600,240 L640,330 Z" fill="url(#f-rock)"/><path d="M420,120 L440,200 L410,260 L430,330" stroke="#7b6247" stroke-width="2" fill="none" opacity=".6"/><path d="M520,140 L505,210 L540,270" stroke="#7b6247" stroke-width="2" fill="none" opacity=".5"/><g fill="#e9dcc3" stroke="#8f7556" stroke-width="2"><path d="M420,120 v-30 h10 v8 h10 v-8 h10 v8 h10 v-8 h10 v8 h10 v-8 h10 v30 Z"/><rect x="436" y="66" width="22" height="26"/><path d="M432,66 h30 l-15,-16 Z" fill="#B9562F"/><path d="M464,110 v-14 a6,6 0 0 1 12,0 v14 Z" fill="#6b5640"/></g><path d="M250,400 Q300,350 340,330 Q370,310 380,280" stroke="#e7d7b8" stroke-width="7" fill="none" stroke-linecap="round" opacity=".9"/><circle cx="372" cy="269.0" r="4.0" fill="#4a3b2c"/><path d="M369.0,273.5 Q364.5,282.5 363.5,300 L380.5,300 Q379.5,282.5 375.0,273.5 Z" fill="#4a3b2c"/><g transform="translate(640,250)"><path d="M0,-32 L28,-22 L24,10 Q14,30 0,38 Q-14,30 -24,10 L-28,-22 Z" fill="#5E8FBF" stroke="#B8893B" stroke-width="3"/><path d="M0,-18 v34 M-12,0 h24" stroke="#FBF8F1" stroke-width="3"/></g><g class="tag"><rect x="688" y="366" width="100" height="24" rx="12" fill="#FBF8F1" fill-opacity=".85"/><text x="738" y="383" text-anchor="middle" font-size="13" fill="#7a6a4f" font-family="Noto Sans TC, sans-serif">象徵示意</text></g></svg><figcaption>耶和華是我的巖石，我的山寨，我的盾牌。<button class="ref" data-r="Ps18:1-3">詩 18:2</button></figcaption></figure>
+
+  <h3>詩 31：危機還在，仍把年日交託</h3>
+  <p>詩 31 誠實寫下痛苦，甚至承認「我的力量因我的罪孽衰敗」<button class="ref" data-r="Ps31:9-10">詩 31:9–10</button>。就在這樣的處境裡，詩人說：「你是我的神」，「我終身的事在你手中」<button class="ref" data-r="Ps31:14-15">31:14–15</button>。他也坦白自己曾驚慌，以為從神眼前被隔絕 <button class="ref" data-r="Ps31:22">31:22</button>。信心沒有否認脆弱，而是不論情緒如何，仍然轉向神說話。最後，私人的禱告變成對群體的勸勉 <button class="ref" data-r="Ps31:23-24">31:23–24</button>。</p>
+  <p>這首詩的 <button class="ref" data-r="Ps31:5">31:5</button> 說：「我將我的靈魂交在你手裡。」路加記載，耶穌在十字架上斷氣前，也用這句話向父交託 <button class="ref" data-r="Lk23:46">路 23:46</button>。</p>
+  <div class="tbl"><table>
+    <tr><th></th><th>詩篇 18</th><th>詩篇 31</th></tr>
+    <tr><td>成詩處境</td><td>蒙拯救後的感恩，回顧患難</td><td>危機尚在，在急難中呼求</td></tr>
+    <tr><td>主要意象</td><td>磐石、山寨、盾牌、燈</td><td>藏身之處、交在你手中</td></tr>
+    <tr><td>對自己的認識</td><td>在無辜受逼迫的事上自陳清白</td><td>承認罪孽、驚慌與軟弱</td></tr>
+    <tr><td>新約迴響</td><td>神向大衛後裔施慈愛</td><td>耶穌臨終交託的禱告</td></tr>
+  </table></div>
+  <div class="takeaway">兩首詩並讀，讓我們看見：人與神的關係，不取決於眼前的危機解除了沒有。</div>
+</section>
+
+<section id="s4" class="fade">
+  <div class="sec-k">四 · 對照</div>
+  <h2>雅各與大衛：不要用一個句型評斷一生</h2>
+  <p>有人拿雅各在伯特利說的「神若……我就……」，對比大衛的「你是我的神」，說雅各要神先做到，才決定神是誰。這樣讀太快了。先看經文的次序：</p>
+  <div class="bubbles">
+    <div class="bubble l"><span class="who">耶和華先應許　創 28:15</span>「我也與你同在……總不離棄你，直到我成全了向你所應許的。」<button class="ref" data-r="Gen28:15">創 28:15</button></div>
+    <div class="bubble r"><span class="who">雅各醒來　創 28:16–17</span>「耶和華真在這裡，我竟不知道！」他懼怕，稱那地為神的殿、天的門。<button class="ref" data-r="Gen28:16-17">創 28:16–17</button></div>
+    <div class="bubble r"><span class="who">雅各許願　創 28:20–22</span>「神若與我同在……我就必以耶和華為我的神。」<button class="ref" data-r="Gen28:20-22">創 28:20–22</button></div>
+  </div>
+  <p>許願裡的「若」是條件語氣，應當照原樣保留。但神先應許同在，雅各才求神保守；他許的願，是回應已經聽見的應許。我們不必替經文改字，也不必斷定他心裡只有交易。</p>
+
+  <figure class="illus fade"><svg viewBox="0 0 800 400" role="img" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" class="ill-svg"><defs><linearGradient id="b-sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#1f2d4f"/><stop offset=".7" stop-color="#3e5179"/><stop offset="1" stop-color="#6b6f86"/></linearGradient><linearGradient id="b-lad" x1="0" y1="1" x2="0" y2="0"><stop offset="0" stop-color="#f7dc9c" stop-opacity=".9"/><stop offset="1" stop-color="#fff8e6" stop-opacity=".15"/></linearGradient><radialGradient id="b-glow"><stop offset="0" stop-color="#fff1c8" stop-opacity=".55"/><stop offset="1" stop-color="#fff1c8" stop-opacity="0"/></radialGradient></defs><rect width="800" height="400" fill="url(#b-sky)"/><circle cx="259" cy="45" r="0.8" fill="#fff" opacity="0.49"/><circle cx="429" cy="110" r="0.8" fill="#fff" opacity="0.95"/><circle cx="172" cy="26" r="1.6" fill="#fff" opacity="0.49"/><circle cx="73" cy="127" r="2.1" fill="#fff" opacity="0.52"/><circle cx="179" cy="188" r="0.8" fill="#fff" opacity="0.77"/><circle cx="317" cy="293" r="0.8" fill="#fff" opacity="0.76"/><circle cx="107" cy="126" r="2.1" fill="#fff" opacity="0.51"/><circle cx="247" cy="245" r="1" fill="#fff" opacity="0.51"/><circle cx="457" cy="56" r="0.8" fill="#fff" opacity="0.75"/><circle cx="50" cy="18" r="1" fill="#fff" opacity="0.72"/><circle cx="425" cy="233" r="1.6" fill="#fff" opacity="0.77"/><circle cx="363" cy="90" r="1" fill="#fff" opacity="0.83"/><circle cx="195" cy="172" r="2.1" fill="#fff" opacity="0.72"/><circle cx="275" cy="135" r="2.1" fill="#fff" opacity="0.99"/><circle cx="94" cy="125" r="1.2" fill="#fff" opacity="0.53"/><circle cx="391" cy="12" r="0.8" fill="#fff" opacity="0.87"/><circle cx="458" cy="263" r="1.2" fill="#fff" opacity="0.64"/><circle cx="280" cy="149" r="1.6" fill="#fff" opacity="0.49"/><circle cx="75" cy="81" r="0.8" fill="#fff" opacity="0.48"/><circle cx="561" cy="194" r="1.6" fill="#fff" opacity="0.61"/><circle cx="309" cy="201" r="0.8" fill="#fff" opacity="0.97"/><circle cx="284" cy="183" r="1.6" fill="#fff" opacity="0.48"/><circle cx="615" cy="39" r="1" fill="#fff" opacity="0.67"/><circle cx="733" cy="149" r="1" fill="#fff" opacity="0.70"/><circle cx="440" cy="265" r="1.6" fill="#fff" opacity="0.93"/><circle cx="223" cy="125" r="1.2" fill="#fff" opacity="0.83"/><circle cx="304" cy="69" r="0.8" fill="#fff" opacity="0.55"/><circle cx="186" cy="70" r="1.6" fill="#fff" opacity="0.91"/><circle cx="146" cy="85" r="1" fill="#fff" opacity="0.68"/><circle cx="295" cy="170" r="1" fill="#fff" opacity="0.83"/><circle cx="412" cy="185" r="0.8" fill="#fff" opacity="0.70"/><circle cx="697" cy="286" r="2.1" fill="#fff" opacity="0.67"/><circle cx="319" cy="31" r="1.6" fill="#fff" opacity="0.48"/><circle cx="54" cy="63" r="1" fill="#fff" opacity="0.51"/><circle cx="481" cy="31" r="2.1" fill="#fff" opacity="0.53"/><circle cx="81" cy="109" r="0.8" fill="#fff" opacity="0.49"/><circle cx="166" cy="113" r="1.2" fill="#fff" opacity="0.98"/><circle cx="482" cy="142" r="0.8" fill="#fff" opacity="0.92"/><circle cx="794" cy="140" r="1.6" fill="#fff" opacity="0.62"/><circle cx="115" cy="225" r="1.2" fill="#fff" opacity="0.71"/><circle cx="554" cy="155" r="1" fill="#fff" opacity="0.97"/><circle cx="423" cy="44" r="2.1" fill="#fff" opacity="0.95"/><circle cx="607" cy="89" r="0.8" fill="#fff" opacity="0.83"/><circle cx="209" cy="110" r="1" fill="#fff" opacity="0.65"/><circle cx="178" cy="162" r="2.1" fill="#fff" opacity="0.63"/><circle cx="178" cy="243" r="1" fill="#fff" opacity="0.89"/><circle cx="655" cy="222" r="1" fill="#fff" opacity="0.56"/><circle cx="394" cy="219" r="0.8" fill="#fff" opacity="0.88"/><circle cx="378" cy="58" r="2.1" fill="#fff" opacity="0.98"/><circle cx="358" cy="281" r="1.2" fill="#fff" opacity="0.98"/><circle cx="292" cy="66" r="1" fill="#fff" opacity="0.71"/><circle cx="270" cy="145" r="2.1" fill="#fff" opacity="0.91"/><circle cx="384" cy="196" r="0.8" fill="#fff" opacity="0.91"/><circle cx="96" cy="117" r="1" fill="#fff" opacity="0.71"/><circle cx="143" cy="237" r="1.2" fill="#fff" opacity="0.50"/><circle cx="757" cy="217" r="1.6" fill="#fff" opacity="0.67"/><circle cx="757" cy="217" r="1" fill="#fff" opacity="1.00"/><circle cx="22" cy="177" r="1.6" fill="#fff" opacity="0.89"/><circle cx="117" cy="248" r="1.6" fill="#fff" opacity="0.81"/><circle cx="280" cy="165" r="1" fill="#fff" opacity="0.46"/><circle cx="639" cy="218" r="0.8" fill="#fff" opacity="0.74"/><circle cx="747" cy="130" r="1" fill="#fff" opacity="0.90"/><circle cx="169" cy="76" r="1.2" fill="#fff" opacity="0.73"/><circle cx="611" cy="98" r="2.1" fill="#fff" opacity="0.68"/><circle cx="105" cy="273" r="1.2" fill="#fff" opacity="0.94"/><circle cx="530" cy="245" r="2.1" fill="#fff" opacity="0.68"/><circle cx="734" cy="150" r="2.1" fill="#fff" opacity="0.53"/><circle cx="408" cy="262" r="1" fill="#fff" opacity="0.78"/><circle cx="621" cy="45" r="1" fill="#fff" opacity="0.71"/><circle cx="580" cy="167" r="1.2" fill="#fff" opacity="0.83"/><circle cx="425" cy="145" r="0.8" fill="#fff" opacity="0.94"/><circle cx="45" cy="57" r="0.8" fill="#fff" opacity="0.87"/><circle cx="406" cy="169" r="0.8" fill="#fff" opacity="0.69"/><circle cx="490" cy="152" r="2.1" fill="#fff" opacity="0.56"/><circle cx="222" cy="152" r="1.6" fill="#fff" opacity="0.73"/><circle cx="198" cy="157" r="1.2" fill="#fff" opacity="0.96"/><circle cx="714" cy="61" r="1.6" fill="#fff" opacity="0.53"/><circle cx="97" cy="133" r="0.8" fill="#fff" opacity="0.82"/><circle cx="343" cy="64" r="1.2" fill="#fff" opacity="0.88"/><circle cx="718" cy="46" r="1.2" fill="#fff" opacity="0.53"/><circle cx="706" cy="290" r="1" fill="#fff" opacity="0.86"/><circle cx="75" cy="265" r="1" fill="#fff" opacity="0.99"/><circle cx="666" cy="48" r="1.6" fill="#fff" opacity="1.00"/><circle cx="323" cy="126" r="1.2" fill="#fff" opacity="0.63"/><circle cx="578" cy="6" r="2.1" fill="#fff" opacity="0.70"/><circle cx="563" cy="115" r="2.1" fill="#fff" opacity="0.79"/><circle cx="410" cy="19" r="1" fill="#fff" opacity="0.98"/><circle cx="84" cy="80" r="0.8" fill="#fff" opacity="0.95"/><circle cx="145" cy="227" r="1.6" fill="#fff" opacity="0.92"/><circle cx="541" cy="284" r="1.6" fill="#fff" opacity="0.53"/><circle cx="735" cy="171" r="1.2" fill="#fff" opacity="0.50"/><circle cx="46" cy="206" r="1.6" fill="#fff" opacity="0.94"/><circle cx="215" cy="5" r="0.8" fill="#fff" opacity="0.89"/><circle cx="67" cy="257" r="0.8" fill="#fff" opacity="0.60"/><circle cx="97" cy="3" r="2.1" fill="#fff" opacity="0.68"/><circle cx="732" cy="187" r="0.8" fill="#fff" opacity="0.74"/><circle cx="191" cy="33" r="1" fill="#fff" opacity="0.59"/><circle cx="145" cy="280" r="1.2" fill="#fff" opacity="0.74"/><circle cx="165" cy="134" r="1" fill="#fff" opacity="0.60"/><circle cx="643" cy="298" r="0.8" fill="#fff" opacity="0.46"/><circle cx="586" cy="165" r="1" fill="#fff" opacity="0.73"/><circle cx="197" cy="134" r="1.6" fill="#fff" opacity="0.81"/><circle cx="437" cy="267" r="2.1" fill="#fff" opacity="0.62"/><circle cx="172" cy="69" r="1" fill="#fff" opacity="0.91"/><circle cx="565" cy="191" r="1.6" fill="#fff" opacity="0.99"/><circle cx="786" cy="251" r="0.8" fill="#fff" opacity="0.49"/><circle cx="593" cy="77" r="1" fill="#fff" opacity="0.48"/><circle cx="532" cy="114" r="2.1" fill="#fff" opacity="0.82"/><circle cx="226" cy="73" r="1.2" fill="#fff" opacity="0.47"/><circle cx="148" cy="81" r="0.8" fill="#fff" opacity="0.59"/><circle cx="769" cy="292" r="2.1" fill="#fff" opacity="0.63"/><circle cx="28" cy="265" r="1" fill="#fff" opacity="0.65"/><circle cx="1" cy="114" r="1.6" fill="#fff" opacity="0.60"/><circle cx="525" cy="74" r="0.8" fill="#fff" opacity="0.50"/><circle cx="654" cy="43" r="2.1" fill="#fff" opacity="0.47"/><circle cx="18" cy="91" r="1" fill="#fff" opacity="0.50"/><circle cx="766" cy="256" r="1" fill="#fff" opacity="0.81"/><circle cx="573" cy="264" r="1.6" fill="#fff" opacity="0.87"/><circle cx="577" cy="148" r="1.2" fill="#fff" opacity="0.85"/><circle cx="515" cy="13" r="2.1" fill="#fff" opacity="0.80"/><ellipse cx="500" cy="30" rx="160" ry="70" fill="url(#b-glow)"/><line x1="470" y1="310" x2="455" y2="0" stroke="url(#b-lad)" stroke-width="4"/><line x1="530" y1="310" x2="545" y2="0" stroke="url(#b-lad)" stroke-width="4"/><line x1="468.6" y1="274" x2="531.4" y2="274" stroke="#f7e2ad" stroke-opacity="0.79" stroke-width="3"/><line x1="467.2" y1="248" x2="532.8" y2="248" stroke="#f7e2ad" stroke-opacity="0.73" stroke-width="3"/><line x1="465.8" y1="222" x2="534.2" y2="222" stroke="#f7e2ad" stroke-opacity="0.67" stroke-width="3"/><line x1="464.4" y1="196" x2="535.6" y2="196" stroke="#f7e2ad" stroke-opacity="0.61" stroke-width="3"/><line x1="463.0" y1="170" x2="537.0" y2="170" stroke="#f7e2ad" stroke-opacity="0.55" stroke-width="3"/><line x1="461.6" y1="144" x2="538.4" y2="144" stroke="#f7e2ad" stroke-opacity="0.49" stroke-width="3"/><line x1="460.2" y1="118" x2="539.8" y2="118" stroke="#f7e2ad" stroke-opacity="0.43" stroke-width="3"/><line x1="458.8" y1="92" x2="541.2" y2="92" stroke="#f7e2ad" stroke-opacity="0.37" stroke-width="3"/><line x1="457.4" y1="66" x2="542.6" y2="66" stroke="#f7e2ad" stroke-opacity="0.31" stroke-width="3"/><line x1="456.0" y1="40" x2="544.0" y2="40" stroke="#f7e2ad" stroke-opacity="0.25" stroke-width="3"/><line x1="454.6" y1="14" x2="545.4" y2="14" stroke="#f7e2ad" stroke-opacity="0.19" stroke-width="3"/><circle cx="484" cy="250" r="3" fill="#fff4d6" opacity=".85"/><circle cx="516" cy="196" r="3" fill="#fff4d6" opacity=".85"/><circle cx="488" cy="140" r="3" fill="#fff4d6" opacity=".85"/><circle cx="512" cy="86" r="3" fill="#fff4d6" opacity=".85"/><circle cx="498" cy="40" r="3" fill="#fff4d6" opacity=".85"/><path d="M0,320 Q200,300 400,315 T800,305 L800,400 L0,400 Z" fill="#3a3a48"/><path d="M0,350 Q260,335 520,350 T800,345 L800,400 L0,400 Z" fill="#2c2c37"/><path d="M262,350 L266,258 Q280,246 296,258 L300,350 Z" fill="#8c8597" stroke="#b7aec2" stroke-width="2"/><path d="M268,262 Q281,252 294,262" stroke="#e8c46f" stroke-width="5" fill="none" stroke-linecap="round"/><path d="M275,262 q3,16 -1,34 M287,262 q2,10 1,22" stroke="#e8c46f" stroke-width="3" fill="none" opacity=".85" stroke-linecap="round"/><ellipse cx="380" cy="344" rx="16" ry="9" fill="#77707f"/><circle cx="400" cy="334" r="8" fill="#1d1b24"/><path d="M406,330 Q450,320 500,334 L500,344 L404,344 Z" fill="#1d1b24"/><path d="M410,328 Q450,318 495,330" stroke="#4a4458" stroke-width="2" fill="none"/><g class="tag"><rect x="688" y="366" width="100" height="24" rx="12" fill="#FBF8F1" fill-opacity=".85"/><text x="738" y="383" text-anchor="middle" font-size="13" fill="#7a6a4f" font-family="Noto Sans TC, sans-serif">象徵示意</text></g></svg><figcaption>雅各在伯特利夢見梯子，醒來說：「耶和華真在這裡。」<button class="ref" data-r="Gen28:12">創 28:12</button></figcaption></figure>
+
+  <h3>雅各後來的禱告與見證</h3>
+  <p>雅各的故事沒有停在伯特利。多年後，他要面對以掃，禱告說：「你向僕人所施的一切慈愛和誠實，我一點也不配得」，並求神拯救 <button class="ref" data-r="Gen32:9-11">創 32:9–11</button>。後來神叫他回伯特利，他先叫全家除掉外邦神像、自潔更衣，並見證神「在我遭難的日子應允我的禱告」<button class="ref" data-r="Gen35:2-4">創 35:2–4</button>；到了伯特利，才在那裡築壇 <button class="ref" data-r="Gen35:6-7">35:6–7</button>。當年獨自離家的旅人，如今帶著全家回到敬拜的地方。</p>
+  <p>神也親自稱祂是「雅各的神」<button class="ref" data-r="Ex3:6">出 3:6</button>。耶穌引用這個稱呼來回答撒都該人關於復活的問題，指出神「不是死人的神，乃是活人的神」<button class="ref" data-r="Mt22:31-32">太 22:31–32</button>。</p>
+  <div class="tbl"><table>
+    <tr><th>比較</th><th>雅各（創 28、32、35）</th><th>大衛（詩 18、31 等）</th></tr>
+    <tr><td>起點</td><td>離家路上，神先顯現應許</td><td>有的詩出自危機的記憶，有的出自當下的困境</td></tr>
+    <tr><td>話語重點</td><td>許願、神的同在、路上的供應</td><td>稱神為磐石、山寨、我的神，並呼求</td></tr>
+    <tr><td>時間線</td><td>回顧神恩（創 32）、見證神垂聽（創 35）</td><td>脫險回顧（詩 18）、危難呼求（詩 31）</td></tr>
+    <tr><td>生命回應</td><td>除去偶像、自潔，回伯特利築壇</td><td>願行神旨意（詩 40）、痛悔認罪（詩 51）</td></tr>
+  </table></div>
+  <div class="aside"><b>旁白</b>雅各的人生路線比任何導航都繞，從伯特利到哈蘭、雅博渡口，再回伯特利。神一路陪著走，沒有不耐煩地說「正在重新規劃路線」。</div>
+  <div class="takeaway">兩個人都經歷過危難、應許與感恩；句型不同，不等於屬靈高低。</div>
+</section>
+
+<section id="s5" class="fade">
+  <div class="sec-k">五 · 雲彩般的見證人</div>
+  <h2>不只大衛：其他人口中的「我的神」</h2>
+  <p>「我的神」不是大衛專用的。聖經裡許多人在各自的處境中，也這樣向神說話。比較的目的不是排名次，而是看見神如何在不同時代聽人的禱告。</p>
+  <div class="grid g3">
+    <div class="card"><h4>尼希米</h4><p>多次求「我的神」記念他為百姓、為聖殿所做的事 <button class="ref" data-r="Neh5:19">尼 5:19</button>、<button class="ref" data-r="Neh13:14">13:14</button>、<button class="ref" data-r="Neh13:31">13:31</button>。面對王的詢問，他先向天上的神禱告，再回答王 <button class="ref" data-r="Neh2:4">尼 2:4</button>；經文沒有記下禱詞。</p></div>
+    <div class="card"><h4>以斯拉</h4><p>為百姓的罪向神說：「我的神啊，我抱愧蒙羞。」<button class="ref" data-r="Ezra9:6">拉 9:6</button></p></div>
+    <div class="card"><h4>但以理</h4><p>求「我的神」側耳而聽，並說懇求不是因自己的義，乃因神的大憐憫。<button class="ref" data-r="Dan9:18-19">但 9:18–19</button></p></div>
+    <div class="card"><h4>可拉後裔</h4><p>「我的神啊，我的心在我裡面憂悶」，在憂悶中仍記念神。<button class="ref" data-r="Ps42:6">詩 42:6</button></p></div>
+    <div class="card"><h4>約拿</h4><p>在深處說：「耶和華我的神啊，你卻將我的性命從坑中救出來。」<button class="ref" data-r="Jon2:6">拿 2:6</button></p></div>
+    <div class="card"><h4>以賽亞</h4><p>「耶和華啊，你是我的神」，因神以忠信成就古時所定的而讚美。<button class="ref" data-r="Isa25:1">賽 25:1</button></p></div>
+  </div>
+  <p>這些禱告的功能各不相同：尼希米常求神「記念」，大衛多用磐石、山寨描寫投靠；但每個人都有多種禱告，不宜替誰貼上單一標籤。到了新約，多馬看見復活的主，說出「我的主！我的神！」<button class="ref" data-r="Jn20:27-29">約 20:28</button>，這一句我們留到第七段再看。</p>
+  <div class="aside"><b>旁白</b>尼希米的「求你記念我」大概是聖經裡最早的備忘錄。不過他的待辦清單交給的是神，不是自己的行事曆。</div>
+</section>
+
+<section id="s6" class="fade">
+  <div class="sec-k">六 · 整本聖經</div>
+  <h2>立約的恩典、悔罪與哀告</h2>
+  <h3>「我的」不是擁有神，而是回應立約的恩典</h3>
+  <p>「我的神」不表示人能叫神照自己的意思行事。神先啟示自己的名、聖潔與慈愛 <button class="ref" data-r="Ex34:6">出 34:6</button>，呼召百姓盡心愛祂 <button class="ref" data-r="Deut6:5">申 6:5</button>，又一再宣告立約的核心：「我要作你們的神，你們要作我的子民。」<button class="ref" data-r="Lev26:12">利 26:12</button>、<button class="ref" data-r="Jer31:33">耶 31:33</button> 大衛說「我的神」，是在這個約裡回應、信靠和服事。投靠神不等於控制神，因為「他的道是完全的」<button class="ref" data-r="Ps18:30">詩 18:30</button>。</p>
+  <h3>信靠與認罪分不開</h3>
+  <p>只讀詩 18:20–24，大衛好像毫無罪污；但詩 31:10 說到罪孽，詩 40:12 承認罪，詩 51 痛悔地說「我向你犯罪，惟獨得罪了你」<button class="ref" data-r="Ps51:4">詩 51:4</button>，詩 143:2 也拒絕在神面前自以為義。信靠神不取消認罪，恩典也不排斥悔改。</p>
+  <div class="card" style="border-left:4px solid var(--clay)">
+    <h4>受害者仍在經文裡</h4>
+    <p>詩 51 的標題提到拿單來見大衛。撒母耳記下具體指出烏利亞被殺、妻子被奪 <button class="ref" data-r="2Sa12:9">撒下 12:9</button>，大衛才承認「我得罪耶和華了」<button class="ref" data-r="2Sa12:13">12:13</button>。兩處合讀，才明白人在神面前認罪的分量。用這篇詩帶領悔改時，也要讓人說出自己傷害了誰，現在能負起什麼責任，而不是要受害者來證明他已經悔改。</p>
+  </div>
+  <h3>哀告不等於沒有信心</h3>
+  <p>詩 22 有「我的神」的痛呼 <button class="ref" data-r="Ps22:1-2">詩 22:1–2</button>、對神作為的記念 <button class="ref" data-r="Ps22:10">22:10</button>、懇求，也有讚美 <button class="ref" data-r="Ps22:22-24">22:22–24</button>。這樣的詩不是叫受苦的人壓抑情緒，而是教人把苦楚、困惑和眼淚誠實地帶到神面前。</p>
+  <p class="small">讀詩篇時也要分清楚：標題沒有記錄事件，就不要自行註明「掃羅追殺當夜」。詩 63 的標題只說在猶大曠野，詩 31 只寫「大衛的詩」，詩 18 才有比較具體的事件說明。</p>
+  <div class="takeaway">說「我的神」，是回應先愛我們的神；這份關係容得下眼淚，也要求真實的悔改。</div>
+</section>
+
+<section id="s7" class="fade">
+  <div class="sec-k">七 · 基督</div>
+  <h2>從「我的神」到「阿爸！父！」</h2>
+  <h3>禱告是兒女向天父說話</h3>
+  <p>耶穌教導門徒禱告，先說「我們在天上的父」，先求父的名、國度和旨意，再求日用飲食、赦免和脫離兇惡 <button class="ref" data-r="Mt6:9-13">太 6:9–13</button>。所以「我的神」應當以神為中心，關心生活所需，也包括饒恕別人，而不是「你先給我某個結果，才配作我的神」。這是對今日信徒的勸勉，不是回頭斷定雅各在伯特利毫無信心。</p>
+  <p>使徒保羅說，信徒所受的是兒子的心，因此呼叫「阿爸！父！」<button class="ref" data-r="Rom8:15">羅 8:15</button>；神差祂兒子的靈進入我們的心 <button class="ref" data-r="Gal4:6">加 4:6</button>。以弗所書另外說到信的人受了聖靈為印記 <button class="ref" data-r="Eph1:13">弗 1:13</button>。</p>
+  <h3>客西馬尼：誠實祈求，也願意順服</h3>
+  <p>耶穌在客西馬尼說「我心裡甚是憂傷，幾乎要死」，求同伴和祂一同警醒，又求父若可行，叫這杯離開祂，最後說：「不要照我的意思，只要照你的意思。」<button class="ref" data-r="Mt26:38-39">太 26:38–39</button> 屬靈的成熟不是不能求事情改變，而是在誠實的祈求中仍願順服。</p>
+
+  <figure class="illus fade"><svg viewBox="0 0 800 400" role="img" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" class="ill-svg"><defs><linearGradient id="g-sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#26304a"/><stop offset="1" stop-color="#55607a"/></linearGradient><radialGradient id="g-moon"><stop offset="0" stop-color="#fbf3dc" stop-opacity=".8"/><stop offset="1" stop-color="#fbf3dc" stop-opacity="0"/></radialGradient></defs><rect width="800" height="400" fill="url(#g-sky)"/><circle cx="362" cy="123" r="1.6" fill="#e9e4d4" opacity="0.70"/><circle cx="684" cy="42" r="2.1" fill="#e9e4d4" opacity="0.71"/><circle cx="491" cy="41" r="1.6" fill="#e9e4d4" opacity="0.62"/><circle cx="73" cy="178" r="0.8" fill="#e9e4d4" opacity="0.78"/><circle cx="317" cy="100" r="2.1" fill="#e9e4d4" opacity="0.81"/><circle cx="499" cy="183" r="0.8" fill="#e9e4d4" opacity="0.48"/><circle cx="152" cy="53" r="0.8" fill="#e9e4d4" opacity="0.88"/><circle cx="261" cy="130" r="1" fill="#e9e4d4" opacity="0.74"/><circle cx="512" cy="110" r="0.8" fill="#e9e4d4" opacity="0.70"/><circle cx="223" cy="219" r="0.8" fill="#e9e4d4" opacity="0.84"/><circle cx="252" cy="51" r="1.2" fill="#e9e4d4" opacity="0.47"/><circle cx="451" cy="24" r="0.8" fill="#e9e4d4" opacity="0.92"/><circle cx="309" cy="211" r="0.8" fill="#e9e4d4" opacity="0.57"/><circle cx="742" cy="12" r="1.6" fill="#e9e4d4" opacity="0.99"/><circle cx="318" cy="16" r="1" fill="#e9e4d4" opacity="0.88"/><circle cx="216" cy="19" r="1.2" fill="#e9e4d4" opacity="0.46"/><circle cx="328" cy="203" r="1" fill="#e9e4d4" opacity="0.59"/><circle cx="81" cy="13" r="1.6" fill="#e9e4d4" opacity="0.55"/><circle cx="447" cy="98" r="1" fill="#e9e4d4" opacity="0.99"/><circle cx="616" cy="92" r="1.6" fill="#e9e4d4" opacity="0.51"/><circle cx="337" cy="47" r="1.2" fill="#e9e4d4" opacity="0.93"/><circle cx="780" cy="130" r="0.8" fill="#e9e4d4" opacity="0.57"/><circle cx="315" cy="188" r="2.1" fill="#e9e4d4" opacity="0.51"/><circle cx="791" cy="47" r="1.2" fill="#e9e4d4" opacity="0.46"/><circle cx="488" cy="183" r="1.6" fill="#e9e4d4" opacity="0.49"/><circle cx="72" cy="128" r="1" fill="#e9e4d4" opacity="0.46"/><circle cx="295" cy="137" r="1" fill="#e9e4d4" opacity="0.98"/><circle cx="387" cy="126" r="1.6" fill="#e9e4d4" opacity="0.55"/><circle cx="123" cy="200" r="2.1" fill="#e9e4d4" opacity="0.59"/><circle cx="152" cy="163" r="2.1" fill="#e9e4d4" opacity="0.56"/><circle cx="760" cy="194" r="2.1" fill="#e9e4d4" opacity="0.49"/><circle cx="38" cy="24" r="2.1" fill="#e9e4d4" opacity="0.98"/><circle cx="191" cy="155" r="1.2" fill="#e9e4d4" opacity="0.68"/><circle cx="724" cy="108" r="2.1" fill="#e9e4d4" opacity="0.55"/><circle cx="576" cy="15" r="1" fill="#e9e4d4" opacity="0.71"/><circle cx="523" cy="135" r="0.8" fill="#e9e4d4" opacity="0.60"/><circle cx="734" cy="45" r="0.8" fill="#e9e4d4" opacity="0.49"/><circle cx="329" cy="55" r="0.8" fill="#e9e4d4" opacity="0.55"/><circle cx="295" cy="126" r="1" fill="#e9e4d4" opacity="0.50"/><circle cx="111" cy="99" r="1.2" fill="#e9e4d4" opacity="0.81"/><circle cx="553" cy="129" r="1" fill="#e9e4d4" opacity="0.77"/><circle cx="739" cy="104" r="1.2" fill="#e9e4d4" opacity="0.84"/><circle cx="770" cy="5" r="0.8" fill="#e9e4d4" opacity="0.72"/><circle cx="584" cy="70" r="0.8" fill="#e9e4d4" opacity="0.49"/><circle cx="437" cy="162" r="1" fill="#e9e4d4" opacity="0.89"/><circle cx="732" cy="77" r="1.6" fill="#e9e4d4" opacity="0.95"/><circle cx="697" cy="92" r="0.8" fill="#e9e4d4" opacity="0.92"/><circle cx="458" cy="137" r="1.6" fill="#e9e4d4" opacity="0.66"/><circle cx="10" cy="16" r="0.8" fill="#e9e4d4" opacity="0.80"/><circle cx="795" cy="194" r="1.2" fill="#e9e4d4" opacity="0.66"/><circle cx="588" cy="128" r="1.6" fill="#e9e4d4" opacity="0.70"/><circle cx="433" cy="114" r="2.1" fill="#e9e4d4" opacity="0.47"/><circle cx="481" cy="106" r="1" fill="#e9e4d4" opacity="0.98"/><circle cx="90" cy="172" r="1.6" fill="#e9e4d4" opacity="0.59"/><circle cx="9" cy="66" r="2.1" fill="#e9e4d4" opacity="0.56"/><circle cx="136" cy="199" r="1.6" fill="#e9e4d4" opacity="0.72"/><circle cx="193" cy="89" r="1.2" fill="#e9e4d4" opacity="0.56"/><circle cx="345" cy="177" r="1" fill="#e9e4d4" opacity="0.93"/><circle cx="308" cy="128" r="1.2" fill="#e9e4d4" opacity="0.57"/><circle cx="108" cy="77" r="0.8" fill="#e9e4d4" opacity="0.84"/><circle cx="760" cy="61" r="1" fill="#e9e4d4" opacity="0.51"/><circle cx="377" cy="204" r="1.6" fill="#e9e4d4" opacity="0.66"/><circle cx="416" cy="148" r="2.1" fill="#e9e4d4" opacity="0.70"/><circle cx="60" cy="7" r="2.1" fill="#e9e4d4" opacity="0.47"/><circle cx="567" cy="126" r="1.2" fill="#e9e4d4" opacity="0.81"/><circle cx="451" cy="141" r="1.6" fill="#e9e4d4" opacity="0.70"/><circle cx="20" cy="183" r="1" fill="#e9e4d4" opacity="0.88"/><circle cx="637" cy="216" r="0.8" fill="#e9e4d4" opacity="0.70"/><circle cx="504" cy="144" r="1.2" fill="#e9e4d4" opacity="0.98"/><circle cx="548" cy="44" r="1.6" fill="#e9e4d4" opacity="0.59"/><circle cx="640" cy="80" r="70" fill="url(#g-moon)"/><circle cx="640" cy="80" r="24" fill="#f5ecd2"/><path d="M0,300 Q200,280 400,296 T800,288 L800,400 L0,400 Z" fill="#2f3833"/><path d="M130,330 q-8.8,-44.0 6.6000000000000005,-77.0 q11.0,-22.0 -4.4,-44.0" stroke="#2a2a2f" stroke-width="11.0" fill="none" stroke-linecap="round"/><path d="M134.4,264.0 q26.400000000000002,-11.0 39.6,-37.400000000000006" stroke="#2a2a2f" stroke-width="6.6000000000000005" fill="none" stroke-linecap="round"/><ellipse cx="130" cy="200.2" rx="61.60000000000001" ry="33.0" fill="#3b4a40"/><ellipse cx="174.0" cy="224.39999999999998" rx="44.0" ry="24.200000000000003" fill="#435446"/><ellipse cx="92.6" cy="228.8" rx="39.6" ry="22.0" fill="#36443a"/><path d="M320,318 q-6.4,-32.0 4.800000000000001,-56.0 q8.0,-16.0 -3.2,-32.0" stroke="#2a2a2f" stroke-width="8.0" fill="none" stroke-linecap="round"/><path d="M323.2,270.0 q19.200000000000003,-8.0 28.8,-27.200000000000003" stroke="#2a2a2f" stroke-width="4.800000000000001" fill="none" stroke-linecap="round"/><ellipse cx="320" cy="223.6" rx="44.800000000000004" ry="24.0" fill="#3b4a40"/><ellipse cx="352.0" cy="241.2" rx="32.0" ry="17.6" fill="#435446"/><ellipse cx="292.8" cy="244.39999999999998" rx="28.8" ry="16.0" fill="#36443a"/><path d="M700,330 q-8.0,-40.0 6.0,-70.0 q10.0,-20.0 -4.0,-40.0" stroke="#2a2a2f" stroke-width="10.0" fill="none" stroke-linecap="round"/><path d="M704.0,270.0 q24.0,-10.0 36.0,-34.0" stroke="#2a2a2f" stroke-width="6.0" fill="none" stroke-linecap="round"/><ellipse cx="700" cy="212.0" rx="56.0" ry="30.0" fill="#3b4a40"/><ellipse cx="740.0" cy="234.0" rx="40.0" ry="22.0" fill="#435446"/><ellipse cx="666.0" cy="238.0" rx="36.0" ry="20.0" fill="#36443a"/><path d="M0,345 Q300,330 800,345 L800,400 L0,400 Z" fill="#232a26"/><path d="M430,350 Q440,318 490,314 Q548,316 560,350 Z" fill="#5a5a60"/><g transform="translate(495,314)"><path d="M-16,-40 h32 q-2,22 -16,26 q-14,-4 -16,-26 Z" fill="#B8893B"/><rect x="-2.5" y="-14" width="5" height="10" fill="#9c7230"/><ellipse cx="0" cy="-3" rx="11" ry="3.5" fill="#9c7230"/><ellipse cx="0" cy="-40" rx="16" ry="3.5" fill="#d8ae5d"/></g><g class="tag"><rect x="688" y="366" width="100" height="24" rx="12" fill="#FBF8F1" fill-opacity=".85"/><text x="738" y="383" text-anchor="middle" font-size="13" fill="#7a6a4f" font-family="Noto Sans TC, sans-serif">象徵示意</text></g></svg><figcaption>「不要照我的意思，只要照你的意思。」<button class="ref" data-r="Mt26:38-39">太 26:39</button></figcaption></figure>
+
+  <h3>十字架上的兩種聲音</h3>
+  <div class="pair">
+    <div class="card"><h4><small>馬太、馬可</small>詩 22 的呼喊</h4><p>耶穌大聲喊著說：「我的神，我的神，為甚麼離棄我？」<button class="ref" data-r="Mt27:46">太 27:46</button>、<button class="ref" data-r="Mk15:34">可 15:34</button></p></div>
+    <div class="card"><h4><small>路加</small>詩 31 的交託</h4><p>「父啊，我將我的靈魂交在你手裡。」<button class="ref" data-r="Lk23:46">路 23:46</button></p></div>
+  </div>
+  <p>我們可以把詩 22、詩 31 和福音書並讀，在哀歌與交託裡默想耶穌的受難和代贖；同時也讓每卷福音書保有自己的敘述。詩篇原本的處境、福音書的記載，以及後來的神學解釋，彼此相關，卻不是同一層次。一句「我的神」也不保證信徒不會經歷沉默和痛苦。</p>
+
+  <figure class="illus fade"><svg viewBox="0 0 800 400" role="img" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" class="ill-svg"><defs><linearGradient id="t-sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#bcd5ec"/><stop offset=".6" stop-color="#fbe9c6"/><stop offset="1" stop-color="#f6d9a6"/></linearGradient><radialGradient id="t-dawn" cx=".5" cy="1"><stop offset="0" stop-color="#fff6dc"/><stop offset="1" stop-color="#fff6dc" stop-opacity="0"/></radialGradient><radialGradient id="t-in"><stop offset="0" stop-color="#fffaf0"/><stop offset="1" stop-color="#f3dfb6"/></radialGradient></defs><rect width="800" height="400" fill="url(#t-sky)"/><ellipse cx="160" cy="270" rx="240" ry="130" fill="url(#t-dawn)"/><circle cx="160" cy="250" r="26" fill="#fff3cf"/><path d="M0,268 Q160,250 320,262 L320,400 L0,400 Z" fill="#cdbf95"/><path d="M330,400 L330,190 Q380,120 500,110 Q640,104 720,170 Q770,210 800,215 L800,400 Z" fill="#c9b28f"/><path d="M360,230 Q420,170 520,168 Q640,170 700,230" stroke="#a89070" stroke-width="2" fill="none" opacity=".6"/><path d="M470,330 L470,250 a50,50 0 0 1 100,0 L570,330 Z" fill="url(#t-in)" stroke="#8f7556" stroke-width="3"/><path d="M492,318 h52 q4,-8 -6,-10 h-42 q-8,2 -4,10 Z" fill="#f4efe3" opacity=".95"/><circle cx="650" cy="290" r="52" fill="#a99273" stroke="#7f6a50" stroke-width="3"/><circle cx="650" cy="290" r="38" fill="none" stroke="#8f7a5e" stroke-width="2" opacity=".6"/><path d="M0,330 Q300,316 800,338 L800,400 L0,400 Z" fill="#9fb17f"/><g fill="#B9562F"><circle cx="390" cy="336" r="5"/><circle cx="410" cy="342" r="4"/><circle cx="740" cy="352" r="5"/></g><g fill="#fbf1d8"><circle cx="372" cy="345" r="4"/><circle cx="722" cy="360" r="4"/><circle cx="100" cy="350" r="4"/></g><g stroke="#6F8A5A" stroke-width="2.5"><path d="M390,341 v16 M410,346 v12 M740,357 v12 M372,349 v12 M100,354 v12"/></g><g class="tag"><rect x="688" y="366" width="100" height="24" rx="12" fill="#FBF8F1" fill-opacity=".85"/><text x="738" y="383" text-anchor="middle" font-size="13" fill="#7a6a4f" font-family="Noto Sans TC, sans-serif">象徵示意</text></g></svg><figcaption>復活的主說：「我的神，也是你們的神。」<button class="ref" data-r="Jn20:17">約 20:17</button></figcaption></figure>
+
+  <h3>復活之後：「我的神，也是你們的神」</h3>
+  <p>復活的主對抹大拉的馬利亞說：「我要升上去見我的父，也是你們的父，見我的神，也是你們的神。」<button class="ref" data-r="Jn20:17">約 20:17</button> 祂把門徒帶進祂與父的關係裡。八天以後，多馬親眼看見主的手和肋旁，當面向耶穌說：「我的主！我的神！」耶穌接著說，那沒有看見就信的有福了 <button class="ref" data-r="Jn20:27-29">約 20:27–29</button>。同一章裡的兩句「我的神」，說話的對象不同：一句是耶穌說到父，一句是多馬向耶穌認信。大衛口中的「我的神」，在耶穌基督的神性與救贖裡得到最終的成全。</p>
+  <div class="takeaway">在基督裡，我們不只說「我的神」，更能像兒女一樣呼叫「阿爸！父！」</div>
+</section>
+
+<section id="s8" class="fade">
+  <div class="sec-k">八 · 生活</div>
+  <h2>面對仇敵，走向鄰舍</h2>
+  <h3>不照搬君王爭戰的語言</h3>
+  <p>詩 18 有戰勝仇敵的君王敘事，詩 31 有對仇敵的呼求。但耶穌吩咐門徒愛仇敵、為逼迫的人禱告 <button class="ref" data-r="Mt5:44">太 5:44</button>，被捉拿時也叫門徒收刀入鞘 <button class="ref" data-r="Mt26:52">太 26:52</button>。保羅說不要以惡報惡，不要自己伸冤，因為「伸冤在我；我必報應」，並要以善勝惡 <button class="ref" data-r="Rom12:17-21">羅 12:17–21</button>。所以，今天的基督徒不可把詩篇裡對敵人的懲罰祈願，當作私人報復的命令。我們可以求神彰顯公義、保護受害者，也要拒絕仇恨和暴力。</p>
+  <h3>信仰延伸成對人的愛</h3>
+  <p>耶穌把飢餓、口渴、作客旅、赤身、患病、坐監的人的需要，放進門徒的生活裡：「這些事你們既做在我這弟兄中一個最小的身上，就是做在我身上了。」<button class="ref" data-r="Mt25:40">太 25:40</button> 那位撒瑪利亞人看見路旁受傷的陌生人，就停下腳步，用油和酒包裹傷處，帶到店裡照應 <button class="ref" data-r="Lk10:33-34">路 10:33–34</button>。真心承認「祂是我的神」，就會去照顧軟弱的人；只有虔敬的措辭而沒有憐憫，並沒有完整回應基督的教導。</p>
+
+  <figure class="illus fade"><svg viewBox="0 0 800 400" role="img" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" class="ill-svg"><defs><linearGradient id="s-sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#d4e4f1"/><stop offset="1" stop-color="#fbf3e2"/></linearGradient></defs><rect width="800" height="400" fill="url(#s-sky)"/><circle cx="660" cy="80" r="30" fill="#fff1c8"/><path d="M0,210 Q150,150 300,190 T600,170 T800,190 L800,400 L0,400 Z" fill="#d9c9a4"/><path d="M0,260 Q200,220 420,250 T800,240 L800,400 L0,400 Z" fill="#c8b48a"/><path d="M720,190 Q560,230 600,270 Q650,320 380,330 Q160,338 60,400" stroke="#efe3c8" stroke-width="30" fill="none" stroke-linecap="round"/><g fill="#6b5640"><ellipse cx="520" cy="300" rx="42" ry="20"/><rect x="488" y="310" width="7" height="30" rx="3"/><rect x="504" y="312" width="7" height="28" rx="3"/><rect x="532" y="312" width="7" height="28" rx="3"/><rect x="548" y="310" width="7" height="30" rx="3"/><path d="M556,292 L586,262 L598,270 L572,304 Z"/><ellipse cx="596" cy="266" rx="14" ry="9"/><path d="M588,256 l-4,-14 l7,12 Z M596,256 l2,-14 l3,13 Z"/><path d="M478,296 q-12,6 -10,22" stroke="#6b5640" stroke-width="4" fill="none"/></g><path d="M500,282 h40 v12 h-40 Z" fill="#B9562F" opacity=".9"/><circle cx="420" cy="293.6" r="6.2" fill="#4a3b2c"/><path d="M415.3,300.7 Q408.3,314.7 406.7,342 L433.3,342 Q431.7,314.7 424.7,300.7 Z" fill="#4a3b2c"/><g fill="#5b4a38"><circle cx="352" cy="336" r="7"/><path d="M358,332 Q385,326 400,340 L398,348 L356,346 Z"/></g><path d="M404,316 Q392,320 382,330" stroke="#4a3b2c" stroke-width="4" fill="none" stroke-linecap="round"/><g transform="translate(300,346)"><path d="M-8,0 q-4,-18 4,-24 v-8 h8 v8 q8,6 4,24 Z" fill="#B8893B"/></g><g transform="translate(272,348)"><path d="M-12,0 q-6,-14 4,-22 q10,-4 18,4 q6,10 -2,18 Z" fill="#7a3e2a"/></g><g class="tag"><rect x="688" y="366" width="100" height="24" rx="12" fill="#FBF8F1" fill-opacity=".85"/><text x="738" y="383" text-anchor="middle" font-size="13" fill="#7a6a4f" font-family="Noto Sans TC, sans-serif">象徵示意</text></g></svg><figcaption>撒瑪利亞人停下腳步，用油和酒包裹傷處。<button class="ref" data-r="Lk10:33-34">路 10:34</button></figcaption></figure>
+
+  <div class="takeaway">「我的神」從個人的稱呼開始，卻要走到對仇敵的饒恕，和對鄰舍的照顧。</div>
+</section>
+
+<section id="s9" class="fade">
+  <div class="sec-k">九 · 應用</div>
+  <h2>七個操練：用在講道、小組與個人研經</h2>
+  <div class="steps">
+    <div class="step"><div><h4>在祈求前，先認識神是誰</h4><p>照著詩 18:1–3，先思想神的信實與扶持，不用眼前的結果來定義神。</p></div></div>
+    <div class="step"><div><h4>容許說出真正的痛苦</h4><p>借著詩 22、31，向神說出恐懼、失落與疑問，不必用宗教用語掩飾。</p></div></div>
+    <div class="step"><div><h4>不把宣告變成成功公式</h4><p>神不是只在順利時才是「我的神」；禱告蒙應允，不能縮小成財富、痊癒或避禍的保證。</p></div></div>
+    <div class="step"><div><h4>在生活中檢查是否願行神旨意</h4><p>對照詩 40:8、143:10 和太 6:10，敬虔也包括日常的誠實、公義與選擇。</p></div></div>
+    <div class="step"><div><h4>失敗後回轉</h4><p>把詩 51 和詩 18、40 一起讀，不把大衛塑造成從不需要赦免的典範。</p></div></div>
+    <div class="step"><div><h4>公義與憐憫同時持守</h4><p>受到傷害時，可以尋求保護、公義與界線，同時記得愛仇敵，不自己報復。</p></div></div>
+    <div class="step"><div><h4>與群體一同禱告</h4><p>耶穌教我們說「我們在天上的父」；個人的「我的神」不能和教會、鄰舍切開。</p></div></div>
+  </div>
+</section>
+
+<section id="s10" class="fade">
+  <div class="sec-k">十 · 討論與回應</div>
+  <h2>研經討論題與回應禱告</h2>
+  <div class="reflect">
+    <h4>討論題</h4>
+    <ol>
+      <li>詩 18 和詩 31 的處境，如何修正「有信心就不再受苦」的誤解？</li>
+      <li>把詩 22:1 和 22:10 放在一起，你怎麼理解懷疑、痛苦和認信之間的關係？</li>
+      <li>把創 28:13–22 和 35:1–7 放在同一條生命線上，你對雅各的看法有什麼改變？</li>
+      <li>耶穌在太 6 和太 26 分別教了禱告的哪些面向？這如何豐富我們稱呼「我的神」與「阿爸！父！」？</li>
+      <li>如果有人把「耶和華是我的磐石」當作立即免除一切疾病與風險的保證，你會怎麼用整本聖經回應？</li>
+      <li>受到不公正的對待時，基督徒怎樣同時求主伸冤、保護自己，又愛仇敵？</li>
+    </ol>
+  </div>
+  <div class="prayer">
+    <h4>回應禱告</h4>
+    天父，我承認你是我的神，不是因為環境都如我所願，而是因為你向人顯明慈愛與信實，並在耶穌基督裡作我的救主。當我恐懼，求你聽我真實的呼求；當我驕傲，求你使我謙卑悔改；當我迷失方向，求你教導我遵行你的旨意。使我在困難中不失盼望，在蒙恩後不忘感謝，在受傷害時不以惡報惡，也願意照顧受苦的人。奉耶穌基督的名，阿們。
+    <div class="note">依經文意涵寫成的禱告，不是經文原句。</div>
+  </div>
+</section>
+
+<section id="end" class="fade">
+  <div class="sec-k">結語</div>
+  <h2>在生命的每個景況裡，仍說「你是我的神」</h2>
+  <p>大衛可貴的地方，不在於他說「我的神」是否比別人多，而在於他在生命的不同景況裡，持續向神呼求、回想神的恩惠、承認自己的罪，並願意學習神的道。雅各的一生提醒我們，不要急著用一個句型評斷別人。耶穌更讓我們看見：真誠的禱告可以求告、可以哀哭，也要信靠天父、順服祂的旨意、饒恕並愛人。在祂的復活裡，我們成為能說「我的主！我的神！」、能呼叫「阿爸！父！」的兒女。</p>
+</section>
+
+</main>
+
+<footer id="refs">
+  <div class="foot-in">
+    <h2>參考資料</h2>
+    <h3>本頁引用經文</h3>
+    <p class="small">依出現順序列出；點書卷名可開啟全文。經文採《和合本》（神版），可連到 Bible Gateway 與香港聖經公會網站對照。</p>
+    <ol id="reflist"></ol>
+    <h3>原文與延伸閱讀</h3>
+    <div class="tbl"><table>
+      <tr><th style="width:38%">資源</th><th>用途</th></tr>
+      <tr><td><a href="https://biblehub.com/text/psalms/63-1.htm" target="_blank" rel="noopener">Bible Hub：詩篇 63:1 原文</a></td><td>查看 אֵלִי 等希伯來詞形</td></tr>
+      <tr><td><a href="https://biblehub.com/text/psalms/140-6.htm" target="_blank" rel="noopener">Bible Hub：詩篇 140:6 原文</a></td><td>對照同一稱謂在另一篇的用法</td></tr>
+      <tr><td><a href="https://biblehub.com/text/psalms/18-28.htm" target="_blank" rel="noopener">Bible Hub：詩篇 18:28 原文</a></td><td>「耶和華我的神」的詞序</td></tr>
+      <tr><td><a href="https://rcuv.hkbs.org.hk/CUNP1/PSA/18/" target="_blank" rel="noopener">香港聖經公會：新標點和合本</a></td><td>中文經文對照</td></tr>
+      <tr><td><a href="https://zh.wikisource.org/zh-hant/%E8%81%96%E7%B6%93_%28%E5%92%8C%E5%90%88%E6%9C%AC%29/%E8%A9%A9%E7%AF%87" target="_blank" rel="noopener">維基文庫：和合本詩篇</a></td><td>篇題與經文交叉比對</td></tr>
+      <tr><td><a href="https://biblestudy.tw/book/%E8%A9%A9%E7%AF%87" target="_blank" rel="noopener">信望愛聖經註釋：詩篇</a></td><td>延伸研讀</td></tr>
+      <tr><td><a href="https://www.biblegateway.com/" target="_blank" rel="noopener">Bible Gateway</a></td><td>和合本、英文譯本對照</td></tr>
+      <tr><td>Brown, Driver, Briggs, <i>A Hebrew and English Lexicon of the Old Testament</i></td><td><i>ʾĒl</i>、<i>ʾĔlōhîm</i>、<i>ʾĂdōnāy</i> 條目</td></tr>
+    </table></div>
+    <p class="small" style="margin-top:28px">大衛的禱告與「我的神」　·　共好團契研讀</p>
+  </div>
+</footer>
+
+<dialog id="dlg" aria-labelledby="dlg-t">
+  <div class="dlg-h"><h3 id="dlg-t"></h3><button type="button" aria-label="關閉" onclick="this.closest('dialog').close()">×</button></div>
+  <div class="dlg-b" id="dlg-b"></div>
+  <div class="dlg-f" id="dlg-f"></div>
+</dialog>
+
+<script>
+const BIBLE_VER = "CUVMPT";
+const V = {"Ps22:1-2":{"zh":"詩篇 22:1–2","en":"Psalm 22:1-2","hk":"PSA/22","v":[[1,"我的神，我的神，為甚麼離棄我？為甚麼遠離不救我？不聽我唉哼的言語？"],[2,"我的神啊，我白日呼求，你不應允，夜間呼求，並不住聲。"]]},"Ps22:10":{"zh":"詩篇 22:10","en":"Psalm 22:10","hk":"PSA/22","v":[[10,"我自出母胎就被交在你手裡；從我母親生我，你就是我的神。"]]},"Ps22:22-24":{"zh":"詩篇 22:22–24","en":"Psalm 22:22-24","hk":"PSA/22","v":[[22,"我要將你的名傳與我的弟兄，在會中我要讚美你。"],[23,"你們敬畏耶和華的人要讚美他！雅各的後裔都要榮耀他！以色列的後裔都要懼怕他！"],[24,"因為他沒有藐視憎惡受苦的人，也沒有向他掩面；那受苦之人呼籲的時候，他就垂聽。"]]},"Ps31:5":{"zh":"詩篇 31:5","en":"Psalm 31:5","hk":"PSA/31","v":[[5,"我將我的靈魂交在你手裡；耶和華誠實的神啊，你救贖了我。"]]},"Ps31:9-10":{"zh":"詩篇 31:9–10","en":"Psalm 31:9-10","hk":"PSA/31","v":[[9,"耶和華啊，求你憐恤我，因為我在急難之中；我的眼睛因憂愁而乾癟，連我的身心也不安舒。"],[10,"我的生命為愁苦所消耗；我的年歲為歎息所曠廢。我的力量因我的罪孽衰敗；我的骨頭也枯乾。"]]},"Ps31:14-15":{"zh":"詩篇 31:14–15","en":"Psalm 31:14-15","hk":"PSA/31","v":[[14,"耶和華啊，我仍舊倚靠你；我說：你是我的神。"],[15,"我終身的事在你手中；求你救我脫離仇敵的手和那些逼迫我的人。"]]},"Ps31:22":{"zh":"詩篇 31:22","en":"Psalm 31:22","hk":"PSA/31","v":[[22,"至於我，我曾急促地說：我從你眼前被隔絕。然而，我呼求你的時候，你仍聽我懇求的聲音。"]]},"Ps31:23-24":{"zh":"詩篇 31:23–24","en":"Psalm 31:23-24","hk":"PSA/31","v":[[23,"耶和華的聖民哪，你們都要愛他！耶和華保護誠實人，足足報應行事驕傲的人。"],[24,"凡仰望耶和華的人，你們都要壯膽，堅固你們的心！"]]},"Ps63:1":{"zh":"詩篇 63:1","en":"Psalm 63:1","hk":"PSA/63","v":[[1,"神啊，你是我的神，我要切切地尋求你；在乾旱疲乏無水之地，我渴想你，我的心切慕你。"]]},"Ps140:6":{"zh":"詩篇 140:6","en":"Psalm 140:6","hk":"PSA/140","v":[[6,"我曾對耶和華說：你是我的神。耶和華啊，求你留心聽我懇求的聲音！"]]},"Ps143:2":{"zh":"詩篇 143:2","en":"Psalm 143:2","hk":"PSA/143","v":[[2,"求你不要審問僕人，因為在你面前，凡活著的人沒有一個是義的。"]]},"Ps143:10":{"zh":"詩篇 143:10","en":"Psalm 143:10","hk":"PSA/143","v":[[10,"求你指教我遵行你的旨意，因你是我的神。你的靈本為善；求你引我到平坦之地。"]]},"Ps145:1":{"zh":"詩篇 145:1","en":"Psalm 145:1","hk":"PSA/145","v":[[1,"我的神我的王啊，我要尊崇你！我要永永遠遠稱頌你的名！"]]},"Ps18:1-3":{"zh":"詩篇 18:1–3","en":"Psalm 18:1-3","hk":"PSA/18","v":[[1,"耶和華我的力量啊，我愛你！"],[2,"耶和華是我的巖石，我的山寨，我的救主，我的神，我的磐石，我所投靠的。他是我的盾牌，是拯救我的角，是我的高臺。"],[3,"我要求告當讚美的耶和華，這樣，我必從仇敵手中被救出來。"]]},"Ps18:6":{"zh":"詩篇 18:6","en":"Psalm 18:6","hk":"PSA/18","v":[[6,"我在急難中求告耶和華，向我的神呼求。他從殿中聽了我的聲音；我在他面前的呼求入了他的耳中。"]]},"Ps18:20":{"zh":"詩篇 18:20","en":"Psalm 18:20","hk":"PSA/18","v":[[20,"耶和華按著我的公義報答我，按著我手中的清潔賞賜我。"]]},"Ps18:28":{"zh":"詩篇 18:28","en":"Psalm 18:28","hk":"PSA/18","v":[[28,"你必點著我的燈；耶和華我的神必照明我的黑暗。"]]},"Ps18:30":{"zh":"詩篇 18:30","en":"Psalm 18:30","hk":"PSA/18","v":[[30,"至於神，他的道是完全的；耶和華的話是煉淨的。凡投靠他的，他便作他們的盾牌。"]]},"Ps18:50":{"zh":"詩篇 18:50","en":"Psalm 18:50","hk":"PSA/18","v":[[50,"耶和華賜極大的救恩給他所立的王，施慈愛給他的受膏者，就是給大衛和他的後裔，直到永遠。"]]},"Ps30:2":{"zh":"詩篇 30:2","en":"Psalm 30:2","hk":"PSA/30","v":[[2,"耶和華我的神啊，我曾呼求你，你醫治了我。"]]},"Ps30:12":{"zh":"詩篇 30:12","en":"Psalm 30:12","hk":"PSA/30","v":[[12,"好叫我的靈歌頌你，並不住聲。耶和華我的神啊，我要稱謝你，直到永遠！"]]},"Ps40:5":{"zh":"詩篇 40:5","en":"Psalm 40:5","hk":"PSA/40","v":[[5,"耶和華我的神啊，你所行的奇事，並你向我們所懷的意念甚多，不能向你陳明；若要陳明，其事不可勝數。"]]},"Ps40:8":{"zh":"詩篇 40:8","en":"Psalm 40:8","hk":"PSA/40","v":[[8,"我的神啊，我樂意照你的旨意行；你的律法在我心裡。"]]},"Ps40:12":{"zh":"詩篇 40:12","en":"Psalm 40:12","hk":"PSA/40","v":[[12,"因有無數的禍患圍困我，我的罪孽追上了我，使我不能昂首；這罪孽比我的頭髮還多，我就心寒膽戰。"]]},"Ps86:2":{"zh":"詩篇 86:2","en":"Psalm 86:2","hk":"PSA/86","v":[[2,"求你保存我的性命，因我是虔誠人。我的神啊，求你拯救這倚靠你的僕人！"]]},"Ps86:5":{"zh":"詩篇 86:5","en":"Psalm 86:5","hk":"PSA/86","v":[[5,"主啊，你本為良善，樂意饒恕人，有豐盛的慈愛賜給凡求告你的人。"]]},"Ps86:12":{"zh":"詩篇 86:12","en":"Psalm 86:12","hk":"PSA/86","v":[[12,"主我的神啊，我要一心稱讚你；我要榮耀你的名，直到永遠。"]]},"Ps7:1":{"zh":"詩篇 7:1","en":"Psalm 7:1","hk":"PSA/7","v":[[1,"耶和華我的神啊，我投靠你，求你救我脫離一切追趕我的人，將我救拔出來；"]]},"Ps16:2":{"zh":"詩篇 16:2","en":"Psalm 16:2","hk":"PSA/16","v":[[2,"我的心哪，你曾對耶和華說：你是我的主；我的好處不在你以外。"]]},"Ps51:4":{"zh":"詩篇 51:4","en":"Psalm 51:4","hk":"PSA/51","v":[[4,"我向你犯罪，惟獨得罪了你，在你眼前行了這惡，以致你責備我的時候顯為公義，判斷我的時候顯為清正。"]]},"Ps42:6":{"zh":"詩篇 42:6","en":"Psalm 42:6","hk":"PSA/42","v":[[6,"我的神啊，我的心在我裡面憂悶，所以我從約但地，從黑門嶺，從米薩山記念你。"]]},"2Sa22:1":{"zh":"撒母耳記下 22:1","en":"2 Samuel 22:1","hk":"2SA/22","v":[[1,"當耶和華救大衛脫離一切仇敵和掃羅手的日子，大衛向耶和華念這詩，"]]},"2Sa7:14-15":{"zh":"撒母耳記下 7:14–15","en":"2 Samuel 7:14-15","hk":"2SA/7","v":[[14,"我要作他的父，他要作我的子。他若犯了罪，我必用人的杖責打他，用人的鞭責罰他。"],[15,"但我的慈愛仍不離開他，像離開在你面前所廢棄的掃羅一樣。"]]},"2Sa12:9":{"zh":"撒母耳記下 12:9","en":"2 Samuel 12:9","hk":"2SA/12","v":[[9,"你為甚麼藐視耶和華的命令，行他眼中看為惡的事呢？你藉亞捫人的刀殺害赫人烏利亞，又娶了他的妻為妻。"]]},"2Sa12:13":{"zh":"撒母耳記下 12:13","en":"2 Samuel 12:13","hk":"2SA/12","v":[[13,"大衛對拿單說：我得罪耶和華了！拿單說：耶和華已經除掉你的罪，你必不至於死。"]]},"Gen28:12":{"zh":"創世記 28:12","en":"Genesis 28:12","hk":"GEN/28","v":[[12,"夢見一個梯子立在地上，梯子的頭頂著天，有神的使者在梯子上，上去下來。"]]},"Gen28:15":{"zh":"創世記 28:15","en":"Genesis 28:15","hk":"GEN/28","v":[[15,"我也與你同在。你無論往哪裡去，我必保佑你，領你歸回這地，總不離棄你，直到我成全了向你所應許的。"]]},"Gen28:16-17":{"zh":"創世記 28:16–17","en":"Genesis 28:16-17","hk":"GEN/28","v":[[16,"雅各睡醒了，說：耶和華真在這裡，我竟不知道！"],[17,"就懼怕，說：這地方何等可畏！這不是別的，乃是神的殿，也是天的門。"]]},"Gen28:20-22":{"zh":"創世記 28:20–22","en":"Genesis 28:20-22","hk":"GEN/28","v":[[20,"雅各許願說：神若與我同在，在我所行的路上保佑我，又給我食物吃，衣服穿，"],[21,"使我平平安安地回到我父親的家，我就必以耶和華為我的神。"],[22,"我所立為柱子的石頭也必作神的殿，凡你所賜給我的，我必將十分之一獻給你。"]]},"Gen32:9-11":{"zh":"創世記 32:9–11","en":"Genesis 32:9-11","hk":"GEN/32","v":[[9,"雅各說：耶和華─我祖亞伯拉罕的神，我父親以撒的神啊，你曾對我說：回你本地本族去，我要厚待你。"],[10,"你向僕人所施的一切慈愛和誠實，我一點也不配得；我先前只拿著我的杖過這約旦河，如今我卻成了兩隊。"],[11,"求你救我脫離我哥哥以掃的手；因為我怕他來殺我，連妻子帶兒女一同殺了。"]]},"Gen35:2-4":{"zh":"創世記 35:2–4","en":"Genesis 35:2-4","hk":"GEN/35","v":[[2,"雅各就對他家中的人並一切與他同在的人說：你們要除掉你們中間的外邦神，也要自潔，更換衣裳。"],[3,"我們要起來，上伯特利去，在那裡我要築一座壇給神，就是在我遭難的日子應允我的禱告、在我所行的路上保佑我的那位。"],[4,"他們就把外邦人的神像和他們耳朵上的環子交給雅各，雅各都藏在示劍那裡的橡樹底下。"]]},"Gen35:6-7":{"zh":"創世記 35:6–7","en":"Genesis 35:6-7","hk":"GEN/35","v":[[6,"於是，雅各和一切與他同在的人到了迦南地的路斯，就是伯特利。"],[7,"他在那裡築了一座壇，就給那地方起名叫伊勒伯特利，因為他逃避他哥哥的時候，神在那裡向他顯現。"]]},"Ex3:6":{"zh":"出埃及記 3:6","en":"Exodus 3:6","hk":"EXO/3","v":[[6,"又說：我是你父親的神，是亞伯拉罕的神，以撒的神，雅各的神。摩西蒙上臉，因為怕看神。"]]},"Ex34:6":{"zh":"出埃及記 34:6","en":"Exodus 34:6","hk":"EXO/34","v":[[6,"耶和華在他面前宣告說：耶和華，耶和華，是有憐憫有恩典的神，不輕易發怒，並有豐盛的慈愛和誠實，"]]},"Lev26:12":{"zh":"利未記 26:12","en":"Leviticus 26:12","hk":"LEV/26","v":[[12,"我要在你們中間行走；我要作你們的神，你們要作我的子民。"]]},"Deut6:5":{"zh":"申命記 6:5","en":"Deuteronomy 6:5","hk":"DEU/6","v":[[5,"你要盡心、盡性、盡力愛耶和華─你的神。"]]},"Jer31:33":{"zh":"耶利米書 31:33","en":"Jeremiah 31:33","hk":"JER/31","v":[[33,"耶和華說：那些日子以後，我與以色列家所立的約乃是這樣：我要將我的律法放在他們裡面，寫在他們心上。我要作他們的神，他們要作我的子民。"]]},"Neh2:4":{"zh":"尼希米記 2:4","en":"Nehemiah 2:4","hk":"NEH/2","v":[[4,"王問我說：你要求甚麼？於是我默禱天上的神。"]]},"Neh5:19":{"zh":"尼希米記 5:19","en":"Nehemiah 5:19","hk":"NEH/5","v":[[19,"我的神啊，求你記念我為這百姓所行的一切事，施恩與我。"]]},"Neh13:14":{"zh":"尼希米記 13:14","en":"Nehemiah 13:14","hk":"NEH/13","v":[[14,"我的神啊，求你因這事記念我，不要塗抹我為神的殿與其中的禮節所行的善。"]]},"Neh13:31":{"zh":"尼希米記 13:31","en":"Nehemiah 13:31","hk":"NEH/13","v":[[31,"我又派百姓按定期獻柴和初熟的土產。我的神啊，求你記念我，施恩與我。"]]},"Ezra9:6":{"zh":"以斯拉記 9:6","en":"Ezra 9:6","hk":"EZR/9","v":[[6,"說：我的神啊，我抱愧蒙羞，不敢向我神仰面；因為我們的罪孽滅頂，我們的罪惡滔天。"]]},"Dan9:18-19":{"zh":"但以理書 9:18–19","en":"Daniel 9:18-19","hk":"DAN/9","v":[[18,"我的神啊，求你側耳而聽，睜眼而看，眷顧我們荒涼之地和稱為你名下的城。我們在你面前懇求，原不是因自己的義，乃因你的大憐憫。"],[19,"求主垂聽，求主赦免，求主應允而行，為你自己不要遲延。我的神啊，因這城和這民都是稱為你名下的。"]]},"Jon2:6":{"zh":"約拿書 2:6","en":"Jonah 2:6","hk":"JON/2","v":[[6,"我下到山根；地的門將我永遠關住。耶和華我的神啊，你卻將我的性命從坑中救出來。"]]},"Isa25:1":{"zh":"以賽亞書 25:1","en":"Isaiah 25:1","hk":"ISA/25","v":[[1,"耶和華啊，你是我的神；我要尊崇你，我要稱讚你的名。因為你以忠信誠實行過奇妙的事，成就你古時所定的。"]]},"Mt6:7-8":{"zh":"馬太福音 6:7–8","en":"Matthew 6:7-8","hk":"MAT/6","v":[[7,"你們禱告，不可像外邦人，用許多重複話，他們以為話多了必蒙垂聽。"],[8,"你們不可效法他們；因為你們沒有祈求以先，你們所需用的，你們的父早已知道了。"]]},"Mt6:9-13":{"zh":"馬太福音 6:9–13","en":"Matthew 6:9-13","hk":"MAT/6","v":[[9,"所以，你們禱告要這樣說：我們在天上的父：願人都尊你的名為聖。"],[10,"願你的國降臨；願你的旨意行在地上，如同行在天上。"],[11,"我們日用的飲食，今日賜給我們。"],[12,"免我們的債，如同我們免了人的債。"],[13,"不叫我們遇見試探；救我們脫離兇惡。因為國度、權柄、榮耀，全是你的，直到永遠。阿們！"]]},"Mt22:31-32":{"zh":"馬太福音 22:31–32","en":"Matthew 22:31-32","hk":"MAT/22","v":[[31,"論到死人復活，神在經上向你們所說的，你們沒有念過麼？"],[32,"他說：我是亞伯拉罕的神，以撒的神，雅各的神。神不是死人的神，乃是活人的神。"]]},"Mt26:38-39":{"zh":"馬太福音 26:38–39","en":"Matthew 26:38-39","hk":"MAT/26","v":[[38,"便對他們說：我心裡甚是憂傷，幾乎要死；你們在這裡等候，和我一同警醒。"],[39,"他就稍往前走，俯伏在地，禱告說：我父啊，倘若可行，求你叫這杯離開我。然而，不要照我的意思，只要照你的意思。"]]},"Mt26:44":{"zh":"馬太福音 26:44","en":"Matthew 26:44","hk":"MAT/26","v":[[44,"耶穌又離開他們去了。第三次禱告，說的話還是與先前一樣。"]]},"Mt26:52":{"zh":"馬太福音 26:52","en":"Matthew 26:52","hk":"MAT/26","v":[[52,"耶穌對他說：收刀入鞘罷！凡動刀的，必死在刀下。"]]},"Mt27:46":{"zh":"馬太福音 27:46","en":"Matthew 27:46","hk":"MAT/27","v":[[46,"約在申初，耶穌大聲喊著說：以利，以利，拉馬撒巴各大尼？就是說：我的神，我的神，為甚麼離棄我？"]]},"Mk15:34":{"zh":"馬可福音 15:34","en":"Mark 15:34","hk":"MRK/15","v":[[34,"申初的時候，耶穌大聲喊著說：以羅伊，以羅伊，拉馬撒巴各大尼？繙出來就是：我的神，我的神，為甚麼離棄我？"]]},"Lk23:46":{"zh":"路加福音 23:46","en":"Luke 23:46","hk":"LUK/23","v":[[46,"耶穌大聲喊著說：父啊，我將我的靈魂交在你手裡。說了這話，氣就斷了。"]]},"Mt5:44":{"zh":"馬太福音 5:44","en":"Matthew 5:44","hk":"MAT/5","v":[[44,"只是我告訴你們，要愛你們的仇敵，為那逼迫你們的禱告。"]]},"Mt25:40":{"zh":"馬太福音 25:40","en":"Matthew 25:40","hk":"MAT/25","v":[[40,"王要回答說：我實在告訴你們，這些事你們既做在我這弟兄中一個最小的身上，就是做在我身上了。"]]},"Lk10:33-34":{"zh":"路加福音 10:33–34","en":"Luke 10:33-34","hk":"LUK/10","v":[[33,"惟有一個撒瑪利亞人行路來到那裡，看見他就動了慈心，"],[34,"上前用油和酒倒在他的傷處，包裹好了，扶他騎上自己的牲口，帶到店裡去照應他。"]]},"Jn20:17":{"zh":"約翰福音 20:17","en":"John 20:17","hk":"JHN/20","v":[[17,"耶穌說：不要摸我，因我還沒有升上去見我的父。你往我弟兄那裡去，告訴他們說，我要升上去見我的父，也是你們的父，見我的神，也是你們的神。"]]},"Jn20:27-29":{"zh":"約翰福音 20:27–29","en":"John 20:27-29","hk":"JHN/20","v":[[27,"就對多馬說：伸過你的指頭來，摸我的手；伸出你的手來，探入我的肋旁。不要疑惑，總要信！"],[28,"多馬說：我的主！我的神！"],[29,"耶穌對他說：你因看見了我才信；那沒有看見就信的有福了。"]]},"Rom8:15":{"zh":"羅馬書 8:15","en":"Romans 8:15","hk":"ROM/8","v":[[15,"你們所受的，不是奴僕的心，仍舊害怕；所受的，乃是兒子的心，因此我們呼叫：阿爸！父！"]]},"Gal4:6":{"zh":"加拉太書 4:6","en":"Galatians 4:6","hk":"GAL/4","v":[[6,"你們既為兒子，神就差他兒子的靈進入你們的心，呼叫：阿爸！父！"]]},"Eph1:13":{"zh":"以弗所書 1:13","en":"Ephesians 1:13","hk":"EPH/1","v":[[13,"你們既聽見真理的道，就是那叫你們得救的福音，也信了基督，既然信他，就受了所應許的聖靈為印記。"]]},"Rom12:17-21":{"zh":"羅馬書 12:17–21","en":"Romans 12:17-21","hk":"ROM/12","v":[[17,"不要以惡報惡；眾人以為美的事，要留心去做。"],[18,"若是能行，總要盡力與眾人和睦。"],[19,"親愛的弟兄，不要自己伸冤，寧可讓步，聽憑主怒；因為經上記著：主說：伸冤在我；我必報應。"],[20,"所以，你的仇敵若餓了，就給他吃；若渴了，就給他喝。因為你這樣行就是把炭火堆在他的頭上。"],[21,"你不可為惡所勝，反要以善勝惡。"]]},"Heb10:7":{"zh":"希伯來書 10:7","en":"Hebrews 10:7","hk":"HEB/10","v":[[7,"那時我說：神啊，我來了，為要照你的旨意行；我的事在經卷上已經記載了。"]]}};
+const bg = (en, ver) => `https://www.biblegateway.com/passage/?search=${encodeURIComponent(en)}&version=${ver}`;
+const hk = code => `https://rcuv.hkbs.org.hk/CUNP1/${code}/`;
+const esc = s => s.replace(/[&<>"]/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
+const dlg = document.getElementById("dlg");
+
+function openRef(key){
+  const v = V[key]; if(!v) return;
+  document.getElementById("dlg-t").textContent = v.zh;
+  document.getElementById("dlg-b").innerHTML = v.v.map(([n,t]) => `<sup>${n}</sup>${esc(t)}`).join(" ");
+  let links = `<span class="ver">${v.ver || "和合本（神版）"}</span>`;
+  if (v.links) links += v.links.map(([n,u]) => `<a href="${u}" target="_blank" rel="noopener">${n}</a>`).join("");
+  else links += `<a href="${bg(v.en,BIBLE_VER)}" target="_blank" rel="noopener">Bible Gateway（${BIBLE_VER}）</a>`
+     + `<a href="${bg(v.en,"CUV")}" target="_blank" rel="noopener">CUV</a>`
+     + `<a href="${bg(v.en,"KJV")}" target="_blank" rel="noopener">KJV</a>`
+     + (v.hk ? `<a href="${hk(v.hk)}" target="_blank" rel="noopener">香港聖經公會全章</a>` : "");
+  document.getElementById("dlg-f").innerHTML = links;
+  dlg.showModal();
+}
+document.addEventListener("click", e => {
+  const b = e.target.closest(".ref"); if (b) openRef(b.dataset.r);
+});
+dlg.addEventListener("click", e => { if (e.target === dlg) dlg.close(); });
+
+// 參考資料：依出現順序去重
+(function(){
+  const seen = new Set(), ol = document.getElementById("reflist");
+  document.querySelectorAll("main .ref, .hero .ref").forEach(b => {
+    const k = b.dataset.r; if (seen.has(k) || !V[k]) return; seen.add(k);
+    const v = V[k], li = document.createElement("li");
+    li.innerHTML = `<button class="ref" data-r="${k}">${v.zh}</button>`
+      + `<a href="${bg(v.en,BIBLE_VER)}" target="_blank" rel="noopener">Bible Gateway</a>`
+      + (v.hk ? `<a href="${hk(v.hk)}" target="_blank" rel="noopener">全章</a>` : "");
+    ol.appendChild(li);
+  });
+})();
+
+// 進度條與導覽高亮
+const bar = document.getElementById("progress");
+const navLinks = [...document.querySelectorAll("nav.toc a")];
+const secs = navLinks.map(a => document.querySelector(a.getAttribute("href")));
+function onScroll(){
+  const h = document.documentElement, max = h.scrollHeight - h.clientHeight;
+  bar.style.width = (max > 0 ? h.scrollTop / max * 100 : 0) + "%";
+  let cur = -1;
+  secs.forEach((s,i) => { if (s && s.getBoundingClientRect().top < 120) cur = i; });
+  navLinks.forEach((a,i) => a.classList.toggle("on", i === cur));
+  if (cur >= 0) { const a = navLinks[cur], nav = a.parentElement;
+    if (a.offsetLeft < nav.scrollLeft || a.offsetLeft + a.offsetWidth > nav.scrollLeft + nav.clientWidth)
+      nav.scrollLeft = a.offsetLeft - 20; }
+}
+addEventListener("scroll", onScroll, {passive:true}); onScroll();
+
+// 捲動淡入
+if (matchMedia("(prefers-reduced-motion: reduce)").matches || !("IntersectionObserver" in window)) {
+  document.querySelectorAll(".fade").forEach(el => el.classList.add("in"));
+} else {
+  const io = new IntersectionObserver(es => es.forEach(e => { if (e.isIntersecting){ e.target.classList.add("in"); io.unobserve(e.target);} }), {threshold:.06});
+  document.querySelectorAll(".fade").forEach(el => io.observe(el));
+}
+addEventListener("beforeprint", () => document.querySelectorAll(".fade").forEach(el => el.classList.add("in")));
+</script>
+</body>
+</html>
