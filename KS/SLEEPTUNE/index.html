@@ -1,0 +1,983 @@
+<!DOCTYPE html>
+<html lang="zh-Hant-TW">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#2455c7">
+<title>睡前聽音樂，真的睡更好？｜共好小學堂</title>
+<meta name="description" content="睡前聽音樂能幫助入睡嗎？從 Cochrane 回顧看懂「自覺睡得比較好」和「儀器量到睡得比較好」的差別，再談為什麼固定作息才是地基，附一週睡眠規律小算盤、選曲小幫手與耳機音量安全界線。">
+<link rel="canonical" href="https://www.gungho.idv.tw/KS/SLEEPTUNE/">
+<meta property="og:type" content="article">
+<meta property="og:title" content="睡前聽音樂，真的睡更好？｜共好小學堂">
+<meta property="og:description" content="音樂可能讓人「覺得」睡得比較好，儀器量到的證據還不夠；固定起床時間才是地基。附睡眠規律小算盤與選曲小幫手。">
+<meta property="og:url" content="https://www.gungho.idv.tw/KS/SLEEPTUNE/">
+<meta property="og:site_name" content="共好小學堂">
+<meta property="og:locale" content="zh_TW">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 120 130'%3E%3Cpath d='M60 30 C44 10 22 14 20 26 C34 36 50 36 60 30Z' fill='%235ad6a4' stroke='%231f2a44' stroke-width='3'/%3E%3Cpath d='M60 24 C74 4 98 8 100 20 C86 32 70 32 60 24Z' fill='%237ee3b8' stroke='%231f2a44' stroke-width='3'/%3E%3Cellipse cx='60' cy='88' rx='40' ry='38' fill='%237ee3b8' stroke='%231f2a44' stroke-width='3.5'/%3E%3Ccircle cx='46' cy='84' r='5' fill='%231f2a44'/%3E%3Ccircle cx='74' cy='84' r='5' fill='%231f2a44'/%3E%3Cpath d='M52 98 Q60 106 68 98' stroke='%231f2a44' stroke-width='3' fill='none'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Huninn&family=Noto+Sans+TC:wght@400;500;700;900&display=swap" rel="stylesheet">
+<style>
+:root{
+  --blue:#2455c7; --blue-d:#173a8f; --blue-l:#e6eeff;
+  --sun:#ffc93c;  --sun-l:#fff5d6;
+  --coral:#ff6b6b; --coral-l:#ffe5e5;
+  --mint:#2bb88a; --mint-l:#dcf7ec;
+  --grape:#8a5cf6; --grape-l:#efe8ff;
+  --sky:#38b6ff;  --sky-l:#e0f4ff;
+  --orange:#ff9f43; --orange-l:#fff0e0;
+  --ink:#1f2a44; --ink-2:#4a5674; --line:#e3e8f3; --bg:#fffdf7;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;font-family:"Noto Sans TC",system-ui,sans-serif;font-size:17px;line-height:1.85;color:var(--ink);background:var(--bg)}
+h1,h2,h3,h4,.rd{font-family:"Huninn","Noto Sans TC",sans-serif;font-weight:400}
+a{color:var(--blue)}
+img,svg{max-width:100%}
+.wrap{max-width:1080px;margin:0 auto;padding:0 24px}
+.hl{background:linear-gradient(transparent 58%,var(--sun) 58%);padding:0 2px}
+.nw{white-space:nowrap}
+
+/* top bar */
+.topbar{position:sticky;top:0;z-index:50;background:rgba(255,253,247,.94);backdrop-filter:blur(6px);border-bottom:3px solid var(--ink)}
+.topbar .wrap{display:flex;align-items:center;gap:14px;height:64px}
+.brand{display:flex;align-items:center;gap:8px;text-decoration:none;color:var(--ink)}
+.brand svg{width:38px;height:42px}
+.brand b{font-family:Huninn,sans-serif;font-weight:400;font-size:20px;line-height:1.1;display:block}
+.brand small{font-size:10px;letter-spacing:.12em;color:var(--ink-2);display:block}
+.tnav{margin-left:auto;display:flex;gap:6px;align-items:center;flex-wrap:nowrap;overflow:hidden}
+.tnav a{font-size:14px;text-decoration:none;color:var(--ink);padding:4px 11px;border:2px solid var(--ink);border-radius:999px;background:#fff;white-space:nowrap}
+.tnav a:hover{background:var(--sun-l)}
+.tnav a.home{background:var(--blue);color:#fff}
+
+/* hero */
+.hero{position:relative;overflow:hidden;background:var(--blue-l);padding:56px 0 96px}
+.hero .c{position:absolute;border-radius:50%;opacity:.55}
+.hero .c1{width:320px;height:320px;background:var(--sun-l);top:-90px;right:-60px}
+.hero .c2{width:220px;height:220px;background:var(--mint-l);bottom:-40px;left:-60px}
+.hero .c3{width:140px;height:140px;background:var(--coral-l);top:40px;left:42%}
+.hero .wrap{position:relative;display:grid;grid-template-columns:1.1fr .9fr;gap:30px;align-items:center}
+.hero .wrap>*{min-width:0}
+.tag{display:inline-block;background:#fff;border:2px solid var(--ink);border-radius:999px;padding:2px 14px;font-size:15px;font-weight:700;box-shadow:0 3px 0 var(--ink)}
+.hero h1{font-size:46px;line-height:1.3;margin:18px 0 12px}
+.hero p.lead{font-size:19px;color:var(--ink-2);margin:0 0 22px}
+.btn{display:inline-block;text-decoration:none;font-weight:700;border:3px solid var(--ink);border-radius:16px;padding:10px 20px;margin:4px 8px 4px 0;box-shadow:0 4px 0 var(--ink);color:var(--ink);background:#fff;transition:transform .15s}
+.btn:hover{transform:translateY(-2px)}
+.btn.pri{background:var(--sun)}
+.heroart{position:relative}
+.heroart svg.main{width:100%;height:auto;display:block}
+.bubble{position:relative;background:#fff;border:3px solid var(--ink);border-radius:18px;padding:10px 14px;font-family:Huninn,sans-serif;font-size:16px;line-height:1.55;box-shadow:0 4px 0 var(--ink)}
+.heroart .bubble{position:absolute;top:0;left:4%;max-width:62%}
+.heroart .bubble:after{content:"";position:absolute;bottom:-14px;left:40px;border:12px solid transparent;border-top-color:var(--ink);border-bottom:0}
+.wave{position:absolute;left:0;right:0;bottom:-1px;width:100%;height:60px;display:block}
+.float{animation:float 4s ease-in-out infinite}
+.float.d2{animation-delay:1.2s}.float.d3{animation-delay:2.2s}
+@keyframes float{0%,100%{transform:translateY(0)}50%{transform:translateY(-8px)}}
+@media (prefers-reduced-motion:reduce){.float{animation:none}html{scroll-behavior:auto}}
+
+/* sections */
+section.sec{padding:64px 0;position:relative}
+section.alt-blue{background:linear-gradient(180deg,#fff,var(--blue-l))}
+section.alt-coral{background:linear-gradient(180deg,#fff,var(--coral-l))}
+section.alt-orange{background:linear-gradient(180deg,#fff,var(--orange-l))}
+section.alt-mint{background:linear-gradient(180deg,#fff,var(--mint-l))}
+section.alt-sky{background:linear-gradient(180deg,#fff,var(--sky-l))}
+section.alt-sun{background:linear-gradient(180deg,#fff,var(--sun-l))}
+section.alt-grape{background:linear-gradient(180deg,#fff,var(--grape-l))}
+.sh{display:flex;align-items:center;gap:16px;margin-bottom:24px}
+.num{flex:none;width:58px;height:58px;border:3px solid var(--ink);border-radius:16px;display:grid;place-items:center;font-family:Huninn,sans-serif;font-size:28px;color:#fff;transform:rotate(-6deg);box-shadow:0 4px 0 var(--ink)}
+.eyebrow{font-size:13px;letter-spacing:.18em;color:var(--ink-2);font-weight:700;text-transform:uppercase}
+.sh h2{font-size:32px;line-height:1.3;margin:0}
+.card{background:#fff;border:3px solid var(--ink);border-radius:22px;padding:22px 24px;box-shadow:0 5px 0 var(--ink);min-width:0}
+.grid2{display:grid;grid-template-columns:1fr 1fr;gap:20px}
+.grid3{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+.grid2>*,.grid3>*{min-width:0}
+.dash{border:0;border-top:3px dashed var(--line);margin:28px 0}
+.note{font-size:14.5px;color:var(--ink-2)}
+.src{display:inline-block;font-size:12.5px;line-height:1.4;text-decoration:none;background:var(--blue-l);color:var(--blue-d);border:1.5px solid var(--blue);border-radius:999px;padding:0 8px;margin:0 2px;vertical-align:2px;white-space:nowrap}
+.src:hover{background:var(--sun-l)}
+
+/* talk */
+.talk{display:flex;gap:16px;align-items:flex-start;margin:14px 0}
+.talk svg{flex:none;width:78px;height:84px}
+.talk .bubble{flex:1;min-width:0}
+.talk .bubble:before{content:"";position:absolute;left:-14px;top:24px;border:10px solid transparent;border-right-color:var(--ink);border-left:0}
+.talk.r{flex-direction:row-reverse}
+.talk.r .bubble:before{left:auto;right:-14px;border-right:0;border-left:10px solid var(--ink);border-top:10px solid transparent;border-bottom:10px solid transparent}
+.warnline{background:var(--coral-l);border-left:6px solid var(--coral);border-radius:12px;padding:10px 14px;margin-top:12px;font-weight:500}
+
+/* mechanism cards */
+.mech{position:relative;padding-top:34px}
+.mech .badge{position:absolute;top:-16px;left:18px;background:var(--sun);border:3px solid var(--ink);border-radius:999px;padding:2px 14px;font-family:Huninn,sans-serif;box-shadow:0 3px 0 var(--ink)}
+.mech .icon{width:100px;height:100px;display:block;margin:0 auto 6px}
+.mech h3{margin:4px 0 6px;font-size:21px;text-align:center}
+.mech p{margin:0 0 10px}
+.mech .bt{font-weight:700;border-top:2px dashed var(--line);padding-top:10px;margin:0}
+
+/* story */
+.story{background:var(--grape-l);border:3px solid var(--grape);border-radius:22px;padding:22px 24px;display:grid;grid-template-columns:110px 1fr;gap:18px;align-items:start}
+.story>*{min-width:0}
+.story svg{width:110px;height:auto}
+.story h3{margin:0 0 6px;color:#5b34c9;font-size:22px}
+.story ul{margin:6px 0 0;padding-left:1.2em}
+.limit{background:#fff;border:2px dashed var(--grape);border-radius:14px;padding:10px 14px;margin-top:12px;font-size:15.5px}
+
+/* big numbers */
+.bign{text-align:center}
+.bign .n{font-family:Huninn,sans-serif;font-size:44px;line-height:1.1;color:var(--blue-d)}
+.bign .n small{font-size:20px}
+.bign .lab{font-weight:700;margin:6px 0}
+.bign p{text-align:left;font-size:15.5px;margin:6px 0 0}
+
+/* calculator */
+.calc{display:grid;grid-template-columns:1fr 1.15fr;gap:22px}
+.calc>*{min-width:0}
+.calc label{display:block;font-weight:700;margin-top:12px}
+.calc input[type=range]{width:100%;accent-color:var(--orange)}
+.calc .val{font-family:Huninn,sans-serif;font-size:20px;color:var(--orange)}
+.barrow{margin:12px 0}
+.barrow .bl{display:flex;justify-content:space-between;gap:10px;font-size:15px;font-weight:500}
+.barrow .bt2{height:22px;border:2.5px solid var(--ink);border-radius:999px;background:#fff;overflow:hidden;margin-top:4px}
+.barrow .bf{height:100%;border-radius:999px;transition:width .35s}
+.result{background:var(--orange-l);border:3px solid var(--ink);border-radius:18px;padding:12px 16px;margin-top:12px;font-weight:500}
+.demo{display:inline-block;background:var(--sun-l);border:2px solid var(--ink);border-radius:8px;font-size:13px;padding:0 8px;font-weight:700}
+
+/* tabs */
+.tabs{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:16px}
+.tabs button{font:inherit;font-size:15.5px;font-weight:700;border:3px solid var(--ink);background:#fff;border-radius:14px;padding:6px 14px;cursor:pointer;box-shadow:0 3px 0 var(--ink);color:var(--ink)}
+.tabs button[aria-selected=true]{background:var(--mint);color:#fff}
+.tabpanel{display:none}
+.tabpanel.on{display:block}
+.dtable{display:grid;grid-template-columns:130px 1fr;border:2.5px solid var(--ink);border-radius:16px;overflow:hidden;margin:10px 0}
+.dtable>div{padding:8px 12px;border-bottom:1.5px solid var(--line);min-width:0}
+.dtable>div:nth-child(odd){background:var(--mint-l);font-weight:700}
+.dtable>div:nth-last-child(-n+2){border-bottom:0}
+.lv{display:inline-block;font-size:13px;font-weight:700;border-radius:999px;padding:0 10px;border:2px solid var(--ink);margin-right:6px}
+.lv.vitro{background:var(--sky-l)}.lv.small{background:var(--sun-l)}.lv.rct{background:var(--mint-l)}.lv.sr{background:var(--grape-l)}.lv.news{background:var(--coral-l)}
+
+/* ladder */
+.ladder{display:flex;flex-direction:column;gap:8px}
+.step{display:grid;grid-template-columns:44px 1fr;gap:12px;align-items:center;border:3px solid var(--ink);border-radius:16px;padding:8px 14px;background:#fff}
+.step>*{min-width:0}
+.step .sn{width:40px;height:40px;border-radius:50%;border:3px solid var(--ink);display:grid;place-items:center;font-family:Huninn,sans-serif;font-size:18px}
+.step b{display:block}
+.step span{font-size:15px;color:var(--ink-2)}
+.step.here{box-shadow:6px 6px 0 var(--sun)}
+
+/* can vs cannot */
+.cvs{display:grid;grid-template-columns:1fr 1fr;border:3px solid var(--ink);border-radius:22px;overflow:hidden;background:#fff}
+.cvs>div{padding:14px 18px;min-width:0}
+.cvs .hd{font-family:Huninn,sans-serif;font-size:21px;color:#fff;text-align:center}
+.cvs .hd.ok{background:var(--mint)}.cvs .hd.no{background:var(--coral)}
+.cvs .cell{border-top:2px dashed var(--line)}
+.cvs .cell.ok{background:#f6fffb}.cvs .cell.no{background:#fff8f8;border-left:2px solid var(--line)}
+.cvs .hd.no{border-left:2px solid var(--ink)}
+
+/* checklist */
+.ck{display:flex;gap:12px;align-items:flex-start;background:#fff;border:3px solid var(--ink);border-radius:16px;padding:10px 14px;margin:8px 0;cursor:pointer;box-shadow:0 3px 0 var(--ink)}
+.ck input{position:absolute;opacity:0;pointer-events:none}
+.ck .box{flex:none;width:28px;height:28px;border:3px solid var(--ink);border-radius:8px;background:#fff;display:grid;place-items:center;font-weight:900;color:#fff;margin-top:2px}
+.ck input:checked + .box{background:var(--mint)}
+.ck input:checked + .box:after{content:"✓"}
+.ck input:focus-visible + .box{outline:3px solid var(--blue);outline-offset:2px}
+.prog{height:26px;border:3px solid var(--ink);border-radius:999px;background:#fff;overflow:hidden;margin:10px 0 4px}
+.prog i{display:block;height:100%;width:0;background:repeating-linear-gradient(45deg,var(--mint) 0 12px,#5ad6a4 12px 24px);transition:width .3s}
+.cheer{display:none;background:var(--mint-l);border:3px solid var(--mint);border-radius:16px;padding:10px 14px;font-weight:700;margin-top:8px}
+.cheer.on{display:block}
+.groups{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin:12px 0}
+.groups>div{border:3px solid var(--ink);border-radius:16px;padding:10px;text-align:center;background:#fff;min-width:0}
+.groups b{font-family:Huninn,sans-serif;font-size:26px;display:block}
+
+/* quiz */
+.q{margin-bottom:18px}
+.q h3{font-size:19px;margin:0 0 8px}
+.opts{display:grid;gap:8px}
+.opts button{font:inherit;text-align:left;border:3px solid var(--ink);border-radius:14px;background:#fff;padding:8px 14px;cursor:pointer;color:var(--ink)}
+.opts button:hover:not(:disabled){background:var(--sun-l)}
+.opts button.right{background:var(--mint-l);border-color:var(--mint)}
+.opts button.wrong{background:var(--coral-l);border-color:var(--coral)}
+.opts button:disabled{cursor:default}
+.fb{display:none;margin-top:8px;border-radius:12px;padding:8px 12px;font-size:15.5px}
+.fb.on{display:block}
+.fb.ok{background:var(--mint-l)}.fb.ng{background:var(--coral-l)}
+.score{display:none;text-align:center;font-family:Huninn,sans-serif;font-size:22px;background:var(--sun);border:3px solid var(--ink);border-radius:18px;padding:12px;box-shadow:0 4px 0 var(--ink)}
+.score.on{display:block}
+
+/* refs */
+.refs ol{padding-left:1.4em;margin:0}
+.refs li{margin-bottom:12px;font-size:15.5px;line-height:1.7;scroll-margin-top:80px}
+.refs li:target{background:var(--sun-l);border-radius:8px}
+.refs .one{display:block;color:var(--ink-2);font-size:14.5px}
+
+/* disclaimer */
+.disc{background:var(--coral);border:4px solid var(--ink);border-radius:24px;padding:8px;box-shadow:0 6px 0 var(--ink)}
+.disc .in{border:3px dashed #fff;border-radius:18px;padding:18px 22px;color:#fff}
+.disc h2{margin:0 0 10px;font-size:26px}
+.disc .first{background:#fff;color:#d62828;font-weight:900;border-radius:10px;padding:8px 12px;margin-bottom:10px}
+.disc ul{margin:0;padding-left:1.2em}
+.disc li{margin:4px 0}
+.disc a{color:#fff}
+
+/* footer */
+footer{background:var(--blue-d);color:#fff;padding:44px 0 30px;text-align:center}
+footer .trio{display:flex;justify-content:center;gap:18px;margin-bottom:10px}
+footer .trio svg{width:74px;height:80px}
+footer .gold{font-family:Huninn,sans-serif;font-size:22px;margin:6px 0}
+footer .slogan{display:inline-block;background:var(--sun);color:var(--ink);font-weight:700;border-radius:999px;padding:4px 16px;margin:10px 0}
+footer a{color:#fff}
+footer small{display:block;opacity:.85;margin-top:10px}
+#toTop{position:fixed;right:18px;bottom:18px;width:52px;height:52px;border-radius:50%;border:3px solid var(--ink);background:var(--sun);font-size:24px;font-weight:900;cursor:pointer;box-shadow:0 4px 0 var(--ink);display:none;z-index:60;color:var(--ink)}
+#toTop.on{display:block}
+
+@media (max-width:820px){
+  .wrap{padding:0 16px}
+  .tnav a:not(.home){display:none}
+  .brand b{font-size:17px}
+  .hero{padding:34px 0 80px}
+  .hero .wrap{grid-template-columns:1fr}
+  .hero h1{font-size:33px}
+  .grid2,.grid3,.calc,.story{grid-template-columns:1fr}
+  .story svg{width:90px}
+  .sh h2{font-size:25px}
+  .num{width:48px;height:48px;font-size:23px}
+  .dtable{grid-template-columns:1fr}
+  .dtable>div:nth-child(odd){border-bottom:0}
+  .groups{grid-template-columns:1fr 1fr}
+  .cvs{grid-template-columns:1fr 1fr}
+  .cvs>div{padding:10px 10px;font-size:15px}
+  .talk svg{width:58px;height:64px}
+  .bign .n{font-size:36px}
+}
+
+/* SLEEPTUNE extra */
+.hero{background:linear-gradient(180deg,#e6eeff,#efe8ff)}
+.sleepcalc{display:grid;grid-template-columns:1.05fr 1fr;gap:22px}
+.sleepcalc>*{min-width:0}
+.wkrow{display:grid;grid-template-columns:62px 1fr 1fr;gap:8px;align-items:center;margin:6px 0}
+.wkrow>*{min-width:0}
+.wkrow b{font-family:Huninn,sans-serif;font-weight:400;font-size:17px}
+.wkrow.we b{color:var(--coral)}
+.wkrow input{width:100%;font:inherit;font-size:16px;border:2.5px solid var(--ink);border-radius:10px;padding:4px 6px;background:#fff;color:var(--ink);min-width:0}
+.wkhead{display:grid;grid-template-columns:62px 1fr 1fr;gap:8px;font-size:14px;font-weight:700;color:var(--ink-2)}
+.smallbtn{font:inherit;font-size:15px;font-weight:700;border:3px solid var(--ink);border-radius:12px;background:#fff;padding:4px 12px;margin:8px 6px 0 0;cursor:pointer;box-shadow:0 3px 0 var(--ink);color:var(--ink)}
+.smallbtn.pri{background:var(--sun)}
+.stats{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin:0 0 12px}
+.stats>div{border:2.5px solid var(--ink);border-radius:14px;padding:8px 10px;background:#fff;min-width:0}
+.stats .k{font-size:13.5px;color:var(--ink-2);font-weight:700;display:block}
+.stats .v{font-family:Huninn,sans-serif;font-size:23px;color:var(--grape);line-height:1.3}
+.tline{position:relative;border:2.5px solid var(--ink);border-radius:14px;background:#fff;padding:10px 10px 4px}
+.tline .lane{position:relative;height:18px;margin:5px 0 5px 34px;background:repeating-linear-gradient(90deg,#f2f4fa 0 1px,transparent 1px 12.5%)}
+.tline .lane span.d{position:absolute;left:-34px;top:-3px;font-size:12.5px;font-weight:700;color:var(--ink-2);width:30px}
+.tline .lane i{position:absolute;top:0;height:100%;border-radius:999px;background:var(--grape);border:2px solid var(--ink)}
+.tline .lane.we i{background:var(--coral)}
+.tline .axis{display:flex;justify-content:space-between;margin-left:34px;font-size:11.5px;color:var(--ink-2)}
+.verdict{background:var(--grape-l);border:3px solid var(--ink);border-radius:18px;padding:12px 16px;margin-top:12px;font-weight:500}
+.pick{border:3px solid var(--ink);border-radius:16px;padding:10px 14px;margin:10px 0;background:#fff}
+.pick legend{font-weight:700;padding:0 6px}
+.pick label{display:inline-flex;align-items:center;gap:6px;margin:4px 14px 4px 0;cursor:pointer}
+.pick input{accent-color:var(--grape);width:18px;height:18px}
+.tips{list-style:none;padding:0;margin:0}
+.tips li{border-left:6px solid var(--mint);background:#f6fffb;border-radius:10px;padding:8px 12px;margin:8px 0}
+.tips li.w{border-left-color:var(--coral);background:#fff8f8}
+.cmp{display:grid;grid-template-columns:150px 1fr 1fr;border:3px solid var(--ink);border-radius:20px;overflow:hidden;background:#fff}
+.cmp>div{padding:10px 14px;border-top:2px dashed var(--line);min-width:0}
+.cmp .h{font-family:Huninn,sans-serif;font-size:19px;color:#fff;border-top:0;text-align:center}
+.cmp .h.a{background:var(--sky)}.cmp .h.b{background:var(--grape)}.cmp .h.z{background:var(--ink)}
+.cmp .rh{font-weight:700;background:var(--sun-l)}
+.timeline{list-style:none;margin:0;padding:0;position:relative}
+.timeline:before{content:"";position:absolute;left:21px;top:10px;bottom:10px;border-left:4px dotted var(--mint)}
+.timeline li{position:relative;padding:0 0 16px 64px}
+.timeline .dot{position:absolute;left:0;top:0;width:46px;height:46px;border-radius:50%;border:3px solid var(--ink);background:var(--mint-l);display:grid;place-items:center;font-family:Huninn,sans-serif;font-size:19px}
+.timeline b{font-size:18px}
+.rel{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
+.rel>a{display:block;text-decoration:none;color:var(--ink);border:3px solid var(--ink);border-radius:16px;padding:10px 14px;background:#fff;box-shadow:0 3px 0 var(--ink);min-width:0}
+.rel>a b{font-family:Huninn,sans-serif;font-weight:400;font-size:18px;display:block}
+.rel>a span{font-size:14.5px;color:var(--ink-2)}
+@media (max-width:820px){
+  .sleepcalc{grid-template-columns:1fr}
+  .wkrow,.wkhead{grid-template-columns:46px 1fr 1fr;gap:6px}
+  .wkrow input{font-size:15px;padding:4px 3px}
+  .stats .v{font-size:20px}
+  .cmp{grid-template-columns:1fr 1fr}
+  .cmp .rh{grid-column:1/-1;border-top:2px solid var(--ink)}
+  .cmp .h.z{display:none}
+  .rel{grid-template-columns:1fr}
+  .timeline li{padding-left:58px}
+  .heroart .bubble{max-width:72%;font-size:15px}
+}
+</style>
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+<defs>
+<symbol id="sprout" viewBox="0 0 120 130">
+  <path d="M60 52 C60 38 60 30 60 22" stroke="#2bb88a" stroke-width="5" stroke-linecap="round" fill="none"/>
+  <path d="M60 30 C44 10 22 14 20 26 C34 36 50 36 60 30Z" fill="#5ad6a4" stroke="#1f2a44" stroke-width="3"/>
+  <path d="M60 24 C74 4 98 8 100 20 C86 32 70 32 60 24Z" fill="#7ee3b8" stroke="#1f2a44" stroke-width="3"/>
+  <ellipse cx="60" cy="88" rx="40" ry="38" fill="#7ee3b8" stroke="#1f2a44" stroke-width="3.5"/>
+  <circle cx="46" cy="84" r="5" fill="#1f2a44"/><circle cx="74" cy="84" r="5" fill="#1f2a44"/>
+  <circle cx="47.5" cy="82.5" r="1.6" fill="#fff"/><circle cx="75.5" cy="82.5" r="1.6" fill="#fff"/>
+  <ellipse cx="36" cy="96" rx="7" ry="4" fill="#ff9aa2" opacity=".8"/><ellipse cx="84" cy="96" rx="7" ry="4" fill="#ff9aa2" opacity=".8"/>
+  <path d="M52 98 Q60 106 68 98" stroke="#1f2a44" stroke-width="3" fill="none" stroke-linecap="round"/>
+</symbol>
+<symbol id="bird" viewBox="0 0 120 110">
+  <path d="M22 60 L6 50 L14 66Z" fill="#2455c7" stroke="#1f2a44" stroke-width="3" stroke-linejoin="round"/>
+  <ellipse cx="60" cy="60" rx="42" ry="38" fill="#38b6ff" stroke="#1f2a44" stroke-width="3.5"/>
+  <ellipse cx="64" cy="72" rx="26" ry="20" fill="#e0f4ff"/>
+  <path d="M40 58 C30 70 34 84 50 82 C52 72 50 64 40 58Z" fill="#2455c7" stroke="#1f2a44" stroke-width="3" stroke-linejoin="round"/>
+  <path d="M52 24 C50 12 62 10 64 22" fill="#2455c7" stroke="#1f2a44" stroke-width="3"/>
+  <circle cx="74" cy="50" r="5.5" fill="#1f2a44"/><circle cx="75.6" cy="48.4" r="1.8" fill="#fff"/>
+  <path d="M96 54 L112 60 L96 66Z" fill="#ffb020" stroke="#1f2a44" stroke-width="3" stroke-linejoin="round"/>
+  <ellipse cx="82" cy="64" rx="6" ry="3.5" fill="#ff9aa2" opacity=".8"/>
+  <path d="M52 98 v8 M68 98 v8" stroke="#ff9f43" stroke-width="4" stroke-linecap="round"/>
+</symbol>
+<symbol id="star" viewBox="0 0 120 120">
+  <path d="M60 8 L74 42 L110 44 L82 66 L92 102 L60 82 L28 102 L38 66 L10 44 L46 42Z" fill="#ffc93c" stroke="#1f2a44" stroke-width="3.5" stroke-linejoin="round"/>
+  <circle cx="50" cy="56" r="4.5" fill="#1f2a44"/><circle cx="70" cy="56" r="4.5" fill="#1f2a44"/>
+  <circle cx="51.2" cy="54.8" r="1.4" fill="#fff"/><circle cx="71.2" cy="54.8" r="1.4" fill="#fff"/>
+  <path d="M53 66 Q60 72 67 66" stroke="#1f2a44" stroke-width="3" fill="none" stroke-linecap="round"/>
+  <ellipse cx="42" cy="64" rx="5" ry="3" fill="#ff9aa2" opacity=".8"/><ellipse cx="78" cy="64" rx="5" ry="3" fill="#ff9aa2" opacity=".8"/>
+</symbol>
+<!-- 月亮時鐘 -->
+<symbol id="moonclock" viewBox="0 0 120 120">
+  <path d="M70 10 C40 14 18 38 18 66 C18 94 42 112 70 110 C52 100 42 82 42 62 C42 40 52 22 70 10Z" fill="#ffc93c" stroke="#1f2a44" stroke-width="3.5" stroke-linejoin="round"/>
+  <circle cx="80" cy="70" r="30" fill="#fff" stroke="#1f2a44" stroke-width="3.5"/>
+  <path d="M80 50 V70 L94 78" stroke="#1f2a44" stroke-width="4" stroke-linecap="round" fill="none"/>
+  <circle cx="80" cy="70" r="3.5" fill="#ff6b6b"/>
+  <circle cx="30" cy="62" r="3.5" fill="#1f2a44"/><circle cx="31" cy="61" r="1.1" fill="#fff"/>
+  <ellipse cx="30" cy="74" rx="5" ry="3" fill="#ff9aa2" opacity=".8"/>
+  <path d="M26 84 Q32 89 38 84" stroke="#1f2a44" stroke-width="3" fill="none" stroke-linecap="round"/>
+</symbol>
+<!-- 音符角色 -->
+<symbol id="note" viewBox="0 0 100 120">
+  <path d="M58 20 V80" stroke="#1f2a44" stroke-width="6" stroke-linecap="round"/>
+  <path d="M58 20 C72 22 86 30 86 46 C80 38 70 36 58 38Z" fill="#8a5cf6" stroke="#1f2a44" stroke-width="3" stroke-linejoin="round"/>
+  <ellipse cx="40" cy="84" rx="24" ry="20" fill="#8a5cf6" stroke="#1f2a44" stroke-width="3.5"/>
+  <circle cx="32" cy="82" r="3.8" fill="#1f2a44"/><circle cx="48" cy="82" r="3.8" fill="#1f2a44"/>
+  <circle cx="33" cy="81" r="1.2" fill="#fff"/><circle cx="49" cy="81" r="1.2" fill="#fff"/>
+  <ellipse cx="26" cy="91" rx="4.5" ry="2.8" fill="#ff9aa2" opacity=".8"/><ellipse cx="54" cy="91" rx="4.5" ry="2.8" fill="#ff9aa2" opacity=".8"/>
+  <path d="M35 92 Q40 96 45 92" stroke="#fff" stroke-width="2.6" fill="none" stroke-linecap="round"/>
+</symbol>
+<!-- 耳機 -->
+<symbol id="phones" viewBox="0 0 120 120">
+  <circle cx="60" cy="60" r="56" fill="#ffe5e5"/>
+  <path d="M28 70 V58 C28 38 44 24 60 24 C76 24 92 38 92 58 V70" fill="none" stroke="#1f2a44" stroke-width="5" stroke-linecap="round"/>
+  <rect x="18" y="62" width="20" height="32" rx="8" fill="#ff6b6b" stroke="#1f2a44" stroke-width="3.5"/>
+  <rect x="82" y="62" width="20" height="32" rx="8" fill="#ff6b6b" stroke="#1f2a44" stroke-width="3.5"/>
+  <path d="M52 76 q4 -6 8 0 q4 6 8 0" stroke="#ff6b6b" stroke-width="3" fill="none" stroke-linecap="round"/>
+</symbol>
+<!-- 喇叭加定時 -->
+<symbol id="speaker" viewBox="0 0 120 120">
+  <circle cx="60" cy="60" r="56" fill="#dcf7ec"/>
+  <rect x="26" y="34" width="44" height="58" rx="10" fill="#fff" stroke="#1f2a44" stroke-width="3.5"/>
+  <circle cx="48" cy="72" r="11" fill="#2bb88a" stroke="#1f2a44" stroke-width="3"/>
+  <circle cx="48" cy="46" r="5" fill="#2bb88a" stroke="#1f2a44" stroke-width="2.5"/>
+  <circle cx="88" cy="40" r="15" fill="#fff5d6" stroke="#1f2a44" stroke-width="3"/>
+  <path d="M88 31 V40 L95 44" stroke="#1f2a44" stroke-width="3" fill="none" stroke-linecap="round"/>
+  <path d="M78 70 q6 6 0 12 M86 64 q12 12 0 24" stroke="#2bb88a" stroke-width="3.5" fill="none" stroke-linecap="round"/>
+</symbol>
+<!-- 一週月曆 -->
+<symbol id="week" viewBox="0 0 120 120">
+  <circle cx="60" cy="60" r="56" fill="#efe8ff"/>
+  <rect x="22" y="28" width="76" height="66" rx="10" fill="#fff" stroke="#1f2a44" stroke-width="3.5"/>
+  <path d="M22 44 H98" stroke="#1f2a44" stroke-width="3"/>
+  <path d="M40 22 v12 M80 22 v12" stroke="#1f2a44" stroke-width="4" stroke-linecap="round"/>
+  <path d="M32 58 h10 M48 58 h10 M64 58 h10 M80 58 h8 M32 72 h10 M48 72 h10 M64 72 h10" stroke="#8a5cf6" stroke-width="6" stroke-linecap="round"/>
+  <path d="M80 72 h8 M32 84 h10" stroke="#ff6b6b" stroke-width="6" stroke-linecap="round"/>
+</symbol>
+<!-- 儀器 vs 問卷 -->
+<symbol id="meter" viewBox="0 0 120 120">
+  <circle cx="60" cy="60" r="56" fill="#e0f4ff"/>
+  <rect x="18" y="36" width="40" height="52" rx="6" fill="#fff" stroke="#1f2a44" stroke-width="3.2"/>
+  <path d="M26 50 h24 M26 60 h24 M26 70 h16" stroke="#38b6ff" stroke-width="3.5" stroke-linecap="round"/>
+  <rect x="66" y="48" width="38" height="28" rx="10" fill="#38b6ff" stroke="#1f2a44" stroke-width="3.2"/>
+  <path d="M72 62 h6 l4 -8 l5 16 l4 -8 h7" stroke="#fff" stroke-width="3" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+</symbol>
+</defs>
+</svg>
+
+<header class="topbar">
+  <div class="wrap">
+    <a class="brand" href="../index.html" aria-label="回共好小學堂首頁">
+      <svg aria-hidden="true"><use href="#sprout"/></svg>
+      <span><b>共好小學堂</b><small>GROW &amp; LEARN TOGETHER</small></span>
+    </a>
+    <nav class="tnav" aria-label="章節">
+      <a href="#s1">規律作息</a>
+      <a href="#calc">小算盤</a>
+      <a href="#s3">音樂研究</a>
+      <a href="#s4">主觀客觀</a>
+      <a href="#s6">怎麼聽</a>
+      <a href="#quiz">小測驗</a>
+      <a class="home" href="../index.html">← 回小學堂</a>
+    </nav>
+  </div>
+</header>
+
+<section class="hero" id="top">
+  <span class="c c1"></span><span class="c c2"></span><span class="c c3"></span>
+  <div class="wrap">
+    <div>
+      <span class="tag">✦ 睡眠情緒小知識</span>
+      <h1>睡前<span class="hl nw">聽音樂，</span>真的<span class="hl nw">睡更好？</span></h1>
+      <p class="lead">很多人睡前會放一首輕音樂。研究怎麼說？音樂可能讓人「覺得」睡得比較好，但儀器量到的證據還不夠；而比音樂更根本的，是每天差不多時間上床、起床。我們一起把數字看清楚。</p>
+      <a class="btn pri" href="#s0">開始認識 →</a>
+      <a class="btn" href="#calc">直接算睡眠規律</a>
+    </div>
+    <div class="heroart">
+      <div class="bubble">規律是地基，<br>音樂是小幫手！</div>
+      <svg class="main" viewBox="0 0 440 340" role="img" aria-label="小芽、藍鳥、星星和月亮時鐘、音符、喇叭在一起">
+        <ellipse cx="220" cy="300" rx="200" ry="30" fill="#dcf7ec"/>
+        <g class="float"><use href="#note" x="24" y="110" width="64" height="78"/></g>
+        <g class="float d2"><use href="#moonclock" x="330" y="70" width="96" height="96"/></g>
+        <use href="#speaker" x="170" y="150" width="120" height="120"/>
+        <use href="#sprout" x="60" y="190" width="100" height="108"/>
+        <use href="#bird" x="290" y="200" width="100" height="92"/>
+        <g class="float d3"><use href="#star" x="250" y="110" width="56" height="56"/></g>
+      </svg>
+    </div>
+  </div>
+  <svg class="wave" viewBox="0 0 1440 60" preserveAspectRatio="none" aria-hidden="true"><path d="M0 30 C240 60 480 0 720 30 S1200 60 1440 30 V60 H0Z" fill="#fffdf7"/></svg>
+</section>
+
+<section class="sec" id="s0">
+  <div class="wrap">
+    <div class="sh"><div class="num" style="background:var(--blue)">★</div><div><div class="eyebrow">Key points</div><h2>先說重點</h2></div></div>
+    <div class="talk">
+      <svg aria-hidden="true"><use href="#sprout"/></svg>
+      <div class="bubble">美國國家睡眠基金會（National Sleep Foundation）找了一群睡眠與生理時鐘專家，整理 63 篇文獻後投票，一致同意：<b>每天上床、起床的時間穩定</b>，對健康、安全和表現都重要。<a class="src" href="#ref1">參考 1</a></div>
+    </div>
+    <div class="talk r">
+      <svg aria-hidden="true"><use href="#bird"/></svg>
+      <div class="bubble">Cochrane 回顧納入 13 個隨機試驗、1,007 位有失眠困擾的成人。每天聽 25–60 分鐘預錄音樂的人，睡眠品質問卷（PSQI）平均進步約 2.8 分，證據確定性「中等」。可是用儀器量的 3 個研究，看不出入睡更快或睡更久。<a class="src" href="#ref3">參考 3</a></div>
+    </div>
+    <div class="talk">
+      <svg aria-hidden="true"><use href="#star"/></svg>
+      <div class="bubble">所以順序是：<b>先固定起床時間，再把音樂當睡前「降速儀式」</b>，音量放輕、設定自動關閉。<a class="src" href="#ref8">參考 8</a>
+        <div class="warnline">要分清楚：「自己覺得睡得比較好」≠「深睡變多、睡眠結構改變」。失眠超過三個月，第一線治療是失眠認知行為治療（CBT-I），不是換一張歌單。<a class="src" href="#ref6">參考 6</a></div>
+      </div>
+    </div>
+    <div class="rel" style="margin-top:22px">
+      <a href="../WAKEFOG/"><b>剛起床頭昏昏？</b><span>談起床後的「睡眠慣性」，本頁談的是睡前。</span></a>
+      <a href="../EARLYBIRD/"><b>越老越早起？</b><span>談年齡讓生理時鐘往前移，本頁談作息穩不穩。</span></a>
+      <a href="../LIGHT/"><b>天變短，心情也變暗？</b><span>談光線與季節，本頁只簡單提白天接觸日光。</span></a>
+    </div>
+  </div>
+</section>
+
+<section class="sec alt-grape" id="s1">
+  <div class="wrap">
+    <div class="sh"><div class="num" style="background:var(--grape)">1</div><div><div class="eyebrow">Sleep regularity</div><h2>「固定時間睡」為什麼這麼重要？</h2></div></div>
+    <p>大家常問「要睡幾小時才夠」。近幾年研究者多問了一題：<b>你每天是不是差不多時間睡、差不多時間起？</b>這叫做<b>睡眠規律性</b>（sleep regularity）。身體的生理時鐘靠每天重複的訊號（起床、見光、吃飯）對時；今天一點睡、明天十點睡，就像每天換時區，時鐘一直在追。</p>
+    <div class="grid2" style="margin-top:22px">
+      <div class="card">
+        <svg viewBox="0 0 120 120" style="width:86px;float:right;margin-left:10px" aria-hidden="true"><use href="#week"/></svg>
+        <span class="lv sr">專家共識（含系統性搜尋）</span>
+        <h3 style="margin:8px 0 6px;font-size:21px">2023 睡眠規律共識聲明</h3>
+        <div class="dtable">
+          <div>誰做的</div><div>美國國家睡眠基金會召集的睡眠時間與變異專家小組（睡眠與生理時鐘領域的學者）</div>
+          <div>怎麼做</div><div>在 PubMed 做系統性文獻搜尋，選出 63 篇全文；再用「修正式德菲法」（RAND/UCLA 適當性方法），讓專家獨立投票兩輪，看意見能不能收斂</div>
+          <div>結論</div><div>①每天睡眠時間規律，對<b>健康</b>重要；②對<b>表現</b>（含安全）重要；③平日睡不夠時，週末補眠<b>可能</b>有益</div>
+          <div>證據強弱</div><div>這是專家整理證據後的<b>共識</b>，不是一個新的試驗；它沒有訂出「差幾分鐘以內才算規律」的數字門檻</div>
+        </div>
+        <p class="note" style="margin:0"><a class="src" href="#ref1">參考 1</a></p>
+      </div>
+      <div class="card">
+        <span class="lv small">前瞻性世代研究（觀察性）</span>
+        <h3 style="margin:8px 0 6px;font-size:21px">英國生物資料庫：規律 vs. 死亡風險</h3>
+        <div class="dtable">
+          <div>誰</div><div>60,977 位英國人，平均 62.8 歲，戴手腕加速度計約一週，累積超過一千萬小時資料</div>
+          <div>怎麼量</div><div>算出「睡眠規律指數」（SRI）：比較每天同一時刻，你是不是都處在一樣的睡或醒狀態，越接近 100 越規律；中位數 81</div>
+          <div>追蹤</div><div>平均 6.3 年，期間 1,859 人過世</div>
+          <div>結果</div><div>和最不規律的五分之一相比，其他四組的全死因風險低 20%–48%、癌症死亡低 16%–39%、心血管代謝死亡低 22%–57%（已校正年齡、性別、生活型態與健康狀況）；而且規律性比「睡多久」更能預測死亡風險</div>
+          <div>證據強弱</div><div>觀察性研究只能看到「有關聯」，不能證明「變規律就會活更久」；作息亂可能是生病或輪班的結果</div>
+        </div>
+        <p class="note" style="margin:0"><a class="src" href="#ref2">參考 2</a></p>
+      </div>
+    </div>
+    <div class="talk r" style="margin-top:20px">
+      <svg aria-hidden="true"><use href="#bird"/></svg>
+      <div class="bubble"><b>「低 20%–48%」怎麼讀？</b>研究者把人照規律程度分成五組，最不規律那組當基準。其他組死亡風險的比值（風險比，HR）大約 0.52–0.80，意思是同一段時間裡，死亡的風險大約是最不規律組的五到八成。p 值小於 0.05，代表這樣的差距不太像純粹碰巧。<a class="src" href="#ref2">參考 2</a></div>
+    </div>
+  </div>
+</section>
+
+<section class="sec alt-sun" id="s2">
+  <div class="wrap">
+    <div class="sh"><div class="num" style="background:var(--sun);color:var(--ink)">2</div><div><div class="eyebrow">Try it</div><h2>睡眠規律小算盤：這一週穩不穩？</h2></div></div>
+    <div class="card" id="calc" style="scroll-margin-top:80px">
+      <h3 style="margin:0 0 4px;font-size:23px">🧮 輸入一週的上床與起床時間 <span class="demo">示範工具</span></h3>
+      <p class="note" style="margin:0 0 8px">每一列是「前一晚上床、當天早上起床」。週六、週日早上用紅色標示（也就是週五、週六晚上）。資料只存在你自己的瀏覽器。</p>
+      <div class="sleepcalc">
+        <div>
+          <div class="wkhead"><span>早上</span><span>前晚上床</span><span>起床</span></div>
+          <div id="wkrows"></div>
+          <button type="button" class="smallbtn pri" id="wkSample">填入範例</button>
+          <button type="button" class="smallbtn" id="wkClear">全部清空</button>
+        </div>
+        <div>
+          <div class="stats">
+            <div><span class="k">上床時間起伏（標準差）</span><span class="v" id="stBedSd">—</span></div>
+            <div><span class="k">起床時間起伏（標準差）</span><span class="v" id="stWakeSd">—</span></div>
+            <div><span class="k">平均睡眠時段</span><span class="v" id="stDur">—</span></div>
+            <div><span class="k">週末 vs. 平日 睡眠中點差</span><span class="v" id="stJet">—</span></div>
+          </div>
+          <div class="tline" aria-hidden="true">
+            <div id="lanes"></div>
+            <div class="axis"><span>20:00</span><span>00:00</span><span>04:00</span><span>08:00</span><span>12:00</span></div>
+          </div>
+          <div class="verdict" id="wkOut" aria-live="polite">輸入至少 3 天，就能算出結果。</div>
+        </div>
+      </div>
+      <p class="note" style="margin:10px 0 0"><b>怎麼看：</b>標準差是「每天跟自己平均差多少」的平均概念，數字越小越穩。睡眠中點是上床和起床的正中間；週末中點比平日晚很多，常被叫做「社交時差」。本工具的「30 分鐘、60 分鐘」分段是方便閱讀自訂的，<b>不是醫學診斷標準</b>，共識聲明也沒有訂這種門檻。<a class="src" href="#ref1">參考 1</a></p>
+    </div>
+    <div class="talk" style="margin-top:20px">
+      <svg aria-hidden="true"><use href="#star"/></svg>
+      <div class="bubble">最容易先做到的是<b>固定起床時間</b>，週末也盡量只晚一點點；起床後去窗邊或戶外見光。上床時間等睏了再去，慢慢就會跟著穩下來。</div>
+    </div>
+  </div>
+</section>
+
+<section class="sec alt-coral" id="s3">
+  <div class="wrap">
+    <div class="sh"><div class="num" style="background:var(--coral)">3</div><div><div class="eyebrow">Music studies</div><h2>聽音樂助眠：研究怎麼做、結果多大？</h2></div></div>
+    <p>點下面的頁籤，看每篇研究的「設計、對象、人數、結果、證據強弱」。</p>
+    <div class="tabs" role="tablist" aria-label="音樂與睡眠研究">
+      <button role="tab" id="t1" aria-controls="p1" aria-selected="true">Cochrane 2022</button>
+      <button role="tab" id="t2" aria-controls="p2" aria-selected="false">統合分析 2014</button>
+      <button role="tab" id="t3" aria-controls="p3" aria-selected="false">耳蟲實驗 2021</button>
+    </div>
+    <div class="card">
+      <div class="tabpanel on" role="tabpanel" id="p1" aria-labelledby="t1">
+        <span class="lv sr">系統性回顧＋統合分析</span>
+        <div class="dtable">
+          <div>題目</div><div>聽音樂對失眠成人的效果（2015 年版的更新）</div>
+          <div>納入</div><div>13 個隨機對照試驗，共 1,007 位有失眠症狀的成人；文獻搜尋到 2021 年 12 月</div>
+          <div>怎麼聽</div><div>每天聽預錄音樂 25–60 分鐘，持續 3 天到 3 個月；對照組是不處理或照常照護</div>
+          <div>主要結果</div><div><b>睡眠品質（PSQI）平均差 −2.79 分</b>，95% 信賴區間 −3.86 到 −1.72（10 個研究、708 人）；證據確定性<b>中等</b>。效果大小約等於一個標準差</div>
+          <div>其他結果</div><div>失眠嚴重度：平均差 −6.96，區間 −15.21 到 1.28，跨過 0，<b>看不出明確差別</b>（2 個研究、63 人，極低確定性）。自評的入睡困難、總睡眠時間、睡眠效率可能略改善（各 3 個研究、197 人，<b>低</b>確定性）；自覺夜醒沒有差別</div>
+          <div>儀器量測</div><div>3 個研究（136 人）用客觀方式量入睡時間、總睡眠、睡眠效率和夜醒，音樂<b>可能沒有改善</b>這些指標</div>
+          <div>安全</div><div>沒有任何研究報告不良事件（但多數研究本來就沒仔細設計去找）</div>
+          <div>限制</div><div>音樂沒辦法對受試者保密，所有研究都有「表現偏誤」高風險；部分研究的評估者也知道分組</div>
+        </div>
+        <p class="note" style="margin:0"><a class="src" href="#ref3">參考 3</a></p>
+      </div>
+      <div class="tabpanel" role="tabpanel" id="p2" aria-labelledby="t2" hidden>
+        <span class="lv sr">系統性回顧＋統合分析</span>
+        <div class="dtable">
+          <div>題目</div><div>音樂改善急性與慢性睡眠障礙的睡眠品質（Wang 等，國際護理研究期刊）</div>
+          <div>納入</div><div>10 個隨機對照試驗、557 位成人；音樂以「被動聆聽」方式提供</div>
+          <div>主要結果</div><div><b>標準化平均差（SMD）−0.63</b>，95% 信賴區間 −0.92 到 −0.34，p&lt;0.001</div>
+          <div>值得注意</div><div>各研究結果差異大（異質性高）；用客觀或主觀方式評估的研究之間、追蹤長短不同的研究之間，結果有差別。慢性睡眠問題似乎聽越久效果越累積，作者建議追蹤至少 3 週</div>
+          <div>證據強弱</div><div>比 Cochrane 早 8 年、研究較少，沒有做 GRADE 分級；方向一致，都支持音樂可改善睡眠品質</div>
+        </div>
+        <p class="note" style="margin:0">標題寫「音樂治療」，但納入的是聽預錄音樂，和由音樂治療師帶領的治療不同。<a class="src" href="#ref4">參考 4</a></p>
+      </div>
+      <div class="tabpanel" role="tabpanel" id="p3" aria-labelledby="t3" hidden>
+        <span class="lv rct">問卷調查＋小型隨機實驗</span>
+        <div class="dtable">
+          <div>題目</div><div>睡前音樂、腦中自動重播的旋律（耳蟲）與睡眠</div>
+          <div>研究 1</div><div>問卷調查 199 人（平均 35.9 歲）：常聽音樂的人較常在夜裡被「耳蟲」糾纏，而耳蟲和較差的睡眠品質有關（橫斷研究，只能看關聯）</div>
+          <div>研究 2</div><div>50 位年輕人（平均 21.2 歲）在睡眠實驗室，隨機分配睡前聽流行歌的<b>原唱版</b>或<b>純演奏版</b>。結果純演奏版反而讓夜間耳蟲變多，睡眠多項生理檢查量到的睡眠品質也較差</div>
+          <div>研究 3</div><div>耳蟲出現時，睡眠中前額的慢波活動增加，推測大腦在睡著時還在「複習」旋律</div>
+          <div>證據強弱</div><div>單一實驗室、樣本小、受試者年輕，只用流行歌；不能直接推到長輩常聽的舒緩音樂</div>
+        </div>
+        <p class="note" style="margin:0">啟示：「沒有歌詞」不等於「一定好睡」，朗朗上口、會在腦中重播的旋律可能有反效果。<a class="src" href="#ref5">參考 5</a></p>
+      </div>
+    </div>
+
+    <h3 style="font-size:23px;margin:30px 0 12px">統計數字白話翻譯</h3>
+    <div class="grid3">
+      <div class="card bign">
+        <div class="n">−2.79<small> 分</small></div>
+        <div class="lab">平均差（MD）</div>
+        <p><b>PSQI</b>（匹茲堡睡眠品質指數）總分 0–21，<b>分數越高代表睡得越差</b>。音樂組比對照組平均少 2.79 分，就是自覺睡得比較好。<b>95% 信賴區間</b> −3.86 到 −1.72 是「真正效果大概落在這一段」，整段都在 0 的同一側，表示方向相當確定。<a class="src" href="#ref3">參考 3</a></p>
+      </div>
+      <div class="card bign">
+        <div class="n">−0.63</div>
+        <div class="lab">標準化平均差（SMD）</div>
+        <p>各研究用的量表不同，研究者把差距換算成「幾個標準差」才能合在一起比。習慣上 0.2 算小、0.5 算中、0.8 算大，−0.63 大約是中等效果。但異質性高，表示各研究差很多，這個平均值要保守看待。<a class="src" href="#ref4">參考 4</a></p>
+      </div>
+      <div class="card bign">
+        <div class="n">中等</div>
+        <div class="lab">GRADE 證據確定性</div>
+        <p>GRADE 把證據分成高、中、低、極低四級。「中等」的意思是：真正效果大概接近估計值，但未來研究有可能改變它。這裡被降級，主要因為音樂沒辦法盲化，受試者知道自己在聽音樂，回答問卷時可能受期待影響。<a class="src" href="#ref3">參考 3</a></p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="sec alt-sky" id="s4">
+  <div class="wrap">
+    <div class="sh"><div class="num" style="background:var(--sky)">4</div><div><div class="eyebrow">Subjective vs objective</div><h2>「覺得睡得好」和「量到睡得好」差在哪？</h2></div></div>
+    <div class="grid2" style="align-items:center">
+      <div>
+        <p style="margin-top:0">睡眠研究有兩種尺：一種是<b>主觀</b>的，請你填問卷或睡眠日記，問你多久睡著、半夜醒幾次、睡得滿不滿意；另一種是<b>客觀</b>的，用睡眠多項生理檢查（在睡眠中心量腦波、眼動、肌肉、呼吸）或手腕上的腕動計，直接記錄身體狀態。</p>
+        <p>兩把尺量到的不一定一樣。失眠的人常常覺得自己整晚沒睡，儀器卻記到睡了一段時間；反過來也有人覺得還好，儀器卻看到很多片段清醒。兩種都有意義：<b>主觀感受影響白天心情和生活品質</b>，<b>客觀指標告訴我們身體裡真的發生什麼</b>。</p>
+      </div>
+      <svg viewBox="0 0 120 120" style="width:180px;margin:0 auto;display:block" aria-hidden="true"><use href="#meter"/></svg>
+    </div>
+    <div class="cmp" style="margin-top:18px">
+      <div class="h z">比較項目</div><div class="h a">主觀指標</div><div class="h b">客觀指標</div>
+      <div class="rh">怎麼量</div><div>PSQI 問卷、睡眠日記、自評入睡時間</div><div>睡眠多項生理檢查、腕動計</div>
+      <div class="rh">音樂研究結果</div><div>10 個研究、708 人：睡眠品質改善，中等確定性</div><div>3 個研究、136 人：可能沒有改善</div>
+      <div class="rh">優點</div><div>反映真實感受，便宜、容易做</div><div>不受期待影響，能看睡眠分期</div>
+      <div class="rh">弱點</div><div>知道自己在聽音樂，可能「覺得」比較好</div><div>研究少、人數少、儀器昂貴；腕動計也會誤判</div>
+    </div>
+    <h3 style="font-size:22px;margin:28px 0 10px">為什麼客觀證據還「不足」？</h3>
+    <div class="grid3">
+      <div class="card mech"><span class="badge">原因 1</span><h3>研究太少</h3><p>Cochrane 的 13 個試驗裡，只有 3 個（136 人）用儀器量。人數這麼少，就算有小小效果也很難看出來。<a class="src" href="#ref3">參考 3</a></p><p class="bt">「沒看到效果」≠「證明沒效」。</p></div>
+      <div class="card mech"><span class="badge">原因 2</span><h3>結果不一致</h3><p>2014 年統合分析發現，客觀評估和主觀評估的研究之間，結果有明顯差別。<a class="src" href="#ref4">參考 4</a></p><p class="bt">合在一起的平均值，可能掩蓋這種落差。</p></div>
+      <div class="card mech"><span class="badge">原因 3</span><h3>音樂也可能干擾</h3><p>耳蟲實驗中，某些旋律讓儀器量到的睡眠變差。效果可能因曲目、熟悉度而相反。<a class="src" href="#ref5">參考 5</a></p><p class="bt">不同音樂不能一概而論。</p></div>
+    </div>
+    <div class="talk" style="margin-top:22px">
+      <svg aria-hidden="true"><use href="#sprout"/></svg>
+      <div class="bubble">「覺得睡得比較好」本身就有價值，失眠很大一部分是對睡眠的焦慮。只是別期待一張歌單能讓深睡變多，或取代真正的失眠治療。</div>
+    </div>
+  </div>
+</section>
+
+<section class="sec alt-mint" id="s5">
+  <div class="wrap">
+    <div class="sh"><div class="num" style="background:var(--mint)">5</div><div><div class="eyebrow">Can say / cannot say</div><h2>能說 vs. 不能說</h2></div></div>
+    <div class="cvs">
+      <div class="hd ok">✓ 目前能說</div><div class="hd no">✗ 還不能說</div>
+      <div class="cell ok">有失眠症狀的成人，每天聽音樂可能改善<b>自覺</b>睡眠品質（中等確定性）</div>
+      <div class="cell no">聽音樂能增加深睡、改變睡眠結構</div>
+      <div class="cell ok">儀器量測的研究很少，目前看不出客觀改善</div>
+      <div class="cell no">已證明音樂對客觀睡眠「完全沒用」</div>
+      <div class="cell ok">專家共識認為作息時間規律對健康、表現重要</div>
+      <div class="cell no">每天上床時間差超過幾分鐘就會生病（沒有這種門檻）</div>
+      <div class="cell ok">大型世代研究中，睡眠越規律的人死亡風險越低</div>
+      <div class="cell no">只要變規律就一定能活更久（觀察性研究不能證明因果）</div>
+      <div class="cell ok">慢節奏、平穩的音樂是研究中常用的曲目</div>
+      <div class="cell no">每分鐘 60–80 拍是最有效的助眠速度（沒有足夠證據支持特定數字）</div>
+      <div class="cell ok">慢性失眠的第一線治療是 CBT-I</div>
+      <div class="cell no">音樂可以取代 CBT-I 或醫師評估</div>
+    </div>
+  </div>
+</section>
+
+<section class="sec alt-orange" id="s6">
+  <div class="wrap">
+    <div class="sh"><div class="num" style="background:var(--orange)">6</div><div><div class="eyebrow">How to listen</div><h2>睡前音樂怎麼用，才幫得上忙？</h2></div></div>
+    <div class="grid2">
+      <div>
+        <h3 style="margin:0 0 12px;font-size:21px">五步驟：從定錨到觀察</h3>
+        <ol class="timeline">
+          <li><span class="dot">1</span><b>定錨</b><br>每天差不多時間起床，起床後接觸日光，幫生理時鐘對時。<a class="src" href="#ref1">參考 1</a></li>
+          <li><span class="dot">2</span><b>降速</b><br>睡前 30–45 分鐘把燈調暗、放下手機和平板，讓身心慢下來。</li>
+          <li><span class="dot">3</span><b>選曲</b><br>平穩、起伏小、音量輕柔；避開會想跟著唱、或在腦中一直重播的歌。<a class="src" href="#ref5">參考 5</a></li>
+          <li><span class="dot">4</span><b>定時</b><br>設定自動關閉，研究中多是每次聽 25–60 分鐘，不需要整晚播放。<a class="src" href="#ref3">參考 3</a></li>
+          <li><span class="dot">5</span><b>觀察</b><br>記錄 7 天的入睡時間和白天精神，找出適合自己的組合。可搭配上面的小算盤。</li>
+        </ol>
+      </div>
+      <div class="card" id="picker">
+        <h3 style="margin:0 0 4px;font-size:21px">🎵 選曲小幫手</h3>
+        <p class="note" style="margin:0 0 6px">選一選你今晚打算怎麼聽，看看有沒有可以調整的地方（一般建議，不是處方）。</p>
+        <fieldset class="pick"><legend>這首歌你會跟著唱、或聽完還在腦中轉嗎？</legend>
+          <label><input type="radio" name="pk1" value="0" checked>不太會</label>
+          <label><input type="radio" name="pk1" value="1">會，很洗腦</label></fieldset>
+        <fieldset class="pick"><legend>節奏和情緒？</legend>
+          <label><input type="radio" name="pk2" value="0" checked>平穩舒緩</label>
+          <label><input type="radio" name="pk2" value="1">起伏大或很激動</label></fieldset>
+        <fieldset class="pick"><legend>用什麼播？</legend>
+          <label><input type="radio" name="pk3" value="0" checked>枕邊喇叭</label>
+          <label><input type="radio" name="pk3" value="1">戴耳機</label></fieldset>
+        <fieldset class="pick"><legend>播多久？</legend>
+          <label><input type="radio" name="pk4" value="0" checked>設定 30–60 分鐘自動關</label>
+          <label><input type="radio" name="pk4" value="1">整晚一直播</label></fieldset>
+        <fieldset class="pick"><legend>音量大概？</legend>
+          <label><input type="radio" name="pk5" value="0" checked>比說話聲還小</label>
+          <label><input type="radio" name="pk5" value="1">跟說話差不多或更大</label></fieldset>
+        <ul class="tips" id="pkOut" aria-live="polite"></ul>
+      </div>
+    </div>
+
+    <h3 style="font-size:23px;margin:30px 0 12px">安全界線：耳朵也要休息</h3>
+    <div class="grid3">
+      <div class="card">
+        <svg viewBox="0 0 120 120" style="width:84px;display:block;margin:0 auto" aria-hidden="true"><use href="#phones"/></svg>
+        <h3 style="text-align:center;margin:6px 0;font-size:20px">耳機別戴整夜</h3>
+        <p style="margin:0">長時間戴耳機睡覺，耳道可能悶熱、壓痛，側睡時更明顯。想聽音樂，可以改用低音量的枕邊喇叭，並設定自動關閉。耳朵痛、流分泌物或聽力變差，請看耳鼻喉科。</p>
+      </div>
+      <div class="card">
+        <svg viewBox="0 0 120 120" style="width:84px;display:block;margin:0 auto" aria-hidden="true"><use href="#speaker"/></svg>
+        <h3 style="text-align:center;margin:6px 0;font-size:20px">音量看「時間 × 大小」</h3>
+        <p style="margin:0">世界衛生組織提醒：80 分貝每週最多約 40 小時，90 分貝就只剩約 4 小時；一般說話約 60 分貝、耳語約 30 分貝。睡前音樂越小聲越好，用手機的聽力保護或音量上限功能幫忙。<a class="src" href="#ref8">參考 8</a></p>
+      </div>
+      <div class="card">
+        <svg viewBox="0 0 120 120" style="width:84px;display:block;margin:0 auto" aria-hidden="true"><use href="#moonclock"/></svg>
+        <h3 style="text-align:center;margin:6px 0;font-size:20px">不要靠酒或自行吃藥</h3>
+        <p style="margin:0">有人睡前喝一杯「幫助入睡」，但酒精會破壞後半夜的睡眠品質。<b>喝酒有害健康</b>，不建議用酒助眠；安眠藥也請由醫師評估，不要自己長期吃。</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="sec alt-blue" id="s7">
+  <div class="wrap">
+    <div class="sh"><div class="num" style="background:var(--blue)">7</div><div><div class="eyebrow">Daily routine</div><h2>今晚的降速清單</h2></div></div>
+    <p>每週一自動重新開始。勾選狀態只存在你自己的瀏覽器。</p>
+    <div id="cklist">
+      <label class="ck"><input type="checkbox" data-k="c1"><span class="box"></span><span>今天在<b>平常的時間起床</b>，週末也只晚一點點</span></label>
+      <label class="ck"><input type="checkbox" data-k="c2"><span class="box"></span><span>白天有到窗邊或戶外<b>接觸日光</b></span></label>
+      <label class="ck"><input type="checkbox" data-k="c3"><span class="box"></span><span>睡前 30–45 分鐘<b>調暗燈光、放下螢幕</b></span></label>
+      <label class="ck"><input type="checkbox" data-k="c4"><span class="box"></span><span>選好<b>平穩、不會想跟唱</b>的音樂，音量比說話小</span></label>
+      <label class="ck"><input type="checkbox" data-k="c5"><span class="box"></span><span>設定<b>自動關閉</b>，耳機不戴整夜</span></label>
+      <label class="ck"><input type="checkbox" data-k="c6"><span class="box"></span><span>沒有用<b>酒</b>來幫助入睡</span></label>
+      <label class="ck"><input type="checkbox" data-k="c7"><span class="box"></span><span>記下今晚大約幾點睡著、明天白天精神如何</span></label>
+    </div>
+    <div class="prog" aria-hidden="true"><i id="ckbar"></i></div>
+    <div><b id="ckn">0 / 7</b> <span class="note">（勾選只存在你自己的瀏覽器，每週一重置）</span></div>
+    <div class="cheer" id="ckcheer">🎉 全部完成！持續一週，再回到小算盤看看你的規律有沒有變穩。</div>
+  </div>
+</section>
+
+<section class="sec alt-grape" id="s8">
+  <div class="wrap">
+    <div class="sh"><div class="num" style="background:var(--grape)">8</div><div><div class="eyebrow">When to get help</div><h2>什麼時候不是換歌單，而是該就醫？</h2></div></div>
+    <div class="grid2">
+      <div class="card">
+        <h3 style="margin:0 0 8px;font-size:21px">這些情況請找睡眠門診或身心科</h3>
+        <ul style="margin:0;padding-left:1.2em">
+          <li>難入睡、睡不久或太早醒，<b>每週至少三晚、持續超過三個月</b>，而且影響白天生活（臨床上稱為慢性失眠）</li>
+          <li>打鼾很大聲、家人看到你睡覺時<b>呼吸暫停</b>，或白天嚴重嗜睡、開車打瞌睡</li>
+          <li>腿部不舒服、一直想動，躺下更嚴重</li>
+          <li>情緒持續低落、焦慮，或出現傷害自己的念頭（請立即撥 1925 或 1995）</li>
+          <li>需要輪班、照顧家人而無法固定作息，長期睡不好</li>
+        </ul>
+      </div>
+      <div class="card">
+        <h3 style="margin:0 0 8px;font-size:21px">CBT-I：慢性失眠的第一線治療</h3>
+        <p style="margin:0 0 8px"><b>失眠認知行為治療（CBT-I）</b>由受過訓練的專業人員帶領，通常包括：調整躺床時間（睡眠限制）、只在想睡時上床（刺激控制）、放鬆練習，以及改變對睡眠的擔憂想法。</p>
+        <p style="margin:0 0 8px">美國內科醫師學會指引：所有慢性失眠成人都應以 CBT-I 作為<b>初始治療</b>（強建議、中等品質證據）；CBT-I 效果不夠時，再和醫師共同討論短期用藥。<a class="src" href="#ref6">參考 6</a></p>
+        <p style="margin:0">美國睡眠醫學會指引也<b>強烈建議</b>多元素 CBT-I；反而「只做睡眠衛教」不建議當成單一治療。<a class="src" href="#ref7">參考 7</a> 睡前聽音樂比較像睡眠衛教的一部分，可以當輔助，不是主角。</p>
+      </div>
+    </div>
+    <div class="talk r" style="margin-top:22px">
+      <svg aria-hidden="true"><use href="#bird"/></svg>
+      <div class="bubble">輪班的人、照顧家人的人、長輩，常常沒辦法說固定就固定。這不是你不夠努力。能做的先做一點，睡不好太久就找專業的人幫忙。</div>
+    </div>
+  </div>
+</section>
+
+<section class="sec" id="quiz">
+  <div class="wrap">
+    <div class="sh"><div class="num" style="background:var(--coral)">?</div><div><div class="eyebrow">Quiz</div><h2>小測驗：考考自己</h2></div></div>
+    <div id="quizbox"></div>
+    <div class="score" id="score" aria-live="polite"></div>
+  </div>
+</section>
+
+<section class="sec alt-blue refs" id="sources">
+  <div class="wrap">
+    <div class="sh"><div class="num" style="background:var(--blue)">✎</div><div><div class="eyebrow">References</div><h2>參考資料</h2></div></div>
+    <div class="card">
+      <ol>
+        <li id="ref1">Sletten TL, Weaver MD, Foster RG, et al. The importance of sleep regularity: a consensus statement of the National Sleep Foundation sleep timing and variability panel. <i>Sleep Health</i>. 2023;9(6):801-820. doi:<a href="https://doi.org/10.1016/j.sleh.2023.07.016" target="_blank" rel="noopener">10.1016/j.sleh.2023.07.016</a>｜<a href="https://pubmed.ncbi.nlm.nih.gov/37684151/" target="_blank" rel="noopener">PMID 37684151</a><span class="one">美國國家睡眠基金會專家小組：系統性搜尋 63 篇＋修正式德菲法兩輪投票，共識認為睡眠時間規律對健康、表現重要，平日睡不夠時週末補眠可能有益。</span></li>
+        <li id="ref2">Windred DP, Burns AC, Lane JM, et al. Sleep regularity is a stronger predictor of mortality risk than sleep duration: a prospective cohort study. <i>Sleep</i>. 2024;47(1):zsad253. doi:<a href="https://doi.org/10.1093/sleep/zsad253" target="_blank" rel="noopener">10.1093/sleep/zsad253</a>｜<a href="https://pubmed.ncbi.nlm.nih.gov/37738616/" target="_blank" rel="noopener">PMID 37738616</a><span class="one">英國生物資料庫 60,977 人加速度計資料；較規律的四組全死因風險低 20%–48%，規律性比睡眠長度更能預測死亡風險（觀察性）。</span></li>
+        <li id="ref3">Jespersen KV, Pando-Naude V, Koenig J, Jennum P, Vuust P. Listening to music for insomnia in adults. <i>Cochrane Database Syst Rev</i>. 2022;8(8):CD010459. doi:<a href="https://doi.org/10.1002/14651858.CD010459.pub3" target="_blank" rel="noopener">10.1002/14651858.CD010459.pub3</a>｜<a href="https://pubmed.ncbi.nlm.nih.gov/36000763/" target="_blank" rel="noopener">PMID 36000763</a><span class="one">13 個隨機試驗、1,007 人；PSQI 平均差 −2.79（95% CI −3.86 至 −1.72，中等確定性）；3 個客觀量測研究（136 人）可能無改善。</span></li>
+        <li id="ref4">Wang CF, Sun YL, Zang HX. Music therapy improves sleep quality in acute and chronic sleep disorders: a meta-analysis of 10 randomized studies. <i>Int J Nurs Stud</i>. 2014;51(1):51-62. doi:<a href="https://doi.org/10.1016/j.ijnurstu.2013.03.008" target="_blank" rel="noopener">10.1016/j.ijnurstu.2013.03.008</a>｜<a href="https://pubmed.ncbi.nlm.nih.gov/23582682/" target="_blank" rel="noopener">PMID 23582682</a><span class="one">10 個隨機試驗、557 人；SMD −0.63（95% CI −0.92 至 −0.34），異質性高，主觀與客觀評估結果不同。</span></li>
+        <li id="ref5">Scullin MK, Gao C, Fillmore P. Bedtime music, involuntary musical imagery, and sleep. <i>Psychol Sci</i>. 2021;32(7):985-997. doi:<a href="https://doi.org/10.1177/0956797621989724" target="_blank" rel="noopener">10.1177/0956797621989724</a>｜<a href="https://pubmed.ncbi.nlm.nih.gov/34105416/" target="_blank" rel="noopener">PMID 34105416</a><span class="one">問卷 199 人＋實驗室隨機 50 人：流行歌純演奏版增加夜間耳蟲，睡眠多項生理檢查的睡眠品質較差。</span></li>
+        <li id="ref6">Qaseem A, Kansagara D, Forciea MA, Cooke M, Denberg TD; Clinical Guidelines Committee of the American College of Physicians. Management of chronic insomnia disorder in adults: a clinical practice guideline from the American College of Physicians. <i>Ann Intern Med</i>. 2016;165(2):125-133. doi:<a href="https://doi.org/10.7326/M15-2175" target="_blank" rel="noopener">10.7326/M15-2175</a>｜<a href="https://pubmed.ncbi.nlm.nih.gov/27136449/" target="_blank" rel="noopener">PMID 27136449</a><span class="one">所有慢性失眠成人以 CBT-I 為初始治療（強建議、中等品質證據）；無效時再共同決策是否加藥。</span></li>
+        <li id="ref7">Edinger JD, Arnedt JT, Bertisch SM, et al. Behavioral and psychological treatments for chronic insomnia disorder in adults: an American Academy of Sleep Medicine clinical practice guideline. <i>J Clin Sleep Med</i>. 2021;17(2):255-262. doi:<a href="https://doi.org/10.5664/jcsm.8986" target="_blank" rel="noopener">10.5664/jcsm.8986</a>｜<a href="https://pubmed.ncbi.nlm.nih.gov/33164742/" target="_blank" rel="noopener">PMID 33164742</a><span class="one">強烈建議多元素 CBT-I；不建議把睡眠衛教當成單一治療（條件式建議）。</span></li>
+        <li id="ref8">World Health Organization. Deafness and hearing loss: Safe listening（問與答）. <a href="https://www.who.int/news-room/questions-and-answers/item/deafness-and-hearing-loss-safe-listening" target="_blank" rel="noopener">WHO 網頁</a><span class="one">80 分貝每週可安全聆聽約 40 小時、90 分貝約 4 小時；耳語約 30 分貝、一般對話約 60 分貝。</span></li>
+      </ol>
+    </div>
+  </div>
+</section>
+
+<section class="sec">
+  <div class="wrap">
+    <div class="disc" role="note">
+      <div class="in">
+        <h2>⚠ 重要聲明｜請先看這裡</h2>
+        <div class="first">本站資訊僅供參考，實際以醫療專業人員評估為準。</div>
+        <ul>
+          <li><b>僅供參考：</b>本頁為衛教知識整理，不構成醫療建議，不能取代醫師、心理師的個別評估與治療。小算盤與選曲小幫手都不是診斷工具。</li>
+          <li><b>無任何推薦或行銷：</b>本頁未推薦任何音樂平台、助眠產品、耳機或喇叭品牌。</li>
+          <li><b>資料時點：</b>資料以2026年11月底前公開資料為準，查核於2026年12月20日。</li>
+          <li><b>以專業評估為準：</b>失眠每週三晚以上、持續超過三個月，或打鼾伴呼吸暫停、白天嚴重嗜睡，請至睡眠門診或身心科評估；不要自行長期使用安眠藥或用酒助眠，喝酒有害健康。</li>
+          <li><b>使用前查證：</b>研究持續更新，引用前請回到原始文獻確認。</li>
+          <li><b>需要有人聊聊：</b>心情低落、壓力大到睡不著，可撥 <b>1925 安心專線</b>（24 小時免付費）或 <b>1995 生命線</b>；有立即危險請撥 <b>119</b>。</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <div class="trio" aria-hidden="true">
+      <svg><use href="#sprout"/></svg><svg><use href="#bird"/></svg><svg><use href="#star"/></svg>
+    </div>
+    <div class="gold">每一次多懂一點，都是送給自己的小禮物。</div>
+    <div class="slogan">規律是地基，音樂是小幫手；失眠超過三個月，找專業幫忙。</div>
+    <p style="margin:6px 0">本站資訊僅供參考，實際以醫療專業人員評估為準。</p>
+    <p style="margin:6px 0"><a href="../index.html">← 回共好小學堂</a>　｜　<a href="https://www.gungho.idv.tw/KS/index.html">小學堂首頁</a></p>
+    <p style="margin:6px 0">共好小學堂 ✦ 一起學習，一起共好</p>
+    <small>本頁插圖為原創 SVG 卡通繪製｜整理日期 2026-12-20</small>
+  </div>
+</footer>
+<button id="toTop" aria-label="回到頂端">↑</button>
+
+<script>
+(function(){
+  function esc(s){return String(s).replace(/[&<>"']/g,function(c){return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c];});}
+  // ===== sleep regularity calculator =====
+  var DAYS=['週一','週二','週三','週四','週五','週六','週日'];
+  var SAMPLE=[['23:00','06:30'],['23:15','06:30'],['22:50','06:20'],['23:30','06:40'],['23:10','06:30'],['00:40','09:00'],['01:00','09:30']];
+  var WKEY='gungho-ks-sleeptune-week';
+  var rowsBox=document.getElementById('wkrows');
+  var h='';
+  DAYS.forEach(function(d,i){
+    h+='<div class="wkrow'+(i>=5?' we':'')+'"><b>'+d+'</b><input type="time" id="bd'+i+'" aria-label="'+d+'前一晚上床時間"><input type="time" id="wk'+i+'" aria-label="'+d+'起床時間"></div>';
+  });
+  rowsBox.innerHTML=h;
+  var lanesBox=document.getElementById('lanes'),lh='';
+  DAYS.forEach(function(d,i){lh+='<div class="lane'+(i>=5?' we':'')+'"><span class="d">'+d.slice(1)+'</span><i id="ln'+i+'" style="display:none"></i></div>';});
+  lanesBox.innerHTML=lh;
+  function toMin(v){if(!v)return null;var p=v.split(':');return (+p[0])*60+(+p[1]);}
+  function fmtClock(m){m=((Math.round(m)%1440)+1440)%1440;var hh=Math.floor(m/60),mm=m%60;return (hh<10?'0':'')+hh+':'+(mm<10?'0':'')+mm;}
+  function fmtDur(m){m=Math.round(m);var hh=Math.floor(m/60),mm=m%60;return hh+' 小時 '+mm+' 分';}
+  function sd(a){var n=a.length,mu=a.reduce(function(s,x){return s+x;},0)/n;return Math.sqrt(a.reduce(function(s,x){return s+(x-mu)*(x-mu);},0)/n);}
+  function mean(a){return a.reduce(function(s,x){return s+x;},0)/a.length;}
+  function level(v){return v<=30?'相當穩定':(v<=60?'有些起伏':'起伏偏大');}
+  function save(){var o=[];for(var i=0;i<7;i++){o.push([document.getElementById('bd'+i).value,document.getElementById('wk'+i).value]);}try{localStorage.setItem(WKEY,JSON.stringify(o));}catch(e){}}
+  function calc(){
+    var beds=[],wakes=[],durs=[],mids=[],wdMid=[],weMid=[];
+    for(var i=0;i<7;i++){
+      var b=toMin(document.getElementById('bd'+i).value),w=toMin(document.getElementById('wk'+i).value),ln=document.getElementById('ln'+i);
+      if(b===null||w===null){ln.style.display='none';continue;}
+      if(b<720)b+=1440;               // 半夜後上床，視為同一晚
+      var wAbs=w+1440; if(wAbs<=b)wAbs+=1440; // 起床在上床之後
+      var dur=wAbs-b; if(dur>1080){ln.style.display='none';continue;}
+      beds.push(b);wakes.push(wAbs);durs.push(dur);
+      var mid=b+dur/2;mids.push(mid);(i>=5?weMid:wdMid).push(mid);
+      // 時間軸 20:00(1200) ~ 隔天12:00(2160)
+      var L=Math.max(0,(b-1200)/960*100),R=Math.min(100,(wAbs-1200)/960*100);
+      ln.style.display='block';ln.style.left=L+'%';ln.style.width=Math.max(R-L,1)+'%';
+    }
+    var out=document.getElementById('wkOut');
+    if(beds.length<3){
+      ['stBedSd','stWakeSd','stDur','stJet'].forEach(function(id){document.getElementById(id).textContent='—';});
+      out.innerHTML='輸入至少 3 天，就能算出結果。';return;
+    }
+    var bs=sd(beds),ws=sd(wakes);
+    document.getElementById('stBedSd').textContent='±'+Math.round(bs)+' 分';
+    document.getElementById('stWakeSd').textContent='±'+Math.round(ws)+' 分';
+    document.getElementById('stDur').textContent=fmtClock(mean(beds))+'–'+fmtClock(mean(wakes));
+    var jet=null;
+    if(wdMid.length&&weMid.length){jet=mean(weMid)-mean(wdMid);document.getElementById('stJet').textContent=(jet>=0?'晚 ':'早 ')+Math.round(Math.abs(jet))+' 分';}
+    else{document.getElementById('stJet').textContent='需平日＋週末';}
+    var msg='平均睡 <b>'+fmtDur(mean(durs))+'</b>。上床時間<b>'+level(bs)+'</b>，起床時間<b>'+level(ws)+'</b>（示範分段）。';
+    if(jet!==null&&Math.abs(jet)>60){msg+='週末的睡眠中點比平日晚了約 '+Math.round(jet/60*10)/10+' 小時，像每週末飛一趟短程時差；可以先試著把週末起床時間往平日靠近。';}
+    else if(ws>bs+10){msg+='起床時間比上床時間更不固定，先從固定起床時間下手最有效率。';}
+    else{msg+='很好！繼續維持，起床後接觸日光，幫生理時鐘對時。';}
+    if(mean(durs)<360){msg+=' 平均睡眠偏短，如果白天常常很睏，值得找醫師聊聊。';}
+    out.innerHTML=msg;
+  }
+  var saved=null;try{saved=JSON.parse(localStorage.getItem(WKEY)||'null');}catch(e){saved=null;}
+  for(var i=0;i<7;i++){
+    var bEl=document.getElementById('bd'+i),wEl=document.getElementById('wk'+i);
+    if(saved&&saved[i]){bEl.value=saved[i][0]||'';wEl.value=saved[i][1]||'';}
+    [bEl,wEl].forEach(function(el){el.addEventListener('input',function(){save();calc();});el.addEventListener('change',function(){save();calc();});});
+  }
+  document.getElementById('wkSample').addEventListener('click',function(){SAMPLE.forEach(function(p,i){document.getElementById('bd'+i).value=p[0];document.getElementById('wk'+i).value=p[1];});save();calc();});
+  document.getElementById('wkClear').addEventListener('click',function(){for(var i=0;i<7;i++){document.getElementById('bd'+i).value='';document.getElementById('wk'+i).value='';}save();calc();});
+  calc();
+
+  // ===== music picker =====
+  var TIP=[
+    ['這首歌不太會在腦中重播，很適合當睡前背景。','會跟唱、很洗腦的旋律可能讓「耳蟲」跟著你入夢；換成不熟悉、比較單調平穩的曲子試試。'],
+    ['平穩舒緩的音樂，是研究中常用的類型。','起伏大或情緒強烈的音樂會讓人更清醒，睡前改聽平穩的曲子。'],
+    ['用枕邊喇叭，耳朵比較沒有壓迫。','戴耳機睡覺，耳道容易悶熱、壓痛，側睡更明顯；可改用低音量喇叭，或至少不要戴整夜。'],
+    ['設定自動關閉很好，研究中多是每次聽 25–60 分鐘。','整晚播放可能干擾後半夜的睡眠，請設定 30–60 分鐘自動關閉。'],
+    ['音量比說話聲小，耳朵比較安全。','音量跟說話一樣大（約 60 分貝）或更大時，請再調小；長時間大聲聆聽會傷聽力。']
+  ];
+  function pick(){
+    var html='',bad=0;
+    for(var k=0;k<5;k++){
+      var v=+document.querySelector('input[name="pk'+(k+1)+'"]:checked').value;
+      if(v)bad++;
+      html+='<li'+(v?' class="w"':'')+'>'+(v?'⚠ ':'✓ ')+esc(TIP[k][v])+'</li>';
+    }
+    html='<li'+(bad?' class="w"':'')+'><b>'+(bad?'有 '+bad+' 個地方可以調整':'今晚的組合很不錯！')+'</b></li>'+html;
+    document.getElementById('pkOut').innerHTML=html;
+  }
+  [].forEach.call(document.querySelectorAll('#picker input[type=radio]'),function(r){r.addEventListener('change',pick);});
+  pick();
+
+  // ===== tabs =====
+  var tabs=[].slice.call(document.querySelectorAll('[role=tab]'));
+  function sel(t){
+    tabs.forEach(function(x){
+      var on=x===t;x.setAttribute('aria-selected',on?'true':'false');x.tabIndex=on?0:-1;
+      var p=document.getElementById(x.getAttribute('aria-controls'));
+      p.classList.toggle('on',on);if(on){p.removeAttribute('hidden');}else{p.setAttribute('hidden','');}
+    });
+  }
+  tabs.forEach(function(t,i){
+    t.addEventListener('click',function(){sel(t);});
+    t.addEventListener('keydown',function(e){
+      if(e.key==='ArrowRight'||e.key==='ArrowLeft'){
+        var n=tabs[(i+(e.key==='ArrowRight'?1:tabs.length-1))%tabs.length];sel(n);n.focus();e.preventDefault();
+      }
+    });
+  });
+  sel(tabs[0]);
+
+  // ===== weekly checklist =====
+  function monday(){var d=new Date();var day=(d.getDay()+6)%7;d.setDate(d.getDate()-day);var m=d.getMonth()+1,dd=d.getDate();return d.getFullYear()+'-'+(m<10?'0':'')+m+'-'+(dd<10?'0':'')+dd;}
+  var KEY='gungho-ks-sleeptune-check-'+monday();
+  var boxes=[].slice.call(document.querySelectorAll('#cklist input'));
+  var st={};
+  try{st=JSON.parse(localStorage.getItem(KEY)||'{}')||{};}catch(e){st={};}
+  function upd(){
+    var n=boxes.filter(function(b){return b.checked;}).length;
+    document.getElementById('ckbar').style.width=(n/boxes.length*100)+'%';
+    document.getElementById('ckn').textContent=n+' / '+boxes.length;
+    document.getElementById('ckcheer').classList.toggle('on',n===boxes.length);
+  }
+  boxes.forEach(function(b){
+    if(st[b.dataset.k])b.checked=true;
+    b.addEventListener('change',function(){st[b.dataset.k]=b.checked;try{localStorage.setItem(KEY,JSON.stringify(st));}catch(e){}upd();});
+  });
+  upd();
+
+  // ===== quiz =====
+  var Q=[
+    {q:'Cochrane 回顧發現，失眠成人每天聽音樂，哪一項有「中等確定性」的改善？',o:['儀器量到的深睡變多','自評的睡眠品質（PSQI 問卷分數）','失眠嚴重度大幅下降'],a:1,e:'PSQI 平均差 −2.79 分（中等確定性）；用儀器量的 3 個研究看不出改善，失眠嚴重度的區間跨過 0。'},
+    {q:'阿伯每晚戴耳機放音樂到天亮，最好的建議是？',o:['音量開大一點才蓋得住雜音','改用低音量的枕邊喇叭，設定 30–60 分鐘自動關閉','換一副更貴的耳機就沒問題'],a:1,e:'耳機整夜配戴可能讓耳道悶熱、壓痛；研究中多是每次聽 25–60 分鐘，不需要整晚播放，音量越小越好。'},
+    {q:'阿姨難入睡已經四個月，每週有四、五晚，白天很累。下一步最適合的是？',o:['睡前喝一小杯酒幫助入睡','再多找幾張助眠歌單試試','到睡眠門診或身心科評估，CBT-I 是第一線治療'],a:2,e:'每週三晚以上、超過三個月屬慢性失眠，指引建議以 CBT-I 為初始治療。喝酒有害健康，也會破壞睡眠品質。'},
+    {q:'小陳平日 6:30 起床、週末睡到 10:00。根據睡眠規律的研究，最先可以調整什麼？',o:['把週末起床時間往平日靠近','平日也睡到 10 點','完全不用管，有睡滿就好'],a:0,e:'專家共識認為作息時間規律對健康與表現重要；固定起床時間是最容易先做到的一步。平日睡不夠時，週末補眠「可能」有益，但差距盡量縮小。'},
+    {q:'統合分析寫「標準化平均差 −0.63，95% 信賴區間 −0.92 到 −0.34」，最合理的解讀是？',o:['音樂讓 63% 的人睡好','大約中等程度的效果，整個區間都在 0 的同一側；但各研究差異大，要保守看','效果太小，等於沒有'],a:1,e:'SMD 是用「幾個標準差」表示差距，0.5 左右算中等；區間不跨 0 表示方向較確定，但異質性高。'}
+  ];
+  var box=document.getElementById('quizbox'),done=0,right=0;
+  Q.forEach(function(item,qi){
+    var d=document.createElement('div');d.className='card q';
+    var hh='<h3>第 '+(qi+1)+' 題｜'+esc(item.q)+'</h3><div class="opts">';
+    item.o.forEach(function(t,oi){hh+='<button type="button" data-q="'+qi+'" data-o="'+oi+'">'+esc(t)+'</button>';});
+    hh+='</div><div class="fb" id="fb'+qi+'"></div>';
+    d.innerHTML=hh;box.appendChild(d);
+  });
+  box.addEventListener('click',function(e){
+    var b=e.target.closest('button[data-q]');if(!b||b.disabled)return;
+    var qi=+b.dataset.q,oi=+b.dataset.o,it=Q[qi];
+    box.querySelectorAll('button[data-q="'+qi+'"]').forEach(function(x){x.disabled=true;if(+x.dataset.o===it.a)x.classList.add('right');});
+    var fb=document.getElementById('fb'+qi);
+    if(oi===it.a){right++;fb.className='fb on ok';fb.innerHTML='✅ 答對了！'+esc(it.e);}
+    else{b.classList.add('wrong');fb.className='fb on ng';fb.innerHTML='❌ 再想想，正解是「'+esc(it.o[it.a])+'」。'+esc(it.e);}
+    done++;
+    if(done===Q.length){var s=document.getElementById('score');s.className='score on';s.textContent='你答對 '+right+' / '+Q.length+' 題！'+(right===Q.length?'太厲害了，睡眠證據判讀高手！':'回頭看看「能說 vs. 不能說」，再試一次也很好。');}
+  });
+
+  // ===== to top =====
+  var tt=document.getElementById('toTop');
+  window.addEventListener('scroll',function(){tt.classList.toggle('on',window.scrollY>600);},{passive:true});
+  tt.addEventListener('click',function(){window.scrollTo({top:0,behavior:'smooth'});});
+})();
+</script>
+</body>
+</html>
