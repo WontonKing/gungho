@@ -1,0 +1,918 @@
+<!DOCTYPE html>
+<html lang="zh-Hant-TW">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#2455c7">
+<title>44歲和60歲，人會突然變老？｜共好小學堂</title>
+<meta name="description" content="44歲和60歲是老化的兩道關卡嗎？拆解史丹佛108人多體學研究的設計與限制，說清楚「分子變化群聚」不等於人會突然變老，再看主觀年齡與健康的雙向關係，附主觀年齡小測與能說／不能說對照。">
+<link rel="canonical" href="https://www.gungho.idv.tw/KS/FEELOLD/">
+<meta property="og:type" content="article">
+<meta property="og:title" content="44歲和60歲，人會突然變老？｜共好小學堂">
+<meta property="og:description" content="108人、平均化的分子資料、兩個波峰：研究能說什麼、不能說什麼？再加上「覺得自己老」和健康怎麼互相影響，附主觀年齡小測。">
+<meta property="og:url" content="https://www.gungho.idv.tw/KS/FEELOLD/">
+<meta property="og:site_name" content="共好小學堂">
+<meta property="og:locale" content="zh_TW">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 120 130'%3E%3Cpath d='M60 30 C44 10 22 14 20 26 C34 36 50 36 60 30Z' fill='%235ad6a4' stroke='%231f2a44' stroke-width='3'/%3E%3Cpath d='M60 24 C74 4 98 8 100 20 C86 32 70 32 60 24Z' fill='%237ee3b8' stroke='%231f2a44' stroke-width='3'/%3E%3Cellipse cx='60' cy='88' rx='40' ry='38' fill='%237ee3b8' stroke='%231f2a44' stroke-width='3.5'/%3E%3Ccircle cx='46' cy='84' r='5' fill='%231f2a44'/%3E%3Ccircle cx='74' cy='84' r='5' fill='%231f2a44'/%3E%3Cpath d='M52 98 Q60 106 68 98' stroke='%231f2a44' stroke-width='3' fill='none'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Huninn&family=Noto+Sans+TC:wght@400;500;700;900&display=swap" rel="stylesheet">
+<style>
+
+:root{
+  --blue:#2455c7; --blue-d:#173a8f; --blue-l:#e6eeff;
+  --sun:#ffc93c;  --sun-l:#fff5d6;
+  --coral:#ff6b6b; --coral-l:#ffe5e5;
+  --mint:#2bb88a; --mint-l:#dcf7ec;
+  --grape:#8a5cf6; --grape-l:#efe8ff;
+  --sky:#38b6ff;  --sky-l:#e0f4ff;
+  --orange:#ff9f43; --orange-l:#fff0e0;
+  --ink:#1f2a44; --ink-2:#4a5674; --line:#e3e8f3; --bg:#fffdf7;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;font-family:"Noto Sans TC",system-ui,sans-serif;font-size:17px;line-height:1.85;color:var(--ink);background:var(--bg)}
+h1,h2,h3,h4,.rd{font-family:"Huninn","Noto Sans TC",sans-serif;font-weight:400}
+a{color:var(--blue)}
+img,svg{max-width:100%}
+.wrap{max-width:1080px;margin:0 auto;padding:0 24px}
+.hl{background:linear-gradient(transparent 58%,var(--sun) 58%);padding:0 2px}
+.nw{white-space:nowrap}
+
+/* top bar */
+.topbar{position:sticky;top:0;z-index:50;background:rgba(255,253,247,.94);backdrop-filter:blur(6px);border-bottom:3px solid var(--ink)}
+.topbar .wrap{display:flex;align-items:center;gap:14px;height:64px}
+.brand{display:flex;align-items:center;gap:8px;text-decoration:none;color:var(--ink)}
+.brand svg{width:38px;height:42px}
+.brand b{font-family:Huninn,sans-serif;font-weight:400;font-size:20px;line-height:1.1;display:block}
+.brand small{font-size:10px;letter-spacing:.12em;color:var(--ink-2);display:block}
+.tnav{margin-left:auto;display:flex;gap:6px;align-items:center;flex-wrap:nowrap;overflow:hidden}
+.tnav a{font-size:14px;text-decoration:none;color:var(--ink);padding:4px 11px;border:2px solid var(--ink);border-radius:999px;background:#fff;white-space:nowrap}
+.tnav a:hover{background:var(--sun-l)}
+.tnav a.home{background:var(--blue);color:#fff}
+
+/* hero */
+.hero{position:relative;overflow:hidden;background:var(--blue-l);padding:56px 0 96px}
+.hero .c{position:absolute;border-radius:50%;opacity:.55}
+.hero .c1{width:320px;height:320px;background:var(--sun-l);top:-90px;right:-60px}
+.hero .c2{width:220px;height:220px;background:var(--mint-l);bottom:-40px;left:-60px}
+.hero .c3{width:140px;height:140px;background:var(--coral-l);top:40px;left:42%}
+.hero .wrap{position:relative;display:grid;grid-template-columns:1.1fr .9fr;gap:30px;align-items:center}
+.hero .wrap>*{min-width:0}
+.tag{display:inline-block;background:#fff;border:2px solid var(--ink);border-radius:999px;padding:2px 14px;font-size:15px;font-weight:700;box-shadow:0 3px 0 var(--ink)}
+.hero h1{font-size:46px;line-height:1.3;margin:18px 0 12px}
+.hero p.lead{font-size:19px;color:var(--ink-2);margin:0 0 22px}
+.btn{display:inline-block;text-decoration:none;font-weight:700;border:3px solid var(--ink);border-radius:16px;padding:10px 20px;margin:4px 8px 4px 0;box-shadow:0 4px 0 var(--ink);color:var(--ink);background:#fff;transition:transform .15s}
+.btn:hover{transform:translateY(-2px)}
+.btn.pri{background:var(--sun)}
+.heroart{position:relative}
+.heroart svg.main{width:100%;height:auto;display:block}
+.bubble{position:relative;background:#fff;border:3px solid var(--ink);border-radius:18px;padding:10px 14px;font-family:Huninn,sans-serif;font-size:16px;line-height:1.55;box-shadow:0 4px 0 var(--ink)}
+.heroart .bubble{position:absolute;top:0;left:4%;max-width:62%}
+.heroart .bubble:after{content:"";position:absolute;bottom:-14px;left:40px;border:12px solid transparent;border-top-color:var(--ink);border-bottom:0}
+.wave{position:absolute;left:0;right:0;bottom:-1px;width:100%;height:60px;display:block}
+.float{animation:float 4s ease-in-out infinite}
+.float.d2{animation-delay:1.2s}.float.d3{animation-delay:2.2s}
+@keyframes float{0%,100%{transform:translateY(0)}50%{transform:translateY(-8px)}}
+@media (prefers-reduced-motion:reduce){.float{animation:none}html{scroll-behavior:auto}}
+
+/* sections */
+section.sec{padding:64px 0;position:relative}
+section.alt-blue{background:linear-gradient(180deg,#fff,var(--blue-l))}
+section.alt-coral{background:linear-gradient(180deg,#fff,var(--coral-l))}
+section.alt-orange{background:linear-gradient(180deg,#fff,var(--orange-l))}
+section.alt-mint{background:linear-gradient(180deg,#fff,var(--mint-l))}
+section.alt-sky{background:linear-gradient(180deg,#fff,var(--sky-l))}
+section.alt-sun{background:linear-gradient(180deg,#fff,var(--sun-l))}
+section.alt-grape{background:linear-gradient(180deg,#fff,var(--grape-l))}
+.sh{display:flex;align-items:center;gap:16px;margin-bottom:24px}
+.num{flex:none;width:58px;height:58px;border:3px solid var(--ink);border-radius:16px;display:grid;place-items:center;font-family:Huninn,sans-serif;font-size:28px;color:#fff;transform:rotate(-6deg);box-shadow:0 4px 0 var(--ink)}
+.eyebrow{font-size:13px;letter-spacing:.18em;color:var(--ink-2);font-weight:700;text-transform:uppercase}
+.sh h2{font-size:32px;line-height:1.3;margin:0}
+.card{background:#fff;border:3px solid var(--ink);border-radius:22px;padding:22px 24px;box-shadow:0 5px 0 var(--ink);min-width:0}
+.grid2{display:grid;grid-template-columns:1fr 1fr;gap:20px}
+.grid3{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+.grid2>*,.grid3>*{min-width:0}
+.dash{border:0;border-top:3px dashed var(--line);margin:28px 0}
+.note{font-size:14.5px;color:var(--ink-2)}
+.src{display:inline-block;font-size:12.5px;line-height:1.4;text-decoration:none;background:var(--blue-l);color:var(--blue-d);border:1.5px solid var(--blue);border-radius:999px;padding:0 8px;margin:0 2px;vertical-align:2px;white-space:nowrap}
+.src:hover{background:var(--sun-l)}
+
+/* talk */
+.talk{display:flex;gap:16px;align-items:flex-start;margin:14px 0}
+.talk svg{flex:none;width:78px;height:84px}
+.talk .bubble{flex:1;min-width:0}
+.talk .bubble:before{content:"";position:absolute;left:-14px;top:24px;border:10px solid transparent;border-right-color:var(--ink);border-left:0}
+.talk.r{flex-direction:row-reverse}
+.talk.r .bubble:before{left:auto;right:-14px;border-right:0;border-left:10px solid var(--ink);border-top:10px solid transparent;border-bottom:10px solid transparent}
+.warnline{background:var(--coral-l);border-left:6px solid var(--coral);border-radius:12px;padding:10px 14px;margin-top:12px;font-weight:500}
+
+/* mechanism cards */
+.mech{position:relative;padding-top:34px}
+.mech .badge{position:absolute;top:-16px;left:18px;background:var(--sun);border:3px solid var(--ink);border-radius:999px;padding:2px 14px;font-family:Huninn,sans-serif;box-shadow:0 3px 0 var(--ink)}
+.mech .icon{width:100px;height:100px;display:block;margin:0 auto 6px}
+.mech h3{margin:4px 0 6px;font-size:21px;text-align:center}
+.mech p{margin:0 0 10px}
+.mech .bt{font-weight:700;border-top:2px dashed var(--line);padding-top:10px;margin:0}
+
+/* story */
+.story{background:var(--grape-l);border:3px solid var(--grape);border-radius:22px;padding:22px 24px;display:grid;grid-template-columns:110px 1fr;gap:18px;align-items:start}
+.story>*{min-width:0}
+.story svg{width:110px;height:auto}
+.story h3{margin:0 0 6px;color:#5b34c9;font-size:22px}
+.story ul{margin:6px 0 0;padding-left:1.2em}
+.limit{background:#fff;border:2px dashed var(--grape);border-radius:14px;padding:10px 14px;margin-top:12px;font-size:15.5px}
+
+/* big numbers */
+.bign{text-align:center}
+.bign .n{font-family:Huninn,sans-serif;font-size:44px;line-height:1.1;color:var(--blue-d)}
+.bign .n small{font-size:20px}
+.bign .lab{font-weight:700;margin:6px 0}
+.bign p{text-align:left;font-size:15.5px;margin:6px 0 0}
+
+/* calculator */
+.calc{display:grid;grid-template-columns:1fr 1.15fr;gap:22px}
+.calc>*{min-width:0}
+.calc label{display:block;font-weight:700;margin-top:12px}
+.calc input[type=range]{width:100%;accent-color:var(--orange)}
+.calc .val{font-family:Huninn,sans-serif;font-size:20px;color:var(--orange)}
+.barrow{margin:12px 0}
+.barrow .bl{display:flex;justify-content:space-between;gap:10px;font-size:15px;font-weight:500}
+.barrow .bt2{height:22px;border:2.5px solid var(--ink);border-radius:999px;background:#fff;overflow:hidden;margin-top:4px}
+.barrow .bf{height:100%;border-radius:999px;transition:width .35s}
+.result{background:var(--orange-l);border:3px solid var(--ink);border-radius:18px;padding:12px 16px;margin-top:12px;font-weight:500}
+.demo{display:inline-block;background:var(--sun-l);border:2px solid var(--ink);border-radius:8px;font-size:13px;padding:0 8px;font-weight:700}
+
+/* tabs */
+.tabs{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:16px}
+.tabs button{font:inherit;font-size:15.5px;font-weight:700;border:3px solid var(--ink);background:#fff;border-radius:14px;padding:6px 14px;cursor:pointer;box-shadow:0 3px 0 var(--ink);color:var(--ink)}
+.tabs button[aria-selected=true]{background:var(--mint);color:#fff}
+.tabpanel{display:none}
+.tabpanel.on{display:block}
+.dtable{display:grid;grid-template-columns:130px 1fr;border:2.5px solid var(--ink);border-radius:16px;overflow:hidden;margin:10px 0}
+.dtable>div{padding:8px 12px;border-bottom:1.5px solid var(--line);min-width:0}
+.dtable>div:nth-child(odd){background:var(--mint-l);font-weight:700}
+.dtable>div:nth-last-child(-n+2){border-bottom:0}
+.lv{display:inline-block;font-size:13px;font-weight:700;border-radius:999px;padding:0 10px;border:2px solid var(--ink);margin-right:6px}
+.lv.vitro{background:var(--sky-l)}.lv.small{background:var(--sun-l)}.lv.rct{background:var(--mint-l)}.lv.sr{background:var(--grape-l)}.lv.news{background:var(--coral-l)}
+
+/* ladder */
+.ladder{display:flex;flex-direction:column;gap:8px}
+.step{display:grid;grid-template-columns:44px 1fr;gap:12px;align-items:center;border:3px solid var(--ink);border-radius:16px;padding:8px 14px;background:#fff}
+.step>*{min-width:0}
+.step .sn{width:40px;height:40px;border-radius:50%;border:3px solid var(--ink);display:grid;place-items:center;font-family:Huninn,sans-serif;font-size:18px}
+.step b{display:block}
+.step span{font-size:15px;color:var(--ink-2)}
+.step.here{box-shadow:6px 6px 0 var(--sun)}
+
+/* can vs cannot */
+.cvs{display:grid;grid-template-columns:1fr 1fr;border:3px solid var(--ink);border-radius:22px;overflow:hidden;background:#fff}
+.cvs>div{padding:14px 18px;min-width:0}
+.cvs .hd{font-family:Huninn,sans-serif;font-size:21px;color:#fff;text-align:center}
+.cvs .hd.ok{background:var(--mint)}.cvs .hd.no{background:var(--coral)}
+.cvs .cell{border-top:2px dashed var(--line)}
+.cvs .cell.ok{background:#f6fffb}.cvs .cell.no{background:#fff8f8;border-left:2px solid var(--line)}
+.cvs .hd.no{border-left:2px solid var(--ink)}
+
+/* checklist */
+.ck{display:flex;gap:12px;align-items:flex-start;background:#fff;border:3px solid var(--ink);border-radius:16px;padding:10px 14px;margin:8px 0;cursor:pointer;box-shadow:0 3px 0 var(--ink)}
+.ck input{position:absolute;opacity:0;pointer-events:none}
+.ck .box{flex:none;width:28px;height:28px;border:3px solid var(--ink);border-radius:8px;background:#fff;display:grid;place-items:center;font-weight:900;color:#fff;margin-top:2px}
+.ck input:checked + .box{background:var(--mint)}
+.ck input:checked + .box:after{content:"✓"}
+.ck input:focus-visible + .box{outline:3px solid var(--blue);outline-offset:2px}
+.prog{height:26px;border:3px solid var(--ink);border-radius:999px;background:#fff;overflow:hidden;margin:10px 0 4px}
+.prog i{display:block;height:100%;width:0;background:repeating-linear-gradient(45deg,var(--mint) 0 12px,#5ad6a4 12px 24px);transition:width .3s}
+.cheer{display:none;background:var(--mint-l);border:3px solid var(--mint);border-radius:16px;padding:10px 14px;font-weight:700;margin-top:8px}
+.cheer.on{display:block}
+.groups{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin:12px 0}
+.groups>div{border:3px solid var(--ink);border-radius:16px;padding:10px;text-align:center;background:#fff;min-width:0}
+.groups b{font-family:Huninn,sans-serif;font-size:26px;display:block}
+
+/* quiz */
+.q{margin-bottom:18px}
+.q h3{font-size:19px;margin:0 0 8px}
+.opts{display:grid;gap:8px}
+.opts button{font:inherit;text-align:left;border:3px solid var(--ink);border-radius:14px;background:#fff;padding:8px 14px;cursor:pointer;color:var(--ink)}
+.opts button:hover:not(:disabled){background:var(--sun-l)}
+.opts button.right{background:var(--mint-l);border-color:var(--mint)}
+.opts button.wrong{background:var(--coral-l);border-color:var(--coral)}
+.opts button:disabled{cursor:default}
+.fb{display:none;margin-top:8px;border-radius:12px;padding:8px 12px;font-size:15.5px}
+.fb.on{display:block}
+.fb.ok{background:var(--mint-l)}.fb.ng{background:var(--coral-l)}
+.score{display:none;text-align:center;font-family:Huninn,sans-serif;font-size:22px;background:var(--sun);border:3px solid var(--ink);border-radius:18px;padding:12px;box-shadow:0 4px 0 var(--ink)}
+.score.on{display:block}
+
+/* refs */
+.refs ol{padding-left:1.4em;margin:0}
+.refs li{margin-bottom:12px;font-size:15.5px;line-height:1.7;scroll-margin-top:80px}
+.refs li:target{background:var(--sun-l);border-radius:8px}
+.refs .one{display:block;color:var(--ink-2);font-size:14.5px}
+
+/* disclaimer */
+.disc{background:var(--coral);border:4px solid var(--ink);border-radius:24px;padding:8px;box-shadow:0 6px 0 var(--ink)}
+.disc .in{border:3px dashed #fff;border-radius:18px;padding:18px 22px;color:#fff}
+.disc h2{margin:0 0 10px;font-size:26px}
+.disc .first{background:#fff;color:#d62828;font-weight:900;border-radius:10px;padding:8px 12px;margin-bottom:10px}
+.disc ul{margin:0;padding-left:1.2em}
+.disc li{margin:4px 0}
+.disc a{color:#fff}
+
+/* footer */
+footer{background:var(--blue-d);color:#fff;padding:44px 0 30px;text-align:center}
+footer .trio{display:flex;justify-content:center;gap:18px;margin-bottom:10px}
+footer .trio svg{width:74px;height:80px}
+footer .gold{font-family:Huninn,sans-serif;font-size:22px;margin:6px 0}
+footer .slogan{display:inline-block;background:var(--sun);color:var(--ink);font-weight:700;border-radius:999px;padding:4px 16px;margin:10px 0}
+footer a{color:#fff}
+footer small{display:block;opacity:.85;margin-top:10px}
+#toTop{position:fixed;right:18px;bottom:18px;width:52px;height:52px;border-radius:50%;border:3px solid var(--ink);background:var(--sun);font-size:24px;font-weight:900;cursor:pointer;box-shadow:0 4px 0 var(--ink);display:none;z-index:60;color:var(--ink)}
+#toTop.on{display:block}
+
+@media (max-width:820px){
+  .wrap{padding:0 16px}
+  .tnav a:not(.home){display:none}
+  .brand b{font-size:17px}
+  .hero{padding:34px 0 80px}
+  .hero .wrap{grid-template-columns:1fr}
+  .hero h1{font-size:33px}
+  .grid2,.grid3,.calc,.story{grid-template-columns:1fr}
+  .story svg{width:90px}
+  .sh h2{font-size:25px}
+  .num{width:48px;height:48px;font-size:23px}
+  .dtable{grid-template-columns:1fr}
+  .dtable>div:nth-child(odd){border-bottom:0}
+  .groups{grid-template-columns:1fr 1fr}
+  .cvs{grid-template-columns:1fr 1fr}
+  .cvs>div{padding:10px 10px;font-size:15px}
+  .talk svg{width:58px;height:64px}
+  .bign .n{font-size:36px}
+}
+
+/* FEELOLD extras */
+.design{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+.design>*{min-width:0}
+.design .card{padding:16px 18px}
+.chartbox{background:#fff;border:3px solid var(--ink);border-radius:22px;padding:16px 18px;box-shadow:0 5px 0 var(--ink);margin-top:22px}
+.chartbox svg{width:100%;height:auto;display:block}
+.chartbox .cap{font-size:14px;color:var(--ink-2);margin:6px 0 0}
+.stat{background:var(--sky-l);border:2px dashed var(--sky);border-radius:14px;padding:10px 14px;margin-top:10px;font-size:15.5px}
+.stat b{color:var(--blue-d)}
+.loop{display:grid;grid-template-columns:1fr 1.1fr;gap:22px;align-items:center}
+.loop>*{min-width:0}
+.loop>svg{width:100%;height:auto;display:block}
+.evc h3{margin:0 0 6px;font-size:20px}
+.evc .meta{font-size:14px;color:var(--ink-2);margin-bottom:6px}
+.evc p{margin:6px 0}
+.agecalc{display:grid;grid-template-columns:1fr 1fr;gap:22px}
+.agecalc>*{min-width:0}
+.agecalc label{display:block;font-weight:700;margin-top:12px}
+.agecalc input[type=range]{width:100%;accent-color:var(--grape)}
+.agecalc .val{font-family:Huninn,sans-serif;font-size:22px;color:var(--grape)}
+.gauge{position:relative;height:30px;border:3px solid var(--ink);border-radius:999px;background:linear-gradient(90deg,var(--mint-l),#fff 50%,var(--coral-l));margin:16px 0 4px}
+.gauge .mid{position:absolute;left:50%;top:-6px;bottom:-6px;border-left:3px dashed var(--ink-2)}
+.gauge .dot{position:absolute;top:50%;width:26px;height:26px;margin:-13px 0 0 -13px;border-radius:50%;background:var(--grape);border:3px solid var(--ink);transition:left .3s}
+.gauge .avg{position:absolute;top:-6px;bottom:-6px;border-left:3px solid var(--mint)}
+.glab{display:flex;justify-content:space-between;font-size:13px;color:var(--ink-2);gap:8px}
+.ageout{background:var(--grape-l);border:3px solid var(--ink);border-radius:18px;padding:12px 16px;margin-top:12px;font-weight:500}
+.gl{display:grid;grid-template-columns:1fr 1fr;gap:18px;margin-top:10px}
+.gl>*{min-width:0}
+.gl h3{margin:0 0 4px;font-size:20px}
+.ck.gain input:checked + .box{background:var(--mint)}
+.ck.loss input:checked + .box{background:var(--orange)}
+.balance{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin:12px 0}
+.balance>div{border:3px solid var(--ink);border-radius:16px;padding:10px;text-align:center;background:#fff;min-width:0}
+.balance b{font-family:Huninn,sans-serif;font-size:30px;display:block}
+.tl{position:relative;padding-left:34px}
+.tl:before{content:"";position:absolute;left:14px;top:8px;bottom:8px;border-left:4px dotted var(--mint)}
+.tli{position:relative;margin-bottom:16px}
+.tli .dotn{position:absolute;left:-34px;top:16px;width:30px;height:30px;border-radius:50%;border:3px solid var(--ink);background:var(--sun);display:grid;place-items:center;font-family:Huninn,sans-serif;font-size:15px}
+.tli h3{margin:0 0 4px;font-size:20px}
+.tli ul{margin:4px 0 0;padding-left:1.2em}
+.hpa{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin:12px 0}
+.hpa>div{border:3px solid var(--ink);border-radius:16px;padding:10px 12px;background:#fff;text-align:center;min-width:0}
+.hpa b{font-family:Huninn,sans-serif;font-size:22px;display:block;color:var(--blue-d)}
+.cmp2{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-top:14px}
+.cmp2>*{min-width:0}
+@media (max-width:820px){
+  .design,.loop,.agecalc,.gl,.cmp2{grid-template-columns:1fr}
+  .heroart .bubble{max-width:84%}
+  .hpa{grid-template-columns:1fr}
+  .balance b{font-size:24px}
+}
+@media (max-width:420px){
+  .design{grid-template-columns:1fr 1fr}
+  .design .card{padding:12px 12px}
+  .design .bign .n{font-size:28px}
+  .design .bign .n small{font-size:14px}
+  .design .bign p{font-size:14px}
+}
+
+</style>
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+<defs>
+<symbol id="sprout" viewBox="0 0 120 130">
+  <path d="M60 52 C60 38 60 30 60 22" stroke="#2bb88a" stroke-width="5" stroke-linecap="round" fill="none"/>
+  <path d="M60 30 C44 10 22 14 20 26 C34 36 50 36 60 30Z" fill="#5ad6a4" stroke="#1f2a44" stroke-width="3"/>
+  <path d="M60 24 C74 4 98 8 100 20 C86 32 70 32 60 24Z" fill="#7ee3b8" stroke="#1f2a44" stroke-width="3"/>
+  <ellipse cx="60" cy="88" rx="40" ry="38" fill="#7ee3b8" stroke="#1f2a44" stroke-width="3.5"/>
+  <circle cx="46" cy="84" r="5" fill="#1f2a44"/><circle cx="74" cy="84" r="5" fill="#1f2a44"/>
+  <circle cx="47.5" cy="82.5" r="1.6" fill="#fff"/><circle cx="75.5" cy="82.5" r="1.6" fill="#fff"/>
+  <ellipse cx="36" cy="96" rx="7" ry="4" fill="#ff9aa2" opacity=".8"/><ellipse cx="84" cy="96" rx="7" ry="4" fill="#ff9aa2" opacity=".8"/>
+  <path d="M52 98 Q60 106 68 98" stroke="#1f2a44" stroke-width="3" fill="none" stroke-linecap="round"/>
+</symbol>
+<symbol id="bird" viewBox="0 0 120 110">
+  <path d="M22 60 L6 50 L14 66Z" fill="#2455c7" stroke="#1f2a44" stroke-width="3" stroke-linejoin="round"/>
+  <ellipse cx="60" cy="60" rx="42" ry="38" fill="#38b6ff" stroke="#1f2a44" stroke-width="3.5"/>
+  <ellipse cx="64" cy="72" rx="26" ry="20" fill="#e0f4ff"/>
+  <path d="M40 58 C30 70 34 84 50 82 C52 72 50 64 40 58Z" fill="#2455c7" stroke="#1f2a44" stroke-width="3" stroke-linejoin="round"/>
+  <path d="M52 24 C50 12 62 10 64 22" fill="#2455c7" stroke="#1f2a44" stroke-width="3"/>
+  <circle cx="74" cy="50" r="5.5" fill="#1f2a44"/><circle cx="75.6" cy="48.4" r="1.8" fill="#fff"/>
+  <path d="M96 54 L112 60 L96 66Z" fill="#ffb020" stroke="#1f2a44" stroke-width="3" stroke-linejoin="round"/>
+  <ellipse cx="82" cy="64" rx="6" ry="3.5" fill="#ff9aa2" opacity=".8"/>
+  <path d="M52 98 v8 M68 98 v8" stroke="#ff9f43" stroke-width="4" stroke-linecap="round"/>
+</symbol>
+<symbol id="star" viewBox="0 0 120 120">
+  <path d="M60 8 L74 42 L110 44 L82 66 L92 102 L60 82 L28 102 L38 66 L10 44 L46 42Z" fill="#ffc93c" stroke="#1f2a44" stroke-width="3.5" stroke-linejoin="round"/>
+  <circle cx="50" cy="56" r="4.5" fill="#1f2a44"/><circle cx="70" cy="56" r="4.5" fill="#1f2a44"/>
+  <circle cx="51.2" cy="54.8" r="1.4" fill="#fff"/><circle cx="71.2" cy="54.8" r="1.4" fill="#fff"/>
+  <path d="M53 66 Q60 72 67 66" stroke="#1f2a44" stroke-width="3" fill="none" stroke-linecap="round"/>
+  <ellipse cx="42" cy="64" rx="5" ry="3" fill="#ff9aa2" opacity=".8"/><ellipse cx="78" cy="64" rx="5" ry="3" fill="#ff9aa2" opacity=".8"/>
+</symbol>
+
+<!-- DNA 小精靈 -->
+<symbol id="dna" viewBox="0 0 120 130">
+  <path d="M40 10 C90 34 30 62 80 86 C100 96 90 112 70 122" stroke="#2455c7" stroke-width="7" fill="none" stroke-linecap="round"/>
+  <path d="M80 10 C30 34 90 62 40 86 C20 96 30 112 50 122" stroke="#ff6b6b" stroke-width="7" fill="none" stroke-linecap="round"/>
+  <path d="M48 22 H72 M44 48 H76 M48 74 H72 M46 104 H74" stroke="#1f2a44" stroke-width="3.5" stroke-linecap="round"/>
+  <circle cx="60" cy="60" r="20" fill="#fff5d6" stroke="#1f2a44" stroke-width="3.5"/>
+  <circle cx="53" cy="58" r="3.6" fill="#1f2a44"/><circle cx="67" cy="58" r="3.6" fill="#1f2a44"/>
+  <circle cx="54.2" cy="56.8" r="1.2" fill="#fff"/><circle cx="68.2" cy="56.8" r="1.2" fill="#fff"/>
+  <ellipse cx="47" cy="66" rx="4" ry="2.5" fill="#ff9aa2" opacity=".8"/><ellipse cx="73" cy="66" rx="4" ry="2.5" fill="#ff9aa2" opacity=".8"/>
+  <path d="M55 67 Q60 72 65 67" stroke="#1f2a44" stroke-width="2.8" fill="none" stroke-linecap="round"/>
+</symbol>
+<!-- 生日蛋糕 -->
+<symbol id="cake" viewBox="0 0 120 120">
+  <path d="M40 30 v-14 M60 30 v-16 M80 30 v-14" stroke="#1f2a44" stroke-width="3.5" stroke-linecap="round"/>
+  <path d="M40 14 c-4 -4 0 -10 0 -10 c0 0 4 6 0 10Z M60 12 c-4 -4 0 -10 0 -10 c0 0 4 6 0 10Z M80 14 c-4 -4 0 -10 0 -10 c0 0 4 6 0 10Z" fill="#ffc93c" stroke="#1f2a44" stroke-width="2"/>
+  <rect x="22" y="30" width="76" height="30" rx="10" fill="#ffe5e5" stroke="#1f2a44" stroke-width="3.5"/>
+  <path d="M22 44 q9 10 19 0 q9 10 19 0 q9 10 19 0 q9 10 19 0" stroke="#ff6b6b" stroke-width="3.5" fill="none" stroke-linecap="round"/>
+  <rect x="14" y="60" width="92" height="44" rx="12" fill="#ff9f43" stroke="#1f2a44" stroke-width="3.5"/>
+  <circle cx="48" cy="80" r="4.5" fill="#1f2a44"/><circle cx="72" cy="80" r="4.5" fill="#1f2a44"/>
+  <circle cx="49.3" cy="78.7" r="1.4" fill="#fff"/><circle cx="73.3" cy="78.7" r="1.4" fill="#fff"/>
+  <ellipse cx="38" cy="90" rx="6" ry="3.5" fill="#ff9aa2" opacity=".8"/><ellipse cx="82" cy="90" rx="6" ry="3.5" fill="#ff9aa2" opacity=".8"/>
+  <path d="M53 90 Q60 96 67 90" stroke="#1f2a44" stroke-width="3" fill="none" stroke-linecap="round"/>
+  <path d="M8 106 H112" stroke="#1f2a44" stroke-width="3.5" stroke-linecap="round"/>
+</symbol>
+<!-- 啞鈴 -->
+<symbol id="dumbbell" viewBox="0 0 120 90">
+  <rect x="30" y="38" width="60" height="14" rx="6" fill="#e3e8f3" stroke="#1f2a44" stroke-width="3.5"/>
+  <rect x="6" y="18" width="18" height="54" rx="7" fill="#8a5cf6" stroke="#1f2a44" stroke-width="3.5"/>
+  <rect x="20" y="26" width="14" height="38" rx="6" fill="#efe8ff" stroke="#1f2a44" stroke-width="3.5"/>
+  <rect x="96" y="18" width="18" height="54" rx="7" fill="#8a5cf6" stroke="#1f2a44" stroke-width="3.5"/>
+  <rect x="86" y="26" width="14" height="38" rx="6" fill="#efe8ff" stroke="#1f2a44" stroke-width="3.5"/>
+  <circle cx="52" cy="44" r="3" fill="#1f2a44"/><circle cx="68" cy="44" r="3" fill="#1f2a44"/>
+  <path d="M55 49 Q60 53 65 49" stroke="#1f2a44" stroke-width="2.5" fill="none" stroke-linecap="round"/>
+</symbol>
+</defs>
+</svg>
+
+<header class="topbar">
+  <div class="wrap">
+    <a class="brand" href="../index.html" aria-label="回共好小學堂首頁">
+      <svg aria-hidden="true"><use href="#sprout"/></svg>
+      <span><b>共好小學堂</b><small>GROW &amp; LEARN TOGETHER</small></span>
+    </a>
+    <nav class="tnav" aria-label="章節">
+      <a href="#s1">研究怎麼做</a>
+      <a href="#s2">兩個波峰</a>
+      <a href="#s5">主觀年齡</a>
+      <a href="#test">小測</a>
+      <a href="#s7">能說不能說</a>
+      <a href="#quiz">小測驗</a>
+      <a class="home" href="../index.html">← 回小學堂</a>
+    </nav>
+  </div>
+</header>
+
+<section class="hero" id="top">
+  <span class="c c1"></span><span class="c c2"></span><span class="c c3"></span>
+  <div class="wrap">
+    <div>
+      <span class="tag">✦ 醫療新知小知識</span>
+      <h1><span class="nw">44歲</span>和<span class="nw">60歲，</span>人會<span class="hl nw">突然變老？</span></h1>
+      <p class="lead">新聞說：史丹佛研究發現人在 44 歲、60 歲會「斷崖式老化」。有時候我們也真的會在某一天，突然覺得「我老了」。這兩件事是同一件事嗎？我們把研究設計、數字和限制一起攤開來看。</p>
+      <a class="btn pri" href="#s0">開始認識 →</a>
+      <a class="btn" href="#test">直接做主觀年齡小測</a>
+    </div>
+    <div class="heroart">
+      <div class="bubble">分子變化擠在某些年齡，<br>不等於一夜變老喔！</div>
+      <svg class="main" viewBox="0 0 440 340" role="img" aria-label="小芽、藍鳥、星星和 DNA 小精靈、生日蛋糕、啞鈴站在一起">
+        <ellipse cx="220" cy="300" rx="200" ry="30" fill="#dcf7ec"/>
+        <g class="float"><use href="#dna" x="14" y="118" width="70" height="76"/></g>
+        <g class="float d2"><use href="#dumbbell" x="350" y="120" width="80" height="60"/></g>
+        <use href="#cake" x="160" y="150" width="125" height="125"/>
+        <use href="#sprout" x="60" y="190" width="100" height="108"/>
+        <use href="#bird" x="290" y="200" width="100" height="92"/>
+        <g class="float d3"><use href="#star" x="300" y="150" width="50" height="50"/></g>
+      </svg>
+    </div>
+  </div>
+  <svg class="wave" viewBox="0 0 1440 60" preserveAspectRatio="none" aria-hidden="true"><path d="M0 30 C240 60 480 0 720 30 S1200 60 1440 30 V60 H0Z" fill="#fffdf7"/></svg>
+</section>
+
+<section class="sec" id="s0">
+  <div class="wrap">
+    <div class="sh"><div class="num" style="background:var(--blue)">★</div><div><div class="eyebrow">Key points</div><h2>先說重點</h2></div></div>
+    <div class="talk">
+      <svg aria-hidden="true"><use href="#sprout"/></svg>
+      <div class="bubble">史丹佛團隊追蹤 108 位 25–75 歲的加州居民，每 3–6 個月抽血、收集糞便與口鼻皮膚檢體，量了十多萬種分子與微生物。他們發現大部分分子不是「每年老一點」那樣直直走，而是在大約 44 歲和 60 歲附近，變化特別多。<a class="src" href="#ref1">參考 1</a></div>
+    </div>
+    <div class="talk r">
+      <svg aria-hidden="true"><use href="#bird"/></svg>
+      <div class="bubble">但要分清楚：研究把每個人多次檢體先「平均」成一個值，再拿不同年齡的人互相比。看到的是「這群人裡，40 多歲和 60 歲上下的人，分子差異比較集中」，不是追蹤同一個人看到他在 44 歲那年突然變老。作者自己也說，要看個人軌跡得追蹤幾十年。<a class="src" href="#ref1">參考 1</a></div>
+    </div>
+    <div class="talk">
+      <svg aria-hidden="true"><use href="#star"/></svg>
+      <div class="bubble">「突然覺得老」是另一個題目，心理學叫「覺察年齡相關變化」。覺得自己比較老的人，之後健康通常稍差一點，這個關聯在上百項研究裡都看得到，但效果小，而且身體不好也會讓人覺得老，兩個方向會互相拉扯。<a class="src" href="#ref3">參考 3</a><a class="src" href="#ref5">參考 5</a></div>
+    </div>
+    <div class="warnline">⚠ 要分清楚：分子變化群聚 ≠ 每個人都會在 44 歲、60 歲突然變老；「覺得老」和健康有關，但不能說「覺得老就會加速細胞老化」。</div>
+  </div>
+</section>
+
+<section class="sec alt-coral" id="s1">
+  <div class="wrap">
+    <div class="sh"><div class="num" style="background:var(--coral)">1</div><div><div class="eyebrow">Study design</div><h2>這個研究，到底怎麼做的？</h2></div></div>
+    <p>論文是 Shen 等人 2024 年發表在《自然：老化》（<i>Nature Aging</i>）的〈人類老化過程中多體學的非線性變化〉。「多體學」就是同時量很多層的生物資料：基因表現（轉錄體）、蛋白質、代謝物、脂質、發炎激素、臨床檢驗，再加上腸道、皮膚、口腔、鼻腔的微生物。<a class="src" href="#ref1">參考 1</a></p>
+    <div class="design">
+      <div class="card bign"><div class="n">108<small> 人</small></div><div class="lab">受試者</div><p>住在加州、史丹佛大學附近社區，年齡 25–75 歲（中位數 55.7 歲），族裔多元。</p></div>
+      <div class="card bign"><div class="n">3–6<small> 個月</small></div><div class="lab">採樣一次</div><p>只用「健康時」的檢體；中位追蹤 1.7 年，最長 6.8 年。</p></div>
+      <div class="card bign"><div class="n">5,405<small> 份</small></div><div class="lab">生物檢體</div><p>含血液 1,440、糞便 926、皮膚 1,116、口腔 1,001、鼻腔 922 份。</p></div>
+      <div class="card bign"><div class="n">13.5<small> 萬</small></div><div class="lab">種特徵</div><p>135,239 種分子與微生物指標，例如 10,346 個轉錄體、302 種蛋白質、814 種代謝物。</p></div>
+      <div class="card bign"><div class="n">81<small> %</small></div><div class="lab">分子非線性變化</div><p>可分析的 11,305 個分子中，81.0% 不是直線變化；直線變化的平均只占約 16%。</p></div>
+      <div class="card bign"><div class="n">44<small> ＆ </small>60</div><div class="lab">兩個波峰（歲）</div><p>把「年齡相近的人」分組比較，差異分子數在約 44 歲和 60 歲各有一個高峰。</p></div>
+    </div>
+
+    <div class="chartbox">
+      <svg viewBox="0 0 760 260" role="img" aria-label="示意圖：年齡 25 到 75 歲之間，差異分子數在 44 歲和 60 歲附近出現兩個高峰">
+        <line x1="60" y1="210" x2="730" y2="210" stroke="#1f2a44" stroke-width="3"/>
+        <line x1="60" y1="210" x2="60" y2="24" stroke="#1f2a44" stroke-width="3"/>
+        <text x="20" y="40" font-size="14" fill="#4a5674" transform="rotate(-90 20 120)">差異分子數（示意）</text>
+        <g font-size="14" fill="#4a5674" text-anchor="middle">
+          <text x="60" y="232">25</text><text x="194" y="232">35</text><text x="328" y="232">45</text><text x="462" y="232">55</text><text x="596" y="232">65</text><text x="730" y="232">75 歲</text>
+        </g>
+        <path d="M60 190 C140 186 200 180 250 150 C290 120 300 60 315 60 C332 60 345 150 380 160 C420 172 450 150 480 110 C510 70 515 38 528 38 C545 38 560 120 600 160 C640 186 690 188 730 186" fill="none" stroke="#8a5cf6" stroke-width="5" stroke-linecap="round"/>
+        <circle cx="315" cy="60" r="9" fill="#ffc93c" stroke="#1f2a44" stroke-width="3"/>
+        <circle cx="528" cy="38" r="9" fill="#ffc93c" stroke="#1f2a44" stroke-width="3"/>
+        <rect x="248" y="74" width="134" height="30" rx="10" fill="#fff" stroke="#1f2a44" stroke-width="2.5"/>
+        <text x="315" y="95" font-size="16" text-anchor="middle" fill="#1f2a44">波峰 1｜約 44 歲</text>
+        <rect x="560" y="30" width="134" height="30" rx="10" fill="#fff" stroke="#1f2a44" stroke-width="2.5"/>
+        <text x="627" y="51" font-size="16" text-anchor="middle" fill="#1f2a44">波峰 2｜約 60 歲</text>
+      </svg>
+      <p class="cap">示意圖：曲線形狀只為說明「兩個波峰」的概念，不是論文原始數據。波峰代表「這個年齡附近的人，和相鄰年齡的人比起來，有比較多分子不一樣」。</p>
+    </div>
+
+    <div class="grid2" style="margin-top:22px">
+      <div class="card">
+        <h3 style="margin:0 0 6px">「縱貫追蹤」為什麼還是在比不同人？</h3>
+        <p style="margin:0">每個人只追蹤一兩年，不可能看到同一個人從 40 歲走到 60 歲。所以研究把每人多次「健康時」的檢體平均成一個值，再按年齡排開來找規律。這種做法比只抽一次血穩定，但本質上仍是<b>不同年齡的人互相比較</b>。作者試著看追蹤最久（6.8 年、367 份檢體）的那位受試者，也坦言要觀察個人軌跡需要追蹤數十年。<a class="src" href="#ref1">參考 1</a></p>
+      </div>
+      <div class="card">
+        <h3 style="margin:0 0 6px">他們怎麼確認波峰不是巧合？</h3>
+        <p style="margin:0">研究用一種叫 DE-SWAN 的「滑動視窗」方法：把年齡相近的人放一組，跟下一個年齡窗比較。換不同視窗寬度（15–30 歲）、換不同的 q 值門檻（校正「一次比很多項」後的 p 值），兩個波峰都還在；把年齡<b>隨機打亂</b>（置換檢定）後，波峰就消失。這表示波峰不太像純粹巧合，但不代表能推到所有人。<a class="src" href="#ref1">參考 1</a></p>
+      </div>
+    </div>
+    <div class="stat">📊 <b>白話統計：</b>p 值是「如果其實沒差別，還會看到這麼大差異的機率」；一次比上萬個分子時，總會有一些純屬運氣，所以要改用校正後的 q 值。置換檢定則是故意把年齡標籤亂配，看看亂配後還會不會出現一樣的波峰。</div>
+  </div>
+</section>
+
+<section class="sec alt-orange" id="s2">
+  <div class="wrap">
+    <div class="sh"><div class="num" style="background:var(--orange)">2</div><div><div class="eyebrow">Two crests</div><h2>兩個波峰，各跟什麼有關？</h2></div></div>
+    <p>點選下面的頁籤，看看論文在每個波峰找到了哪些「功能模組」。這些是<b>分子與通路的統計關聯</b>，不是醫生在受試者身上診斷出的疾病。</p>
+    <div class="tabs" role="tablist" aria-label="兩個波峰">
+      <button role="tab" id="t1" aria-controls="p1" aria-selected="true">約 44 歲</button>
+      <button role="tab" id="t2" aria-controls="p2" aria-selected="false">約 60 歲</button>
+      <button role="tab" id="t3" aria-controls="p3" aria-selected="false">兩次都有</button>
+      <button role="tab" id="t4" aria-controls="p4" aria-selected="false">跟更年期有關嗎？</button>
+      <button role="tab" id="t5" aria-controls="p5" aria-selected="false">別的研究呢？</button>
+    </div>
+    <div class="tabpanel card" role="tabpanel" id="p1" aria-labelledby="t1">
+      <div class="dtable">
+        <div>相關通路</div><div>脂質代謝、酒精代謝（例如「酒精結合」相關模組）、心血管相關模組。</div>
+        <div>研究的解讀</div><div>作者推測 40 歲前後，身體處理酒精與脂肪的效率可能下降；這是從分子通路推論出來的，研究沒有直接測量喝酒後的代謝速度。</div>
+        <div>白話提醒</div><div>這是分子線索，不是「44 歲就不能喝酒」的醫學門檻。不過喝酒有害健康，任何年齡少喝都好；開車不喝酒，喝酒不開車。</div>
+      </div>
+      <p class="note">資料來源<a class="src" href="#ref1">參考 1</a></p>
+    </div>
+    <div class="tabpanel card" role="tabpanel" id="p2" aria-labelledby="t2" hidden>
+      <div class="dtable">
+        <div>相關通路</div><div>免疫調節、碳水化合物代謝、腎功能（如腎絲球過濾相關模組）。</div>
+        <div>另一種分析</div><div>把分子依變化軌跡分群，也有幾群在 55–60 歲左右出現轉折，例如血中尿素氮、血糖所在的群組在 60 歲後上升。</div>
+        <div>白話提醒</div><div>這和「60 歲後三高、腎功能變化較常見」的臨床觀察方向一致，但是研究沒有追蹤誰真的得了病。</div>
+      </div>
+      <p class="note">資料來源<a class="src" href="#ref1">參考 1</a></p>
+    </div>
+    <div class="tabpanel card" role="tabpanel" id="p3" aria-labelledby="t3" hidden>
+      <div class="dtable">
+        <div>兩個波峰都有</div><div>心血管相關（如血小板、補體、凝血）、皮膚與肌肉結構（細胞外基質）、咖啡因代謝等模組。</div>
+        <div>有趣的發現</div><div>兩個波峰的差異分子其實<b>大多是同一批</b>，作者得先扣掉共同的背景分子，才能比出各自特色。</div>
+        <div>白話提醒</div><div>「皮膚和肌肉在 44、60 歲加速老化」是分子層次的推論，研究沒有量皺紋或肌力。</div>
+      </div>
+      <p class="note">資料來源<a class="src" href="#ref1">參考 1</a></p>
+    </div>
+    <div class="tabpanel card" role="tabpanel" id="p4" aria-labelledby="t4" hidden>
+      <div class="dtable">
+        <div>大家的疑問</div><div>女性更年期多在 45–55 歲，剛好靠近研究看到的轉折年齡，會不會只是更年期造成的？</div>
+        <div>研究怎麼查</div><div>作者分析前已校正性別；針對分群分析中約 55 歲的轉折，又把男女資料分開重跑，結果男女都出現相似的分群，所以認為這個轉折不只是更年期造成。</div>
+        <div>還不能確定</div><div>樣本只有 108 人，男女再分開後人數更少，這個結論仍需要更大的研究確認。</div>
+      </div>
+      <p class="note">資料來源<a class="src" href="#ref1">參考 1</a></p>
+    </div>
+    <div class="tabpanel card" role="tabpanel" id="p5" aria-labelledby="t5" hidden>
+      <div class="dtable">
+        <div>Lehallier 2019</div><div>同樣來自史丹佛，量 4,263 位 18–95 歲成人的 2,925 種血漿蛋白，屬於橫斷研究（每人只抽一次血）。</div>
+        <div>結果</div><div>蛋白質變化也呈「一波一波」，高峰落在 30 多歲、60 多歲和 70 多歲後段（約 34、60、78 歲）。</div>
+        <div>怎麼看</div><div>兩個研究都看到 60 歲前後有變化，但其他波峰的年齡不一樣，量的分子也只有少數重疊（302 種中僅 75 種相同）。「哪個年齡是關卡」會隨樣本和方法改變。</div>
+      </div>
+      <p class="note">資料來源<a class="src" href="#ref2">參考 2</a><a class="src" href="#ref1">參考 1</a></p>
+    </div>
+  </div>
+</section>
+
+<section class="sec alt-mint" id="s3">
+  <div class="wrap">
+    <div class="sh"><div class="num" style="background:var(--mint)">3</div><div><div class="eyebrow">Why not "suddenly old"</div><h2>為什麼「群聚」不等於「突然變老」？</h2></div></div>
+    <div class="grid2">
+      <div class="card mech"><span class="badge">原因 1</span><svg class="icon" viewBox="0 0 100 100" aria-hidden="true"><circle cx="50" cy="50" r="50" fill="var(--blue-l)"/><circle cx="30" cy="40" r="7" fill="#38b6ff" stroke="#1f2a44" stroke-width="3"/><circle cx="50" cy="30" r="7" fill="#ff6b6b" stroke="#1f2a44" stroke-width="3"/><circle cx="70" cy="44" r="7" fill="#2bb88a" stroke="#1f2a44" stroke-width="3"/><circle cx="40" cy="64" r="7" fill="#ffc93c" stroke="#1f2a44" stroke-width="3"/><circle cx="62" cy="68" r="7" fill="#8a5cf6" stroke="#1f2a44" stroke-width="3"/><path d="M18 82 H82" stroke="#1f2a44" stroke-width="4" stroke-linecap="round"/></svg>
+        <h3>群體平均，不是個人時鐘</h3><p>波峰是 108 人排在一起算出來的。就像「台灣人平均幾歲開始長白頭髮」，不會告訴你自己哪一年會長。</p><p class="bt">每個人的轉折年齡可能早、可能晚，也可能不明顯。</p></div>
+      <div class="card mech"><span class="badge">原因 2</span><svg class="icon" viewBox="0 0 100 100" aria-hidden="true"><circle cx="50" cy="50" r="50" fill="var(--coral-l)"/><path d="M30 30 C50 40 30 55 50 65 C60 70 55 78 48 82" stroke="#2455c7" stroke-width="5" fill="none" stroke-linecap="round"/><path d="M52 30 C32 40 52 55 32 65 C22 70 27 78 34 82" stroke="#ff6b6b" stroke-width="5" fill="none" stroke-linecap="round"/><path d="M64 50 h16 M74 42 l8 8 l-8 8" stroke="#1f2a44" stroke-width="4" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        <h3>分子變化 ≠ 感覺變老</h3><p>研究量的是血液和微生物裡的分子，沒有問受試者「你覺得自己老嗎」，也沒量體力、記憶或外表。</p><p class="bt">分子轉折和「某天突然覺得老」，目前沒有被證明是同一件事。</p></div>
+      <div class="card mech"><span class="badge">原因 3</span><svg class="icon" viewBox="0 0 100 100" aria-hidden="true"><circle cx="50" cy="50" r="50" fill="var(--sun-l)"/><path d="M50 20 L78 30 V52 C78 68 64 78 50 82 C36 78 22 68 22 52 V30Z" fill="#fff" stroke="#1f2a44" stroke-width="3.5" stroke-linejoin="round"/><text x="50" y="60" font-size="22" text-anchor="middle" fill="#1f2a44" font-family="Huninn,sans-serif">108</text></svg>
+        <h3>樣本小、地區集中</h3><p>受試者都在史丹佛附近招募，作者也把這點列為限制；後續的 BMI、胰島素敏感度只有入組時的數字。</p><p class="bt">能不能套用到台灣人、其他族群，還不知道。</p></div>
+      <div class="card mech"><span class="badge">原因 4</span><svg class="icon" viewBox="0 0 100 100" aria-hidden="true"><circle cx="50" cy="50" r="50" fill="var(--grape-l)"/><circle cx="50" cy="52" r="26" fill="#fff" stroke="#1f2a44" stroke-width="3.5"/><path d="M50 52 V36 M50 52 L62 58" stroke="#1f2a44" stroke-width="4" stroke-linecap="round"/><path d="M40 18 h20" stroke="#1f2a44" stroke-width="4" stroke-linecap="round"/></svg>
+        <h3>追蹤時間很短</h3><p>中位只有 1.7 年。一兩年裡看不到誰在哪一年「跳了一階」，也沒有追蹤疾病或死亡。</p><p class="bt">屬於探索性研究，提供線索，等更大、更久的研究驗證。</p></div>
+    </div>
+    <div class="talk r" style="margin-top:22px">
+      <svg aria-hidden="true"><use href="#bird"/></svg>
+      <div class="bubble">有些文章寫「50 歲還能輕鬆消化，60 歲就變成持久疲憊」，這是延伸想像，論文裡沒有量消化或疲勞喔。<a class="src" href="#ref1">參考 1</a></div>
+    </div>
+  </div>
+</section>
+
+<section class="sec alt-sky" id="s4">
+  <div class="wrap">
+    <div class="sh"><div class="num" style="background:var(--sky)">4</div><div><div class="eyebrow">Awareness of age-related change</div><h2>「突然覺得老」，心理學怎麼看？</h2></div></div>
+    <p>2010 年，Diehl 與 Wahl 在《老年學期刊：心理與社會科學》提出「覺察年齡相關變化」（Awareness of Age-Related Change，簡稱 AARC）。這是一篇<b>理論文章</b>，沒有收集新資料，而是整理概念：人會在某些經驗裡，突然意識到「我的行為、表現或生活方式，跟年齡有關地改變了」。<a class="src" href="#ref3">參考 3</a></p>
+    <div class="grid3">
+      <div class="card"><h3 style="margin:0 0 4px">跟「主觀年齡」不一樣</h3><p style="margin:0">主觀年齡只問一題：「你覺得自己幾歲？」AARC 問的是具體變化：體力、記憶、人際、心情、生活方式，哪裡變好、哪裡變差。</p></div>
+      <div class="card"><h3 style="margin:0 0 4px">有得也有失</h3><p style="margin:0">覺察不只是「失去」。很多人也發現自己更懂得取捨、更珍惜關係、更知道自己要什麼，這些是「年齡帶來的收穫」。</p></div>
+      <div class="card"><h3 style="margin:0 0 4px">常被某件事點醒</h3><p style="margin:0">例如爬樓梯喘、被叫「阿姨」「伯伯」、同學生病、退休或當上祖父母。這類經驗會讓人一下子「意識到」年齡。</p></div>
+    </div>
+    <p style="margin-top:18px">後來研究團隊把 AARC 做成 50 題問卷，2019 年再精簡成 10 題短版（AARC-10），在德國與北美 819 位 40 歲以上成人中驗證，分成「收穫」與「損失」兩個分數。<a class="src" href="#ref4">參考 4</a> 本頁下方的小測，是依這個「得與失」的概念自編的反思題，不是正式量表。</p>
+    <div class="story" style="margin-top:18px">
+      <svg viewBox="0 0 120 130" aria-hidden="true"><use href="#sprout"/></svg>
+      <div>
+        <h3>情境示範：阿芬 58 歲的那一天</h3>
+        <p style="margin:0">阿芬陪孫子去公園，蹲下綁鞋帶後站起來有點吃力，那天晚上她跟先生說：「我真的老了。」但她也發現，自己比年輕時更有耐心，孫子哭鬧時不再慌張。</p>
+        <ul><li>損失面：下蹲起身變吃力（可能跟腿部肌力有關，這是可以練的）。</li><li>收穫面：情緒更穩、更有耐心。</li></ul>
+        <div class="limit">這是為了說明概念編寫的情境，不是研究個案。AARC 的重點是：把「我老了」拆開成具體的得與失，比較容易找到能做的事。</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="sec alt-sun" id="s5">
+  <div class="wrap">
+    <div class="sh"><div class="num" style="background:var(--sun);color:var(--ink)">5</div><div><div class="eyebrow">Subjective age &amp; health</div><h2>覺得自己老，健康會受影響嗎？</h2></div></div>
+    <div class="loop">
+      <svg viewBox="0 0 420 300" role="img" aria-label="雙向箭頭：覺得自己老與健康狀態互相影響，中間還有疾病、活動量等因素">
+        <circle cx="210" cy="150" r="130" fill="#fff5d6"/>
+        <rect x="20" y="40" width="160" height="70" rx="20" fill="#efe8ff" stroke="#1f2a44" stroke-width="3"/>
+        <text x="100" y="72" font-size="18" text-anchor="middle" fill="#1f2a44">覺得自己老</text>
+        <text x="100" y="96" font-size="14" text-anchor="middle" fill="#4a5674">主觀年齡、老化觀感</text>
+        <rect x="240" y="190" width="160" height="70" rx="20" fill="#dcf7ec" stroke="#1f2a44" stroke-width="3"/>
+        <text x="320" y="222" font-size="18" text-anchor="middle" fill="#1f2a44">健康與功能</text>
+        <text x="320" y="246" font-size="14" text-anchor="middle" fill="#4a5674">疾病、體力、壽命</text>
+        <path d="M185 70 C290 60 330 110 330 180" stroke="#2455c7" stroke-width="5" fill="none" stroke-linecap="round"/>
+        <path d="M320 168 L330 186 L342 170" stroke="#2455c7" stroke-width="5" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+        <path d="M235 228 C130 240 90 190 92 116" stroke="#ff6b6b" stroke-width="5" fill="none" stroke-linecap="round"/>
+        <path d="M80 128 L92 112 L104 128" stroke="#ff6b6b" stroke-width="5" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+        <rect x="150" y="128" width="120" height="44" rx="14" fill="#fff" stroke="#1f2a44" stroke-width="2.5" stroke-dasharray="6 4"/>
+        <text x="210" y="148" font-size="13" text-anchor="middle" fill="#1f2a44">疾病負擔、活動量</text>
+        <text x="210" y="165" font-size="13" text-anchor="middle" fill="#1f2a44">心情、社會比較</text>
+        <use href="#star" x="350" y="28" width="56" height="56"/>
+      </svg>
+      <div>
+        <p>藍色箭頭：覺得自己老的人，後來健康可能比較差（例如比較不想運動、壓力大）。紅色箭頭：生病、疼痛、體力下降，本來就會讓人覺得自己老。中間虛線框是兩邊共同的「幕後因素」。研究很難把三者完全分開。</p>
+        <div class="talk" style="margin:0">
+          <svg aria-hidden="true"><use href="#sprout"/></svg>
+          <div class="bubble">所以「覺得老」比較像一個<b>提醒燈</b>：告訴我們去看看睡眠、疼痛、活動量和心情，而不是一句會讓細胞變老的咒語。</div>
+        </div>
+      </div>
+    </div>
+
+    <div class="grid2" style="margin-top:24px">
+      <div class="card evc">
+        <span class="lv sr">統合分析</span><h3>Westerhof 等 2023</h3>
+        <div class="meta">《心理與老化》｜107 項縱貫研究（99 篇論文）｜研究的中位樣本 1,863 人、中位年齡 66 歲</div>
+        <p>把「主觀老化」（主觀年齡與自我老化觀感）對後續健康、壽命的研究合在一起算：合併效果 LR＝1.347（95% 信賴區間 1.300–1.396，p＜.001），屬於<b>穩定但小</b>的效果，跟 2014 年只有 19 項研究時的結果相近。</p>
+        <p>用多題問卷量「老化觀感」的研究，效果比只問一題「你覺得自己幾歲」更強。研究之間差異非常大（I²＝96.4%），也有發表偏誤的跡象；補上可能「沒發表」的研究後，效果約 1.305，仍顯著。<a class="src" href="#ref5">參考 5</a></p>
+        <div class="stat"><b>白話：</b>LR 在這裡是把各研究的風險比、勝算比統一起來的比值，1 代表沒差。1.35 大約是「老化觀感較負面的人，之後出現不好健康結果的比值約高 35%」。95% 信賴區間是「真正數值大概落在哪個範圍」；I² 越接近 100%，代表各研究結果越不一致。</div>
+      </div>
+      <div class="card evc">
+        <span class="lv rct">三個世代研究</span><h3>Stephan 等 2018</h3>
+        <div class="meta">《身心醫學》｜美國 HRS、MIDUS、NHATS 三個全國樣本｜合計超過 17,000 人｜死亡追蹤最長 20 年</div>
+        <p>平均來說，大家覺得自己比實際年齡<b>年輕 15–16%</b>。在三個樣本中，主觀年齡分別多出約 8、11、13 歲的人，死亡風險高 18%、29%、25%；三樣本合併 HR＝1.24（95% CI 1.17–1.31）。</p>
+        <p>重點在後面：把疾病負擔、活動量不足、功能限制、認知問題放進模型後，這個關聯就被解釋掉了；憂鬱症狀則沒有。<a class="src" href="#ref6">參考 6</a></p>
+        <div class="stat"><b>白話：</b>HR（風險比）1.24 代表同一段時間內，死亡發生的速度高約 24%。「被解釋掉」表示覺得老和死亡的關聯，很大一部分可能是透過「本來就有病、比較少動」走過去的。</div>
+      </div>
+      <div class="card evc">
+        <span class="lv rct">世代研究・雙向檢驗</span><h3>Rippon 與 Steptoe 2018</h3>
+        <div class="meta">《社會科學與醫學》｜英國老化縱貫研究 ELSA｜9,886 位 50 歲以上成人｜追蹤 4 年</div>
+        <p>同時檢查兩個方向：主觀年齡較老的人，4 年後日常生活功能限制（ADL）與憂鬱症狀都比較多，即使校正人口、社會、認知、生活型態與健康因素仍成立。反方向（憂鬱、功能限制 → 之後覺得更老）在完整校正後就不顯著，作者認為是被原本的健康與社會因素混淆。<a class="src" href="#ref7">參考 7</a></p>
+        <div class="stat"><b>白話：</b>這個樣本裡「覺得老 → 之後功能變差」的方向比較清楚，但仍是觀察研究，不能完全排除其他沒量到的因素。</div>
+      </div>
+      <div class="card evc">
+        <span class="lv small">小型實驗</span><h3>Stephan 等 2013</h3>
+        <div class="meta">《老年學期刊：心理與社會科學》｜49 位 52–91 歲成人｜分成實驗組與對照組</div>
+        <p>先測一次握力，實驗組被告知「你的表現比同齡人好」，對照組沒有任何回饋。再測一次：實驗組覺得自己更年輕，握力也明顯上升；對照組兩者都沒變。<a class="src" href="#ref8">參考 8</a></p>
+        <div class="stat"><b>白話：</b>這顯示「感覺年輕」可能在當下影響表現，但人數少、只看幾分鐘內的效果，不能說「想年輕一點就會長期變健康」。</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="sec alt-grape" id="test">
+  <div class="wrap">
+    <div class="sh"><div class="num" style="background:var(--grape)">6</div><div><div class="eyebrow">Self-check</div><h2>主觀年齡小測：你覺得自己幾歲？</h2></div></div>
+    <div class="card agecalc">
+      <div>
+        <span class="demo">只是自我反思，不是診斷</span>
+        <label for="ra">實際年齡：<span class="val" id="rav">55</span> 歲</label>
+        <input type="range" id="ra" min="30" max="95" value="55">
+        <label for="fa">大部分時候，我覺得自己像：<span class="val" id="fav">48</span> 歲</label>
+        <input type="range" id="fa" min="15" max="100" value="48">
+        <p class="note">年齡數字只在畫面上計算，不會儲存或上傳。</p>
+      </div>
+      <div>
+        <div class="gauge" aria-hidden="true"><span class="mid"></span><span class="avg" id="gavg"></span><span class="dot" id="gdot"></span></div>
+        <div class="glab"><span>覺得比較年輕</span><span>跟實際一樣</span><span>覺得比較老</span></div>
+        <p class="note" style="margin:4px 0 0">綠線：美國三個全國樣本的平均位置（約年輕 15–16%）。<a class="src" href="#ref6">參考 6</a></p>
+        <div class="ageout" id="ageout" aria-live="polite"></div>
+      </div>
+    </div>
+
+    <h3 style="margin:28px 0 6px;font-size:22px">再想一想：這幾年，我注意到的「得」與「失」</h3>
+    <p class="note" style="margin-top:0">依 AARC「得與失」概念自編的反思題，勾選狀態只存在你自己的瀏覽器。<a class="src" href="#ref4">參考 4</a></p>
+    <div class="gl" id="gllist">
+      <div>
+        <h3>🌱 收穫面</h3>
+        <label class="ck gain"><input type="checkbox" data-k="g1" data-t="g"><span class="box"></span><span>我比較知道什麼對自己重要，懂得取捨。</span></label>
+        <label class="ck gain"><input type="checkbox" data-k="g2" data-t="g"><span class="box"></span><span>遇到不順心的事，情緒比以前穩。</span></label>
+        <label class="ck gain"><input type="checkbox" data-k="g3" data-t="g"><span class="box"></span><span>更珍惜家人朋友，關係比較深。</span></label>
+        <label class="ck gain"><input type="checkbox" data-k="g4" data-t="g"><span class="box"></span><span>累積的經驗讓我做事更有把握。</span></label>
+        <label class="ck gain"><input type="checkbox" data-k="g5" data-t="g"><span class="box"></span><span>比較願意照顧身體，開始運動或調整飲食。</span></label>
+      </div>
+      <div>
+        <h3>🍂 損失面</h3>
+        <label class="ck loss"><input type="checkbox" data-k="l1" data-t="l"><span class="box"></span><span>爬樓梯、提重物或蹲下起身變吃力。</span></label>
+        <label class="ck loss"><input type="checkbox" data-k="l2" data-t="l"><span class="box"></span><span>恢復體力需要更久，熬夜後很難補回來。</span></label>
+        <label class="ck loss"><input type="checkbox" data-k="l3" data-t="l"><span class="box"></span><span>記名字、記事情比以前慢。</span></label>
+        <label class="ck loss"><input type="checkbox" data-k="l4" data-t="l"><span class="box"></span><span>常常覺得自己跟不上新事物。</span></label>
+        <label class="ck loss"><input type="checkbox" data-k="l5" data-t="l"><span class="box"></span><span>因為年紀，開始少做以前喜歡的事。</span></label>
+      </div>
+    </div>
+    <div class="balance"><div style="background:var(--mint-l)">收穫<b id="gn">0</b></div><div style="background:var(--orange-l)">損失<b id="ln">0</b></div></div>
+    <div class="result" id="glout" aria-live="polite" style="background:#fff">勾勾看，下面會給你一點小建議。</div>
+  </div>
+</section>
+
+<section class="sec" id="s7">
+  <div class="wrap">
+    <div class="sh"><div class="num" style="background:var(--coral)">7</div><div><div class="eyebrow">Can say vs. cannot say</div><h2>能說 vs. 不能說</h2></div></div>
+    <div class="cvs">
+      <div class="hd ok">✔ 能說</div><div class="hd no">✘ 還不能說</div>
+      <div class="cell ok">在 108 位加州成人中，多數分子隨年齡呈非線性變化，差異在約 44、60 歲附近比較集中。<a class="src" href="#ref1">參考 1</a></div>
+      <div class="cell no">每個人都會在 44 歲、60 歲「斷崖式老化」，或過了那年就會一下子老很多。</div>
+      <div class="cell ok">40 多歲的波峰與脂質、酒精代謝通路有關；60 歲前後與免疫、碳水化合物代謝、腎功能通路有關。<a class="src" href="#ref1">參考 1</a></div>
+      <div class="cell no">44 歲開始一定會變胖、喝酒一定醉得快；60 歲一定會得糖尿病或腎臟病。</div>
+      <div class="cell ok">其他大型蛋白質研究也看到老化「一波一波」，但波峰年齡不完全一樣。<a class="src" href="#ref2">參考 2</a></div>
+      <div class="cell no">科學已經確定人生有兩個固定的老化年齡。</div>
+      <div class="cell ok">老化觀感較負面的人，之後健康較差的機率稍高；效果穩定但小。<a class="src" href="#ref5">參考 5</a></div>
+      <div class="cell no">覺得老就會加速細胞老化；只要心態年輕就能長壽。</div>
+      <div class="cell ok">疾病負擔、活動量等因素能解釋很大一部分「覺得老」與死亡的關聯。<a class="src" href="#ref6">參考 6</a></div>
+      <div class="cell no">「覺得老」是造成健康變差的唯一或主要原因。</div>
+      <div class="cell ok">短時間被鼓勵、覺得自己較年輕時，握力表現可能比較好。<a class="src" href="#ref8">參考 8</a></div>
+      <div class="cell no">正向思考可以取代運動、治療或健康檢查。</div>
+    </div>
+  </div>
+</section>
+
+<section class="sec alt-mint" id="s8">
+  <div class="wrap">
+    <div class="sh"><div class="num" style="background:var(--mint)">8</div><div><div class="eyebrow">What to do</div><h2>不管是不是關卡，現在可以做什麼？</h2></div></div>
+    <p>研究沒有證明「在 44、60 歲前做什麼就能躲過波峰」。下面是不分年齡都有證據支持的日常重點，剛好也對應到兩個波峰相關的通路。</p>
+    <div class="tl">
+      <div class="tli card"><span class="dotn">40</span><h3>40 歲前後：顧代謝、練肌力</h3><ul>
+        <li>WHO 建議成人每週 150–300 分鐘中等強度有氧活動，並且<b>每週至少 2 天</b>做訓練全身主要肌群的肌力運動。<a class="src" href="#ref9">參考 9</a></li>
+        <li>少喝酒。喝酒有害健康；開車不喝酒，喝酒不開車。</li>
+        <li>善用公費成人健檢，認識自己的血壓、血糖、血脂數字。<a class="src" href="#ref10">參考 10</a></li></ul></div>
+      <div class="tli card"><span class="dotn">60</span><h3>55–65 歲：免疫、血糖、腎功能</h3><ul>
+        <li>維持每週活動量；65 歲以上，WHO 另建議每週至少 3 天做強調平衡與肌力的「多元活動」，幫助預防跌倒。<a class="src" href="#ref9">參考 9</a></li>
+        <li>規律睡眠、定期回診；有慢性病的人，開始新運動前先和醫師討論。</li>
+        <li>65 歲以上每年可做一次公費成人健檢。<a class="src" href="#ref10">參考 10</a></li></ul></div>
+      <div class="tli card"><span class="dotn">✦</span><h3>任何年齡：換個說法看自己</h3><ul>
+        <li>把「我老了」拆成具體一句：「我的腿力不夠，可以練」「我最近睡不好，可以調整」。</li>
+        <li>也記下年齡帶來的收穫，像上面小測的「得」那一欄。</li>
+        <li>如果「覺得老」伴隨長期心情低落、失眠、對事情失去興趣，請找醫師或撥 1925 安心專線。</li></ul></div>
+    </div>
+    <div class="hpa">
+      <div><b>30–39 歲</b>每 5 年 1 次<br><span class="note">114 年起新增</span></div>
+      <div><b>40–64 歲</b>每 3 年 1 次</div>
+      <div><b>65 歲以上</b>每年 1 次<br><span class="note">55 歲以上原住民、35 歲以上小兒麻痺者也是每年 1 次</span></div>
+    </div>
+    <p class="note">國民健康署成人預防保健服務，內容包括血壓、血糖、血脂、腎功能、肝功能與身體質量指數等。實際資格與項目以國健署公告為準。<a class="src" href="#ref10">參考 10</a></p>
+    <div class="talk r">
+      <svg aria-hidden="true"><use href="#star"/></svg>
+      <div class="bubble">生日蛋糕上的數字不會決定你的身體。與其害怕 44、60，不如今天就去走一走、做幾下起立坐下！</div>
+    </div>
+  </div>
+</section>
+
+<section class="sec" id="quiz">
+  <div class="wrap">
+    <div class="sh"><div class="num" style="background:var(--coral)">?</div><div><div class="eyebrow">Quiz</div><h2>小測驗：考考自己</h2></div></div>
+    <div id="quizbox"></div>
+    <div class="score" id="score" aria-live="polite"></div>
+  </div>
+</section>
+
+<section class="sec alt-blue refs" id="sources">
+  <div class="wrap">
+    <div class="sh"><div class="num" style="background:var(--blue)">✎</div><div><div class="eyebrow">References</div><h2>參考資料</h2></div></div>
+    <div class="card">
+      <ol>
+        <li id="ref1">Shen X, Wang C, Zhou X, Zhou W, Hornburg D, Wu S, Snyder MP. Nonlinear dynamics of multi-omics profiles during human aging. <i>Nat Aging</i>. 2024;4(11):1619-1634. doi:<a href="https://doi.org/10.1038/s43587-024-00692-2" target="_blank" rel="noopener">10.1038/s43587-024-00692-2</a>｜<a href="https://pubmed.ncbi.nlm.nih.gov/39143318/" target="_blank" rel="noopener">PMID 39143318</a><span class="one">108 位 25–75 歲加州成人、每 3–6 個月採樣、中位追蹤 1.7 年；81% 分子非線性變化，差異在約 44、60 歲出現兩個波峰。</span></li>
+        <li id="ref2">Lehallier B, Gate D, Schaum N, et al. Undulating changes in human plasma proteome profiles across the lifespan. <i>Nat Med</i>. 2019;25(12):1843-1850. doi:<a href="https://doi.org/10.1038/s41591-019-0673-2" target="_blank" rel="noopener">10.1038/s41591-019-0673-2</a>｜<a href="https://pubmed.ncbi.nlm.nih.gov/31806903/" target="_blank" rel="noopener">PMID 31806903</a><span class="one">4,263 位 18–95 歲成人、2,925 種血漿蛋白；蛋白質變化呈波浪狀，高峰在 30 多、60 多與 70 多歲。</span></li>
+        <li id="ref3">Diehl MK, Wahl HW. Awareness of age-related change: examination of a (mostly) unexplored concept. <i>J Gerontol B Psychol Sci Soc Sci</i>. 2010;65B(3):340-350. doi:<a href="https://doi.org/10.1093/geronb/gbp110" target="_blank" rel="noopener">10.1093/geronb/gbp110</a>｜<a href="https://pubmed.ncbi.nlm.nih.gov/20008026/" target="_blank" rel="noopener">PMID 20008026</a><span class="one">理論文章：提出 AARC 概念，區分於主觀年齡，涵蓋健康、認知、人際等領域的得與失。</span></li>
+        <li id="ref4">Kaspar R, Gabrian M, Brothers A, Wahl HW, Diehl M. Measuring awareness of age-related change: development of a 10-item short form for use in large-scale surveys. <i>Gerontologist</i>. 2019;59(3):e130-e140. doi:<a href="https://doi.org/10.1093/geront/gnx213" target="_blank" rel="noopener">10.1093/geront/gnx213</a>｜<a href="https://pubmed.ncbi.nlm.nih.gov/29401221/" target="_blank" rel="noopener">PMID 29401221</a><span class="one">以德國與北美 819 人發展 AARC-10 短版，分收穫與損失兩個分數。</span></li>
+        <li id="ref5">Westerhof GJ, Nehrkorn-Bailey AM, Tseng HY, et al. Longitudinal effects of subjective aging on health and longevity: an updated meta-analysis. <i>Psychol Aging</i>. 2023;38(3):147-166. doi:<a href="https://doi.org/10.1037/pag0000737" target="_blank" rel="noopener">10.1037/pag0000737</a>｜<a href="https://pubmed.ncbi.nlm.nih.gov/36972091/" target="_blank" rel="noopener">PMID 36972091</a><span class="one">107 項縱貫研究統合：LR 1.347（95% CI 1.300–1.396），穩定但小；異質性高，作者呼籲釐清雙向效果。</span></li>
+        <li id="ref6">Stephan Y, Sutin AR, Terracciano A. Subjective age and mortality in three longitudinal samples. <i>Psychosom Med</i>. 2018;80(7):659-664. doi:<a href="https://doi.org/10.1097/PSY.0000000000000613" target="_blank" rel="noopener">10.1097/PSY.0000000000000613</a>｜<a href="https://pubmed.ncbi.nlm.nih.gov/29864106/" target="_blank" rel="noopener">PMID 29864106</a><span class="one">逾 17,000 人；平均覺得年輕 15–16%；主觀年齡較老者死亡 HR 1.24，可被疾病負擔、活動不足等解釋。</span></li>
+        <li id="ref7">Rippon I, Steptoe A. Is the relationship between subjective age, depressive symptoms and activities of daily living bidirectional? <i>Soc Sci Med</i>. 2018;214:41-48. doi:<a href="https://doi.org/10.1016/j.socscimed.2018.08.013" target="_blank" rel="noopener">10.1016/j.socscimed.2018.08.013</a>｜<a href="https://pubmed.ncbi.nlm.nih.gov/30145439/" target="_blank" rel="noopener">PMID 30145439</a><span class="one">ELSA 9,886 人 4 年：較老的主觀年齡預測之後 ADL 限制與憂鬱；反方向在完整校正後不顯著。</span></li>
+        <li id="ref8">Stephan Y, Chalabaev A, Kotter-Grühn D, Jaconelli A. "Feeling younger, being stronger": an experimental study of subjective age and physical functioning among older adults. <i>J Gerontol B Psychol Sci Soc Sci</i>. 2013;68(1):1-7. doi:<a href="https://doi.org/10.1093/geronb/gbs037" target="_blank" rel="noopener">10.1093/geronb/gbs037</a>｜<a href="https://pubmed.ncbi.nlm.nih.gov/22492113/" target="_blank" rel="noopener">PMID 22492113</a><span class="one">49 位 52–91 歲成人小型實驗：正向回饋讓人覺得更年輕，握力也短暫上升。</span></li>
+        <li id="ref9">Bull FC, Al-Ansari SS, Biddle S, et al. World Health Organization 2020 guidelines on physical activity and sedentary behaviour. <i>Br J Sports Med</i>. 2020;54(24):1451-1462. doi:<a href="https://doi.org/10.1136/bjsports-2020-102955" target="_blank" rel="noopener">10.1136/bjsports-2020-102955</a>｜<a href="https://pubmed.ncbi.nlm.nih.gov/33239350/" target="_blank" rel="noopener">PMID 33239350</a><span class="one">成人每週 150–300 分鐘中等強度活動、每週 ≥2 天肌力訓練；長者另加每週 ≥3 天多元活動。</span></li>
+        <li id="ref10">衛生福利部國民健康署。成人預防保健服務自114年起再升級，年齡下調至30歲（新聞稿）。衛生福利部網站。<a href="https://www.mohw.gov.tw/cp-7183-81240-1.html" target="_blank" rel="noopener">https://www.mohw.gov.tw/cp-7183-81240-1.html</a><span class="one">30–39 歲每 5 年 1 次、40–64 歲每 3 年 1 次、65 歲以上每年 1 次公費成人健檢。</span></li>
+      </ol>
+    </div>
+  </div>
+</section>
+
+<section class="sec">
+  <div class="wrap">
+    <div class="disc" role="note">
+      <div class="in">
+        <h2>⚠ 重要聲明｜請先看這裡</h2>
+        <div class="first">本站資訊僅供參考，實際以醫療專業人員評估為準。</div>
+        <ul>
+          <li><b>僅供參考：</b>本頁為衛教知識整理，不構成醫療建議，不能取代醫師的個別評估；主觀年齡小測只是自我反思，不是診斷工具。</li>
+          <li><b>無任何推薦或行銷：</b>本頁未推薦任何檢測、保健品或課程，提到的研究也不代表任何產品效果。</li>
+          <li><b>資料時點：</b>資料以2026年11月底前公開資料為準，查核於2026年12月20日。</li>
+          <li><b>以專業評估為準：</b>有慢性病、正在用藥或身體不適的人，開始新運動或改變生活習慣前，請先與醫療團隊討論。</li>
+          <li><b>使用前查證：</b>研究持續更新，引用前請回到原始文獻確認；公費健檢資格以國民健康署公告為準。</li>
+          <li><b>需要幫忙時：</b>如果「覺得老」伴隨長期低落、失眠或想傷害自己，請撥 <b>1925 安心專線</b>（24 小時）、<b>1995 生命線</b>；緊急狀況請撥 <b>119</b>。</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <div class="trio" aria-hidden="true">
+      <svg><use href="#sprout"/></svg><svg><use href="#bird"/></svg><svg><use href="#star"/></svg>
+    </div>
+    <div class="gold">每一次多懂一點，都是送給自己的小禮物。</div>
+    <div class="slogan">44、60 是群體裡的分子波峰，不是個人的老化判決書。</div>
+    <p style="margin:6px 0">本站資訊僅供參考，實際以醫療專業人員評估為準。</p>
+    <p style="margin:6px 0"><a href="../index.html">← 回共好小學堂</a>　｜　<a href="https://www.gungho.idv.tw/KS/index.html">小學堂首頁</a></p>
+    <p style="margin:6px 0">共好小學堂 ✦ 一起學習，一起共好</p>
+    <small>本頁插圖為原創 SVG 卡通繪製｜整理日期 2026-12-20</small>
+  </div>
+</footer>
+<button id="toTop" aria-label="回到頂端">↑</button>
+
+<script>
+(function(){
+  function esc(s){return String(s).replace(/[&<>"']/g,function(c){return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c];});}
+
+  // tabs
+  var tabs=[].slice.call(document.querySelectorAll('[role=tab]'));
+  function sel(t){
+    tabs.forEach(function(x){
+      var on=x===t;x.setAttribute('aria-selected',on?'true':'false');x.tabIndex=on?0:-1;
+      var p=document.getElementById(x.getAttribute('aria-controls'));
+      p.classList.toggle('on',on);if(on){p.removeAttribute('hidden');}else{p.setAttribute('hidden','');}
+    });
+  }
+  tabs.forEach(function(t,i){
+    t.addEventListener('click',function(){sel(t);});
+    t.addEventListener('keydown',function(e){
+      if(e.key==='ArrowRight'||e.key==='ArrowLeft'){
+        var n=tabs[(i+(e.key==='ArrowRight'?1:tabs.length-1))%tabs.length];sel(n);n.focus();e.preventDefault();
+      }
+    });
+  });
+  sel(tabs[0]);
+
+  // subjective age
+  var ra=document.getElementById('ra'),fa=document.getElementById('fa');
+  function age(){
+    var r=+ra.value,f=+fa.value;
+    document.getElementById('rav').textContent=r;
+    document.getElementById('fav').textContent=f;
+    var pct=(f-r)/r*100;
+    var clamp=Math.max(-50,Math.min(50,pct));
+    document.getElementById('gdot').style.left=(50+clamp)+'%';
+    document.getElementById('gavg').style.left=(50-15.5)+'%';
+    var msg;
+    if(pct<=-0.5){
+      msg='你覺得自己比實際年齡<b>年輕約 '+Math.abs(pct).toFixed(0)+'%</b>（約 '+(r-f)+' 歲）。';
+      msg+=pct<-15.5?'比研究中的平均（年輕 15–16%）還年輕一些。':'接近或略低於研究中的平均（年輕 15–16%）。';
+      msg+='保持下去，也別忘了用體力、睡眠這些實際指標關心自己。';
+    }else if(pct>=0.5){
+      msg='你覺得自己比實際年齡<b>老約 '+pct.toFixed(0)+'%</b>（約 '+(f-r)+' 歲）。';
+      msg+='這不是壞消息的判決，比較像提醒燈：最近是不是睡不好、哪裡痛、活動變少，或心情比較低落？可以從一件小事開始調整；如果低落持續兩週以上，請找醫師或撥 1925。';
+    }else{
+      msg='你覺得自己<b>跟實際年齡差不多</b>。在研究裡，多數人會覺得自己年輕一點，但跟實際一樣也很常見。';
+    }
+    document.getElementById('ageout').innerHTML=msg;
+  }
+  ra.addEventListener('input',age);fa.addEventListener('input',age);age();
+
+  // gains & losses
+  var KEY='gungho-ks-feelold-gl';
+  var boxes=[].slice.call(document.querySelectorAll('#gllist input'));
+  var saved={};
+  try{saved=JSON.parse(localStorage.getItem(KEY)||'{}')||{};}catch(e){saved={};}
+  function upd(){
+    var g=0,l=0;
+    boxes.forEach(function(b){if(b.checked){if(b.dataset.t==='g')g++;else l++;}});
+    document.getElementById('gn').textContent=g;
+    document.getElementById('ln').textContent=l;
+    var out=document.getElementById('glout'),m;
+    if(g+l===0){m='勾勾看，下面會給你一點小建議。';}
+    else if(l>g){m='你注意到的損失比收穫多。試著挑一項損失，換成「可以練」的說法，例如蹲下吃力 → 每天做 10 下起立坐下；也回頭找找有沒有漏掉的收穫。';}
+    else if(g>l){m='你看見的收穫比損失多，很棒！也別忽略損失那一欄，體力和記憶的小變化，常常是開始運動、調整睡眠的好時機。';}
+    else{m='得與失差不多。年齡本來就是有得有失，把它們都寫下來，比一句「我老了」更能找到下一步。';}
+    out.textContent=m;
+  }
+  boxes.forEach(function(b){
+    if(saved[b.dataset.k])b.checked=true;
+    b.addEventListener('change',function(){
+      saved[b.dataset.k]=b.checked;
+      try{localStorage.setItem(KEY,JSON.stringify(saved));}catch(e){}
+      upd();
+    });
+  });
+  upd();
+
+  // quiz
+  var Q=[
+    {q:'史丹佛的 44／60 歲研究，受試者有多少人？',o:['超過 10 萬人的全國樣本','108 位 25–75 歲的加州成人','只有 10 位 60 歲長者'],a:1,e:'108 人、每 3–6 個月採樣、中位追蹤 1.7 年，屬於深度但小型的探索性研究。'},
+    {q:'看到「44 歲和 60 歲有分子變化波峰」，哪個解讀最正確？',o:['每個人一到 44 歲就會突然老很多','這群人裡，40 多歲和 60 歲上下的人分子差異比較集中，個人狀況不一定','過了 60 歲就不必再運動了'],a:1,e:'研究把每人資料平均後，比較不同年齡的人；作者也說要看個人軌跡需要追蹤數十年。'},
+    {q:'Westerhof 2023 統合 107 項研究，主觀老化與後續健康的關聯是？',o:['穩定但效果小（LR 約 1.35）','完全沒有關聯','效果大到可以取代健康檢查'],a:0,e:'LR 1.347、95% CI 1.300–1.396；研究間差異大，因果方向仍待釐清。'},
+    {q:'Stephan 2018 發現覺得自己較老的人死亡風險較高，加入哪些因素後關聯被解釋掉？',o:['星座與血型','疾病負擔、活動不足、功能限制、認知問題','喝咖啡的習慣'],a:1,e:'這表示「覺得老」與健康常常一起出現，身體狀況也會讓人覺得老，是雙向的。'},
+    {q:'58 歲的阿明最近總說「我老了」，也睡不好、對什麼都提不起勁快一個月了。比較好的做法是？',o:['反正 60 歲是關卡，忍一忍就過了','只要每天念「我很年輕」就好','把感受拆開看，安排運動與睡眠調整，並找醫師談談；低落持續可撥 1925'],a:2,e:'長期低落、失眠和失去興趣值得專業評估；「覺得老」是提醒燈，不是要硬撐的命運。'}
+  ];
+  var box=document.getElementById('quizbox'),done=0,right=0;
+  Q.forEach(function(item,qi){
+    var d=document.createElement('div');d.className='card q';
+    var h='<h3>第 '+(qi+1)+' 題｜'+esc(item.q)+'</h3><div class="opts">';
+    item.o.forEach(function(t,oi){h+='<button type="button" data-q="'+qi+'" data-o="'+oi+'">'+esc(t)+'</button>';});
+    h+='</div><div class="fb" id="fb'+qi+'"></div>';
+    d.innerHTML=h;box.appendChild(d);
+  });
+  box.addEventListener('click',function(e){
+    var b=e.target.closest('button[data-q]');if(!b||b.disabled)return;
+    var qi=+b.dataset.q,oi=+b.dataset.o,it=Q[qi];
+    var btns=box.querySelectorAll('button[data-q="'+qi+'"]');
+    btns.forEach(function(x){x.disabled=true;if(+x.dataset.o===it.a)x.classList.add('right');});
+    var fb=document.getElementById('fb'+qi);
+    if(oi===it.a){right++;fb.className='fb on ok';fb.innerHTML='✅ 答對了！'+esc(it.e);}
+    else{b.classList.add('wrong');fb.className='fb on ng';fb.innerHTML='❌ 再想想，正解是「'+esc(it.o[it.a])+'」。'+esc(it.e);}
+    done++;
+    if(done===Q.length){var s=document.getElementById('score');s.className='score on';s.textContent='你答對 '+right+' / '+Q.length+' 題！'+(right===Q.length?'太厲害了，研究判讀高手！':'回頭看看「能說 vs. 不能說」那張表，再試一次也很好。');}
+  });
+
+  // to top
+  var tt=document.getElementById('toTop');
+  window.addEventListener('scroll',function(){tt.classList.toggle('on',window.scrollY>600);},{passive:true});
+  tt.addEventListener('click',function(){window.scrollTo({top:0,behavior:'smooth'});});
+})();
+</script>
+</body>
+</html>
