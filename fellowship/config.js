@@ -21,6 +21,7 @@ window.SITE_CONFIG = {
   notesHeading: "讀經筆記",
 
   notes: [
+{  title: "雅各在伯特利的許願",  subtitle: "神先應許，人後回應——從石枕之夜讀到一生的牧養",  url: "jacob-vow-bethel/",},
 {  title: "聖經中的家庭失序：從挪亞到大衛",  subtitle: "破碎的家，在神的恩典中被尋找、管教與更新",  url: "broken-families-bible/",},
 {  title: "看顧人的神：創世記第16章",  subtitle: "當人急著替神成就應許，神仍在曠野看見受苦的人",  url: "genesis-16-el-roi/",},
 {  title: "巴別塔事件研究報告",  subtitle: "從為自己求名，到萬民在羔羊面前同敬拜",  url: "tower-of-babel/",},
