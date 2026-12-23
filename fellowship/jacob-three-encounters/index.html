@@ -71,6 +71,8 @@ table{border-collapse:collapse;width:100%;font-size:16px;line-height:1.75}th,td{
 .dots{display:grid;grid-template-columns:repeat(14,1fr);gap:7px;max-width:560px;margin:4px auto 16px}.dots i{aspect-ratio:1;border-radius:50%;background:#a9c4dc}.dots .a{background:var(--clay)}.dots .b{background:var(--gold)}.dots .c{background:var(--olive)}
 .leg{display:flex;flex-wrap:wrap;gap:4px 20px;justify-content:center;font-size:15.5px;list-style:none;padding:0;margin:0}.leg i{display:inline-block;width:13px;height:13px;border-radius:50%;margin-right:7px;vertical-align:-1px}
 .qs{padding-left:1.5em}.qs li{margin-bottom:.9em;padding-left:.2em}
+.prayer{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:24px 28px;margin:24px 0;--c:var(--skyt)}.p2{--c:var(--clayt)}.p3{--c:var(--goldt)}.prayer .place{color:var(--c);margin:0}.prayer h3{margin:0 0 14px;font-size:25px}.prayer blockquote{margin:0 0 12px;font:600 19px/2.05 var(--serif)}.prayer blockquote sup{font:500 13px var(--sans);color:var(--c);margin-right:3px}
+.say{background:#f0f6fb;border-radius:12px;padding:14px 20px}.say h4{margin:0 0 4px;font:700 17px var(--serif);color:var(--skyt)}.say p{margin:0;font-family:var(--serif);font-weight:600}
 .pray{text-align:center;background:linear-gradient(#eaf2f9,#fffdf8);border:1px solid #cfdfed;border-radius:18px;padding:32px 24px;font:600 18.5px/2.1 var(--serif);margin:28px 0}
 .pray h3{margin:0 0 12px}.pray p:last-child{margin:0}
 #reflist{columns:2;padding-left:1.4em;font-size:15.5px}#reflist li{break-inside:avoid;margin-bottom:3px}
@@ -82,14 +84,14 @@ dialog::backdrop{background:#3b362a88}.dh{position:sticky;top:0;background:#f8ed
 #dt{padding:18px 24px 6px;font:600 18px/2 var(--serif)}#dt sup{color:var(--goldt);font:500 13px var(--sans);margin-right:3px}#dt h4{font:700 16px var(--sans);color:var(--goldt);margin:10px 0 2px}#dt p{margin:0 0 .5em}
 #dl{padding:10px 24px 22px;font-size:15px;color:var(--soft)}#dl a{margin-right:14px;white-space:nowrap}
 .js .fade{opacity:0;transform:translateY(16px);transition:.6s}.js .fade.in{opacity:1;transform:none}
-@media(max-width:700px){.pray{font-size:16px;padding:26px 10px}body{font-size:16.5px}.grid,.g3{grid-template-columns:1fr}.brand{display:none}nav{margin:0}.hero{padding-top:48px}#reflist{columns:1}.chat div{max-width:88%}.dots{gap:4px}
+@media(max-width:700px){.prayer{padding:20px 18px}.pray{font-size:16px;padding:26px 10px}body{font-size:16.5px}.grid,.g3{grid-template-columns:1fr}.brand{display:none}nav{margin:0}.hero{padding-top:48px}#reflist{columns:1}.chat div{max-width:88%}.dots{gap:4px}
 table,tbody,tr,td,tbody th{display:block}thead{display:none}tbody th{background:#f8edd3;font-size:18px}td:before{content:attr(data-l);display:block;font-weight:700;font-size:14.5px;color:var(--goldt)}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.js .fade{opacity:1;transform:none;transition:none}}
-@media print{.bar,dialog{display:none}.js .fade{opacity:1;transform:none}body{background:#fff;font-size:11.5pt}.card,.illus,.jesus,.look,.steps li{break-inside:avoid}section{padding:18px 0}}
+@media print{.bar,dialog{display:none}.js .fade{opacity:1;transform:none}body{background:#fff;font-size:11.5pt}.card,.illus,.jesus,.look,.prayer,.steps li{break-inside:avoid}section{padding:18px 0}}
 </style>
 </head>
 <body>
-<header class="bar"><div><a class="brand" href="#top">雅各三次與神相遇</a><nav aria-label="章節"><a href="#open">誰先開口</a><a href="#bethel">伯特利</a><a href="#jabbok">雅博</a><a href="#brothers">兄弟相見</a><a href="#beersheba">別是巴</a><a href="#seventy">七十人</a><a href="#group">帶領小組</a><a href="#respond">回應</a><a href="#refs">經文出處</a></nav></div><div id="prog"></div></header>
+<header class="bar"><div><a class="brand" href="#top">雅各三次與神相遇</a><nav aria-label="章節"><a href="#open">誰先開口</a><a href="#bethel">伯特利</a><a href="#jabbok">雅博</a><a href="#brothers">兄弟相見</a><a href="#beersheba">別是巴</a><a href="#prayers">三個禱告</a><a href="#seventy">七十人</a><a href="#group">帶領小組</a><a href="#respond">回應</a><a href="#refs">經文出處</a></nav></div><div id="prog"></div></header>
 <main id="top">
 <section class="hero">
 <p class="eyebrow">創世記 28、32、46 章</p>
@@ -176,6 +178,23 @@ table,tbody,tr,td,tbody th{display:block}thead{display:none}tbody th{background:
 <div class="jesus"><h3>從耶穌的應許重讀</h3><p>耶穌說「我就常與你們同在」，是在差遣門徒去使萬民作門徒、施洗、教導人遵守祂吩咐的時候。這應許讓教會在陌生的地方仍能忠心服事。雅各得見約瑟、歸葬故土，則是他一家領受的具體安慰，兩者不必混為一談。<button class="ref" data-r="Matthew28:16-20">太 28:16–20</button></p></div>
 <div class="look"><h4>陪伴遠行或臨終的人</h4><p>可以陪他把渴望說給神聽，也問問他想見誰、有哪些實際的安排需要幫忙。這樣既認真看待應許，也認真看待眼前的人。<button class="ref" data-r="Genesis46:29-30">創 46:29–30</button></p></div>
 <p class="take">決定已經作了，人也在路上了，仍然可以停下來敬拜，仍然可以回答：「我在這裡。」</p>
+</section>
+
+<section id="prayers"><h2>雅各的三個禱告</h2>
+<p>把三段經文放在一起讀，會聽見三種聲音：一個許願，一個求救，一個回答。第三段沒有記載雅各求什麼，只記他獻祭，然後應聲。</p>
+<article class="prayer p1"><p class="place">伯特利</p><h3>許願的禱告</h3>
+<blockquote><sup>20</sup>雅各許願說：「神若與我同在，在我所行的路上保佑我，又給我食物吃，衣服穿，<sup>21</sup>使我平平安安地回到我父親的家，我就必以耶和華為我的神。<sup>22</sup>我所立為柱子的石頭也必作神的殿；凡你所賜給我的，我必將十分之一獻給你。」</blockquote><p><button class="ref" data-r="Genesis28:20-22">創 28:20–22</button></p>
+<p>他求同在、保佑、食物、衣服和平安歸回，也說出自己要怎樣回應：以耶和華為神，立石為神的殿，獻上十分之一。</p>
+<div class="say"><h4>跟著禱告</h4><p>天父，前面的路我還看不清楚。求祢與我同在，賜我今天所需用的，也教我不拿奉獻與祢交換，只為祢先賜下的恩典感謝祢。阿們。</p></div></article>
+<article class="prayer p2"><p class="place">雅博渡口</p><h3>求救的禱告</h3>
+<blockquote><sup>9</sup>雅各說：「耶和華─我祖亞伯拉罕的神，我父親以撒的神啊，你曾對我說：『回你本地本族去，我要厚待你。』<sup>10</sup>你向僕人所施的一切慈愛和誠實，我一點也不配得；我先前只拿著我的杖過這約旦河，如今我卻成了兩隊了。<sup>11</sup>求你救我脫離我哥哥以掃的手；因為我怕他來殺我，連妻子帶兒女一同殺了。<sup>12</sup>你曾說：『我必定厚待你，使你的後裔如同海邊的沙，多得不可勝數。』」</blockquote><p><button class="ref" data-r="Genesis32:9-12">創 32:9–12</button></p>
+<p>他先稱呼列祖的神，記起神說過的話，承認自己不配，再把懼怕說清楚，最後又回到神的應許。</p>
+<div class="say"><h4>跟著禱告</h4><p>天父，祢所施的慈愛和誠實，我一點也不配得。我把心裡真正害怕的事告訴祢，求祢拯救，也求祢給我勇氣，去面對我虧欠的人。阿們。</p></div></article>
+<article class="prayer p3"><p class="place">別是巴</p><h3>回答的禱告</h3>
+<blockquote><sup>1</sup>以色列帶著一切所有的，起身來到別是巴，就獻祭給他父親以撒的神。<sup>2</sup>夜間，神在異象中對以色列說：「雅各！雅各！」他說：「我在這裡。」<sup>3</sup>神說：「我是神，就是你父親的神。你下埃及去不要害怕，因為我必使你在那裡成為大族。<sup>4</sup>我要和你同下埃及去，也必定帶你上來；約瑟必給你送終。」</blockquote><p><button class="ref" data-r="Genesis46:1-4">創 46:1–4</button></p>
+<p>他帶著一切所有的起身，途中獻祭。神呼叫他，他只回答一句：「我在這裡。」接著是神說話，他聽。</p>
+<div class="say"><h4>跟著禱告</h4><p>天父，我在這裡。我已經上路，仍願意停下來聽祢說話。求祢除去我的懼怕，無論去哪裡，都與我同行。阿們。</p></div></article>
+<p class="take">有時許願，有時求救，有時只說一句「我在這裡」，都可以來到神面前。</p>
 </section>
 
 <section id="seventy"><h2>雅各家七十人，怎麼算？</h2>
@@ -317,7 +336,7 @@ function onScroll(){
   links.forEach(a => { const on = a.hash === "#"+cur; if(on && !a.classList.contains("on")){ const n = a.parentNode; n.scrollTo({left:a.offsetLeft-n.offsetLeft-40}); } a.classList.toggle("on", on); });
 }
 addEventListener("scroll", onScroll, {passive:true}); onScroll();
-const fades = all(".illus,.card,.jesus,.look,.take,.steps li,.pray");
+const fades = all(".illus,.card,.prayer,.jesus,.look,.take,.steps li,.pray");
 if("IntersectionObserver" in window){
   const io = new IntersectionObserver(es => es.forEach(e => { if(e.isIntersecting){ e.target.classList.add("in"); io.unobserve(e.target); } }), {rootMargin:"0px 0px -6% 0px"});
   fades.forEach(f => { f.classList.add("fade"); io.observe(f); });
