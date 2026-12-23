@@ -21,6 +21,7 @@ window.SITE_CONFIG = {
   notesHeading: "讀經筆記",
 
   notes: [
+{  title: "大衛凱旋之歌",  subtitle: "撒母耳記下22章，對讀詩篇18篇",  url: "david-victory-song/",},    
 {  title: "猶太律法、希臘哲學與耶穌的批評",  subtitle: "熟悉經文的人，怎樣不讓最需要幫助的人付代價",  url: "law-philosophy-jesus/",},
 {  title: "大衛的禱告與「我的神」",  subtitle: "在患難、悔罪與順服中，向立約的神說：你是我的神",  url: "david-my-god/",},
 {  title: "雅各在伯特利的許願",  subtitle: "神先應許，人後回應——從石枕之夜讀到一生的牧養",  url: "jacob-vow-bethel/",},
