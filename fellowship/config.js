@@ -21,6 +21,7 @@ window.SITE_CONFIG = {
   notesHeading: "讀經筆記",
 
   notes: [
+{  title: "亞伯拉罕與以撒的安葬",  subtitle: "從麥比拉洞的兩場葬禮，到基督裡的復活盼望",  url: "abraham-isaac-burial/",},    
 {  title: "雅各三次與神相遇",  subtitle: "伯特利的願、雅博的懇求、別是巴的回應",  url: "jacob-three-encounters/",},    
 {  title: "大衛凱旋之歌",  subtitle: "撒母耳記下22章，對讀詩篇18篇",  url: "david-victory-song/",},    
 {  title: "猶太律法、希臘哲學與耶穌的批評",  subtitle: "熟悉經文的人，怎樣不讓最需要幫助的人付代價",  url: "law-philosophy-jesus/",},
