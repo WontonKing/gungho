@@ -21,6 +21,7 @@ window.SITE_CONFIG = {
   notesHeading: "讀經筆記",
 
   notes: [
+{  title: "詩篇23篇與主禱文",  subtitle: "在牧者的同在中安然信靠，向天父祈求今天的餅",  url: "psalm-23-lords-prayer/",},    
 {  title: "歸到他列祖那裡",  subtitle: "從亞伯拉罕的安葬到耶穌所教導的復活",  url: "gathered-to-his-people/",},    
 {  title: "亞伯拉罕與以撒的安葬",  subtitle: "從麥比拉洞的兩場葬禮，到基督裡的復活盼望",  url: "abraham-isaac-burial/",},    
 {  title: "雅各三次與神相遇",  subtitle: "伯特利的願、雅博的懇求、別是巴的回應",  url: "jacob-three-encounters/",},    
